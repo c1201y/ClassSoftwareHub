@@ -1277,11 +1277,14 @@ async function postSubmission(base: string, payload: Record<string, unknown>): P
 
 /** 后端给的逐条提示拼成一段可读文本：先 error 消息，再逐条 field/hint */
 function issueLines(list?: SubmissionIssue[]): string[] {
-  return (list || [])
+  // 后端理论上只会给数组，但一份坏掉的响应不该把整次提交变成「网络错误」，
+  // 所以先收窄类型再 map（见 submit() 里 details 的处理）。
+  if (!Array.isArray(list)) return [];
+  return list
     .map((item) => {
-      const message = String(item?.message || '').trim();
+      const message = String(item?.message ?? '').trim();
       if (!message) return '';
-      const hint = String(item?.hint || '').trim();
+      const hint = String(item?.hint ?? '').trim();
       return hint ? `· ${message}（${hint}）` : `· ${message}`;
     })
     .filter(Boolean);
@@ -1290,13 +1293,21 @@ function issueLines(list?: SubmissionIssue[]): string[] {
 /**
  * 提交失败时展示的文字。后端新版会带 details（哪一栏不对、合法值有哪些），
  * 旧版只有一个 error 串 —— 两种都要能显示，所以以 error 为主、details 为辅。
+ *
+ * 后端的 error 本身就是把所有 details 用「；」拼起来的摘要，所以逐条再列一遍
+ * 等于同一段话贴两遍（多字段报错时尤其明显）。这里只补 error 里没提到的条目。
  */
 function formatReply(data: SubmissionReply): string {
-  const head = data.error || t('submit.result-error');
-  const lines = issueLines(data.details);
-  // 只有一条且与 error 完全一样时不重复贴一遍
-  if (!lines.length || (lines.length === 1 && lines[0] === `· ${head}`)) return head;
-  return [head, ...lines].join('\n');
+  const head = String(data.error || '').trim() || t('submit.result-error');
+  const extra = issueLines(data.details).filter((line) => {
+    const body = line.replace(/^·\s*/, '');
+    // error 里已经包含这条（含带括号形式）就不再重复
+    if (head.includes(body)) return false;
+    const bare = body.replace(/（[^）]*）$/, '').trim();
+    return bare ? !head.includes(bare) : true;
+  });
+  if (!extra.length) return head;
+  return [head, ...extra].join('\n');
 }
 
 /** 成功但带提示（例如旧版分类会在审核时被归入现行分类） */
@@ -1310,10 +1321,11 @@ function warningText(data: SubmissionReply): string {
  * 用户下次点提交前一定会重新选一次，而不是带着旧值反复撞同一个错误。
  */
 function applyServerIssues(data: SubmissionReply) {
+  if (!Array.isArray(data.details)) return;
   const bad = new Set(
-    (data.details || [])
+    data.details
       .filter((item) => item?.level !== 'warn')
-      .map((item) => String(item?.field || ''))
+      .map((item) => String(item?.field ?? '').trim())
   );
   if (bad.has('category')) {
     categoryIndex.value = -1;
@@ -1854,6 +1866,16 @@ async function submit() {
 
 .submit-result {
   margin-top: 16px;
+}
+
+/* 结果栏要显示多行内容（摘要一行 + 逐条「· 原因（怎么办）」，兜底提示里也有换行），
+   而 WinTextBlock / .win-infobar-message 的基础样式是 white-space: normal，
+   换行会被压成空格 —— 多字段报错时会连成一大坨看不清。这里改回按换行断行。
+   只作用于本页的结果栏，不去改 WinUIonWeb 组件本身。 */
+.submit-result :deep(.win-infobar-message),
+.submit-fallback :deep(.win-infobar-message) {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
 }
 
 /* ── 提交服务连不上时的兜底 ─────────────────────────────────────── */
