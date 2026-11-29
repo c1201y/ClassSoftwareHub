@@ -1,0 +1,27 @@
+{
+  "_提交时间": "2026-11-29T04:36:48.072Z",
+  "_原始ID冲突": false,
+  "id": "cors-verify-probe",
+  "name": "verify",
+  "icon": "",
+  "category": "classroom",
+  "tagline": "t",
+  "description": "d",
+  "version": "",
+  "size": "",
+  "system": "Windows 11",
+  "website": "",
+  "github": "https://github.com/ip7z/7zip",
+  "downloads": [
+    {
+      "platform": "Windows x64",
+      "url": "https://example.com/a.exe"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "058f2f2f286d7f01",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdl\n-----END AGE ENCRYPTED FILE-----"
+}
