@@ -1291,23 +1291,18 @@ function issueLines(list?: SubmissionIssue[]): string[] {
 }
 
 /**
- * 提交失败时展示的文字。后端新版会带 details（哪一栏不对、合法值有哪些），
- * 旧版只有一个 error 串 —— 两种都要能显示，所以以 error 为主、details 为辅。
+ * 提交失败时展示的文字。
  *
- * 后端的 error 本身就是把所有 details 用「；」拼起来的摘要，所以逐条再列一遍
- * 等于同一段话贴两遍（多字段报错时尤其明显）。这里只补 error 里没提到的条目。
+ * 后端的 `error` 只是把所有 details 用「；」拼起来的摘要，所以「摘要 + 逐条」
+ * 等于同一段话贴两遍（多字段报错时尤其难读）。有 details 就按条显示：
+ * 一条一行，短、能扫。没有 details（旧版接口）才退回那个 error 串。
  */
 function formatReply(data: SubmissionReply): string {
-  const head = String(data.error || '').trim() || t('submit.result-error');
-  const extra = issueLines(data.details).filter((line) => {
-    const body = line.replace(/^·\s*/, '');
-    // error 里已经包含这条（含带括号形式）就不再重复
-    if (head.includes(body)) return false;
-    const bare = body.replace(/（[^）]*）$/, '').trim();
-    return bare ? !head.includes(bare) : true;
-  });
-  if (!extra.length) return head;
-  return [head, ...extra].join('\n');
+  const lines = issueLines(
+    Array.isArray(data.details) ? data.details.filter((item) => item?.level !== 'warn') : undefined
+  );
+  if (lines.length) return lines.join('\n');
+  return String(data.error || '').trim() || t('submit.result-error');
 }
 
 /** 成功但带提示（例如旧版分类会在审核时被归入现行分类） */
