@@ -1,6 +1,4 @@
 {
-  "_提交时间": "2026-11-29T08:08:53.465Z",
-  "_原始ID冲突": false,
   "id": "nexadesk-free-end",
   "name": "NexaDesk",
   "icon": "",
@@ -23,13 +21,5 @@
   "sort": 99,
   "platforms": [
     "windows"
-  ],
-  "_提交指纹": "5109ba742599cd75",
-  "_系统版本": {
-    "windows": [
-      "10",
-      "11"
-    ]
-  },
-  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB0aFlSTENpVmZnTkhSRzd6\nWFlGelVBd2JWeUI2SmJEcVp0Z1Y3U3B0VlR3ClRYQVJ3Rnl6bVN2Ry83VndrUlRB\nNFdCRk5oYVJPdHdIQkdXSUd3WDBMTVUKLS0tIERlV3h4YTBwN2g0elpNZmtLY0xY\ncWJYc29Pc2dlZUxEYVQ4L0VoeWlrQjQK4lvD2C0HX1ORZRiGhjZBoBIxBznrq0jf\nekH7TM1m7GJDmohRKdGN+Q6Y\n-----END AGE ENCRYPTED FILE-----"
+  ]
 }
