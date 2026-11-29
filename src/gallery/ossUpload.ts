@@ -176,6 +176,52 @@ function putToSignedUrl(
     xhr.send(file);
   });
 }
+/**
+ * 经本站后端转发上传：浏览器 → 后端 → ECS 中继(8091) → OSS **内网**端点。
+ *
+ * 为什么要有这条路：预签名直传是「浏览器 → OSS 公网端点」，走的是 OSS 的公网流量；
+ * 而 ECS 中继写的是内网端点，不计公网流量。省流量的关键就在这里。
+ *
+ * 返回 true 表示这条路上传成功；返回 false / 抛错表示应当回落到预签名直传。
+ * 用 XHR 而不是 fetch，是因为要拿 upload.onprogress 画进度条（fetch 没有上传进度）。
+ */
+function putViaRelay(
+  base: string,
+  key: string,
+  file: File,
+  onProgress?: (p: UploadProgress) => void
+): Promise<boolean> {
+  return new Promise((resolve) => {
+    const xhr = new XMLHttpRequest();
+    // key 是对象键（含 /），必须逐个编码；整串 encodeURIComponent 会把 / 变成 %2F
+    const encoded = key.split('/').map(encodeURIComponent).join('/');
+    // 带一个短标记，便于后端区分「前端主动来试中继」和别的 PUT
+    xhr.open('PUT', `${base}/api/oss-put?key=${encoded}`, true);
+    xhr.setRequestHeader('Content-Type', normalizedType(file));
+    xhr.timeout = RELAY_UPLOAD_TIMEOUT_MS;
+    xhr.upload.onprogress = (e) => {
+      if (!onProgress) return;
+      const total = e.lengthComputable && e.total > 0 ? e.total : file.size;
+      onProgress({ loaded: e.loaded, total });
+    };
+    xhr.upload.onload = () => {
+      if (onProgress) onProgress({ loaded: file.size, total: file.size });
+    };
+    xhr.onload = () => {
+      // 只有明确的 2xx 才算走通；其余（中继没配 / 不可达 / 5xx）一律回落到直传，
+      // 这里不抛错 —— 中继只是省流量的优化，不该让它挡住上传。
+      resolve(xhr.status >= 200 && xhr.status < 300);
+    };
+    xhr.onerror = () => resolve(false);
+    xhr.ontimeout = () => resolve(false);
+    xhr.onabort = () => resolve(false);
+    xhr.send(file);
+  });
+}
+
+/** 中继上传的超时：大文件要慢一些，但不能无限等，超时就回落直传 */
+const RELAY_UPLOAD_TIMEOUT_MS = 120000;
+
 export async function uploadToOss(
   file: File,
   onProgress?: (p: UploadProgress) => void,
@@ -190,7 +236,19 @@ export async function uploadToOss(
   }
 
   const { base, target } = await pickSignedTarget(file, purpose);
-  await putToSignedUrl(target, file, onProgress);
+
+  // 优先走「本站后端 → ECS 中继 → OSS 内网端点」：
+  // 中继写的是内网 Endpoint，不计 OSS 的公网流量（这正是省流量的目的）。
+  // 失败时回落到预签名直传（浏览器 → OSS 公网），保证上传不会因为中继抖动而中断。
+  let viaRelay = false;
+  try {
+    viaRelay = await putViaRelay(base, target.key, file, onProgress);
+  } catch {
+    viaRelay = false;
+  }
+  if (!viaRelay) {
+    await putToSignedUrl(target, file, onProgress);
+  }
   // 上传成功后才记录该入口：签发成功但传输失败时，该入口的可用性存疑
   rememberEndpoint(base);
 
