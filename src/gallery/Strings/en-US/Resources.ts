@@ -354,6 +354,7 @@ export default {
     "submit.result-success": "Your submission is in the review queue and will go live once approved.",
     "submit.result-error-title": "Submission failed",
     "submit.result-error": "Please try again later, or open an issue in the repository.",
+    "submit.result-warnings-title": "Notes (submission still accepted):",
     "submit.fallback-title": "Submission service unreachable",
     "submit.fallback-desc": "The submission service could not be reached — this happens with regional limits on overseas traffic, or with unusual browser and network conditions. Nothing you typed is lost: retry later, or hand it in through GitHub.",
     "submit.fallback-retry": "Retry",

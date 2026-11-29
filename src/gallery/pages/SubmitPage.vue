@@ -1238,10 +1238,21 @@ async function buildPayload(): Promise<{ payload: Record<string, unknown> | null
   return { payload, error: '' };
 }
 
+/** 后端返回的结构化校验结果：按字段给出原因，以及「合法值有哪些」 */
+interface SubmissionIssue {
+  field?: string;
+  level?: 'error' | 'warn';
+  message?: string;
+  hint?: string;
+}
 interface SubmissionReply {
   success?: boolean;
   message?: string;
   error?: string;
+  /** 哪一栏不对（field 对应表单字段名），用于把提示写得更具体 */
+  details?: SubmissionIssue[];
+  /** 不阻断提交的提示，例如用了旧版分类 */
+  warnings?: SubmissionIssue[];
 }
 async function postSubmission(base: string, payload: Record<string, unknown>): Promise<SubmissionReply> {
   const controller = new AbortController();
@@ -1261,6 +1272,52 @@ async function postSubmission(base: string, payload: Record<string, unknown>): P
     return data;
   } finally {
     window.clearTimeout(timer);
+  }
+}
+
+/** 后端给的逐条提示拼成一段可读文本：先 error 消息，再逐条 field/hint */
+function issueLines(list?: SubmissionIssue[]): string[] {
+  return (list || [])
+    .map((item) => {
+      const message = String(item?.message || '').trim();
+      if (!message) return '';
+      const hint = String(item?.hint || '').trim();
+      return hint ? `· ${message}（${hint}）` : `· ${message}`;
+    })
+    .filter(Boolean);
+}
+
+/**
+ * 提交失败时展示的文字。后端新版会带 details（哪一栏不对、合法值有哪些），
+ * 旧版只有一个 error 串 —— 两种都要能显示，所以以 error 为主、details 为辅。
+ */
+function formatReply(data: SubmissionReply): string {
+  const head = data.error || t('submit.result-error');
+  const lines = issueLines(data.details);
+  // 只有一条且与 error 完全一样时不重复贴一遍
+  if (!lines.length || (lines.length === 1 && lines[0] === `· ${head}`)) return head;
+  return [head, ...lines].join('\n');
+}
+
+/** 成功但带提示（例如旧版分类会在审核时被归入现行分类） */
+function warningText(data: SubmissionReply): string {
+  const lines = issueLines(data.warnings);
+  return lines.length ? [t('submit.result-warnings-title'), ...lines].join('\n') : '';
+}
+
+/**
+ * 把服务端的字段级错误落回表单状态：分类不对就清掉下拉选择，
+ * 用户下次点提交前一定会重新选一次，而不是带着旧值反复撞同一个错误。
+ */
+function applyServerIssues(data: SubmissionReply) {
+  const bad = new Set(
+    (data.details || [])
+      .filter((item) => item?.level !== 'warn')
+      .map((item) => String(item?.field || ''))
+  );
+  if (bad.has('category')) {
+    categoryIndex.value = -1;
+    form.category = '';
   }
 }
 
@@ -1466,13 +1523,19 @@ async function submit() {
     if (data.success) {
       ok.value = true;
       messageTitle.value = t('submit.result-success-title');
-      message.value = data.message || t('submit.result-success');
+      // 旧版分类这类「放行但提示」的内容挂在成功消息后面，别让它悄悄消失
+      message.value = [data.message || t('submit.result-success'), warningText(data)]
+        .filter(Boolean)
+        .join('\n');
       clearDraft();
       pending.value = null;
     } else {
       ok.value = false;
       messageTitle.value = t('submit.result-error-title');
-      message.value = data.error || t('submit.result-error');
+      // 后端把「哪一栏不对 + 合法值有哪些」放在 details 里；拼到提示下面，
+      // 省的投稿人对着「分类不合法」四个字猜（这张提示就是本次报修的起因）
+      message.value = formatReply(data);
+      applyServerIssues(data);
     }
   } catch (error) {
     // 连不上：提示 + 兜底（内容存本地，可重试，也可带去 GitHub 提交）

@@ -508,6 +508,7 @@ export default {
       "submit.result-success": "已进入审核队列，管理员审核通过后会自动上线。",
       "submit.result-error-title": "提交失败",
       "submit.result-error": "请稍后重试，或到仓库提 Issue 反馈。",
+      "submit.result-warnings-title": "提示（不影响提交）：",
       "submit.fallback-title": "提交服务连不上",
       "submit.fallback-desc": "提交服务没连上（部分地区对境外流量的限制，或浏览器、网络环境异常，都会这样）。你填的内容没有丢，可以过一段时间再试，也可以直接交到 GitHub。",
       "submit.fallback-retry": "重试提交",
