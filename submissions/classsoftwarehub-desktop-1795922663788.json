@@ -1,0 +1,30 @@
+{
+  "_提交时间": "2026-11-29T03:24:23.788Z",
+  "_原始ID冲突": false,
+  "id": "classsoftwarehub-desktop",
+  "name": "ClassSoftwareHub-Desktop",
+  "icon": "https://avatars.githubusercontent.com/u/264530092?v=4",
+  "category": "office",
+  "tagline": "ClassSoftwareHub（电教委员常用软件下载站）的桌面客户端。以原生界面呈现…",
+  "description": "ClassSoftwareHub（电教委员常用软件下载站）的桌面客户端。以原生界面呈现，无需打开浏览器即可浏览软件清单、查看详情并完成下载；本机还提供与课堂场景配套的常用工具。",
+  "version": "dv1.2.3-insider1.2",
+  "size": "",
+  "system": "",
+  "website": "",
+  "github": "https://github.com/c1201y/ClassSoftwareHub-Desktop",
+  "downloads": [
+    {
+      "platform": "Windows 安装版",
+      "note": "ClassSoftwareHub-Setup-dv1.2.3-insider1.2.exe",
+      "size": "83.6 MB",
+      "url": "https://github.com/c1201y/ClassSoftwareHub-Desktop/releases/download/dv1.2.3-insider1.2/ClassSoftwareHub-Setup-dv1.2.3-insider1.2.exe"
+    }
+  ],
+  "sort": 99,
+  "notice": "当前提交的为预发布版本（dv1.2.3-insider1.2），稳定版需等待正式发布。",
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "10f51755faf4eaef",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBESDRqUnhDU0N6blY5NUlE\nN1pmczV3L0FHWmo3RVE2cEpweVZDWmVpNENzCktIQmdMNUlQelorY1JmSys1QW5y\nUHBWTEpEU2RvekZzd0tnTTBISFk3QXcKLS0tIEtRRE4xaDJESC83VmRURllxUkwz\nQUVZc25nYlZvRndjSVRFajRDeGFHb00KXdSA/qwmLM362dj0FejePuJsZB5c/sMo\nJ+cuv8W9g3Bniq0=\n-----END AGE ENCRYPTED FILE-----"
+}
