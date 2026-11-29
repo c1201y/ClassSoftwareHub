@@ -1,0 +1,27 @@
+{
+  "_提交时间": "2026-11-29T03:55:05.373Z",
+  "_原始ID冲突": false,
+  "id": "probe-ecs-cat",
+  "name": "probe",
+  "icon": "",
+  "category": "classroom",
+  "tagline": "t",
+  "description": "d",
+  "version": "",
+  "size": "",
+  "system": "Windows 11",
+  "website": "",
+  "github": "https://github.com/ip7z/7zip",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "url": "https://example.com/a.exe"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "508cc0fe26185d71",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdl\n-----END AGE ENCRYPTED FILE-----"
+}
