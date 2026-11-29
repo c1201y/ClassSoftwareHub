@@ -1,23 +1,33 @@
 /**
- * 投稿接口，按顺序试。
+ * 投稿接口。
  *
- * 第一个是本机后端（nginx → api.classsoftwarehub.cn → csh-api）。它的 ALLOWED_ORIGIN
- * 必须覆盖访客实际打开的域名 —— 主域名、两个镜像和旧主域名都在里面，
- * 少一个，从那个域名打开的投稿页就会被浏览器挡在 CORS 预检上。
+ * 这里只有一个入口：本机后端（nginx → api.classsoftwarehub.cn → csh-api）。
  *
- * 第二个是备用接口。它跑的是旧版校验（分类表还停在 teaching / schedule / other），
- * 前端下拉里的现行分类在它那边会被判「分类不合法」，所以只能当兜底：
- * 主接口连不上时才值得让访客去撞它。
+ * 原先还挂了 https://submit.132614.xyz 作兜底，2026-11-29 实测把它下掉了：
+ * 它是**另一份独立部署**的旧版实现（请求不进本机后端），分类表停在
+ * system / teaching / schedule / other —— 现行六类里只有 system 能过，
+ * 选「教学课堂」「办公通讯」等一律报「分类不合法」。也就是说主接口一旦
+ * 连不上，兜底那条路反而会让用户撞上这个 bug，还只有四个字、无从下手。
+ * 更糟的是 teaching 在那边是**合法**的，会真的落一份分类错误的草稿。
+ *
+ * 单入口的代价是主接口挂了就没有自动兜底；底下的 `fallback` 分支仍然会在
+ * 连不上时把内容存进 localStorage，并提供「下载提交文件 / 复制 JSON / 去 GitHub」，
+ * 不会丢用户填的东西。等那份旧实现更新到同一套校验，再考虑加回来。
  */
 const SUBMIT_ENDPOINTS = [
-  import.meta.env.VITE_CSH_API_BASE ?? 'https://api.classsoftwarehub.cn',
-  'https://submit.132614.xyz'
+  import.meta.env.VITE_CSH_API_BASE ?? 'https://api.classsoftwarehub.cn'
 ];
 
-/** 单个入口的超时时间：超时后尽快切换下一个入口，避免用户长时间等待（两个入口最坏 20 秒） */
+/** 单个入口的超时时间：超时后尽快切换下一个入口（只有一个入口时就是总等待上限） */
 export const SUBMIT_TIMEOUT_MS = 10000;
 
-/** 记住上次成功的入口，下次优先试它 */
+/**
+ * 返回要尝试的入口顺序。
+ *
+ * 老访客的 localStorage 里可能还记着已经被移除的 submit.132614.xyz ——
+ * 下面的 includes() 会把不在 SUBMIT_ENDPOINTS 里的记忆直接丢掉，
+ * 所以下掉一个入口不需要额外做迁移。
+ */
 const ENDPOINT_CACHE_KEY = 'csh-submit-endpoint';
 export function orderedEndpoints(): string[] {
   let remembered = '';
