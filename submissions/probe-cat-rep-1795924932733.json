@@ -1,0 +1,23 @@
+{
+  "_提交时间": "2026-11-29T04:02:12.733Z",
+  "_原始ID冲突": false,
+  "id": "probe-cat-rep",
+  "name": "probe",
+  "icon": "",
+  "category": "system",
+  "tagline": "t",
+  "description": "d",
+  "version": "",
+  "size": "",
+  "system": "Windows 11",
+  "website": "",
+  "github": "https://github.com/ip7z/7zip",
+  "downloads": [
+    {
+      "platform": "Windows x64",
+      "url": "https://example.com/a.exe"
+    }
+  ],
+  "sort": 99,
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdl\n-----END AGE ENCRYPTED FILE-----"
+}
