@@ -299,7 +299,96 @@
           </section>
 
           <input type="file" ref="iconInput" accept="image/*" @change="onIconPicked" style="display:none" />
+          <input
+            type="file"
+            ref="previewInput"
+            accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,.png,.jpg,.jpeg,.webp,.gif,.bmp"
+            multiple
+            @change="onPreviewsPicked"
+            style="display:none" />
           <input type="file" ref="dlFileInput" @change="onDownloadFilePicked" style="display:none" />
+
+          <!-- ── 应用预览图 ──────────────────────────────────────── -->
+          <section class="submit-section submit-previews">
+            <WinTextBlock
+              class="submit-section-title is-in-card"
+              FontSize="20"
+              FontWeight="600"
+              Margin="0,32,0,10"
+              :Text="t('submit.preview-title')" />
+            <WinTextBlock
+              class="submit-preview-desc"
+              FontSize="13"
+              Foreground="var(--TextFillColorSecondaryBrush, var(--text-secondary))"
+              TextWrapping="Wrap"
+              :Text="t('submit.preview-desc', { count: MAX_PREVIEWS, limit: humanSize(PREVIEW_MAX_BYTES) })" />
+            <div class="submit-preview-toolbar">
+              <span class="submit-preview-count">
+                {{ t('submit.preview-count', { current: form.previews.length, total: MAX_PREVIEWS }) }}
+              </span>
+              <WinButton
+                :Content="previewUploading
+                  ? uploadingText(previewUploadPct)
+                  : t('submit.preview-upload')"
+                :IsEnabled="ossReady && !previewUploading && !loading && form.previews.length < MAX_PREVIEWS"
+                @Click="pickPreviews" />
+            </div>
+            <div v-if="!ossReady" class="submit-upload-hint">{{ t('submit.upload-notconfigured') }}</div>
+            <div v-if="previewUploadError" class="submit-upload-error">{{ previewUploadError }}</div>
+            <div v-if="previewUploadTtl" class="submit-upload-hint">{{ previewUploadTtl }}</div>
+            <div v-if="form.previews.length || previewUploading" class="submit-preview-grid">
+              <div v-for="(url, index) in form.previews" :key="url" class="submit-preview-card">
+                <div class="submit-preview-image">
+                  <img
+                    v-if="!brokenPreviews.has(url)"
+                    :src="url"
+                    :alt="t('submit.preview-image-alt', { index: index + 1 })"
+                    loading="lazy"
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                    @error="brokenPreviews.add(url)" />
+                  <span v-else class="submit-preview-broken">{{ t('submit.preview-load-failed') }}</span>
+                  <span class="submit-preview-index">{{ index + 1 }}</span>
+                </div>
+                <div class="submit-preview-actions">
+                  <WinButton
+                    Style="SubtleButtonStyle"
+                    :Content="t('submit.preview-move-up')"
+                    :aria-label="t('submit.preview-move-up')"
+                    :IsEnabled="!previewUploading && index > 0"
+                    @Click="movePreview(index, -1)" />
+                  <WinButton
+                    Style="SubtleButtonStyle"
+                    :Content="t('submit.preview-move-down')"
+                    :aria-label="t('submit.preview-move-down')"
+                    :IsEnabled="!previewUploading && index < form.previews.length - 1"
+                    @Click="movePreview(index, 1)" />
+                  <WinButton
+                    Style="SubtleButtonStyle"
+                    :Content="t('submit.download-remove')"
+                    :aria-label="t('submit.preview-remove', { index: index + 1 })"
+                    :IsEnabled="!previewUploading"
+                    @Click="removePreview(index)" />
+                </div>
+              </div>
+              <div v-if="previewUploading" class="submit-preview-card is-uploading">
+                <div class="submit-preview-upload-icon" aria-hidden="true">↑</div>
+                <div class="submit-preview-upload-name" :title="previewUploadName">{{ previewUploadName }}</div>
+                <div class="submit-preview-progress" role="progressbar" :aria-valuenow="previewUploadPct >= 0 ? previewUploadPct : undefined" aria-valuemin="0" aria-valuemax="100">
+                  <span :style="{ width: `${Math.max(0, previewUploadPct)}%` }"></span>
+                </div>
+                <div class="submit-preview-upload-status">
+                  {{ previewUploadPct >= 0
+                    ? uploadingText(previewUploadPct)
+                    : t('submit.preview-preparing') }}
+                </div>
+              </div>
+            </div>
+            <div v-else class="submit-preview-empty">{{ t('submit.preview-empty') }}</div>
+            <div v-if="form.previews.length >= MAX_PREVIEWS" class="submit-upload-hint">
+              {{ t('submit.preview-limit') }}
+            </div>
+          </section>
 
           <WinTextBlock
             class="submit-section-title"
@@ -456,6 +545,7 @@ import {
   hasOssUpload,
   UPLOAD_MAX_BYTES,
   UPLOAD_WARN_BYTES,
+  PREVIEW_MAX_BYTES,
   OssUploadError
 } from '../ossUpload';
 import type { UploadProgress } from '../ossUpload';
@@ -506,6 +596,7 @@ const form = reactive({
   license: '',
   notice: '',
   store: '',
+  previews: [] as string[],
   downloads: [emptyDownload()] as DownloadDraft[]
 });
 
@@ -724,9 +815,16 @@ const downloadKindItems = [
 ];
 
 const iconInput = ref<HTMLInputElement | null>(null);
+const previewInput = ref<HTMLInputElement | null>(null);
 const dlFileInput = ref<HTMLInputElement | null>(null);
 const activeDlIndex = ref(-1);
 const iconUploading = ref(false);
+const previewUploading = ref(false);
+const previewUploadName = ref('');
+const previewUploadPct = ref(-1);
+const previewUploadError = ref('');
+const previewUploadTtl = ref('');
+const brokenPreviews = ref(new Set<string>());
 const dlUploading = ref<boolean[]>([]);
 const uploadError = ref('');
 const dlUploadError = ref<string[]>([]);
@@ -772,6 +870,44 @@ function sizeWarn(file: File): string {
 
 /** 单个软件最多几个下载项（与 Worker 的 MAX_DOWNLOADS_PER_APP 同口径） */
 const MAX_DOWNLOADS = 5;
+/** 应用预览图最多 5 张，与服务端 MAX_PREVIEWS_PER_APP 同口径 */
+const MAX_PREVIEWS = 5;
+const PREVIEW_MIME_TYPES = new Set(['image/png', 'image/jpeg', 'image/webp', 'image/gif', 'image/bmp']);
+const PREVIEW_EXTENSIONS = new Set(['png', 'jpg', 'jpeg', 'webp', 'gif', 'bmp']);
+
+/** 预览图只接受本站托管的稳定读取地址，避免把任意外链或对象键写进软件数据 */
+function isManagedPreviewUrl(raw: string): boolean {
+  if (!raw || raw.length > 2048 || /[\u0000-\u0020\\]/.test(raw)) return false;
+  try {
+    const url = new URL(raw);
+    if (url.protocol !== 'https:' && url.protocol !== 'http:') return false;
+    if (url.pathname !== '/api/preview' || url.hash || url.username || url.password) return false;
+    const keys = url.searchParams.getAll('k');
+    if (keys.length !== 1 || Array.from(url.searchParams.keys()).some((key) => key !== 'k')) return false;
+    const key = keys[0];
+    if (!/^preview\/[a-z0-9][a-z0-9._-]*$/i.test(key) || key.length > 512) return false;
+    return orderedEndpoints().some((base) => new URL(base).origin === url.origin);
+  } catch {
+    return false;
+  }
+}
+
+function sanitizePreviewUrls(raw: unknown): string[] {
+  if (!Array.isArray(raw)) return [];
+  return Array.from(new Set(raw
+    .filter((url): url is string => typeof url === 'string' && isManagedPreviewUrl(url.trim()))
+    .map((url) => url.trim()))).slice(0, MAX_PREVIEWS);
+}
+
+function previewValidationError(): string {
+  if (previewUploading.value) return t('submit.preview-error-uploading');
+  if (form.previews.length > MAX_PREVIEWS) return t('submit.preview-limit');
+  if (sanitizePreviewUrls(form.previews).length !== form.previews.length) {
+    return t('submit.preview-error-invalid-url');
+  }
+  return '';
+}
+
 function isManagedUrl(url: string): boolean {
   return /^oss:\/\//i.test((url || '').trim());
 }
@@ -781,10 +917,10 @@ function ttlText(minutes?: number): string {
 }
 
 /** 上传失败 → 本地化文案；OSS 返回英文 / XML 原始报错，统一转换为可读文案后展示 */
-function uploadErrorText(error: unknown): string {
+function uploadErrorText(error: unknown, limitBytes = UPLOAD_MAX_BYTES): string {
   if (error instanceof OssUploadError) {
     if (error.code === 'too-large') {
-      return t('submit.upload-server-limit', { limit: humanSize(UPLOAD_MAX_BYTES) });
+      return t('submit.upload-server-limit', { limit: humanSize(limitBytes) });
     }
     if (error.code === 'sign-failed') {
       return t('submit.upload-sign-failed');
@@ -843,6 +979,84 @@ async function onIconPicked(ev: Event) {
     iconUploading.value = false;
     iconUploadPct.value = -1;
   }
+}
+
+function pickPreviews() {
+  previewInput.value?.click();
+}
+
+function previewFileError(file: File): string {
+  if (file.size > PREVIEW_MAX_BYTES) {
+    return t('submit.preview-error-too-large', { size: humanSize(file.size), limit: humanSize(PREVIEW_MAX_BYTES) });
+  }
+  const mime = (file.type || '').split(';')[0].trim().toLowerCase();
+  const extension = file.name.includes('.') ? file.name.split('.').pop()?.toLowerCase() ?? '' : '';
+  if (file.size === 0 || (mime ? !PREVIEW_MIME_TYPES.has(mime) : !PREVIEW_EXTENSIONS.has(extension))) {
+    return t('submit.preview-error-type');
+  }
+  return '';
+}
+
+async function onPreviewsPicked(ev: Event) {
+  const input = ev.target as HTMLInputElement;
+  const files = Array.from(input.files ?? []);
+  input.value = '';
+  if (!files.length || previewUploading.value || loading.value) return;
+  previewUploadError.value = '';
+  if (!ossReady.value) {
+    previewUploadError.value = t('submit.upload-notconfigured');
+    return;
+  }
+  if (form.previews.length + files.length > MAX_PREVIEWS) {
+    previewUploadError.value = t('submit.preview-error-count', {
+      count: files.length,
+      remaining: Math.max(0, MAX_PREVIEWS - form.previews.length)
+    });
+    return;
+  }
+  const invalid = files.find((file) => previewFileError(file));
+  if (invalid) {
+    previewUploadError.value = previewFileError(invalid);
+    return;
+  }
+
+  previewUploading.value = true;
+  previewUploadPct.value = -1;
+  try {
+    for (const file of files) {
+      previewUploadName.value = file.name;
+      previewUploadPct.value = -1;
+      const { url, orphanMinutes } = await uploadToOss(
+        file,
+        (progress) => { previewUploadPct.value = toPercent(progress); },
+        'preview'
+      );
+      if (!isManagedPreviewUrl(url)) {
+        throw new Error(t('submit.preview-error-invalid-url'));
+      }
+      form.previews.push(url);
+      previewUploadTtl.value = ttlText(orphanMinutes);
+    }
+  } catch (error) {
+    previewUploadError.value = uploadErrorText(error, PREVIEW_MAX_BYTES);
+  } finally {
+    previewUploading.value = false;
+    previewUploadName.value = '';
+    previewUploadPct.value = -1;
+  }
+}
+
+function movePreview(index: number, direction: -1 | 1) {
+  if (previewUploading.value) return;
+  const target = index + direction;
+  if (index < 0 || target < 0 || target >= form.previews.length) return;
+  [form.previews[index], form.previews[target]] = [form.previews[target], form.previews[index]];
+}
+
+function removePreview(index: number) {
+  if (previewUploading.value || index < 0 || index >= form.previews.length) return;
+  const [url] = form.previews.splice(index, 1);
+  brokenPreviews.value.delete(url);
 }
 
 async function onDownloadFilePicked(ev: Event) {
@@ -1139,6 +1353,8 @@ async function encryptContact(): Promise<string | null> {
 }
 
 async function buildPayload(): Promise<{ payload: Record<string, unknown> | null; error: string }> {
+  const previewError = previewValidationError();
+  if (previewError) return { payload: null, error: previewError };
   const contactField = await encryptContact();
   const payload: Record<string, unknown> = {
     id: form.id.trim(),
@@ -1184,6 +1400,7 @@ async function buildPayload(): Promise<{ payload: Record<string, unknown> | null
     ),
     _联系方式: contactField
   };
+  if (form.previews.length) payload.previews = [...form.previews];
   if (contactField === '') {
     return { payload: null, error: t('submit.error-encrypt') };
   }
@@ -1456,6 +1673,10 @@ function applyPayload(data: Record<string, unknown>) {
   form.license = text('license');
   form.notice = text('notice');
   form.store = text('store');
+  form.previews = sanitizePreviewUrls(data.previews);
+  brokenPreviews.value.clear();
+  previewUploadError.value = '';
+  previewUploadTtl.value = '';
   sortText.value = data.sort === undefined || data.sort === null ? '' : String(data.sort);
 
   const downloads = Array.isArray(data.downloads) ? (data.downloads as Record<string, unknown>[]) : [];
@@ -1820,6 +2041,149 @@ async function submit() {
   line-height: 16px;
 }
 
+.submit-preview-desc {
+  max-width: 820px;
+}
+
+.submit-preview-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.submit-preview-count {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.submit-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.submit-preview-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--card-stroke, var(--ctrl-border, rgba(0, 0, 0, 0.12)));
+  border-radius: 8px;
+  background: var(--ctrl-fill-secondary, rgba(0, 0, 0, 0.03));
+}
+
+.submit-preview-image {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--ctrl-fill-default, rgba(255, 255, 255, 0.5));
+  background-image:
+    linear-gradient(45deg, rgba(128, 128, 128, 0.07) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(128, 128, 128, 0.07) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(128, 128, 128, 0.07) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(128, 128, 128, 0.07) 75%);
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+  background-size: 16px 16px;
+}
+
+.submit-preview-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.submit-preview-index {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  min-width: 24px;
+  padding: 2px 7px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.66);
+  color: #fff;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+}
+
+.submit-preview-broken {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  padding: 16px;
+  place-items: center;
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-align: center;
+}
+
+.submit-preview-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 4px;
+}
+
+.submit-preview-card.is-uploading {
+  justify-content: center;
+  gap: 10px;
+  min-height: 170px;
+  padding: 18px;
+}
+
+.submit-preview-upload-icon {
+  color: var(--accent-fill-rest, var(--text-primary));
+  font-size: 28px;
+  line-height: 1;
+  text-align: center;
+}
+
+.submit-preview-upload-name {
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: 13px;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.submit-preview-progress {
+  width: 100%;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--ctrl-fill-tertiary, rgba(128, 128, 128, 0.25));
+}
+
+.submit-preview-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent-fill-rest, var(--text-primary));
+  transition: width 160ms ease-out;
+}
+
+.submit-preview-upload-status {
+  color: var(--text-secondary);
+  font-size: 12px;
+  text-align: center;
+}
+
+.submit-preview-empty {
+  margin-top: 12px;
+  padding: 22px;
+  border: 1px dashed var(--card-stroke, var(--ctrl-border, rgba(0, 0, 0, 0.12)));
+  border-radius: 8px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-align: center;
+}
+
 .submit-download-list {
   display: flex;
   flex-direction: column;
@@ -2014,6 +2378,11 @@ async function submit() {
   .submit-import-line {
     grid-template-columns: 1fr;
     gap: 2px;
+  }
+
+  .submit-preview-toolbar {
+    align-items: stretch;
+    flex-direction: column;
   }
 
   .submit-platform-picker {

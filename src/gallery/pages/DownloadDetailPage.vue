@@ -89,6 +89,61 @@
         <h2 class="detail-section-title">{{ t('detail.intro') }}</h2>
         <p class="detail-description">{{ appDescription(app, locale) }}</p>
 
+        <section v-if="previewUrls.length" class="detail-previews" :aria-label="t('detail.previews')">
+          <div class="detail-preview-heading">
+            <h2 class="detail-section-title">{{ t('detail.previews') }}</h2>
+            <span class="detail-preview-count" aria-live="polite">
+              {{ t('detail.preview-count', { current: previewIndex + 1, total: previewUrls.length }) }}
+            </span>
+          </div>
+          <div ref="previewViewport" class="detail-preview-viewport" tabindex="0" @keydown="onPreviewKeydown">
+            <div class="detail-preview-track" :style="previewTrackStyle">
+              <figure
+                v-for="(url, index) in previewUrls"
+                :key="url"
+                class="detail-preview-slide"
+                :aria-hidden="index < previewIndex || index >= previewIndex + previewVisible">
+                <img
+                  v-if="!brokenPreviews.has(url)"
+                  :src="url"
+                  :alt="t('detail.preview-alt', { name: appName(app, locale), current: index + 1, total: previewUrls.length })"
+                  loading="lazy"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                  @error="brokenPreviews.add(url)" />
+                <div v-else class="detail-preview-fallback" aria-hidden="true">
+                  <span>{{ appName(app, locale).slice(0, 1) }}</span>
+                </div>
+              </figure>
+            </div>
+          </div>
+          <div v-if="previewUrls.length > previewVisible" class="detail-preview-controls">
+            <button
+              type="button"
+              class="detail-preview-arrow"
+              :disabled="previewIndex === 0"
+              :aria-label="t('detail.preview-prev')"
+              @click="movePreview(-1)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7" /></svg>
+            </button>
+            <div class="detail-preview-dots" aria-hidden="true">
+              <span
+                v-for="index in previewMaxIndex + 1"
+                :key="index"
+                class="detail-preview-dot"
+                :class="{ active: index - 1 === previewIndex }" />
+            </div>
+            <button
+              type="button"
+              class="detail-preview-arrow"
+              :disabled="previewIndex >= previewMaxIndex"
+              :aria-label="t('detail.preview-next')"
+              @click="movePreview(1)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7" /></svg>
+            </button>
+          </div>
+        </section>
+
         <h2 class="detail-section-title">{{ t('detail.info') }}</h2>
         <div class="detail-info-list">
           <div class="detail-info-row">
@@ -264,7 +319,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue';
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import WinScrollViewer from '../../components/WinScrollViewer.vue';
 import WinHyperlinkButton from '../../components/WinHyperlinkButton.vue';
@@ -323,6 +378,67 @@ function openGithubEmbed() {
 
 /** 网址 #/download/<id> 里的 id 对应的软件 */
 const app = computed(() => findAppById(String(route.params.id ?? '')));
+
+const previewUrls = computed(() =>
+  Array.isArray(app.value?.previews)
+    ? Array.from(new Set(app.value.previews.filter((url): url is string =>
+      typeof url === 'string' && /^https?:\/\//i.test(url)
+    ))).slice(0, 5)
+    : []
+);
+const previewViewport = ref<HTMLElement | null>(null);
+const previewWidth = ref(0);
+const previewIndex = ref(0);
+const brokenPreviews = ref(new Set<string>());
+const previewGap = 12;
+const previewVisible = computed(() => previewWidth.value >= 960 ? 3 : previewWidth.value >= 640 ? 2 : 1);
+const previewMaxIndex = computed(() => Math.max(0, previewUrls.value.length - previewVisible.value));
+const previewTrackStyle = computed(() => {
+  const slideWidth = (previewWidth.value - previewGap * (previewVisible.value - 1)) / previewVisible.value;
+  return {
+    '--preview-visible': previewVisible.value,
+    '--preview-gap': `${previewGap}px`,
+    transform: `translate3d(${-previewIndex.value * (slideWidth + previewGap)}px, 0, 0)`
+  };
+});
+let previewObserver: ResizeObserver | null = null;
+
+function measurePreviews() {
+  previewWidth.value = previewViewport.value?.clientWidth || 0;
+  previewIndex.value = Math.min(previewIndex.value, previewMaxIndex.value);
+}
+
+function movePreview(direction: number) {
+  previewIndex.value = Math.max(0, Math.min(previewMaxIndex.value, previewIndex.value + direction));
+}
+
+function onPreviewKeydown(event: KeyboardEvent) {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    movePreview(event.key === 'ArrowLeft' ? -1 : 1);
+  }
+}
+
+onMounted(() => {
+  measurePreviews();
+  if (typeof ResizeObserver !== 'undefined' && previewViewport.value) {
+    previewObserver = new ResizeObserver(measurePreviews);
+    previewObserver.observe(previewViewport.value);
+  }
+});
+
+watch(() => route.params.id, async () => {
+  previewIndex.value = 0;
+  brokenPreviews.value.clear();
+  await nextTick();
+  measurePreviews();
+});
+
+watch(previewMaxIndex, (maximum) => {
+  previewIndex.value = Math.min(previewIndex.value, maximum);
+});
+
+onBeforeUnmount(() => previewObserver?.disconnect());
 
 /** 商店入口：优先用 store 字段；没有就把 downloads 里指向商店的那条自动提上来 */
 const storeLink = computed(() => {

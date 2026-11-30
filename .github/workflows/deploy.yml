@@ -81,6 +81,40 @@ jobs:
           git commit -q -m "deploy: ${GITHUB_SHA::7}"
           git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/deploy-ecs
 
+  deploy-to-ecs:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取出构建产物
+        uses: actions/download-artifact@v4
+        with:
+          name: site-dist
+          path: dist
+
+      - name: 配置 ECS SSH 连接
+        env:
+          CSH_ECS_HOST: ${{ secrets.CSH_ECS_HOST }}
+          CSH_ECS_USER: ${{ secrets.CSH_ECS_USER }}
+          CSH_ECS_SSH_KEY: ${{ secrets.CSH_ECS_SSH_KEY }}
+          CSH_ECS_PORT: ${{ secrets.CSH_ECS_PORT }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$CSH_ECS_SSH_KEY" > ~/.ssh/csh_ecs
+          chmod 600 ~/.ssh/csh_ecs
+          ssh-keyscan -p "$CSH_ECS_PORT" -H "$CSH_ECS_HOST" >> ~/.ssh/known_hosts
+
+      - name: 同步 dist/ 到 ECS 主站
+        env:
+          CSH_ECS_HOST: ${{ secrets.CSH_ECS_HOST }}
+          CSH_ECS_USER: ${{ secrets.CSH_ECS_USER }}
+          CSH_ECS_PORT: ${{ secrets.CSH_ECS_PORT }}
+        run: |
+          rsync -az --delete \
+            -e "ssh -p $CSH_ECS_PORT -i ~/.ssh/csh_ecs -o StrictHostKeyChecking=yes" \
+            dist/ "$CSH_ECS_USER@$CSH_ECS_HOST:/var/www/csh-web/"
+
+      - name: 验证主站
+        run: curl -fsS --retry 5 --retry-delay 3 https://classsoftwarehub.cn/ > /dev/null
 
   deploy-github-pages:
     needs: build
@@ -97,7 +131,7 @@ jobs:
     # 站点发完之后再通知搜索引擎，否则引擎来抓时可能还是旧页面。
     # 这一步永远不失败（脚本内部把一切异常都降级成 warning）：IndexNow 只是
     # 「让重抓快一点」的加速器，挂了不该把一次成功的部署染色。
-    needs: [deploy-github-pages]
+    needs: [deploy-github-pages, deploy-to-ecs]
     runs-on: ubuntu-latest
     continue-on-error: true
     steps:

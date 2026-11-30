@@ -91,6 +91,8 @@ export interface SoftwareApp {
   noticeZh?: string;
   /** 应用商店链接（可选）：如 Microsoft Store 网页地址，详情页会给一个"商店下载"入口 */
   store?: string;
+  /** 应用预览图地址，按投稿时的顺序展示 */
+  previews?: string[];
   downloads?: DownloadItem[];
   /** 维护者给自己看的备注（来自 JSON 里的"维护备注"字段），网页不显示 */
   maintainerNote?: string;
@@ -186,6 +188,7 @@ const PICK = [
   'noticeEn',
   'noticeZh',
   'store',
+  'previews',
   'downloads',
 ] as const;
 

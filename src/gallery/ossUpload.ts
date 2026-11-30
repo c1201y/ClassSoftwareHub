@@ -5,6 +5,9 @@ import { OSS_SCHEME } from './ossDownload';
 import { deviceFingerprint } from './deviceFingerprint';
 export const UPLOAD_MAX_BYTES = 2.5 * 1024 * 1024 * 1024;
 
+/** 应用预览图单张上限，与服务端 PREVIEW_MAX_BYTES 保持一致 */
+export const PREVIEW_MAX_BYTES = 5 * 1024 * 1024;
+
 /** 超过此大小给「文件较大、上传较慢」的提示，但不阻止上传 */
 export const UPLOAD_WARN_BYTES = 1024 * 1024 * 1024;
 
@@ -63,8 +66,8 @@ interface OssSignReply {
   error?: string;
 }
 
-/** 上传用途：软件包（私有、走票据闸门）还是图标（小图、公开只读） */
-export type OssUploadPurpose = 'file' | 'icon';
+/** 上传用途：软件包（私有、走票据闸门）、图标或应用预览图（小图、公开只读） */
+export type OssUploadPurpose = 'file' | 'icon' | 'preview';
 async function requestSignedTarget(
   base: string,
   file: File,
@@ -228,10 +231,11 @@ export async function uploadToOss(
   purpose: OssUploadPurpose = 'file'
 ): Promise<{ key: string; url: string; orphanMinutes?: number }> {
   // 兜底预检：调用方应先行校验并给出本地化提示，此处再拦截一次以防绕过
-  if (file.size > UPLOAD_MAX_BYTES) {
+  const maxBytes = purpose === 'preview' ? PREVIEW_MAX_BYTES : UPLOAD_MAX_BYTES;
+  if (file.size > maxBytes) {
     throw new OssUploadError(
       'too-large',
-      `file size ${file.size} exceeds limit ${UPLOAD_MAX_BYTES}`
+      `file size ${file.size} exceeds limit ${maxBytes}`
     );
   }
 
@@ -256,6 +260,13 @@ export async function uploadToOss(
     return {
       key: target.key,
       url: `${base}/api/icon?k=${encodeURIComponent(target.key)}`,
+      orphanMinutes: target.orphanMinutes
+    };
+  }
+  if (purpose === 'preview') {
+    return {
+      key: target.key,
+      url: `${base}/api/preview?k=${encodeURIComponent(target.key)}`,
       orphanMinutes: target.orphanMinutes
     };
   }
