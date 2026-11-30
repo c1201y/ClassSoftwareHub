@@ -885,7 +885,11 @@ function isManagedPreviewUrl(raw: string): boolean {
     const keys = url.searchParams.getAll('k');
     if (keys.length !== 1 || Array.from(url.searchParams.keys()).some((key) => key !== 'k')) return false;
     const key = keys[0];
-    if (!/^preview\/[a-z0-9][a-z0-9._-]*$/i.test(key) || key.length > 512) return false;
+    const parts = key.split('/');
+    if (key.length < 8 || key.length > 300 || parts.length < 3 || parts[0] !== 'preview') return false;
+    if (key.includes('..') || key.includes('//') || key.includes('%')) return false;
+    if (parts.some((part) => !part || part === '.' || part === '..' || !/^[a-z0-9._-]+$/i.test(part))) return false;
+    if (/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069?#]/.test(key)) return false;
     return orderedEndpoints().some((base) => new URL(base).origin === url.origin);
   } catch {
     return false;

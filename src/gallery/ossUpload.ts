@@ -7,6 +7,7 @@ export const UPLOAD_MAX_BYTES = 2.5 * 1024 * 1024 * 1024;
 
 /** 应用预览图单张上限，与服务端 PREVIEW_MAX_BYTES 保持一致 */
 export const PREVIEW_MAX_BYTES = 5 * 1024 * 1024;
+export const ICON_MAX_BYTES = 1024 * 1024;
 
 /** 超过此大小给「文件较大、上传较慢」的提示，但不阻止上传 */
 export const UPLOAD_WARN_BYTES = 1024 * 1024 * 1024;
@@ -231,7 +232,7 @@ export async function uploadToOss(
   purpose: OssUploadPurpose = 'file'
 ): Promise<{ key: string; url: string; orphanMinutes?: number }> {
   // 兜底预检：调用方应先行校验并给出本地化提示，此处再拦截一次以防绕过
-  const maxBytes = purpose === 'preview' ? PREVIEW_MAX_BYTES : UPLOAD_MAX_BYTES;
+  const maxBytes = purpose === 'preview' ? PREVIEW_MAX_BYTES : purpose === 'icon' ? ICON_MAX_BYTES : UPLOAD_MAX_BYTES;
   if (file.size > maxBytes) {
     throw new OssUploadError(
       'too-large',

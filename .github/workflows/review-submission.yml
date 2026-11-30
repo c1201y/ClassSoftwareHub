@@ -57,7 +57,7 @@ jobs:
           #    2026-10-05 起持续 502）。这条链路挂着「不通过清桶 / 通过后迁移到 releases/ /
           #    推送后清源」三件事，而且设计上**只告警不阻断** —— 也就是说它挂了不会报错，
           #    只会静默地一个对象也不清，桶里的孤儿就这么攒着。所以入口必须挑稳的那条。
-          PURGE_BASE: https://submit.132614.xyz
+          PURGE_BASE: https://api.classsoftwarehub.cn
         with:
           script: |
             const fs = require('fs')
@@ -313,6 +313,28 @@ jobs:
             //   oss://upload/…                       软件包
             //   https://<域名>/api/icon?k=icon/…     图标
             // 只认这两种；网盘 / 官网直链不是我们的对象，绝不能去删。
+            const PREVIEW_API_ORIGIN = 'https://api.classsoftwarehub.cn'
+            const previewKeyOk = (key) => {
+              if (typeof key !== 'string' || key.length < 8 || key.length > 300) return false
+              if (!key.startsWith('preview/')) return false
+              if (key.includes('..') || key.includes('//') || key.includes('%')) return false
+              if (/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069\\?#]/.test(key)) return false
+              return key.split('/').every((part) => part && part !== '.' && part !== '..')
+            }
+            const normalizePreviewUrl = (raw) => {
+              if (typeof raw !== 'string' || !raw.trim() || raw.length > 2048) return ''
+              const value = raw.trim()
+              if (/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/.test(value)) return ''
+              try {
+                const u = new URL(value)
+                if (u.protocol !== 'https:' || u.origin !== PREVIEW_API_ORIGIN || u.pathname !== '/api/preview') return ''
+                if (u.username || u.password || u.hash || [...u.searchParams.keys()].length !== 1) return ''
+                if (!u.searchParams.has('k') || !previewKeyOk(u.searchParams.get('k'))) return ''
+                return `${PREVIEW_API_ORIGIN}/api/preview?k=${encodeURIComponent(u.searchParams.get('k'))}`
+              } catch {
+                return ''
+              }
+            }
             const ossKeyOfUrl = (url) => {
               const raw = String(url ?? '').trim()
               if (!raw) return ''
@@ -328,6 +350,10 @@ jobs:
               }
               try {
                 const u = new URL(raw)
+                if (u.pathname === '/api/preview') {
+                  const normalized = normalizePreviewUrl(raw)
+                  return normalized ? new URL(normalized).searchParams.get('k') || '' : ''
+                }
                 if (u.pathname === '/api/icon' || u.pathname === '/api/dl') {
                   return u.searchParams.get('k') || ''
                 }
@@ -344,7 +370,7 @@ jobs:
              * 可以让 purge/迁移去碰 gh-mirror/、registry 索引等根本不该投稿碰的东西
              * （Worker 端还有一层同样的白名单，这里是工作流侧的双保险）。
              */
-            const MANAGED_KEY_RE = /^(?:upload|icon|releases|soft)\//
+            const MANAGED_KEY_RE = /^(?:upload|icon|preview|releases|soft)\//
             const managedKeys = (keys) =>
               [...new Set((keys || []).filter((k) => k && MANAGED_KEY_RE.test(k) && !k.split('/').includes('..')))]
 
@@ -353,6 +379,9 @@ jobs:
               const keys = [ossKeyOfUrl(d?.icon)]
               for (const item of Array.isArray(d?.downloads) ? d.downloads : []) {
                 keys.push(ossKeyOfUrl(item?.url))
+              }
+              for (const preview of Array.isArray(d?.previews) ? d.previews : []) {
+                keys.push(ossKeyOfUrl(preview))
               }
               return managedKeys(keys)
             }
@@ -504,6 +533,33 @@ jobs:
               return d
             }
 
+            // 预览图与后端 submit 使用同一契约：可选数组、最多 5 个、只保留固定 API
+            // 源站的规范 /api/preview 地址。旧稿没有 previews 时保持原样，不补空字段。
+            if (data.previews !== undefined) {
+              if (!Array.isArray(data.previews) || data.previews.length > 5) {
+                await github.rest.issues.createComment({
+                  ...context.repo,
+                  issue_number: issue.number,
+                  body: '❌ `previews` 必须是数组，且最多 5 个预览图。'
+                })
+                return
+              }
+              const normalized = []
+              for (const item of data.previews) {
+                if (typeof item !== 'string' || !item.trim() || item.length > 2048 || !normalizePreviewUrl(item)) {
+                  await github.rest.issues.createComment({
+                    ...context.repo,
+                    issue_number: issue.number,
+                    body: '❌ `previews` 只能包含本站规范的 `/api/preview?k=preview/...` 托管地址。'
+                  })
+                  return
+                }
+                const url = normalizePreviewUrl(item)
+                if (!normalized.includes(url)) normalized.push(url)
+              }
+              data.previews = normalized
+            }
+
             if (label === 'approved' || isOverwrite) {
               const exists = fs.existsSync(appsPath)
               if (exists && !isOverwrite) {
@@ -607,7 +663,10 @@ jobs:
                 : []
               fs.writeFileSync(
                 MOVE_PLAN,
-                JSON.stringify({ src: [...new Set([...moved, ...stale])] }, null, 2)
+                JSON.stringify({
+                  src: [...new Set([...moved, ...stale.filter((k) => !k.startsWith('preview/'))])],
+                  previewSrc: [...new Set(stale.filter((k) => k.startsWith('preview/')))],
+                }, null, 2)
               )
               if (stale.length) {
                 tail += `\n\n本次提交不再引用的 ${stale.length} 个旧对象，会在推送**成功之后**清理`
@@ -728,12 +787,13 @@ jobs:
         if: steps.commit.outputs.changed == 'true'
         env:
           PURGE_TOKEN: ${{ secrets.PURGE_TOKEN }}
-          PURGE_BASE: https://submit.132614.xyz
+          PURGE_BASE: https://api.classsoftwarehub.cn
         run: |
           F="$RUNNER_TEMP/oss-move-plan.json"
           if [ ! -f "$F" ]; then echo "本轮没有需要清理的桶对象"; exit 0; fi
-          BODY=$(python3 -c "import json;print(json.dumps({'keys':json.load(open('$F')).get('src',[])}))")
-          if [ "$BODY" = '{"keys": []}' ]; then echo "本轮没有需要清理的桶对象"; exit 0; fi
+          BODY=$(python3 -c "import json;d=json.load(open('$F'));print(json.dumps({'keys':d.get('src',[])}))")
+          PREVIEW_BODY=$(python3 -c "import json;d=json.load(open('$F'));print(json.dumps({'keys':d.get('previewSrc',[]),'requireRegistry':True}))")
+          if [ "$BODY" = '{"keys": []}' ] && [ "$PREVIEW_BODY" = '{"keys": [], "requireRegistry": true}' ]; then echo "本轮没有需要清理的桶对象"; exit 0; fi
           echo "清理：$BODY"
           # 失败只告警，绝不把这次审核判成失败：引用已经换成 releases/ 了，清不掉只是多留
           # 一个孤儿对象，由 6 小时一次的桶对账任务报出来。
@@ -743,3 +803,9 @@ jobs:
             -H "Content-Type: application/json" \
             -H "X-Purge-Token: $PURGE_TOKEN" \
             -d "$BODY" || echo "::warning::桶对象清理失败，稍后由对账任务报出"
+          if [ "$PREVIEW_BODY" != '{"keys": [], "requireRegistry": true}' ]; then
+            curl -sS -X POST "$PURGE_BASE/api/purge" \
+              -H "Content-Type: application/json" \
+              -H "X-Purge-Token: $PURGE_TOKEN" \
+              -d "$PREVIEW_BODY" || echo "::warning::旧预览图清理失败，稍后由对账任务报出"
+          fi
