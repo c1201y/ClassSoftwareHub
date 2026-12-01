@@ -461,7 +461,7 @@ export default {
       "submit.sort": "排序 sort",
       "submit.sort-placeholder": "默认 99，数字越小越靠前",
       "submit.preview-title": "应用预览图",
-      "submit.preview-desc": "可选：上传最多 {count} 张应用截图，每张不超过 {limit}。图片存储于本站 OSS，审核通过后显示在应用介绍页；支持 PNG、JPEG、WebP、GIF、BMP。",
+      "submit.preview-desc": "可选：上传最多 {count} 张应用截图，每张不超过 {limit}；上传后请在 15 分钟内完成提交，超时未提交的图片会自动清理。图片存储于本站 OSS，审核通过后显示在应用介绍页；支持 PNG、JPEG、WebP、GIF、BMP。",
       "submit.preview-count": "已上传 {current} / {total} 张",
       "submit.preview-upload": "选择预览图",
       "submit.preview-preparing": "正在准备上传…",

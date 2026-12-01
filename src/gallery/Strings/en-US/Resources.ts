@@ -307,7 +307,7 @@ export default {
     "submit.sort": "Sort order",
     "submit.sort-placeholder": "Defaults to 99; smaller numbers come first",
     "submit.preview-title": "App previews",
-    "submit.preview-desc": "Optional: upload up to {count} screenshots, no more than {limit} each. Images are stored in this site's OSS and appear on the app detail page after approval. PNG, JPEG, WebP, GIF and BMP are supported.",
+    "submit.preview-desc": "Optional: upload up to {count} screenshots, no more than {limit} each; submit within 15 minutes of uploading, or unsubmitted images are cleaned up automatically. Images are stored in this site's OSS and appear on the app detail page after approval. PNG, JPEG, WebP, GIF and BMP are supported.",
     "submit.preview-count": "{current} / {total} uploaded",
     "submit.preview-upload": "Choose preview images",
     "submit.preview-preparing": "Preparing upload…",
