@@ -7,7 +7,7 @@
   "taglineEn": "A simple, pleasant Bilibili music player",
   "description": "一款简约、好用的 BiliBili 音乐播放器。",
   "descriptionEn": "A simple, pleasant Bilibili music player.",
-  "version": "v2.8.2",
+  "version": "v2.9.0",
   "size": "",
   "system": "Android",
   "platforms": [
@@ -21,26 +21,26 @@
     {
       "platform": "Android ARM64（APK）",
       "note": "bbplayer-v2.7.0-prod-arm64-v8a.apk",
-      "size": "92 MB",
-      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.8.2/bbplayer-v2.8.2-prod-arm64-v8a.apk"
+      "size": "58 MB",
+      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-arm64-v8a.apk"
     },
     {
       "platform": "Android（APK）",
       "note": "bbplayer-v2.7.0-prod-armeabi-v7a.apk",
-      "size": "76 MB",
-      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.8.2/bbplayer-v2.8.2-prod-armeabi-v7a.apk"
+      "size": "56 MB",
+      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-armeabi-v7a.apk"
     },
     {
       "platform": "Android x86（APK）",
       "note": "bbplayer-v2.7.0-prod-x86.apk",
-      "size": "94 MB",
-      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.8.2/bbplayer-v2.8.2-prod-x86.apk"
+      "size": "60 MB",
+      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-x86.apk"
     },
     {
       "platform": "Android x64（APK）",
       "note": "bbplayer-v2.7.0-prod-x86_64.apk",
-      "size": "94 MB",
-      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.8.2/bbplayer-v2.8.2-prod-x86_64.apk"
+      "size": "59 MB",
+      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-x86_64.apk"
     }
   ],
   "sort": 122

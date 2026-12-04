@@ -8,11 +8,15 @@
   "taglineEn": "Free and open-source music search tool",
   "description": "一个免费&开源的音乐查找工具，免费且无广告，基于 Electron",
   "descriptionEn": "A free, open-source, ad-free music search tool built with Electron.",
-  "version": "v2.12.6",
+  "version": "v2.12.7",
   "size": "100MB+",
   "system": "Windows / macOS / Linux",
   "systemEn": "Windows / macOS / Linux",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
   "website": "https://lyswhut.github.io/lx-music-doc/",
   "github": "https://github.com/lyswhut/lx-music-desktop",
   "author": "lyswhut",
@@ -21,32 +25,32 @@
     {
       "platform": "macOS（Apple 芯片）（磁盘映像）",
       "note": "lx-music-desktop-2.12.6-arm64.dmg",
-      "size": "125 MB",
-      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.6/lx-music-desktop-2.12.6-arm64.dmg"
+      "size": "130 MB",
+      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7-arm64.dmg"
     },
     {
       "platform": "Windows ARM64 安装版",
       "note": "lx-music-desktop-v2.12.6-arm64-Setup.exe",
-      "size": "111 MB",
-      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.6/lx-music-desktop-v2.12.6-arm64-Setup.exe"
+      "size": "114 MB",
+      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-arm64-Setup.exe"
     },
     {
       "platform": "Windows7 x64 安装版",
       "note": "lx-music-desktop-v2.12.6-win7_x64-Setup.exe",
-      "size": "80.8 MB",
-      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.6/lx-music-desktop-v2.12.6-win7_x64-Setup.exe"
+      "size": "82 MB",
+      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win7_x64-Setup.exe"
     },
     {
       "platform": "Windows x64 安装版",
       "note": "lx-music-desktop-v2.12.6-x64-Setup.exe",
-      "size": "116 MB",
-      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.6/lx-music-desktop-v2.12.6-x64-Setup.exe"
+      "size": "119 MB",
+      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-x64-Setup.exe"
     },
     {
       "platform": "Linux x64（.deb）",
       "note": "lx-music-desktop_2.12.6_amd64.deb",
-      "size": "104 MB",
-      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.6/lx-music-desktop_2.12.6_amd64.deb"
+      "size": "107 MB",
+      "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop_2.12.7_amd64.deb"
     }
   ],
   "sort": 106
