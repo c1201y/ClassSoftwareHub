@@ -47,6 +47,28 @@
           </template>
         </WinInfoBar>
 
+        <!-- 网页通知：位于更新提示下方；没有通知时整块不渲染 -->
+        <section v-if="visibleNotices.length" class="home-notice-list" aria-live="polite">
+          <div
+            v-for="item in visibleNotices"
+            :key="item.key"
+            class="home-notice"
+            :class="`is-${item.type}`">
+            <span class="home-notice-badge">{{ noticeLabel(item.type) }}</span>
+            <div class="home-notice-copy">
+              <strong v-if="item.title" class="home-notice-title">{{ item.title }}</strong>
+              <span class="home-notice-text">{{ item.content }}</span>
+            </div>
+            <button
+              v-if="item.closable !== false"
+              type="button"
+              class="home-notice-close"
+              :aria-label="t('home.notice-close')"
+              :title="t('home.notice-close')"
+              @click="dismissNotice(item)">&#xE711;</button>
+          </div>
+        </section>
+
         <div class="home-desktop-promo" role="button" tabindex="0" @mouseenter="prefetchRoute('desktop')" @focus="prefetchRoute('desktop')" @click="openDesktopPage" @keydown.enter="openDesktopPage">
           <span class="home-desktop-promo-icon" aria-hidden="true">&#xE977;</span>
           <span class="home-desktop-promo-text">
@@ -572,6 +594,88 @@ const openDetail = (app: SoftwareApp) => {
 };
 
 // 空闲预取详情页 chunk（首页主要跳转路径）
+type NoticeType = 'notice' | 'info' | 'success';
+type HomeNotice = {
+  id: string;
+  type: NoticeType;
+  title: string;
+  content: string;
+  closable: boolean;
+  updatedAt: number;
+  key: string;
+};
+
+const NOTICE_DISMISS_KEY = 'csh-notice-dismissed';
+const notices = ref<HomeNotice[]>([]);
+const noticeDismissed = ref<Set<string>>(readNoticeDismissed());
+
+function readNoticeDismissed(): Set<string> {
+  try {
+    const list = JSON.parse(localStorage.getItem(NOTICE_DISMISS_KEY) || '[]');
+    return new Set(Array.isArray(list) ? list.slice(-50).map(String) : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function saveNoticeDismissed() {
+  try {
+    localStorage.setItem(
+      NOTICE_DISMISS_KEY,
+      JSON.stringify(Array.from(noticeDismissed.value).slice(-50))
+    );
+  } catch {
+    // 无痕模式下仅本次生效
+  }
+}
+
+function normalizeNotice(raw: unknown): HomeNotice | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const r = raw as Record<string, unknown>;
+  const content = String(r.content ?? '').trim().slice(0, 500);
+  if (!content) return null;
+  const type: NoticeType = r.type === 'success' ? 'success' : r.type === 'info' ? 'info' : 'notice';
+  const id = String(r.id ?? '').slice(0, 32) || `${type}-${content.slice(0, 16)}`;
+  const updatedAt = Number(r.updatedAt) || 0;
+  return {
+    id,
+    type,
+    title: String(r.title ?? '').trim().slice(0, 80),
+    content,
+    closable: r.closable !== false,
+    updatedAt,
+    key: `${id}:${updatedAt}`
+  };
+}
+
+const visibleNotices = computed(() =>
+  notices.value
+    .filter((item) => item.closable === false || !noticeDismissed.value.has(item.key))
+    .slice(0, 3)
+);
+
+const noticeLabel = (type: NoticeType) => t(`home.notice-type-${type}`);
+
+const dismissNotice = (item: HomeNotice) => {
+  noticeDismissed.value.add(item.key);
+  saveNoticeDismissed();
+};
+
+async function loadNotices() {
+  try {
+    const res = await fetch('/api/notifications', {
+      cache: 'no-store',
+      headers: { accept: 'application/json' }
+    });
+    if (!res.ok) return;
+    const data = (await res.json()) as { ok?: boolean; items?: unknown[] };
+    if (data.ok !== true || !Array.isArray(data.items)) return;
+    notices.value = data.items.map(normalizeNotice).filter((x): x is HomeNotice => !!x);
+  } catch {
+    // 通知是增强内容，接口不可达时不影响首页
+  }
+}
+
 const UPDATE_DISMISS_KEY = 'csh-update-dismissed';
 const pendingUpdate = ref<{ latest: string; running: string } | null>(null);
 
@@ -618,6 +722,7 @@ onMounted(() => {
       ? window.requestIdleCallback
       : (callback: () => void) => window.setTimeout(callback, 1200);
   schedule(() => prefetchRoute('download-detail'));
+  void loadNotices();
 
   void checkForUpdate()
     .then((result) => {

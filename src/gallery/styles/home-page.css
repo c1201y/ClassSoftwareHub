@@ -678,6 +678,88 @@ html.theme-dark .category-badge {
   margin: 0 0 16px;
 }
 
+/* 网页通知：与首页更新提示相同的白底横条，类型只用小圆点区分 */
+.home-notice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+
+.home-notice {
+  --notice-color: #0f6cbd;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 10px 12px 10px 16px;
+  border: 1px solid var(--CardStrokeColorDefaultBrush, var(--card-stroke, var(--stroke-divider, rgba(0, 0, 0, 0.1))));
+  border-radius: var(--ControlCornerRadius, 4px);
+  background: var(--InfoBarInformationalSeverityBackgroundBrush, light-dark(rgb(246 246 246 / 50%), rgb(255 255 255 / 3.14%)));
+}
+
+.home-notice.is-notice { --notice-color: #0f6cbd; }
+.home-notice.is-info { --notice-color: #b7791f; }
+.home-notice.is-success { --notice-color: #0e8a6e; }
+
+.home-notice-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.home-notice-badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--notice-color);
+}
+
+.home-notice-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.home-notice-title {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.home-notice-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  word-break: break-word;
+}
+
+.home-notice-close {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: 'WinUIOnWebIcons';
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.home-notice-close:hover {
+  background: var(--subtle-secondary, rgba(0, 0, 0, 0.06));
+  color: var(--text-primary);
+}
+
 /* 选择分享按钮：放在分类筛选条右侧，和平台下拉、软件计数同一行 ——
    它们都是「在这堆软件里挑」的动作，放一起比塞进页头按钮区更顺。
    比筛选条上的小字略大一档，但仍是次级按钮（不是主操作）。 */
