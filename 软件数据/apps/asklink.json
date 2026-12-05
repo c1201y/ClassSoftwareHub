@@ -1,6 +1,4 @@
 {
-  "_提交时间": "2026-12-05T12:38:14.806Z",
-  "_原始ID冲突": false,
   "id": "asklink",
   "name": "连连控",
   "icon": "",
@@ -21,6 +19,7 @@
   ],
   "sort": 99,
   "store": "https://apps.microsoft.com/detail/xp9c9021sj3skq?ocid=webpdpsharer",
-  "_提交指纹": "30de984af32d91dd",
-  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBldlVNdEFuRzEzWUlHZVdr\nSGRTNEdXOTZUcFdmNkNiT1NsMy9mSmx4TFRzCmo3VHJBWm1WL1lrdWNYRkdhbFA1\ndVdJV2kzYm41TE00ZUovd2ZlbW81VzgKLS0tIE10WE9kbG1jTnVwWXBGclJ4UGNZ\nMHYyalM1UjUzc2FyOUI0bm9uSTM0aTgK2JSVZ/tfOmKforXCmU3kJ19jAg0QhHxe\nnFOe+CLBHvf9UlCEcLnBS16g\n-----END AGE ENCRYPTED FILE-----"
+  "platforms": [
+    "windows"
+  ]
 }
