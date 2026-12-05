@@ -1,0 +1,26 @@
+{
+  "_提交时间": "2026-12-05T12:38:14.806Z",
+  "_原始ID冲突": false,
+  "id": "asklink",
+  "name": "连连控",
+  "icon": "",
+  "category": "system",
+  "tagline": "免费的跨平台远控软件",
+  "description": "连连控是一款高效免费的远程控制软件,支持Windows、macOS、Android、iOS及Linux多个平台,拥有高清流畅的远程桌面,以及文件传输等功能,个人版免费 而且不限时长,可以说是UU远程的平替.",
+  "version": "Full v4.4.1.0 (2026.11)",
+  "size": "33.53MB",
+  "system": "Windows 7 及以上",
+  "website": "https://www.asklink.com/zh-CN",
+  "github": "",
+  "downloads": [
+    {
+      "platform": "Windows 7/10/11",
+      "size": "33.53MB",
+      "url": "https://www.asklink.com/zh-CN/download/result?platform=windows&click_id=VA46"
+    }
+  ],
+  "sort": 99,
+  "store": "https://apps.microsoft.com/detail/xp9c9021sj3skq?ocid=webpdpsharer",
+  "_提交指纹": "30de984af32d91dd",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBldlVNdEFuRzEzWUlHZVdr\nSGRTNEdXOTZUcFdmNkNiT1NsMy9mSmx4TFRzCmo3VHJBWm1WL1lrdWNYRkdhbFA1\ndVdJV2kzYm41TE00ZUovd2ZlbW81VzgKLS0tIE10WE9kbG1jTnVwWXBGclJ4UGNZ\nMHYyalM1UjUzc2FyOUI0bm9uSTM0aTgK2JSVZ/tfOmKforXCmU3kJ19jAg0QhHxe\nnFOe+CLBHvf9UlCEcLnBS16g\n-----END AGE ENCRYPTED FILE-----"
+}
