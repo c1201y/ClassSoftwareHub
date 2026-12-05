@@ -1,0 +1,31 @@
+{
+  "_提交时间": "2026-12-05T15:38:07.650Z",
+  "_原始ID冲突": false,
+  "id": "toolsgcp",
+  "name": "ToolsGCP",
+  "icon": "https://github.com/Galen563/ToolsGCP/raw/main/.ToolsGCP/logo.png",
+  "category": "network",
+  "tagline": "整合全网实用性强的软件和网站等，避免盗版和病毒的软件",
+  "description": "整合全网实用性强的软件和网站等，避免盗版和病毒的软件。ClassSoftwareHub创始人为您推荐。",
+  "version": "v1.0.0-beta.4",
+  "size": "",
+  "system": "Windows",
+  "website": "https://toolsgcp.pages.dev",
+  "github": "https://github.com/Galen563/ToolsGCP",
+  "downloads": [
+    {
+      "platform": "Windows 安装版",
+      "note": "ToolsGCP.exe",
+      "size": "36.9 MB",
+      "hash": "75995f4982c494eb763dc5c482ba0d6a74f1155ef9d5aa32b5b4fe2e0583916b",
+      "url": "https://github.com/Galen563/ToolsGCP/releases/download/v1.0.0-beta.4/ToolsGCP.exe"
+    }
+  ],
+  "sort": 99,
+  "notice": "当前提交的为预发布版本（v1.0.0-beta.4），稳定版需等待正式发布。",
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "cc1d28c2edb11b2d",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBuRmoyaTFaZjYydjI4a2FN\nWlE3VE54aUdLNmJEUnBkWkM3QXRsald4UjIwCnlFbmJZM1NqSVgyOHFnejltTWUz\ncSt2MmtROHlPSW9OdHJ6LzhGMDdoaGcKLS0tIGtiWWlzaGpQSWRVS2ZEMGJadVFs\nM3A2OTZUNlN5MVJteGdWSjBxQWdMTk0KYBlLbCOppXIUGTNJfFTUGNCabFDqHb7Y\nYoezkvbf1mdKdGA0LFg=\n-----END AGE ENCRYPTED FILE-----"
+}
