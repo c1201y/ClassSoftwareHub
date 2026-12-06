@@ -30,6 +30,8 @@ export interface DeviceProfile {
   arch: string | null;
   /** 是否为触屏 / 手机形态（用屏幕宽度 + 触点数粗判） */
   mobile: boolean;
+  /** 界面文案使用的设备形态 */
+  form: 'phone' | 'tablet' | 'desktop';
 }
 
 /** 兼容结论 */
@@ -71,20 +73,24 @@ export function detectDevice(): DeviceProfile {
       label: `Android ${android[1]}`,
       majorVersion: Number(android[1].split('.')[0]) || null,
       arch: /arm64|aarch64/i.test(ua) ? 'arm64' : /x86_64/i.test(ua) ? 'x64' : null,
-      mobile: true
+      mobile: true,
+      form: /Mobile/i.test(ua) ? 'phone' : 'tablet'
     };
   }
 
-  // ② iOS / iPadOS
+  // ② iOS / iPadOS（新 iPadOS 默认伪装成 Macintosh，用触点数补判）
   const ios = ua.match(/(?:iPhone|iPad|iPod).*?OS\s+([\d_]+)/i);
-  if (ios || /iPad|iPhone|iPod/.test(ua)) {
+  const iosLike = /iPad|iPhone|iPod/.test(ua) || (platformHint.includes('mac') && navigator.maxTouchPoints > 1);
+  if (ios || iosLike) {
     const ver = ios ? ios[1].replace(/_/g, '.') : '';
+    const tablet = /iPad/.test(ua) || (!/iPhone|iPod/.test(ua) && navigator.maxTouchPoints > 1);
     return {
       family: 'ios',
       label: ver ? `iOS ${ver}` : 'iOS',
       majorVersion: ver ? Number(ver.split('.')[0]) || null : null,
       arch: /arm64|aarch64/i.test(ua) ? 'arm64' : null,
-      mobile: true
+      mobile: true,
+      form: tablet ? 'tablet' : 'phone'
     };
   }
 
@@ -99,7 +105,8 @@ export function detectDevice(): DeviceProfile {
       majorVersion: ntMajor,
       // Windows on ARM 的 UA 通常写 ARM 或 Win64; ARM64
       arch: /ARM64|aarch64/i.test(ua) ? 'arm64' : /Win64|x64|WOW64/i.test(ua) ? 'x64' : null,
-      mobile: false
+      mobile: false,
+      form: 'desktop'
     };
   }
 
@@ -112,7 +119,8 @@ export function detectDevice(): DeviceProfile {
       label: ver ? `macOS ${ver}` : 'macOS',
       majorVersion: ver ? Number(ver.split('.')[0]) || null : null,
       arch: /ARM64|aarch64/i.test(ua) ? 'arm64' : 'x64',
-      mobile: false
+      mobile: false,
+      form: 'desktop'
     };
   }
 
@@ -123,11 +131,12 @@ export function detectDevice(): DeviceProfile {
       label: 'Linux',
       majorVersion: null,
       arch: /aarch64|arm64/i.test(ua) ? 'arm64' : /x86_64|x64/i.test(ua) ? 'x64' : null,
-      mobile: false
+      mobile: false,
+      form: 'desktop'
     };
   }
 
-  return { family: 'unknown', label: '', majorVersion: null, arch: null, mobile };
+  return { family: 'unknown', label: '', majorVersion: null, arch: null, mobile, form: mobile ? 'phone' : 'desktop' };
 }
 
 /**
@@ -157,7 +166,7 @@ export function checkCompat(platforms: string[] | undefined, device: DeviceProfi
     return {
       verdict: 'ok',
       platform: device.family,
-      reasonKey: 'compat.match',
+      reasonKey: device.form === 'phone' ? 'compat.match.phone' : device.form === 'tablet' ? 'compat.match.tablet' : 'compat.match',
       reasonParams: { os: device.label || device.family }
     };
   }
