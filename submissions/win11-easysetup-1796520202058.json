@@ -1,0 +1,50 @@
+{
+  "_提交时间": "2026-12-06T01:23:22.058Z",
+  "_原始ID冲突": false,
+  "id": "win11-easysetup",
+  "name": "Win11轻松设置",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxb57d5u-rgxkqp-1000001733.webp",
+  "category": "system",
+  "tagline": "顾名思义",
+  "description": "1.支持Windows系统设置，可以一键关闭更新、备份等\n2.支持一键禁用WD\n3.支持在线安装微软商店应用\n4.上线安装部分常用应用",
+  "version": "1.14正式版",
+  "size": "0.3",
+  "system": "Windows 10+",
+  "website": "",
+  "github": "",
+  "downloads": [
+    {
+      "platform": "Windows10/11",
+      "note": "主用下载网盘，属于我私人nas，基本上时事更新",
+      "size": "0.3",
+      "kind": "netdisk",
+      "url": "http://tw-1.qwq.fan:63508/s/18b916db6cf54c3082"
+    },
+    {
+      "platform": "Windows10/11",
+      "note": "备用下载网盘",
+      "size": "0.3",
+      "kind": "netdisk",
+      "url": "https://pan.cdn.ad/s/GDwCm"
+    },
+    {
+      "platform": "Windows10/11",
+      "note": "备用网盘2",
+      "size": "0.3",
+      "kind": "netdisk",
+      "url": "https://oyksoft.lanzouu.com/b009i45tzc"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "697ca1181b8946ab",
+  "_系统版本": {
+    "windows": [
+      "10",
+      "11"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBDbmJzMStlcmk0L0ZXY1Zt\nYWQrSWNJNzlCZjhjRkVOMGwwcFMrbnRQaEh3CktXOFJteS9TQXNVQTJ5Q3ljWWp3\ndE9XelIwcWtKWExZRFBjQ3hvRHl6Y1kKLS0tIHBJZW8rNEl3SmdDSERkUXZ3Zmoy\nNnBkaysreElBQUlDeTkzZnlpZVBtR3cKHg5afm5G6EkYieZWAWd2rPu4kRmzhCzO\n6VP9kYqiAeNvUkuGYGKxYoBN\n-----END AGE ENCRYPTED FILE-----"
+}
