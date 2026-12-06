@@ -1,0 +1,43 @@
+{
+  "_提交时间": "2026-12-06T10:50:17.348Z",
+  "_原始ID冲突": false,
+  "id": "seevvo-auto-login",
+  "name": "SeewoAutoLogin",
+  "icon": "",
+  "category": "system",
+  "tagline": "基于ICCCE插件重构的希沃软件快捷登录工具",
+  "description": "希沃白板默认不记住登录状态，教学一体机又是多个人轮流用。本程序把这一步省掉：在你的电脑上把账号存好，希沃需要登录时直接给出可点的头像。\n支持扫码录入。特点有多账号管理、本地 SSO 网关、账号自动续期、日志查看等。",
+  "version": "1.14.27",
+  "size": "9 MB",
+  "system": "Windows 10+",
+  "website": "https://pro-qin.github.io/SeewoAutoLogin/",
+  "github": "https://github.com/Pro-Qin/SeewoAutoLogin",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "note": "(推荐安装) 不含运行时，缺失运行时会自动联网安装",
+      "size": "9 MB",
+      "hash": "02e511513965e66ccd33d7245e2381906e1f276c430a65ebebf9eb3653771aec",
+      "url": "https://github.com/Pro-Qin/SeewoAutoLogin/releases/download/v1.14.27/SeewoAutoLogin_Setup_v1.14.27.exe"
+    },
+    {
+      "platform": "Windows x64 离线安装版",
+      "note": "含 WebView2 运行时",
+      "size": "217 MB",
+      "hash": "f9c46d343c01a8562224e52c1eff786de1251af8a822878419de5f25eba48105",
+      "url": "https://github.com/Pro-Qin/SeewoAutoLogin/releases/download/v1.14.27/SeewoAutoLogin_Setup_v1.14.27_WithWebView2.exe"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "70892e0d2098bdc2",
+  "_系统版本": {
+    "windows": [
+      "10",
+      "11"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBQS2xZaWtnUStCOHlNNE5L\nKzRHRHdULyt0WDE3clFCY0lETlNtKzZLR3p3Cko2a0dnUGJnMXJwMk9scUNLMG5x\nQmlHa21mcEFTRkJuYjNwV2VZWWJyY2MKLS0tIFgwcmlWZEJhSFVKRXVlQTNFTDBV\nblNUaGs5WXdDVGZwbDJKekhmb1h3d28KSiBuDxCEIZ0wkL43ZOPXN/uHTUvuPJEq\nwoqg02lOtFu/zr6PC4GyRvtutQLjBWrTpw==\n-----END AGE ENCRYPTED FILE-----"
+}
