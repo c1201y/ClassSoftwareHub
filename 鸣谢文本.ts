@@ -48,9 +48,11 @@ const credits: {
     { group: "dev", name: "离职荷包蛋", note: "辅助ClassSoftwareHub不同领域开发", noteEn: "Assists with development across different areas of ClassSoftwareHub" },
     
     // ── 赞助人员 ──────────────────────────────────────────────
-    { group: "sponsor", name: "开心的阿罗娜（热心QQ群友）", nameEn: "Happy Arona (QQ group member)", note: "赞助桌面端开发及网站托管", noteEn: "Sponsors desktop development and site hosting", url: "https://ifdian.net/a/TinyNickCSHub?tab=home" },
-    { group: "sponsor", name: "远方有猿", nameEn: "Wusi Yuan", note: "赞助桌面端开发及网站托管", noteEn: "Sponsors desktop development and site hosting", url: "https://ifdian.net/a/TinyNickCSHub?tab=home" },
-    { group: "sponsor", name: "Xr080606", note: "赞助桌面端开发及网站托管", noteEn: "Sponsors desktop development and site hosting" },
+    { group: "sponsor", name: "开心的阿罗娜（热心QQ群友）", nameEn: "Happy Arona (QQ group member)", note: "赞助桌面端开发", noteEn: "Sponsors desktop development", url: "https://ifdian.net/a/TinyNickCSHub?tab=home" },
+    { group: "sponsor", name: "远方有猿", nameEn: "Wusi Yuan", note: "赞助桌面端开发以及服务器建设", noteEn: "Sponsors desktop development and server infrastructure", url: "https://ifdian.net/a/TinyNickCSHub?tab=home" },
+    { group: "sponsor", name: "Xr080606", note: "赞助桌面端开发以及服务器建设", noteEn: "Sponsors desktop development and server infrastructure" },
+    { group: "sponsor", name: "粥", note: "赞助桌面端开发以及服务器建设", noteEn: "Sponsors desktop development and server infrastructure" },
+    { group: "sponsor", name: "假装", nameEn: "Jia Zhuang", note: "赞助桌面端开发以及服务器建设", noteEn: "Sponsors desktop development and server infrastructure" },
   ],
   empty: "（待补充）",
   emptyEn: "(To be added)",
