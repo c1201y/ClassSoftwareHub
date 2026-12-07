@@ -31,7 +31,7 @@ export interface DeviceProfile {
   /** 是否为触屏 / 手机形态（用屏幕宽度 + 触点数粗判） */
   mobile: boolean;
   /** 界面文案使用的设备形态 */
-  form: 'phone' | 'tablet' | 'desktop';
+  form: 'phone' | 'tablet' | 'desktop' | 'device';
 }
 
 /** 兼容结论 */
@@ -58,6 +58,9 @@ export function detectDevice(): DeviceProfile {
   const ua = navigator.userAgent;
   const uaData = (navigator as { userAgentData?: { platform?: string; mobile?: boolean } }).userAgentData;
   const platformHint = (uaData?.platform || navigator.platform || '').toLowerCase();
+  // 电视 / 智能白板等大屏设备：UA 或超宽视口下不猜手机/平板，统一用「这台设备」
+  const tvLike = /Android TV|Google ?TV|Smart-?TV|HbbTV|NetCast|Tizen|WebOS|BRAVIA|AFT[A-Z0-9]|Roku|AppleTV/i.test(ua);
+  const wideViewport = (window.innerWidth || window.screen?.width || 0) >= 1280;
 
   // 手机 / 平板形态：UA 明确说是移动端，或屏幕窄且是触摸设备
   const mobile =
@@ -74,7 +77,7 @@ export function detectDevice(): DeviceProfile {
       majorVersion: Number(android[1].split('.')[0]) || null,
       arch: /arm64|aarch64/i.test(ua) ? 'arm64' : /x86_64/i.test(ua) ? 'x64' : null,
       mobile: true,
-      form: /Mobile/i.test(ua) ? 'phone' : 'tablet'
+      form: tvLike || wideViewport ? 'device' : /Mobile/i.test(ua) ? 'phone' : 'tablet'
     };
   }
 
@@ -106,7 +109,7 @@ export function detectDevice(): DeviceProfile {
       // Windows on ARM 的 UA 通常写 ARM 或 Win64; ARM64
       arch: /ARM64|aarch64/i.test(ua) ? 'arm64' : /Win64|x64|WOW64/i.test(ua) ? 'x64' : null,
       mobile: false,
-      form: 'desktop'
+      form: tvLike ? 'device' : 'desktop'
     };
   }
 
@@ -120,7 +123,7 @@ export function detectDevice(): DeviceProfile {
       majorVersion: ver ? Number(ver.split('.')[0]) || null : null,
       arch: /ARM64|aarch64/i.test(ua) ? 'arm64' : 'x64',
       mobile: false,
-      form: 'desktop'
+      form: tvLike ? 'device' : 'desktop'
     };
   }
 
@@ -132,11 +135,11 @@ export function detectDevice(): DeviceProfile {
       majorVersion: null,
       arch: /aarch64|arm64/i.test(ua) ? 'arm64' : /x86_64|x64/i.test(ua) ? 'x64' : null,
       mobile: false,
-      form: 'desktop'
+      form: tvLike ? 'device' : 'desktop'
     };
   }
 
-  return { family: 'unknown', label: '', majorVersion: null, arch: null, mobile, form: mobile ? 'phone' : 'desktop' };
+  return { family: 'unknown', label: '', majorVersion: null, arch: null, mobile, form: 'device' };
 }
 
 /**
@@ -166,7 +169,14 @@ export function checkCompat(platforms: string[] | undefined, device: DeviceProfi
     return {
       verdict: 'ok',
       platform: device.family,
-      reasonKey: device.form === 'phone' ? 'compat.match.phone' : device.form === 'tablet' ? 'compat.match.tablet' : 'compat.match',
+      reasonKey:
+        device.form === 'phone'
+          ? 'compat.match.phone'
+          : device.form === 'tablet'
+            ? 'compat.match.tablet'
+            : device.form === 'device'
+              ? 'compat.match.device'
+              : 'compat.match',
       reasonParams: { os: device.label || device.family }
     };
   }

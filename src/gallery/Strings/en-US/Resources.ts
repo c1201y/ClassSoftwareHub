@@ -498,6 +498,7 @@ export default {
       "compat.match": "This computer can run it ({os})",
       "compat.match.phone": "This phone can run it ({os})",
       "compat.match.tablet": "This tablet can run it ({os})",
+      "compat.match.device": "This device can run it ({os})",
       "compat.web-app": "Web app \u2014 works right here",
       "compat.mismatch": "Your device is {os}; this may not install",
       "compat.supported": "Supports: {list}",

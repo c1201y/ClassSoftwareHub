@@ -180,6 +180,7 @@ export default {
       "compat.match": "这台电脑可以运行（{os}）",
       "compat.match.phone": "这台手机可以运行（{os}）",
       "compat.match.tablet": "这台平板可以运行（{os}）",
+      "compat.match.device": "这台设备可以运行（{os}）",
       "compat.web-app": "网页版，打开就能用",
       "compat.mismatch": "当前设备的系统是 {os}，可能装不了",
       "compat.supported": "支持：{list}",
