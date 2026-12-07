@@ -1,6 +1,4 @@
 {
-  "_提交时间": "2026-12-06T10:50:17.348Z",
-  "_原始ID冲突": false,
   "id": "seevvo-auto-login",
   "name": "SeewoAutoLogin",
   "icon": "",
@@ -31,13 +29,5 @@
   "sort": 99,
   "platforms": [
     "windows"
-  ],
-  "_提交指纹": "70892e0d2098bdc2",
-  "_系统版本": {
-    "windows": [
-      "10",
-      "11"
-    ]
-  },
-  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBQS2xZaWtnUStCOHlNNE5L\nKzRHRHdULyt0WDE3clFCY0lETlNtKzZLR3p3Cko2a0dnUGJnMXJwMk9scUNLMG5x\nQmlHa21mcEFTRkJuYjNwV2VZWWJyY2MKLS0tIFgwcmlWZEJhSFVKRXVlQTNFTDBV\nblNUaGs5WXdDVGZwbDJKekhmb1h3d28KSiBuDxCEIZ0wkL43ZOPXN/uHTUvuPJEq\nwoqg02lOtFu/zr6PC4GyRvtutQLjBWrTpw==\n-----END AGE ENCRYPTED FILE-----"
+  ]
 }
