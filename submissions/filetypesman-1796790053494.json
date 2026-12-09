@@ -1,0 +1,25 @@
+{
+  "_提交时间": "2026-12-09T04:20:53.494Z",
+  "_原始ID冲突": false,
+  "id": "filetypesman",
+  "name": "文件打开方式管理",
+  "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F12%2Fmxfm795u-4pccmy-csh-icon-cad844cc50574d83bf0daa11ce260805.png",
+  "category": "system",
+  "tagline": "用来管理一个文件后缀的打开方式",
+  "description": "选择一个文件后缀 例如.unitypack\n在打开时 Windows提示要用什么程序打开 如Unity 2022.3.22f1；Unity 2022.3.62f1 \n通过此工具可以移除其他打开方式\n（如果你已经设置永久以xx打开，删除其他多余的貌似只能让下次打开提示时干净些。如果用来删除当前打开方式-大概会无法打开-此软件是修改注册表达成效果【未测试该行为 请勿操作】）",
+  "version": "2.0.0",
+  "size": "211KB",
+  "system": "",
+  "website": "https://www.nirsoft.net/",
+  "github": "",
+  "downloads": [
+    {
+      "platform": "Windows X64 便携版",
+      "note": "便携版",
+      "size": "211KB",
+      "url": "oss://upload/2026/12/mxfmb7ng-3b21xk-文件后缀管理器.zip"
+    }
+  ],
+  "sort": 35,
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBtZytDb3pHeFZCMUs2eVU2\nZmMySVIrR0JjbEM0WHFMMExnNjloTlhnRlJBClVEY3Bhdk02OTQzUm1OeWo1VnZy\nNUtyRnFYUGJoaE9mcUlDMWVGb1hDek0KLS0tIDN2YVdmdUd3Nnp4UVlHR3hUbUds\neVQwUGtrdE1pVy9lcnl0eXhtT21nM2cK6gTo0Jbrh24Opd/Id6Q1iJPn8LmgkcYk\nl0Z3Qwx+WEP+Yen31cSPMdiz/s9YzwlVHCOFsg==\n-----END AGE ENCRYPTED FILE-----"
+}
