@@ -1,6 +1,4 @@
 {
-  "_提交时间": "2026-12-09T04:20:53.494Z",
-  "_原始ID冲突": false,
   "id": "filetypesman",
   "name": "文件打开方式管理",
   "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F12%2Fmxfm795u-4pccmy-csh-icon-cad844cc50574d83bf0daa11ce260805.png",
@@ -20,6 +18,5 @@
       "url": "oss://upload/2026/12/mxfmb7ng-3b21xk-文件后缀管理器.zip"
     }
   ],
-  "sort": 35,
-  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBtZytDb3pHeFZCMUs2eVU2\nZmMySVIrR0JjbEM0WHFMMExnNjloTlhnRlJBClVEY3Bhdk02OTQzUm1OeWo1VnZy\nNUtyRnFYUGJoaE9mcUlDMWVGb1hDek0KLS0tIDN2YVdmdUd3Nnp4UVlHR3hUbUds\neVQwUGtrdE1pVy9lcnl0eXhtT21nM2cK6gTo0Jbrh24Opd/Id6Q1iJPn8LmgkcYk\nl0Z3Qwx+WEP+Yen31cSPMdiz/s9YzwlVHCOFsg==\n-----END AGE ENCRYPTED FILE-----"
+  "sort": 35
 }
