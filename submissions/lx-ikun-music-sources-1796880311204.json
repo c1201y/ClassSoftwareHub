@@ -1,0 +1,26 @@
+{
+  "_提交时间": "2026-12-10T05:25:11.204Z",
+  "_原始ID冲突": false,
+  "id": "lx-ikun-music-sources",
+  "name": "落雪/IKUN音乐源",
+  "icon": "https://avatars.githubusercontent.com/u/216808867?v=4",
+  "category": "system",
+  "tagline": "LX_music & IKUN_music 音源文件",
+  "description": "LX_music & IKUN_music 音源收集\n 来自github https://github.com/Macrohard0001/lx-ikun-music-sources",
+  "version": "V261004",
+  "size": "具体以文件为准",
+  "system": "",
+  "website": "",
+  "github": "https://github.com/Macrohard0001/lx-ikun-music-sources",
+  "downloads": [
+    {
+      "platform": "文件",
+      "note": "该版本为 v1204 新版请去原作者仓库查看 我(上传者MIRU)并没有对文件进行改动",
+      "size": "9MB",
+      "url": "oss://upload/2026/12/mxh422j6-p4fug8-V261204.zip"
+    }
+  ],
+  "sort": 99,
+  "notice": "该版本为 v1204 新版请自己去原作者仓库下载 我(上传者MIRU)并没有对文件进行改动",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBsVytISXIrN2c3UGp3anRz\nMjJURlJUK0FRa0pmcVdUUWcrUUFTZHk0Ymk0Ckt1OFI3Vm1pZDJGTGw3VS9TUmxo\nOVFXbUV6WVFMZzlxYmh1WXZuTzVSSk0KLS0tIG5TeWl6MFdyWTZTZ1NkWS9lSWdn\nWnFib0xJa1RTbmF0RlJuWmp1dUFHT2MKLFPX2qaktN211DeAfNeb8kN1mrwRWrLi\nD6hvjL8i7WbVYFbu3XZqNNf4Y6wRDKF2zibM7g==\n-----END AGE ENCRYPTED FILE-----"
+}
