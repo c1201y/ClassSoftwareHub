@@ -20,7 +20,6 @@
             :PlaceholderText="t('hash.text-placeholder')"
             class="hash-textarea"
             FontFamily="Consolas, 'Courier New', monospace" />
-          <div class="tool-hint">{{ t('hash.text-hint', { n: textSize }) }}</div>
         </template>
 
         <template v-else>
@@ -107,7 +106,6 @@ const lastFile = ref<File | null>(null);
 
 const results = reactive<Record<string, string>>({ md5: '', sha1: '', sha256: '', sha512: '' });
 
-const textSize = computed(() => t('hash.bytes', { n: encoder.encode(text.value).length }));
 const fileSizeText = computed(() => t('hash.file-size', { name: fileName.value, size: fmtSize(fileSize.value) }));
 
 function fmtSize(n: number): string {
