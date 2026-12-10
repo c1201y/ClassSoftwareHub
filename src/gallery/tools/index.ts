@@ -178,6 +178,14 @@ export const TOOLS: ToolDef[] = [
     load: () => import('./TimestampTool.vue')
   },
   {
+    id: 'hash',
+    nameKey: 'tool.hash.name',
+    descKey: 'tool.hash.desc',
+    icon: '',
+    groupKey: 'tool.group.utility',
+    load: () => import('./HashTool.vue')
+  },
+  {
     id: 'mirror-download',
     nameKey: 'tool.mirror-download.name',
     descKey: 'tool.mirror-download.desc',
