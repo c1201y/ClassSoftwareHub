@@ -7,7 +7,7 @@
   "taglineZh": "macOS / Windows 键盘与鼠标使用统计",
   "description": "Keyboard & Mouse Stats for macOS/Windows",
   "descriptionZh": "统计 macOS 与 Windows 上的键盘、鼠标使用情况，界面简洁，可常驻后台记录输入数据。",
-  "version": "v1.57",
+  "version": "v1.58",
   "size": "",
   "system": "Windows / macOS",
   "systemZh": "Windows / macOS",
@@ -24,25 +24,25 @@
       "platform": "其他 XML",
       "note": "appcast.xml",
       "size": "0.8 KB",
-      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.57/appcast.xml"
+      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/appcast.xml"
     },
     {
       "platform": "Windows 压缩包",
       "note": "KeyStats-Windows-1.54.zip",
       "size": "4.6 MB",
-      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.57/KeyStats-Windows-1.57.zip"
+      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats-Windows-1.58.zip"
     },
     {
       "platform": "macOS（磁盘映像）",
       "note": "KeyStats.dmg",
       "size": "4.1 MB",
-      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.57/KeyStats.dmg"
+      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats.dmg"
     },
     {
       "platform": "其他 压缩包",
       "note": "KeyStats.zip",
       "size": "3.7 MB",
-      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.57/KeyStats.zip"
+      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats.zip"
     }
   ],
   "sort": 101
