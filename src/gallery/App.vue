@@ -813,7 +813,8 @@ watch(materialSetting, (value) => postUwpSetting('material', value));
 
   @font-face {
     font-family: 'WinUIOnWebIcons';
-    src: url('../assets/Fonts/SEGOEICONS.TTF') format('truetype');
+    src: url('../assets/Fonts/SEGOEICONS.woff2') format('woff2'),
+       url('../assets/Fonts/SEGOEICONS.TTF') format('truetype');
     font-display: block;
   }
 
