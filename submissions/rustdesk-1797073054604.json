@@ -1,0 +1,80 @@
+{
+  "_提交时间": "2026-12-12T10:57:34.604Z",
+  "_原始ID冲突": false,
+  "id": "rustdesk",
+  "name": "rustdesk",
+  "icon": "https://avatars.githubusercontent.com/u/71636191?v=4",
+  "category": "network",
+  "tagline": "快速开源远程访问和支持软件",
+  "description": "快速开源远程访问和支持软件\n从 TeamViewer、向日葵切换到 RustDesk，享受安全可靠的远程桌面体验，使用您自己的自建服务器。",
+  "version": "1.5.5",
+  "size": "",
+  "system": "Windows 7+ / macOS（其他） / Linux（其他） / Android 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15 / 其他",
+  "website": "https://rustdesk.com",
+  "github": "https://github.com/rustdesk/rustdesk",
+  "downloads": [
+    {
+      "platform": "Android ARM64（APK）",
+      "note": "rustdesk-1.5.5-aarch64-signed.apk",
+      "size": "28.0 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64-signed.apk"
+    },
+    {
+      "platform": "Linux ARM64（.deb）",
+      "note": "rustdesk-1.5.5-aarch64.deb",
+      "size": "22.8 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.deb"
+    },
+    {
+      "platform": "macOS（Apple 芯片）（磁盘映像）",
+      "note": "rustdesk-1.5.5-aarch64.dmg",
+      "size": "30.0 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg"
+    },
+    {
+      "platform": "Windows ARM64 安装版",
+      "note": "rustdesk-1.5.5-aarch64.exe",
+      "size": "23.2 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe"
+    },
+    {
+      "platform": "Windows x86_64",
+      "note": "rustdesk-1.5.5-x86_64.exe",
+      "size": "23.8 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "_提交指纹": "397a23f11ee36512",
+  "_系统版本": {
+    "windows": [
+      "7",
+      "10",
+      "11"
+    ],
+    "macos": [
+      "other"
+    ],
+    "linux": [
+      "other"
+    ],
+    "android": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "other"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBING56RnRyVWtPVS83TEtO\nazBxdWQyVGt5aDl5WkZZaDhVSFRucWVaUWhrCnBFUnJ5WGVvTDZmelpXeWgrTUxI\ndmtpWTdNcjRGd3hkTE84N09WN01zS28KLS0tIDhPTjlMeGIwQlY2bmNJbW50MkhY\nT3BscjdNK2FtVzh3enl2SlZUYVA4Y28Kp/bhrlrHcHBjaKlsqKL0KUQh5gAA9XZi\n0sXI6ZBGbUwba/CXMYWZpO9Jfv/p\n-----END AGE ENCRYPTED FILE-----"
+}
