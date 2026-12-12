@@ -21,14 +21,20 @@
       "note": "磁盘管理软件涉及数据安全，官方建议始终使用最新版本；新版发布后这条地址由体检自动换成新的。不要将软件下载安装到要恢复数据的分区！解压即用，无需安装。",
       "size": "51 MB",
       "kind": "file",
-      "url": "https://download_cn.eassos.com/DG6301909_x64.zip"
+      "url": "https://download_cn.eassos.com/DG6301909_x64.zip",
+      "platformEn": "Windows x64 Portable (Official direct link)",
+      "noteEn": "Disk tools involve data safety, so the official recommendation is always the latest version; this address is updated automatically by the health check. Do not install it to the partition you want to recover data from! Unzip and run, no installation needed."
     },
     {
       "platform": "官网下载页",
       "note": "官网默认跳蓝奏云网盘，也有 32 位 / XP 版；地址不带版本号、始终最新",
       "size": "网页",
-      "url": "https://www.diskgenius.cn/download.php"
+      "url": "https://www.diskgenius.cn/download.php",
+      "platformEn": "Official download page",
+      "noteEn": "The official site redirects to Lanzou Cloud by default and also offers 32-bit / XP builds; this address has no version number and is always latest"
     }
   ],
-  "sort": 70
+  "sort": 70,
+  "nameEn": "DiskGenius",
+  "systemEn": "Windows 2000+"
 }

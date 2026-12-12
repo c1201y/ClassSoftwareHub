@@ -11,7 +11,9 @@
   "size": "6.8MB",
   "system": "Windows 10 / 11（64 位，不支持 Windows 7）",
   "systemEn": "Windows 10 / 11 (64-bit; Windows 7 not supported)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://schedule.wanzii.cn/",
   "github": "https://github.com/xwzkj/CheeseSchedule",
   "author": "xwzkj",
@@ -21,8 +23,11 @@
       "platform": "Windows x64 安装版",
       "note": "cheese-schedule_0.2.8_x64-setup.exe",
       "size": "6.8 MB",
-      "url": "https://github.com/xwzkj/CheeseSchedule/releases/download/v0.2.8/cheese-schedule_0.2.8_x64-setup.exe"
+      "url": "https://github.com/xwzkj/CheeseSchedule/releases/download/v0.2.8/cheese-schedule_0.2.8_x64-setup.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "cheese-schedule_0.2.8_x64-setup.exe"
     }
   ],
-  "sort": 9
+  "sort": 9,
+  "nameEn": "CheeseSchedule"
 }

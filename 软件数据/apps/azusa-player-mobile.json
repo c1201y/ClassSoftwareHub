@@ -22,10 +22,13 @@
       "platform": "Android ARM64（APK）",
       "size": "106.3 MB",
       "url": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/v4.4.3/app-arm64-v8a-release.apk",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Android ARM64（APK）"
     }
   ],
   "sort": 123,
   "notice": "收录的是 GitHub 上的最新正式版；官方另有每日 dev-build 预发布（更新更勤但可能不稳定），需要的话可到 Releases 页自行下载。",
-  "noticeEn": "This entry tracks the latest stable release on GitHub. The project also publishes daily dev builds (updated more often but potentially unstable); download them from the Releases page if needed."
+  "noticeEn": "This entry tracks the latest stable release on GitHub. The project also publishes daily dev builds (updated more often but potentially unstable); download them from the Releases page if needed.",
+  "nameEn": "azusa-player-mobile",
+  "systemEn": "Android"
 }

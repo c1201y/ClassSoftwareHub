@@ -22,8 +22,12 @@
       "platform": "Windows x64 安装版",
       "note": "BongoCat_2.0.1_x64.exe",
       "size": "11 MB",
-      "url": "https://github.com/ayangweb/BongoCat/releases/download/v2.4.1/BongoCat_2.4.1_x64.exe"
+      "url": "https://github.com/ayangweb/BongoCat/releases/download/v2.4.1/BongoCat_2.4.1_x64.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "BongoCat_2.0.1_x64.exe"
     }
   ],
-  "sort": 124
+  "sort": 124,
+  "nameEn": "BongoCat",
+  "systemEn": "Windows / macOS"
 }

@@ -12,7 +12,9 @@
   "size": "26.5 MB（在线版）/ 663 MB（万能网卡版）",
   "system": "Windows XP ~ 11（也可在 PE 下运行）",
   "systemEn": "Windows XP ~ 11 (also runs in PE)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.sysceo.com/dc",
   "notice": "驱动总裁的下载直链文件名里带版本号，官方一更新旧链接就会失效；如果点不开，请走下面的官网下载页。",
   "noticeEn": "The direct download file name includes a version number, so old links expire when the vendor updates. If a link stops working, use the official download page below.",
@@ -22,19 +24,25 @@
       "platform": "在线版（26.5 MB）",
       "note": "官方直链；安装时联网自动匹配最新驱动",
       "size": "26.5 MB",
-      "url": "https://dl.360simg.com/software_installer_download/DrvCeooLinstaller_1029_53d5d.exe"
+      "url": "https://dl.360simg.com/software_installer_download/DrvCeooLinstaller_1029_53d5d.exe",
+      "platformEn": "Online (26.5 MB)",
+      "noteEn": "Official direct link; matches the latest driver online during installation"
     },
     {
       "platform": "万能网卡版（离线包）",
       "note": "663 MB；没网时也能装网卡驱动，点开是官网下载页",
       "size": "官网页面",
-      "url": "https://www.sysceo.com/software-softwarei-id-245.html"
+      "url": "https://www.sysceo.com/software-softwarei-id-245.html",
+      "platformEn": "Universal NIC build (offline package)",
+      "noteEn": "663 MB; can install the NIC driver without internet; opens the official download page"
     },
     {
       "platform": "官网下载页",
       "note": "还有网卡绿色版、离线精简版等",
       "size": "网页",
-      "url": "https://www.sysceo.com/dc"
+      "url": "https://www.sysceo.com/dc",
+      "platformEn": "Official download page",
+      "noteEn": "Also offers a portable NIC version and an offline lite version"
     }
   ],
   "sort": 69

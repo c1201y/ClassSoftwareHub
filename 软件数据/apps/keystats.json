@@ -24,26 +24,38 @@
       "platform": "其他 XML",
       "note": "appcast.xml",
       "size": "0.8 KB",
-      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/appcast.xml"
+      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/appcast.xml",
+      "platformEn": "Other XML",
+      "noteEn": "appcast.xml"
     },
     {
       "platform": "Windows 压缩包",
       "note": "KeyStats-Windows-1.54.zip",
       "size": "4.6 MB",
-      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats-Windows-1.58.zip"
+      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats-Windows-1.58.zip",
+      "platformEn": "Windows Archive",
+      "noteEn": "KeyStats-Windows-1.54.zip"
     },
     {
       "platform": "macOS（磁盘映像）",
       "note": "KeyStats.dmg",
       "size": "4.1 MB",
-      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats.dmg"
+      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats.dmg",
+      "platformEn": "macOS (Disk image)",
+      "noteEn": "KeyStats.dmg"
     },
     {
       "platform": "其他 压缩包",
       "note": "KeyStats.zip",
       "size": "3.7 MB",
-      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats.zip"
+      "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats.zip",
+      "platformEn": "Other Archive",
+      "noteEn": "KeyStats.zip"
     }
   ],
-  "sort": 101
+  "sort": 101,
+  "nameEn": "keyStats",
+  "taglineEn": "Keyboard & Mouse Stats for macOS/Windows",
+  "descriptionEn": "Keyboard & Mouse Stats for macOS/Windows.",
+  "systemEn": "Windows / macOS"
 }

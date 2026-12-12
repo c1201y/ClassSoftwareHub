@@ -10,13 +10,18 @@
   "version": "上次更新日期  2026/8/7",
   "size": "269.7 MB",
   "system": "Windows 10/11",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://apps.microsoft.com/detail/9p02klsbznmn?hl=zh-CN&gl=CN",
   "downloads": [
     {
       "platform": "通过 Microsoft Store 下载",
-      "url": "https://apps.microsoft.com/detail/9p02klsbznmn?hl=zh-CN&gl=CN"
+      "url": "https://apps.microsoft.com/detail/9p02klsbznmn?hl=zh-CN&gl=CN",
+      "platformEn": "Download via Microsoft Store"
     }
   ],
-  "sort": 85
+  "sort": 85,
+  "nameEn": "Easy PDF",
+  "systemEn": "Windows 10/11"
 }

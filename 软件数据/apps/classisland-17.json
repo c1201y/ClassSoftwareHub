@@ -10,7 +10,9 @@
   "version": "1.7.0.1",
   "size": "22 MB ~ 44 MB",
   "system": "Windows 7+",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://classisland.tech/",
   "github": "https://github.com/ClassIsland/ClassIsland",
   "author": "ClassIsland",
@@ -18,28 +20,36 @@
   "downloads": [
     {
       "platform": "ClassIsland.zip",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/ClassIsland.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/ClassIsland.zip",
+      "platformEn": "ClassIsland.zip"
     },
     {
       "platform": "ClassIsland_AssetsTrimmed.zip",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/ClassIsland_AssetsTrimmed.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/ClassIsland_AssetsTrimmed.zip",
+      "platformEn": "ClassIsland_AssetsTrimmed.zip"
     },
     {
       "platform": "out_app_windows_arm64_full_singleFile.zip",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/out_app_windows_arm64_full_singleFile.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/out_app_windows_arm64_full_singleFile.zip",
+      "platformEn": "out_app_windows_arm64_full_singleFile.zip"
     },
     {
       "platform": "out_app_windows_x64_full_singleFile.zip",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/out_app_windows_x64_full_singleFile.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/out_app_windows_x64_full_singleFile.zip",
+      "platformEn": "out_app_windows_x64_full_singleFile.zip"
     },
     {
       "platform": "out_app_windows_x64_trimmed_singleFile.zip",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/out_app_windows_x64_trimmed_singleFile.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/out_app_windows_x64_trimmed_singleFile.zip",
+      "platformEn": "out_app_windows_x64_trimmed_singleFile.zip"
     },
     {
       "platform": "out_app_windows_x86_full_singleFile.zip",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/out_app_windows_x86_full_singleFile.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/1.7.0.1/out_app_windows_x86_full_singleFile.zip",
+      "platformEn": "out_app_windows_x86_full_singleFile.zip"
     }
   ],
-  "sort": 1
+  "sort": 1,
+  "nameEn": "ClassIsland 1.7",
+  "systemEn": "Windows 7+"
 }

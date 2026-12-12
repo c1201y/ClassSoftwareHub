@@ -11,7 +11,9 @@
   "size": "255 MB",
   "system": "Windows 7+",
   "systemEn": "Windows 7+",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.wps.cn/",
   "author": "金山办公",
   "downloads": [
@@ -19,8 +21,10 @@
       "platform": "Windows 安装版",
       "url": "https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/12.2.0.23196/500.1001/WPSOffice_23196.exe",
       "kind": "file",
-      "size": "255 MB"
+      "size": "255 MB",
+      "platformEn": "Windows Installer"
     }
   ],
-  "sort": 31
+  "sort": 31,
+  "nameEn": "WPS Office"
 }

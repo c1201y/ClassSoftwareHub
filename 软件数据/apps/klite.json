@@ -22,34 +22,44 @@
       "note": "通常使用标准版即可",
       "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
       "size": "38 MB",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Official Server 1 Standard",
+      "noteEn": "The standard edition is usually enough"
     },
     {
       "platform": "官方\tServer 2 标准版",
       "note": "通常使用标准版即可",
       "url": "https://files3.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
       "size": "38 MB",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Official Server 2 Standard",
+      "noteEn": "The standard edition is usually enough"
     },
     {
       "platform": "官方完整版",
       "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Full.exe",
       "size": "53 MB",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "OfficialFull"
     },
     {
       "platform": "官方组合版",
       "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Mega.exe",
       "size": "64 MB",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Official Suite edition"
     },
     {
       "platform": "官方基础版",
       "note": "最精简的版本，包含播放主流格式所需的基本解码器，但不附带媒体播放器，适合已有播放器、只需解码支持的用户。",
       "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Basic.exe",
       "size": "22 MB",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Official Basic edition",
+      "noteEn": "The most minimal build: includes the basic decoders for mainstream formats but no media player — for users who already have a player and only need codec support."
     }
   ],
-  "sort": 114
+  "sort": 114,
+  "nameEn": "K-Lite",
+  "systemEn": "Windows"
 }

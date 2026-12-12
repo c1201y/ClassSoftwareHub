@@ -20,9 +20,13 @@
       "platform": "Windows 单文件版",
       "note": "官方直链，有时候不稳定",
       "size": "3.04 MB",
-      "url": "https://geekuninstaller.com/geek.zip"
+      "url": "https://geekuninstaller.com/geek.zip",
+      "platformEn": "Windows Single-file",
+      "noteEn": "Official direct link, sometimes unstable"
     }
   ],
   "sort": 62,
-  "维护备注": "闭源软件，无 GitHub"
+  "维护备注": "闭源软件，无 GitHub",
+  "nameEn": "Geek Uninstaller",
+  "systemEn": "Windows 7 ~ 11"
 }

@@ -13,14 +13,19 @@
   "version": "上次更新日期  2026/8/28",
   "size": "132.4 MB",
   "system": "Windows 10 +",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://apps.microsoft.com/detail/9wzdncrfjbmp?hl=zh-CN&gl=CN",
   "author": "Microsoft",
   "downloads": [
     {
       "platform": "Download",
-      "url": "https://apps.microsoft.com/detail/9wzdncrfjbmp?hl=zh-CN&gl=CN"
+      "url": "https://apps.microsoft.com/detail/9wzdncrfjbmp?hl=zh-CN&gl=CN",
+      "platformEn": "Download"
     }
   ],
-  "sort": 102
+  "sort": 102,
+  "nameEn": "Microsoft Store",
+  "systemEn": "Windows 10+"
 }

@@ -21,14 +21,20 @@
       "platform": "Windows便携版",
       "note": "FluentView-v1.5.0-x64.exe",
       "size": "152 MB",
-      "url": "https://github.com/minecraft-os/FluentView/releases/download/1.6.2/FluentView-v1.6.2-x64.exe"
+      "url": "https://github.com/minecraft-os/FluentView/releases/download/1.6.2/FluentView-v1.6.2-x64.exe",
+      "platformEn": "WindowsPortable",
+      "noteEn": "FluentView-v1.5.0-x64.exe"
     },
     {
       "platform": "Windows 安装版",
       "note": "FluentView_Setup.exe",
       "size": "206 MB",
-      "url": "https://github.com/minecraft-os/FluentView/releases/download/1.6.2/FluentView_Setup.exe"
+      "url": "https://github.com/minecraft-os/FluentView/releases/download/1.6.2/FluentView_Setup.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "FluentView_Setup.exe"
     }
   ],
-  "sort": 91
+  "sort": 91,
+  "nameEn": "FluentView",
+  "systemEn": "Windows"
 }

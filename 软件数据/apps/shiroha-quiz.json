@@ -15,18 +15,26 @@
       "platform": "Android（APK）",
       "note": "Shiroha-Quiz-v0.9.16.1-native-release.apk",
       "size": "6.3 MB",
-      "url": "https://github.com/reiqr/shiroha-quiz/releases/download/v2.8.12.1-beta/Shiroha-Quiz-v0.9.16.1-native-release.apk"
+      "url": "https://github.com/reiqr/shiroha-quiz/releases/download/v2.8.12.1-beta/Shiroha-Quiz-v0.9.16.1-native-release.apk",
+      "platformEn": "Android（APK）",
+      "noteEn": "Shiroha-Quiz-v0.9.16.1-native-release.apk"
     },
     {
       "platform": "其他 压缩包",
       "note": "shiroha-quiz-web-v0.8.9.1-alpha.zip",
       "size": "1.1 MB",
-      "url": "https://github.com/reiqr/shiroha-quiz/releases/download/v2.8.12.1-beta/shiroha-quiz-web-v0.8.9.1-alpha.zip"
+      "url": "https://github.com/reiqr/shiroha-quiz/releases/download/v2.8.12.1-beta/shiroha-quiz-web-v0.8.9.1-alpha.zip",
+      "platformEn": "Other Archive",
+      "noteEn": "shiroha-quiz-web-v0.8.9.1-alpha.zip"
     }
   ],
   "sort": 99,
   "platforms": [
     "android",
     "web"
-  ]
+  ],
+  "nameEn": "Shiroha Quiz",
+  "taglineEn": "A lightweight quiz app with custom question banks, practice, mock exams and mistake review (now with AI checking and explanations)",
+  "descriptionEn": "Shiroha Quiz is a lightweight, open-source quiz tool supporting custom question banks, practice, exams and use across devices.\n\nYou may have Word, Excel, TXT or JSON files, or files with questions and answers in separate places. Shiroha Quiz tries to recognize them automatically into a personal question bank you can practice, test and review.",
+  "systemEn": "Android 8 / 9 / 10 / other / web"
 }

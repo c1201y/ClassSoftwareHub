@@ -17,7 +17,8 @@
     {
       "platform": "官网下载",
       "size": "体积视版本而定",
-      "url": "http://www.xinshuru.com/index.html?p=win"
+      "url": "http://www.xinshuru.com/index.html?p=win",
+      "platformEn": "Official download"
     }
   ],
   "sort": 82

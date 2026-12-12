@@ -11,31 +11,42 @@
   "size": "41.3 MB",
   "system": "Windows 7 ~ 11、Linux、macOS",
   "systemEn": "Windows 7 ~ 11, Linux, macOS",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
   "website": "https://www.snipaste.com/",
   "author": "LEVIN",
   "downloads": [
     {
       "platform": "通过 Microsoft Store 下载",
-      "url": "https://apps.microsoft.com/detail/9p1wxpkb68kx?hl=zh-CN&gl=CN"
+      "url": "https://apps.microsoft.com/detail/9p1wxpkb68kx?hl=zh-CN&gl=CN",
+      "platformEn": "Download via Microsoft Store"
     },
     {
       "platform": "Windows x86 ",
       "note": "适用于 32 位系统",
-      "url": "https://download.snipaste.com/archives/Snipaste-2.11.3-x86.zip"
+      "url": "https://download.snipaste.com/archives/Snipaste-2.11.3-x86.zip",
+      "platformEn": "Windows x86",
+      "noteEn": "For 32-bit systems"
     },
     {
       "platform": "Windows ARM ",
-      "url": "https://download.snipaste.com/archives/Snipaste-2.11.3-arm64.zip"
+      "url": "https://download.snipaste.com/archives/Snipaste-2.11.3-arm64.zip",
+      "platformEn": "Windows ARM"
     },
     {
       "platform": "Linux",
-      "url": "https://download.snipaste.com/archives/Snipaste-2.11.3-x86_64.AppImage"
+      "url": "https://download.snipaste.com/archives/Snipaste-2.11.3-x86_64.AppImage",
+      "platformEn": "Linux"
     },
     {
       "platform": "macOS",
-      "url": "https://download.snipaste.com/archives/Snipaste-2.11.3.dmg"
+      "url": "https://download.snipaste.com/archives/Snipaste-2.11.3.dmg",
+      "platformEn": "macOS"
     }
   ],
-  "sort": 56
+  "sort": 56,
+  "nameEn": "Snipaste"
 }

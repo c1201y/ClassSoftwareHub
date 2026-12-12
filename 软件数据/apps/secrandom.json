@@ -30,84 +30,109 @@
       "note": "主流 64 位系统，推荐下载这个",
       "size": "162.1 MB",
       "hash": "27E138B7879A209B938467CC70B10D0562080F0BED6A391A1D8B3A267F4E2EBE095A9B7AE470D15DB767E2EBF8F3106664DA5A2CB512BA76B208AFF3C1186A91",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-setup.exe"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-setup.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "Mainstream 64-bit systems — recommended"
     },
     {
       "platform": "Windows x64 便携版（完整）",
       "note": "免安装，解压即用；自带运行时，体积大一些",
       "size": "256.0 MB",
       "hash": "EB057CDBA200EBEBB4B6D846075CE6C5A1157961142D439F17E6FAD69105AAC8218A1733BA17E7FC2267B26DF743988E92DE63DCBFD7589E975A257FABFE4106",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-portable-full.zip"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-portable-full.zip",
+      "platformEn": "Windows x64 Portable (full)",
+      "noteEn": "No installation needed, unzip and run; bundles runtime, a bit larger"
     },
     {
       "platform": "Windows x64 便携版（轻量）",
       "note": "免安装，体积小；需系统已装 .NET 运行时",
       "size": "152.1 MB",
       "hash": "2C983CFF6D64B6BD3534BFD6A539636DE6F883899058F307EC79D7D22EA74BC51199D6ACBA283B4E0492F92D831A3D841814C63C805D504F6D7987144667CF7E",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-portable-light.zip"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-portable-light.zip",
+      "platformEn": "Windows x64 Portable (light)",
+      "noteEn": "No installation, small; requires .NET runtime on the system"
     },
     {
       "platform": "Windows x86 安装版",
       "note": "适用于老旧 32 位系统",
       "size": "131.6 MB",
       "hash": "F1EDAFF3467F01DF62DC03AF2FF2F89E828D7D46FE83F3F25658029AD4722CCDE6BC6D776C70BF4194DBD9E5889E0F69573FF81CE2814E4AF71E6B29BE051C15",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x86-setup.exe"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x86-setup.exe",
+      "platformEn": "Windows x86 Installer",
+      "noteEn": "For older 32-bit systems"
     },
     {
       "platform": "Windows ARM64 安装版",
       "note": "适用于 Windows on ARM 设备",
       "size": "129.7 MB",
       "hash": "31568A99147CAE4F622F3D2E305661EBC8AB3B8D114F8AE52FCAC9B0FFEA5FE9F006D96937DD0985A7C21E3C6207C42D6A33D448DA5007DD55DD6E032936995B",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-arm64-setup.exe"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-arm64-setup.exe",
+      "platformEn": "Windows ARM64 Installer",
+      "noteEn": "For Windows on ARM devices"
     },
     {
       "platform": "Linux x64（.deb）",
       "note": "Debian / Ubuntu 等，双击安装",
       "size": "130.1 MB",
       "hash": "36CDCE58047C0BBAE1A12DE544B603481014649BAFCF7FB1B791F1D2D91C64356E86D067EC62FDF8B44BCE75463200B24E9253650488538AA5C8CD70484AA192",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-linux-x64.deb"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-linux-x64.deb",
+      "platformEn": "Linux x64（.deb）",
+      "noteEn": "Debian / Ubuntu, etc.; double-click to install"
     },
     {
       "platform": "Linux ARM64（.deb）",
       "note": "Debian / Ubuntu 等 ARM 设备",
       "size": "92.3 MB",
       "hash": "5642E30D05DE5BFDF45D17724AE67B6AF79C959B4E738205607337D8451B6791BEDBF60A3EE96E6F95C4FEE85398FF086457638825338B90FD31EDF0220CA31D",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-linux-arm64.deb"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-linux-arm64.deb",
+      "platformEn": "Linux ARM64（.deb）",
+      "noteEn": "Debian / Ubuntu ARM devices"
     },
     {
       "platform": "macOS（Apple 芯片）",
       "note": "M 系列芯片；解压后拖入「应用程序」",
       "size": "113.7 MB",
       "hash": "5F64A77362542CED5C10177868774563A46491143C920DF193AD0123227D56FDD6808DC63BC771389C5B4C227ECD57222DE8C9FEFD4580A742F5AA10003E3AF7",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-osx-arm64.app.zip"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-osx-arm64.app.zip",
+      "platformEn": "macOS (Apple silicon)",
+      "noteEn": "M-series chips; extract and drag into Applications"
     },
     {
       "platform": "macOS（Intel）",
       "note": "Intel 芯片；解压后拖入「应用程序」",
       "size": "115.9 MB",
       "hash": "A6683943DA76EDB9017ECE664D9988503ECCBC4280E5307FC8C699ADA655AD8B889EFE4DB1511FBDD063BA592708F126D487886DDFF219CC7930784F32D602DB",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-osx-x64.app.zip"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-osx-x64.app.zip",
+      "platformEn": "macOS（Intel）",
+      "noteEn": "Intel chips; extract and drag into Applications"
     },
     {
       "platform": "Android ARM64",
       "note": "安卓手机 / 平板（APK 安装包）",
       "size": "120.6 MB",
       "hash": "69F6AB65FA059D078A9AE1349FD81B84B438239C37407A7B824A03F1F56160C374B872C0C4F8CB250B373CD7A1E50D9A5430A89E2A230E76731FF00A73371D77",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-android-arm64.apk"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-android-arm64.apk",
+      "platformEn": "Android ARM64",
+      "noteEn": "Android phone / tablet (APK)"
     },
     {
       "platform": "Android x64",
       "note": "安卓模拟器 / x86 设备（APK 安装包）",
       "size": "170.8 MB",
       "hash": "0756CA91D23E94F5FAEC2AEBF8BDC7ED21E67FE4B4E8431C023DA916A4CAC81CE9E3DEBA14FF5D07D3B51481154D949560983FD943D67B6D7F4724BD77E6FA9A",
-      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-android-x64.apk"
+      "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-android-x64.apk",
+      "platformEn": "Android x64",
+      "noteEn": "Android emulator / x86 devices (APK)"
     },
     {
       "platform": "全部平台 / 更多版本",
       "note": "网页：GitHub Releases（含 iOS、便携轻量版等全部文件）",
-      "url": "https://github.com/SECTL/SecRandom/releases/tag/v3.2.0"
+      "url": "https://github.com/SECTL/SecRandom/releases/tag/v3.2.0",
+      "platformEn": "All platforms / more versions",
+      "noteEn": "Web: GitHub Releases (includes iOS, portable lightweight builds and all files)"
     }
   ],
   "sort": 13,
-  "维护备注": "信息采集于 2026-10-11，2026-11-27 随 v3.2.0 更新。官网 https://secrandom.sectl.top/；GitHub SECTL/SecRandom（GPL-3.0，默认分支 master）。站内版本 v3.2.0 为 2026-11-22 发布的正式版。下载链接 = SECTL 官方 GitHub 加速 ghproxy.sectl.top（形式 https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/<tag>/<文件名>，直连 GitHub 实时同步）。⚠️ 思拓创联镜像 stk.sectl.cn（OpenList，目录 /SecRandom/思拓创联 Gihub 镜像源/）为人工/滞后同步，2026-10-11 时只到 v3.0.0，切回镜像前先核对它是否已收录目标 tag；「/d/」是镜像的下载端点，不带会返回网页壳；目录名「Gihub」是官方拼写，勿改。体积与 SHA512 取自官方 SecRandom-update-manifest.json（GitHub release 资产，其 sha256 已实测经 ghproxy 通道下载校验一致）；若版本升级，改 TAG 并重新取 manifest 即可。图标取自仓库 SecRandom/Assets/AppLogo.png。"
+  "维护备注": "信息采集于 2026-10-11，2026-11-27 随 v3.2.0 更新。官网 https://secrandom.sectl.top/；GitHub SECTL/SecRandom（GPL-3.0，默认分支 master）。站内版本 v3.2.0 为 2026-11-22 发布的正式版。下载链接 = SECTL 官方 GitHub 加速 ghproxy.sectl.top（形式 https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/<tag>/<文件名>，直连 GitHub 实时同步）。⚠️ 思拓创联镜像 stk.sectl.cn（OpenList，目录 /SecRandom/思拓创联 Gihub 镜像源/）为人工/滞后同步，2026-10-11 时只到 v3.0.0，切回镜像前先核对它是否已收录目标 tag；「/d/」是镜像的下载端点，不带会返回网页壳；目录名「Gihub」是官方拼写，勿改。体积与 SHA512 取自官方 SecRandom-update-manifest.json（GitHub release 资产，其 sha256 已实测经 ghproxy 通道下载校验一致）；若版本升级，改 TAG 并重新取 manifest 即可。图标取自仓库 SecRandom/Assets/AppLogo.png。",
+  "nameEn": "SecRandom"
 }

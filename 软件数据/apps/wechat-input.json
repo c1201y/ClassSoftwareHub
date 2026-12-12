@@ -12,7 +12,12 @@
   "size": "≈28MB",
   "system": "Windows/iOS/Android/macOS/HarmonyOS",
   "systemEn": "Windows / iOS / Android / macOS / HarmonyOS",
-  "platforms": ["windows", "macos", "android", "ios"],
+  "platforms": [
+    "windows",
+    "macos",
+    "android",
+    "ios"
+  ],
   "website": "https://z.weixin.qq.com/",
   "github": "",
   "author": "腾讯",
@@ -20,7 +25,9 @@
     {
       "platform": "Windows",
       "note": "本链接为2.1.4版本直连，如需下载还请移步官网",
-      "url": "https://download.z.weixin.qq.com/app/win/wetype_installer_official_p_66.exe"
+      "url": "https://download.z.weixin.qq.com/app/win/wetype_installer_official_p_66.exe",
+      "platformEn": "Windows",
+      "noteEn": "This link is a direct link to version 2.1.4; for downloads please visit the official site"
     }
   ],
   "sort": 37

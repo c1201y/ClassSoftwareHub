@@ -12,7 +12,9 @@
   "size": "164 MB",
   "system": "Windows 10/11",
   "systemEn": "Windows 10/11",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://e.seewo.com/#/",
   "author": "希沃（视源股份）",
   "downloads": [
@@ -21,7 +23,9 @@
       "note": "希沃课堂助手（教师端），支持 Win10/11；官方按产品码下发，永远是最新版",
       "size": "164 MB",
       "kind": "file",
-      "url": "https://e.seewo.com/download/file?code=SeewoIwbAssistant"
+      "url": "https://e.seewo.com/download/file?code=SeewoIwbAssistant",
+      "platformEn": "Windows Installer",
+      "noteEn": "Seewo Classroom Assistant (teacher side) for Win10/11; served by product code, always the latest version"
     }
   ],
   "sort": 22,

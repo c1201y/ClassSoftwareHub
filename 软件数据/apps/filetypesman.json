@@ -15,8 +15,13 @@
       "platform": "Windows X64 便携版",
       "note": "便携版",
       "size": "211KB",
-      "url": "oss://upload/2026/12/mxfmb7ng-3b21xk-文件后缀管理器.zip"
+      "url": "oss://upload/2026/12/mxfmb7ng-3b21xk-文件后缀管理器.zip",
+      "platformEn": "Windows X64 Portable",
+      "noteEn": "Portable"
     }
   ],
-  "sort": 35
+  "sort": 35,
+  "nameEn": "FileTypesMan",
+  "taglineEn": "Manage which program opens a file extension",
+  "descriptionEn": "Pick a file extension such as .unitypack; when Windows asks which program to use, options like Unity 2022.3.22f1 or Unity 2022.3.62f1 may appear. This tool removes unwanted open-with entries. If you already set a permanent default, deleting the extras mostly just keeps the next prompt clean. Removing the current handler may make the file unopenable; this is done by editing the registry (not tested — do not try it)."
 }

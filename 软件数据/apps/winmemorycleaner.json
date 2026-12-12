@@ -12,7 +12,9 @@
   "size": "0.5 MB",
   "system": "Windows 7 ~ 11（32 / 64 位）",
   "systemEn": "Windows 7 ~ 11 (32 / 64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://winmemorycleaner.com/",
   "github": "https://github.com/IgorMundstein/WinMemoryCleaner",
   "author": "IgorMundstein",
@@ -22,14 +24,19 @@
       "platform": "单文件 exe",
       "note": "推荐；下载后直接运行（建议右键管理员运行）",
       "size": "0.46 MB",
-      "url": "https://github.com/IgorMundstein/WinMemoryCleaner/releases/download/3.0.8/WinMemoryCleaner.exe"
+      "url": "https://github.com/IgorMundstein/WinMemoryCleaner/releases/download/3.0.8/WinMemoryCleaner.exe",
+      "platformEn": "Single-file exe",
+      "noteEn": "Recommended; run after downloading (run as administrator recommended)"
     },
     {
       "platform": "压缩包",
       "note": "含 exe + 校验文件",
       "size": "0.22 MB",
-      "url": "https://github.com/IgorMundstein/WinMemoryCleaner/releases/download/3.0.8/WinMemoryCleaner.zip"
+      "url": "https://github.com/IgorMundstein/WinMemoryCleaner/releases/download/3.0.8/WinMemoryCleaner.zip",
+      "platformEn": "Archive",
+      "noteEn": "Includes the exe and checksum file"
     }
   ],
-  "sort": 65
+  "sort": 65,
+  "nameEn": "Windows Memory Cleaner"
 }

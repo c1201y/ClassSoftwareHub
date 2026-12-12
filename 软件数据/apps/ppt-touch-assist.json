@@ -11,7 +11,9 @@
   "size": "46.5 MB",
   "system": "Windows 10/11（需触控屏）",
   "systemEn": "Windows 10/11 (touchscreen required)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "github": "https://github.com/RinLit-233-shiroko/PowerPoint-Touch-Assist",
   "author": "RinLit-233-shiroko",
   "license": "CC0-1.0",
@@ -20,8 +22,11 @@
       "platform": "Windows 安装版",
       "note": "需要触控屏或带触控的教室大屏",
       "size": "46.5 MB",
-      "url": "https://github.com/RinLit-233-shiroko/PowerPoint-Touch-Assist/releases/download/Release1.2/v1.2.PowerPoint_Touch_Assist.zip"
+      "url": "https://github.com/RinLit-233-shiroko/PowerPoint-Touch-Assist/releases/download/Release1.2/v1.2.PowerPoint_Touch_Assist.zip",
+      "platformEn": "Windows Installer",
+      "noteEn": "Requires a touchscreen or touch-enabled classroom display"
     }
   ],
-  "sort": 18
+  "sort": 18,
+  "nameEn": "PPT Touch Assist"
 }

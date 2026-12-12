@@ -12,7 +12,13 @@
   "size": "视版本而定",
   "system": "Windows / macOS / Linux / Android / iOS",
   "systemEn": "Windows / macOS / Linux / Android / iOS",
-  "platforms": ["windows", "macos", "linux", "android", "ios"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
   "website": "https://sunlogin.oray.com/download",
   "notice": "该软件更新频繁，请到官网下载",
   "noticeEn": "This software updates frequently; download it from the official site.",
@@ -21,7 +27,8 @@
     {
       "platform": "官方安装网站",
       "size": "视版本而定",
-      "url": "https://sunlogin.oray.com/download"
+      "url": "https://sunlogin.oray.com/download",
+      "platformEn": "Official install site"
     }
   ],
   "sort": 74

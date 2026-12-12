@@ -13,27 +13,36 @@
   "downloads": [
     {
       "platform": "Windows x64 安装版",
-      "url": "oss://releases/2026/11/mwmcudv6-cwptkr-SumatraPDF-3.6.1-64-install.exe"
+      "url": "oss://releases/2026/11/mwmcudv6-cwptkr-SumatraPDF-3.6.1-64-install.exe",
+      "platformEn": "Windows x64 Installer"
     },
     {
       "platform": "Windows x86 安装版",
-      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-install.exe"
+      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-install.exe",
+      "platformEn": "Windows x86 Installer"
     },
     {
       "platform": "Windows Arm64 安装版",
-      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-arm64-install.exe"
+      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-arm64-install.exe",
+      "platformEn": "Windows Arm64 Installer"
     },
     {
       "platform": "Windows x64 便携版",
-      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64.zip"
+      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64.zip",
+      "platformEn": "Windows x64 Portable"
     },
     {
       "platform": "Windows x86 便携版",
-      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1.zip"
+      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1.zip",
+      "platformEn": "Windows x86 Portable"
     }
   ],
   "sort": 25,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "SumatraPDF",
+  "taglineEn": "A tiny PDF viewer that starts fast and stays small.",
+  "descriptionEn": "A lightweight PDF and image reader supporting multiple formats. Small, fast to start, ad-free, and suitable for low-spec devices.",
+  "systemEn": "Windows 7+"
 }

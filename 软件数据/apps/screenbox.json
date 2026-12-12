@@ -20,8 +20,10 @@
   "downloads": [
     {
       "platform": "通过 Microsoft Store 下载",
-      "url": "https://apps.microsoft.com/detail/9ntsnmsvcb5l?hl=zh-CN&gl=CN"
+      "url": "https://apps.microsoft.com/detail/9ntsnmsvcb5l?hl=zh-CN&gl=CN",
+      "platformEn": "Download via Microsoft Store"
     }
   ],
-  "sort": 112
+  "sort": 112,
+  "nameEn": "Screenbox"
 }

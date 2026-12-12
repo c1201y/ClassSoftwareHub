@@ -11,13 +11,17 @@
   "version": "跟随商店更新",
   "size": "17.3 MB",
   "system": "Windows 10+",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://apps.microsoft.com/detail/9p90zdp3f501?hl=zh-CN&gl=CN",
   "downloads": [
     {
       "platform": "通过 Microsoft Store 下载",
-      "url": "https://apps.microsoft.com/detail/9p90zdp3f501?hl=zh-CN&gl=CN"
+      "url": "https://apps.microsoft.com/detail/9p90zdp3f501?hl=zh-CN&gl=CN",
+      "platformEn": "Download via Microsoft Store"
     }
   ],
-  "sort": 71
+  "sort": 71,
+  "systemEn": "Windows 10+"
 }

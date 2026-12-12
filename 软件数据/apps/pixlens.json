@@ -19,11 +19,14 @@
       "platform": "其他 压缩包",
       "note": "PixLens-v1.2.0.zip",
       "size": "85.8 MB",
-      "url": "https://github.com/G95467/PixLens/releases/download/v1.2.0/PixLens-v1.2.0.zip"
+      "url": "https://github.com/G95467/PixLens/releases/download/v1.2.0/PixLens-v1.2.0.zip",
+      "platformEn": "Other Archive",
+      "noteEn": "PixLens-v1.2.0.zip"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "PixLens"
 }

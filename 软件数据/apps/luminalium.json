@@ -11,7 +11,9 @@
   "size": "438 MB",
   "system": "Windows 10/11（x64）",
   "systemEn": "Windows 10/11 (x64)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "github": "https://github.com/SECTL/Luminalium",
   "author": "SECTL",
   "license": "GPL-3.0",
@@ -20,8 +22,11 @@
       "platform": "Windows    ",
       "note": "GitHub 直链 ",
       "size": "438 MB",
-      "url": "https://github.com/SECTL/Luminalium/releases/download/v1.4.1.0/lumn1410_release_windows_x86_64.zip"
+      "url": "https://github.com/SECTL/Luminalium/releases/download/v1.4.1.0/lumn1410_release_windows_x86_64.zip",
+      "platformEn": "Windows",
+      "noteEn": "GitHub direct link"
     }
   ],
-  "sort": 17
+  "sort": 17,
+  "nameEn": "Luminalium"
 }

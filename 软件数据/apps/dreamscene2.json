@@ -11,7 +11,9 @@
   "size": "约 255 KB（不含 .NET 运行时）",
   "system": "Windows 10 / 11（需 .NET Framework 4.7.2）",
   "systemEn": "Windows 10 / 11 (.NET Framework 4.7.2 required)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "github": "https://github.com/he55/DreamScene2",
   "author": "he55",
   "license": "MIT",
@@ -21,14 +23,19 @@
       "platform": "Windows x64 便携版",
       "note": "有.Net Framework 4.7.2前置",
       "size": "255 KB",
-      "url": "https://github.com/he55/DreamScene2/releases/download/v1.7/net472.zip"
+      "url": "https://github.com/he55/DreamScene2/releases/download/v1.7/net472.zip",
+      "platformEn": "Windows x64 Portable",
+      "noteEn": "Requires .NET Framework 4.7.2"
     },
     {
       "platform": "前置运行时",
       "note": "前置运行时",
       "size": "1.33MB",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/1f5af042-d0e4-4002-9c59-9ba66bcf15f6/124d2afe5c8f67dfa910da5f9e3db9c1/ndp472-kb4054531-web.exe"
+      "url": "https://download.visualstudio.microsoft.com/download/pr/1f5af042-d0e4-4002-9c59-9ba66bcf15f6/124d2afe5c8f67dfa910da5f9e3db9c1/ndp472-kb4054531-web.exe",
+      "platformEn": "Prerequisite runtime",
+      "noteEn": "Prerequisite runtime"
     }
   ],
-  "sort": 104
+  "sort": 104,
+  "nameEn": "DreamScene2"
 }

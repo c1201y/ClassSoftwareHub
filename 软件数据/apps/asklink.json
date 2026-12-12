@@ -14,12 +14,17 @@
     {
       "platform": "Windows 7/10/11",
       "size": "33.53MB",
-      "url": "https://www.asklink.com/zh-CN/download/result?platform=windows&click_id=VA46"
+      "url": "https://www.asklink.com/zh-CN/download/result?platform=windows&click_id=VA46",
+      "platformEn": "Windows 7/10/11"
     }
   ],
   "sort": 99,
   "store": "https://apps.microsoft.com/detail/xp9c9021sj3skq?ocid=webpdpsharer",
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "LianLianKong",
+  "taglineEn": "A free cross-platform remote control tool",
+  "descriptionEn": "LianLianKong is a free and efficient remote control tool supporting Windows, macOS, Android, iOS and Linux. It offers smooth HD remote desktop and file transfer, and the personal edition is free with no time limit — a solid alternative to UU Remote.",
+  "systemEn": "Windows 7 or later"
 }

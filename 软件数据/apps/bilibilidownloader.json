@@ -16,32 +16,44 @@
       "platform": "Linux ARM64（AppImage）",
       "note": "BilibiliDownloader-aarch64.AppImage",
       "size": "274 MB",
-      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-aarch64.AppImage"
+      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-aarch64.AppImage",
+      "platformEn": "Linux ARM64（AppImage）",
+      "noteEn": "BilibiliDownloader-aarch64.AppImage"
     },
     {
       "platform": "macOS（Apple 芯片）（磁盘映像）",
       "note": "BilibiliDownloader-macos-arm64.dmg",
       "size": "275 MB",
-      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-macos-arm64.dmg"
+      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-macos-arm64.dmg",
+      "platformEn": "macOS (Apple silicon) (disk image)",
+      "noteEn": "BilibiliDownloader-macos-arm64.dmg"
     },
     {
       "platform": "macOS（Intel）（磁盘映像）",
       "note": "BilibiliDownloader-macos-x86_64.dmg",
       "size": "290 MB",
-      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-macos-x86_64.dmg"
+      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-macos-x86_64.dmg",
+      "platformEn": "macOS (Intel) (Disk image)",
+      "noteEn": "BilibiliDownloader-macos-x86_64.dmg"
     },
     {
       "platform": "其他 便携版",
       "note": "BilibiliDownloader-portable.zip",
       "size": "348 MB",
-      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-portable.zip"
+      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-portable.zip",
+      "platformEn": "Other Portable",
+      "noteEn": "BilibiliDownloader-portable.zip"
     },
     {
       "platform": "Windows 安装版",
       "note": "BilibiliDownloader-Setup-2.0.0.exe",
       "size": "241 MB",
-      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-Setup-2.3.0.exe"
+      "url": "https://github.com/colever-Beep/BilibiliDownloader/releases/download/v2.3.0/BilibiliDownloader-Setup-2.3.0.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "BilibiliDownloader-Setup-2.0.0.exe"
     }
   ],
-  "sort": 118
+  "sort": 118,
+  "nameEn": "BilibiliDownloader",
+  "systemEn": "Windows / macOS / Linux"
 }

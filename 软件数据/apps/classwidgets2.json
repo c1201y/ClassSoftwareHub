@@ -16,18 +16,24 @@
       "platform": "Windows",
       "note": "ClassWidgets-2-Windows.zip",
       "size": "101 MB",
-      "url": "https://github.com/RinLit-233-shiroko/Class-Widgets-2/releases/download/2.0.1.0/ClassWidgets-2-Windows.zip"
+      "url": "https://github.com/RinLit-233-shiroko/Class-Widgets-2/releases/download/2.0.1.0/ClassWidgets-2-Windows.zip",
+      "platformEn": "Windows",
+      "noteEn": "ClassWidgets-2-Windows.zip"
     },
     {
       "platform": "MacOS x64",
       "size": "443 MB",
-      "url": "https://github.com/RinLit-233-shiroko/Class-Widgets-2/releases/download/2.0.1.0/ClassWidgets-2-macOS-X64.dmg"
+      "url": "https://github.com/RinLit-233-shiroko/Class-Widgets-2/releases/download/2.0.1.0/ClassWidgets-2-macOS-X64.dmg",
+      "platformEn": "MacOS x64"
     },
     {
       "platform": "MacOS Arm64",
       "size": "426 MB",
-      "url": "https://github.com/RinLit-233-shiroko/Class-Widgets-2/releases/download/2.0.1.0/ClassWidgets-2-macOS-ARM64.dmg"
+      "url": "https://github.com/RinLit-233-shiroko/Class-Widgets-2/releases/download/2.0.1.0/ClassWidgets-2-macOS-ARM64.dmg",
+      "platformEn": "MacOS Arm64"
     }
   ],
-  "sort": 3
+  "sort": 3,
+  "nameEn": "Class Widgets 2",
+  "systemEn": "Windows 10/11, macOS (x64 / ARM64)"
 }

@@ -11,7 +11,9 @@
   "size": "30 MB",
   "system": "Windows 7 以上/64位",
   "systemEn": "Windows 7 or later (64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.gomlab.com/en/gomplayer-media-player",
   "github": "",
   "author": "GOMLab",
@@ -20,13 +22,17 @@
       "platform": "Windows 安装包（蓝奏云）",
       "note": "提取码：71y4",
       "size": "30 MB",
-      "url": "https://mefcl.lanzouw.com/b012zjwyj"
+      "url": "https://mefcl.lanzouw.com/b012zjwyj",
+      "platformEn": "Windows Installer (Lanzou Cloud)",
+      "noteEn": "Access code: 71y4"
     },
     {
       "platform": "Windows 安装包（123云盘）",
       "size": "30 MB",
-      "url": "https://www.123pan.com/s/QdiA-Q1pmh.html"
+      "url": "https://www.123pan.com/s/QdiA-Q1pmh.html",
+      "platformEn": "Windows Installer (123 Cloud Drive)"
     }
   ],
-  "sort": 113
+  "sort": 113,
+  "nameEn": "GOM Player Plus"
 }

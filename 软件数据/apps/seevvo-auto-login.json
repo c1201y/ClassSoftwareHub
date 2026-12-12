@@ -16,18 +16,26 @@
       "note": "(推荐安装) 不含运行时，缺失运行时会自动联网安装",
       "size": "9 MB",
       "hash": "02e511513965e66ccd33d7245e2381906e1f276c430a65ebebf9eb3653771aec",
-      "url": "https://github.com/Pro-Qin/SeewoAutoLogin/releases/download/v1.14.27/SeewoAutoLogin_Setup_v1.14.27.exe"
+      "url": "https://github.com/Pro-Qin/SeewoAutoLogin/releases/download/v1.14.27/SeewoAutoLogin_Setup_v1.14.27.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "(Recommended) Without runtime; missing runtime is installed automatically online"
     },
     {
       "platform": "Windows x64 离线安装版",
       "note": "含 WebView2 运行时",
       "size": "217 MB",
       "hash": "f9c46d343c01a8562224e52c1eff786de1251af8a822878419de5f25eba48105",
-      "url": "https://github.com/Pro-Qin/SeewoAutoLogin/releases/download/v1.14.27/SeewoAutoLogin_Setup_v1.14.27_WithWebView2.exe"
+      "url": "https://github.com/Pro-Qin/SeewoAutoLogin/releases/download/v1.14.27/SeewoAutoLogin_Setup_v1.14.27_WithWebView2.exe",
+      "platformEn": "Windows x64 offline installer",
+      "noteEn": "Includes the WebView2 runtime"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "SeewoAutoLogin",
+  "taglineEn": "A quick-login tool for Seewo software, rebuilt from the ICCCE plugin",
+  "descriptionEn": "Seewo Whiteboard does not remember login state by default, while classroom all-in-one PCs are shared by many people. This program removes that step: store your account on your own PC, and when Seewo asks for login it shows a tappable avatar. QR-code enrollment is supported. Features include multi-account management, a local SSO gateway, automatic account renewal and logs.",
+  "systemEn": "Windows 10+"
 }

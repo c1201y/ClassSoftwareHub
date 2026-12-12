@@ -19,35 +19,46 @@
       "note": "WinLauncher.zip",
       "size": "362 KB",
       "kind": "file",
-      "url": "oss://releases/2026/11/mweu916e-jr6p0b-WinLauncher.zip"
+      "url": "oss://releases/2026/11/mweu916e-jr6p0b-WinLauncher.zip",
+      "platformEn": "v3.0.0 archive (direct)",
+      "noteEn": "WinLauncher.zip"
     },
     {
       "platform": "v3.0.0 Windows 安装版 直连",
       "note": "WinLauncher_Setup_3.0.0.exe",
       "size": "2.5 MB",
       "kind": "file",
-      "url": "oss://releases/2026/11/mweu9f1a-j5kdgw-WinLauncher_Setup_3.0.0.exe"
+      "url": "oss://releases/2026/11/mweu9f1a-j5kdgw-WinLauncher_Setup_3.0.0.exe",
+      "platformEn": "v3.0.0 Windows installer (direct)",
+      "noteEn": "WinLauncher_Setup_3.0.0.exe"
     },
     {
       "platform": "v2.0.0 Windows 安装版 直连",
       "note": "WinLauncher_Setup_2.0.0.exe",
       "kind": "file",
-      "url": "oss://releases/2026/11/mweubmhk-sb9t41-WinLauncher_Setup.exe"
+      "url": "oss://releases/2026/11/mweubmhk-sb9t41-WinLauncher_Setup.exe",
+      "platformEn": "v2.0.0 Windows installer (direct)",
+      "noteEn": "WinLauncher_Setup_2.0.0.exe"
     },
     {
       "platform": "v1.0.0 Windows 安装版 直连",
       "note": "WinLauncher_Setup_1.0.0.exe",
       "kind": "file",
-      "url": "oss://releases/2026/11/mweufnhu-opetg4-WinLauncher_Setup(1).exe"
+      "url": "oss://releases/2026/11/mweufnhu-opetg4-WinLauncher_Setup(1).exe",
+      "platformEn": "v1.0.0 Windows installer (direct)",
+      "noteEn": "WinLauncher_Setup_1.0.0.exe"
     },
     {
       "platform": "v3.0.0 github",
       "note": "WinLauncher_Setup_3.0.0.exe",
-      "url": "https://github.com/WiseWang1013/WinLauncher/releases/download/v3.0.0/WinLauncher_Setup_3.0.0.exe"
+      "url": "https://github.com/WiseWang1013/WinLauncher/releases/download/v3.0.0/WinLauncher_Setup_3.0.0.exe",
+      "platformEn": "v3.0.0 github",
+      "noteEn": "WinLauncher_Setup_3.0.0.exe"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "WinLauncher"
 }

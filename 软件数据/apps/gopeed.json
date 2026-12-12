@@ -24,20 +24,25 @@
   "downloads": [
     {
       "platform": "Windows EXE amd64",
-      "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64.zip"
+      "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64.zip",
+      "platformEn": "Windows EXE amd64"
     },
     {
       "platform": "Windows EXE arm64",
-      "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64.zip"
+      "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64.zip",
+      "platformEn": "Windows EXE arm64"
     },
     {
       "platform": "Windows Portable amd64",
-      "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64-portable.zip"
+      "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64-portable.zip",
+      "platformEn": "Windows Portable amd64"
     },
     {
       "platform": "Windows Portable arm64",
-      "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64-portable.zip"
+      "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64-portable.zip",
+      "platformEn": "Windows Portable arm64"
     }
   ],
-  "sort": 115
+  "sort": 115,
+  "nameEn": "Gopeed"
 }

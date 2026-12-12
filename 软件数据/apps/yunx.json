@@ -18,8 +18,11 @@
       "platform": "Android（APK）",
       "note": "YunX_release_1.2.9.apk",
       "size": "6.1 MB",
-      "url": "https://github.com/CYQawa/YunX/releases/download/v1.3.1/YunX_release_1.3.1.apk"
+      "url": "https://github.com/CYQawa/YunX/releases/download/v1.3.1/YunX_release_1.3.1.apk",
+      "platformEn": "Android（APK）",
+      "noteEn": "YunX_release_1.2.9.apk"
     }
   ],
-  "sort": 119
+  "sort": 119,
+  "systemEn": "Android"
 }

@@ -24,14 +24,19 @@
       "platform": "Windows10/11",
       "note": "离线完整安装包（无法连网时请使用）",
       "size": "12.42",
-      "url": "https://heysafex.com"
+      "url": "https://heysafex.com",
+      "platformEn": "Windows10/11",
+      "noteEn": "Offline full installer (use when you cannot connect to the internet)"
     },
     {
       "platform": "Windows10/11",
       "note": "在线安装器（会联网获取完整组件)",
       "size": "7.25",
-      "url": "https://heysafex.com"
+      "url": "https://heysafex.com",
+      "platformEn": "Windows10/11",
+      "noteEn": "Online installer (fetches the full components online)"
     }
   ],
-  "sort": 93
+  "sort": 93,
+  "nameEn": "Heysafe"
 }

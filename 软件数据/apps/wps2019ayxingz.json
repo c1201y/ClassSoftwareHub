@@ -11,7 +11,9 @@
   "size": "153.4MB",
   "system": "Windows7及以上",
   "systemEn": "Windows 7 and later",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.wps.cn/product/wps2019/",
   "author": "金山办公",
   "downloads": [
@@ -19,8 +21,11 @@
       "platform": "Windows安装版",
       "note": "注意看简介",
       "size": "153.4MB",
-      "url": "https://pacakge.cache.wpscdn.cn/wps/download/W.P.S.10314.12012.2019.exe"
+      "url": "https://pacakge.cache.wpscdn.cn/wps/download/W.P.S.10314.12012.2019.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "See the description"
     }
   ],
-  "sort": 33
+  "sort": 33,
+  "nameEn": "WPS Office 2019"
 }

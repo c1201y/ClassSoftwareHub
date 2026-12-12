@@ -12,7 +12,13 @@
   "size": "约 30 MB",
   "system": "Windows / macOS / Linux / Android / iOS",
   "systemEn": "Windows / macOS / Linux / Android / iOS",
-  "platforms": ["windows", "macos", "linux", "android", "ios"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
   "website": "https://www.todesk.com/",
   "notice": "这里给的是 ToDesk 官网「始终最新」的在线安装器直链（安装时会联网取最新版）。如果要离线安装包，请走下面的官网下载页按版本下载。",
   "noticeEn": "This is ToDesk's official “always latest” online installer (it fetches the latest version during installation). For offline installers, use the official download page below and pick a version.",
@@ -22,13 +28,17 @@
       "platform": "Windows 在线安装器",
       "note": "推荐；官方直链，始终指向最新版",
       "size": "约 30 MB",
-      "url": "https://dl.todesk.com/official/ToDesk_Installer.exe"
+      "url": "https://dl.todesk.com/official/ToDesk_Installer.exe",
+      "platformEn": "Windows online installer",
+      "noteEn": "Recommended; official direct link, always points to the latest build"
     },
     {
       "platform": "官网下载页",
       "note": "需要离线安装包或其它系统版本时来这里",
       "size": "网页",
-      "url": "https://www.todesk.com/download.html"
+      "url": "https://www.todesk.com/download.html",
+      "platformEn": "Official download page",
+      "noteEn": "Use this for offline installers or versions for other systems"
     }
   ],
   "sort": 73

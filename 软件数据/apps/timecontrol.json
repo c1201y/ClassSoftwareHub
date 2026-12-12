@@ -10,7 +10,9 @@
   "version": "1.1.29.26102",
   "size": "",
   "system": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "",
   "github": "https://github.com/cjhdevact/TimeControl",
   "author": "cjhdevact",
@@ -20,26 +22,36 @@
       "platform": "组策略 WinXP ADM",
       "note": "TimeControl.adm",
       "size": "6.7 KB",
-      "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControl.adm"
+      "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControl.adm",
+      "platformEn": "Group Policy WinXP ADM",
+      "noteEn": "TimeControl.adm"
     },
     {
       "platform": "组策略（Windows Vista+）",
       "note": "TimeControlAdmxs.exe",
       "size": "409 KB",
-      "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlAdmxs.exe"
+      "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlAdmxs.exe",
+      "platformEn": "Group Policy (Windows Vista+)",
+      "noteEn": "TimeControlAdmxs.exe"
     },
     {
       "platform": "ARM64 压缩包",
       "note": "TimeControlv5-1.1.29.26102-ARM64-Bin.7z",
       "size": "155 KB",
-      "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlv5-1.1.29.26102-ARM64-Bin.7z"
+      "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlv5-1.1.29.26102-ARM64-Bin.7z",
+      "platformEn": "ARM64 Archive",
+      "noteEn": "TimeControlv5-1.1.29.26102-ARM64-Bin.7z"
     },
     {
       "platform": "x64 x86 安装版本",
       "note": "TimeControlv5-1.1.29.26102-Bin.7z",
       "size": "307 KB",
-      "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlv5-1.1.29.26102-Bin.7z"
+      "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlv5-1.1.29.26102-Bin.7z",
+      "platformEn": "x64 / x86 installer",
+      "noteEn": "TimeControlv5-1.1.29.26102-Bin.7z"
     }
   ],
-  "sort": 12
+  "sort": 12,
+  "nameEn": "TimeControl",
+  "systemEn": "Windows"
 }

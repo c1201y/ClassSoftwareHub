@@ -10,7 +10,9 @@
   "version": "1.3.0.12",
   "size": "2.18MB",
   "system": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "",
   "github": "",
   "author": "IObit",
@@ -18,8 +20,11 @@
     {
       "platform": "Windows",
       "size": "2.18MB",
-      "url": "https://www.iobit.com/en/iobit-unlocker.php"
+      "url": "https://www.iobit.com/en/iobit-unlocker.php",
+      "platformEn": "Windows"
     }
   ],
-  "sort": 89
+  "sort": 89,
+  "nameEn": "IObit Unlocker",
+  "systemEn": "Windows"
 }

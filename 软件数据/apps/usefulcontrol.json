@@ -10,7 +10,9 @@
   "version": "1.0.15.25022",
   "size": "",
   "system": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "",
   "github": "https://github.com/cjhdevact/UsefulControl",
   "author": "cjhdevact",
@@ -20,14 +22,20 @@
       "platform": "x86 x64 安装包",
       "note": "UsefulControl-1.0.15.25022-Bin.7z",
       "size": "1.2 MB",
-      "url": "https://github.com/cjhdevact/UsefulControl/releases/download/1.0.15.25022/UsefulControl-1.0.15.25022-Bin.7z"
+      "url": "https://github.com/cjhdevact/UsefulControl/releases/download/1.0.15.25022/UsefulControl-1.0.15.25022-Bin.7z",
+      "platformEn": "x86 x64 Installer",
+      "noteEn": "UsefulControl-1.0.15.25022-Bin.7z"
     },
     {
       "platform": "Windows Vista+ 组策略文件",
       "note": "UsefulControlAdmxs.exe",
       "size": "352 KB",
-      "url": "https://github.com/cjhdevact/UsefulControl/releases/download/1.0.15.25022/UsefulControlAdmxs.exe"
+      "url": "https://github.com/cjhdevact/UsefulControl/releases/download/1.0.15.25022/UsefulControlAdmxs.exe",
+      "platformEn": "Windows Vista+ Group Policy file",
+      "noteEn": "UsefulControlAdmxs.exe"
     }
   ],
-  "sort": 87
+  "sort": 87,
+  "nameEn": "UsefulControl",
+  "systemEn": "Windows"
 }

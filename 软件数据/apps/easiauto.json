@@ -11,7 +11,9 @@
   "size": "约 97 MB",
   "system": "Windows 10 / 11（64 位）",
   "systemEn": "Windows 10 / 11 (64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://easiauto.0xabcd.dev",
   "github": "https://github.com/hxabcd/EasiAuto",
   "author": "hxabcd",
@@ -21,8 +23,11 @@
       "platform": "其他 压缩包",
       "note": "EasiAuto_v1.2.1.zip",
       "size": "96.9 MB",
-      "url": "https://github.com/hxabcd/EasiAuto/releases/download/v1.2.1/EasiAuto_v1.2.1.zip"
+      "url": "https://github.com/hxabcd/EasiAuto/releases/download/v1.2.1/EasiAuto_v1.2.1.zip",
+      "platformEn": "Other Archive",
+      "noteEn": "EasiAuto_v1.2.1.zip"
     }
   ],
-  "sort": 20
+  "sort": 20,
+  "nameEn": "EasiAuto"
 }

@@ -18,7 +18,8 @@
   "downloads": [
     {
       "platform": "安卓",
-      "url": "oss://releases/2026/11/mw1eey2q-rs152f-MT2.26.11.apk"
+      "url": "oss://releases/2026/11/mw1eey2q-rs152f-MT2.26.11.apk",
+      "platformEn": "Android"
     }
   ],
   "sort": 99

@@ -10,7 +10,9 @@
   "version": "7.23",
   "system": "WinRAR 7.10及以上支持最低系统win7 x64或更高版本",
   "systemEn": "WinRAR 7.10 and later require Windows 7 x64 or newer",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "author": "RARLAB",
   "downloads": [
     {
@@ -18,8 +20,11 @@
       "note": "RARLAB 官方简体中文版；32 位与便携版可在官网下载页获取",
       "url": "https://www.rarlab.com/rar/winrar-x64-723sc.exe",
       "kind": "file",
-      "size": "3.8 MB"
+      "size": "3.8 MB",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "Official RARLAB Simplified Chinese build; 32-bit and portable versions are available on the official download page"
     }
   ],
-  "sort": 51
+  "sort": 51,
+  "nameEn": "WinRAR"
 }

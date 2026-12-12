@@ -23,7 +23,9 @@
       "url": "https://updatecdn.meeting.qq.com/cos/95d008a86700804484d09909d359e00a/TencentMeeting_0300000000_3.50.0.441_x86_64.publish.exe",
       "kind": "file",
       "size": "294 MB",
-      "note": "其他版本（macOS / 手机端等）见官网"
+      "note": "其他版本（macOS / 手机端等）见官网",
+      "platformEn": "Windows Installer",
+      "noteEn": "See the official site for other versions (macOS / mobile, etc.)"
     }
   ],
   "sort": 40

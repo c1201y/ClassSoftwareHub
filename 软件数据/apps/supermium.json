@@ -21,14 +21,17 @@
       "platform": "Windows 64 位",
       "size": "133 MB",
       "url": "https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_64_setup.exe",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Windows 64-bit"
     },
     {
       "platform": "Windows 32 位",
       "size": "119 MB",
       "url": "https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_32_setup.exe",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Windows 32-bit"
     }
   ],
-  "sort": 44
+  "sort": 44,
+  "nameEn": "Supermium"
 }

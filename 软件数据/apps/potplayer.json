@@ -12,7 +12,9 @@
   "size": "约 30 MB",
   "system": "Windows 7 ~ 11（32 / 64 / ARM64）",
   "systemEn": "Windows 7 ~ 11 (32 / 64 / ARM64)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://potplayer.daum.net/",
   "author": "Kakao",
   "downloads": [
@@ -20,25 +22,33 @@
       "platform": "Windows 64 位",
       "note": "推荐；官方「Latest」直链，始终是最新版",
       "size": "约 30 MB",
-      "url": "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe"
+      "url": "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe",
+      "platformEn": "Windows 64-bit",
+      "noteEn": "Recommended; official \"Latest\" direct link, always the newest build"
     },
     {
       "platform": "Windows 32 位",
       "note": "老机器 / 32 位系统用",
       "size": "约 26 MB",
-      "url": "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup.exe"
+      "url": "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup.exe",
+      "platformEn": "Windows 32-bit",
+      "noteEn": "For older machines / 32-bit systems"
     },
     {
       "platform": "Windows ARM64",
       "note": "ARM 设备（骁龙本等）用",
       "size": "约 30 MB",
-      "url": "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetupARM64.exe"
+      "url": "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetupARM64.exe",
+      "platformEn": "Windows ARM64",
+      "noteEn": "For ARM devices (Snapdragon laptops, etc.)"
     },
     {
       "platform": "官网",
       "note": "官方主页与更新日志",
       "size": "网页",
-      "url": "https://potplayer.daum.net/"
+      "url": "https://potplayer.daum.net/",
+      "platformEn": "Official site",
+      "noteEn": "Official homepage and changelog"
     }
   ],
   "sort": 110

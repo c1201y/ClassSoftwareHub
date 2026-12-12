@@ -15,11 +15,17 @@
       "platform": "Windows 便携版",
       "note": "ContextMenuManager.exe",
       "size": "15.4 MB",
-      "url": "https://github.com/Jack251970/ContextMenuManager/releases/download/4.0.0.9/ContextMenuManager.exe"
+      "url": "https://github.com/Jack251970/ContextMenuManager/releases/download/4.0.0.9/ContextMenuManager.exe",
+      "platformEn": "Windows Portable",
+      "noteEn": "ContextMenuManager.exe"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "ContextMenuManager",
+  "taglineEn": "🖱️ A Windows context menu manager",
+  "descriptionEn": "🖱️ A pure Windows context menu manager supporting Windows 7 ~ 11.",
+  "systemEn": "Windows 7 ~ 11"
 }

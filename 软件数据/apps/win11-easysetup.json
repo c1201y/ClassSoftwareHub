@@ -16,25 +16,35 @@
       "note": "主用下载网盘，属于我私人nas，基本上时事更新",
       "size": "0.3",
       "kind": "netdisk",
-      "url": "http://tw-1.qwq.fan:63508/s/18b916db6cf54c3082"
+      "url": "http://tw-1.qwq.fan:63508/s/18b916db6cf54c3082",
+      "platformEn": "Windows10/11",
+      "noteEn": "Primary download drive — my personal NAS, updated in near real time"
     },
     {
       "platform": "Windows10/11",
       "note": "备用下载网盘",
       "size": "0.3",
       "kind": "netdisk",
-      "url": "https://pan.cdn.ad/s/GDwCm"
+      "url": "https://pan.cdn.ad/s/GDwCm",
+      "platformEn": "Windows10/11",
+      "noteEn": "Backup download drive"
     },
     {
       "platform": "Windows10/11",
       "note": "备用网盘2",
       "size": "0.3",
       "kind": "netdisk",
-      "url": "https://oyksoft.lanzouu.com/b009i45tzc"
+      "url": "https://oyksoft.lanzouu.com/b009i45tzc",
+      "platformEn": "Windows10/11",
+      "noteEn": "Backup drive 2"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "Win11 Easy Setup",
+  "taglineEn": "Exactly what the name says",
+  "descriptionEn": "1. Manage Windows settings such as updates and backups with one click\n2. Disable Windows Defender with one click\n3. Install Microsoft Store apps online\n4. Install some commonly used applications",
+  "systemEn": "Windows 10+"
 }

@@ -15,11 +15,16 @@
       "platform": "Windows10/11  x64",
       "size": "100",
       "kind": "netdisk",
-      "url": "http://tw-1.qwq.fan:63508/s/ccaaa01636434515a5"
+      "url": "http://tw-1.qwq.fan:63508/s/ccaaa01636434515a5",
+      "platformEn": "Windows10/11  x64"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "NexaDesk",
+  "taglineEn": "A free and open-source remote control tool",
+  "descriptionEn": "A free and open-source remote control tool whose highlights include up to 4K 120 Hz, and support for LAN, Tailscale, NAT traversal and self-hosted relay servers. The host can be reached by entering its IP in a browser.\nNote: not suitable for users unfamiliar with networking and public-internet connections. For LAN access, make sure all devices are on the same LAN.",
+  "systemEn": "Windows 10+"
 }

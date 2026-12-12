@@ -23,13 +23,17 @@
       "note": "官方最新版安装包，点了在本页直接开始下载；版本由体检每周自动核对更新",
       "size": "247 MB",
       "kind": "file",
-      "url": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe"
+      "url": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "Official latest installer; click to download right on this page; the version is verified and updated weekly by the health check"
     },
     {
       "platform": "官网下载页",
       "note": "想自己挑版本、或需要其他平台时用",
       "kind": "page",
-      "url": "https://weixin.qq.com/"
+      "url": "https://weixin.qq.com/",
+      "platformEn": "Official download page",
+      "noteEn": "Use this to pick a version yourself or for other platforms"
     }
   ],
   "sort": 35

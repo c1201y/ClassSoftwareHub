@@ -11,7 +11,9 @@
   "version": "15.0.3.1058",
   "size": "约 93 MB",
   "system": "Windows 7 ~ 11",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.360.cn/",
   "author": "360",
   "downloads": [
@@ -20,13 +22,17 @@
       "note": "官方「始终最新」安装包，点了在本页直接开始下载",
       "size": "约 93 MB",
       "kind": "file",
-      "url": "https://dl.360scdn.com/setupbeta_jisu.exe"
+      "url": "https://dl.360scdn.com/setupbeta_jisu.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "Official \"always latest\" installer; click to start downloading right on this page"
     },
     {
       "platform": "官网下载页",
       "kind": "page",
-      "url": "https://weishi.360.cn/jisu/"
+      "url": "https://weishi.360.cn/jisu/",
+      "platformEn": "Official download page"
     }
   ],
-  "sort": 60
+  "sort": 60,
+  "systemEn": "Windows 7 ~ 11"
 }

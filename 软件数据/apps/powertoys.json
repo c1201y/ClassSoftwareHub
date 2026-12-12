@@ -26,20 +26,27 @@
       "platform": "Windows x64 安装版（当前用户）",
       "note": "单用户安装，不需要管理员权限，教室公共账号也能装",
       "size": "290 MB",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe"
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
+      "platformEn": "Windows x64 Installer (current user)",
+      "noteEn": "Per-user installation, no admin rights required; works with classroom shared accounts"
     },
     {
       "platform": "Windows x64 安装版（全机器）",
       "note": "per-machine 安装，需要管理员权限；新版发布后地址由体检流程自动更新",
       "size": "290 MB",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe"
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe",
+      "platformEn": "Windows x64 Installer (all users)",
+      "noteEn": "Per-machine installation requiring admin rights; the address is updated automatically by the health-check process after a new release"
     },
     {
       "platform": "微软官方介绍 / 下载",
       "note": "官方文档页，含各功能说明与下载入口",
       "size": "网页",
-      "url": "https://learn.microsoft.com/zh-cn/windows/powertoys/install"
+      "url": "https://learn.microsoft.com/zh-cn/windows/powertoys/install",
+      "platformEn": "Microsoft official intro / download",
+      "noteEn": "Official documentation page with feature docs and download entries"
     }
   ],
-  "sort": 76
+  "sort": 76,
+  "nameEn": "PowerToys"
 }

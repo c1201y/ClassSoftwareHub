@@ -11,7 +11,11 @@
   "size": "约 203 MB（x64 离线包）",
   "system": "Windows 7 ~ 11、macOS、Linux",
   "systemEn": "Windows 7 ~ 11, macOS, Linux",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
   "website": "https://www.microsoft.com/zh-cn/edge",
   "author": "Microsoft",
   "downloads": [
@@ -20,19 +24,25 @@
       "note": "企业版离线包，适合教室大屏批量部署或没网的机器；微软官方固定地址，始终指向最新版",
       "size": "约 203 MB",
       "kind": "file",
-      "url": "https://go.microsoft.com/fwlink/?linkid=2093437"
+      "url": "https://go.microsoft.com/fwlink/?linkid=2093437",
+      "platformEn": "Windows x64 offline installer (MSI)",
+      "noteEn": "Enterprise offline package for bulk deployment on classroom displays or offline machines; a fixed Microsoft official address that always points to the latest build"
     },
     {
       "platform": "Windows x86 离线安装包（MSI）",
       "note": "32 位系统 / 老机器用",
       "size": "约 180 MB",
       "kind": "file",
-      "url": "https://go.microsoft.com/fwlink/?linkid=2093505"
+      "url": "https://go.microsoft.com/fwlink/?linkid=2093505",
+      "platformEn": "Windows x86 offline installer (MSI)",
+      "noteEn": "For 32-bit systems / older machines"
     },
     {
       "platform": "通过 Microsoft Store 下载",
-      "url": "https://apps.microsoft.com/detail/xpfftq037jwmhs?gl=CN&hl=zh-CN"
+      "url": "https://apps.microsoft.com/detail/xpfftq037jwmhs?gl=CN&hl=zh-CN",
+      "platformEn": "Download via Microsoft Store"
     }
   ],
-  "sort": 42
+  "sort": 42,
+  "nameEn": "Microsoft Edge"
 }

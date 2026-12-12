@@ -12,15 +12,19 @@
   "size": "11.8MB",
   "system": "Windows XP ~ 11（32 / 64 位）",
   "systemEn": "Windows XP ~ 11 (32 / 64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://wisediskcleaner.com.cn/wise-disk-cleaner.html",
   "author": "WiseCleaner",
   "downloads": [
     {
       "platform": "x86",
       "size": "11.8MB",
-      "url": "https://www.wisecleaner.com/wise-disk-cleaner.html"
+      "url": "https://www.wisecleaner.com/wise-disk-cleaner.html",
+      "platformEn": "x86"
     }
   ],
-  "sort": 68
+  "sort": 68,
+  "nameEn": "Wise Disk Cleaner"
 }

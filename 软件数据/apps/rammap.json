@@ -12,7 +12,9 @@
   "size": "0.7 MB",
   "system": "Windows Vista ~ 11（32 / 64 位）",
   "systemEn": "Windows Vista ~ 11 (32 / 64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://learn.microsoft.com/zh-cn/sysinternals/downloads/rammap",
   "author": "Microsoft",
   "downloads": [
@@ -20,7 +22,9 @@
       "platform": "官方单文件包",
       "note": "微软官方直链；解压后运行 RAMMap.exe（右键管理员运行）",
       "size": "1 MB",
-      "url": "https://download.sysinternals.com/files/RAMMap.zip"
+      "url": "https://download.sysinternals.com/files/RAMMap.zip",
+      "platformEn": "Official single-file package",
+      "noteEn": "Microsoft official direct link; after extracting, run RAMMap.exe (right-click, run as administrator)"
     }
   ],
   "sort": 66

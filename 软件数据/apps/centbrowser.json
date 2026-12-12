@@ -21,14 +21,17 @@
       "platform": "Windows x64 安装版",
       "size": "117 MB",
       "url": "https://static.centbrowser.cn/win_stable/5.3.1184.69/centbrowser_5.3.1184.69_x64.exe",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Windows x64 Installer"
     },
     {
       "platform": "Windows x64 便携版",
       "size": "149 MB",
       "url": "https://static.centbrowser.cn/win_stable/5.3.1184.69/centbrowser_5.3.1184.69_x64_portable.exe",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Windows x64 Portable"
     }
   ],
-  "sort": 45
+  "sort": 45,
+  "systemEn": "Windows 7~11 (x64)"
 }

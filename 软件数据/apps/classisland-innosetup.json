@@ -10,7 +10,9 @@
   "version": "2.1.0.1",
   "size": "100MB+",
   "system": "Windows10/11 (x64)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://classisland.tech",
   "github": "https://github.com/1312333/ClassIsland",
   "author": "1312333",
@@ -20,8 +22,12 @@
       "platform": "Windows x64安装版（自带.NET运行时）",
       "note": ".NET版本可能不是最新",
       "size": "108 MB",
-      "url": "https://github.com/1312333/ClassIsland/releases"
+      "url": "https://github.com/1312333/ClassIsland/releases",
+      "platformEn": "Windows x64 installer (bundled .NET runtime)",
+      "noteEn": "The .NET version may not be the latest"
     }
   ],
-  "sort": 15
+  "sort": 15,
+  "nameEn": "ClassIsland",
+  "systemEn": "Windows 10/11 (x64)"
 }

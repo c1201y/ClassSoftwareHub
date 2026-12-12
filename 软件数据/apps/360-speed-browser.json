@@ -11,20 +11,27 @@
   "version": "23.1.1253.64",
   "size": "144 MB",
   "system": "Windows XP +",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://browser.360.cn/ee/",
   "author": "360",
   "downloads": [
     {
       "platform": "Windows 64位 官方下载",
       "note": "64位版本，推荐配置较好的电脑使用",
-      "url": "https://sedl.360tpcdn.com/cse/360csex_23.1.1253.64.exe"
+      "url": "https://sedl.360tpcdn.com/cse/360csex_23.1.1253.64.exe",
+      "platformEn": "Windows 64-bit Official download",
+      "noteEn": "64-bit build, recommended for better-equipped PCs"
     },
     {
       "platform": "Windows 32位 官方下载",
       "note": "32位版本，适合老旧电脑",
-      "url": "https://sedl.360tpcdn.com/cse/360cse_23.0.1253.0.exe"
+      "url": "https://sedl.360tpcdn.com/cse/360cse_23.0.1253.0.exe",
+      "platformEn": "Windows 32-bit Official download",
+      "noteEn": "32-bit build, suitable for older PCs"
     }
   ],
-  "sort": 46
+  "sort": 46,
+  "systemEn": "Windows XP+"
 }

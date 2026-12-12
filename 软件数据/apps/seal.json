@@ -17,32 +17,44 @@
       "platform": "Android ARM64（APK）",
       "note": "Seal-1.13.1-arm64-v8a-release.apk",
       "size": "41.1 MB",
-      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-arm64-v8a-release.apk"
+      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-arm64-v8a-release.apk",
+      "platformEn": "Android ARM64（APK）",
+      "noteEn": "Seal-1.13.1-arm64-v8a-release.apk"
     },
     {
       "platform": "Android（APK）",
       "note": "Seal-1.13.1-armeabi-v7a-release.apk",
       "size": "38.7 MB",
-      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-armeabi-v7a-release.apk"
+      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-armeabi-v7a-release.apk",
+      "platformEn": "Android（APK）",
+      "noteEn": "Seal-1.13.1-armeabi-v7a-release.apk"
     },
     {
       "platform": "Android 通用（APK）",
       "note": "Seal-1.13.1-universal-release.apk",
       "size": "138 MB",
-      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-universal-release.apk"
+      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-universal-release.apk",
+      "platformEn": "Android Universal (APK)",
+      "noteEn": "Seal-1.13.1-universal-release.apk"
     },
     {
       "platform": "Android x86（APK）",
       "note": "Seal-1.13.1-x86-release.apk",
       "size": "42.3 MB",
-      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-x86-release.apk"
+      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-x86-release.apk",
+      "platformEn": "Android x86（APK）",
+      "noteEn": "Seal-1.13.1-x86-release.apk"
     },
     {
       "platform": "Android x64（APK）",
       "note": "Seal-1.13.1-x86_64-release.apk",
       "size": "43.1 MB",
-      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-x86_64-release.apk"
+      "url": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-x86_64-release.apk",
+      "platformEn": "Android x64（APK）",
+      "noteEn": "Seal-1.13.1-x86_64-release.apk"
     }
   ],
-  "sort": 125
+  "sort": 125,
+  "nameEn": "Seal",
+  "systemEn": "Android"
 }

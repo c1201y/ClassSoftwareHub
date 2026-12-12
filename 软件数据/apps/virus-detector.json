@@ -12,7 +12,9 @@
   "size": "0.1 MB",
   "system": "浏览器（Chrome/Edge 等）",
   "systemEn": "Browser (Chrome/Edge, etc.)",
-  "platforms": ["web"],
+  "platforms": [
+    "web"
+  ],
   "website": "https://www.bilibili.com/video/BV1B5Kj6bEmk/",
   "github": "https://github.com/Lolitide/VirusDetector",
   "author": "Lolitide",
@@ -21,17 +23,23 @@
     {
       "platform": "123云盘",
       "note": "123云盘提取码：jlgt",
-      "url": "https://1829353051.share.123pan.cn/123pan/wabZjv-TQyQv?pwd=jlgt#"
+      "url": "https://1829353051.share.123pan.cn/123pan/wabZjv-TQyQv?pwd=jlgt#",
+      "platformEn": "123 Cloud Drive",
+      "noteEn": "123 Cloud Drive access code: jlgt"
     },
     {
       "platform": "百度网盘",
       "note": "百度网盘提取码: idh7",
-      "url": "https://pan.baidu.com/s/1bOHJkkYiZWWbAR8EXXmYBA?pwd=idh7"
+      "url": "https://pan.baidu.com/s/1bOHJkkYiZWWbAR8EXXmYBA?pwd=idh7",
+      "platformEn": "Baidu Netdisk",
+      "noteEn": "Baidu Netdisk access code: idh7"
     },
     {
       "platform": "夸克网盘",
       "note": "夸克网盘提取码：6Vqn",
-      "url": "https://pan.quark.cn/s/780c4d00d7c8"
+      "url": "https://pan.quark.cn/s/780c4d00d7c8",
+      "platformEn": "Quark Drive",
+      "noteEn": "Quark Drive access code: 6Vqn"
     }
   ],
   "sort": 94

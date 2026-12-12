@@ -24,14 +24,19 @@
       "platform": "UWP 安装包（x64/Arm64）",
       "note": "GitHub 直链",
       "size": "12 MB",
-      "url": "https://github.com/M2Team/NanaZip/releases/download/7.0.1882.0/NanaZip_7.0.1882.0.msixbundle"
+      "url": "https://github.com/M2Team/NanaZip/releases/download/7.0.1882.0/NanaZip_7.0.1882.0.msixbundle",
+      "platformEn": "UWP Installer (x64/Arm64)",
+      "noteEn": "GitHub direct link"
     },
     {
       "platform": "便携版安装包（x64/Arm64）",
       "note": "GitHub 直链",
       "size": "8.1 MB",
-      "url": "https://github.com/M2Team/NanaZip/releases/download/7.0.1882.0/NanaZip_7.0.1882.0_Binaries.zip"
+      "url": "https://github.com/M2Team/NanaZip/releases/download/7.0.1882.0/NanaZip_7.0.1882.0_Binaries.zip",
+      "platformEn": "PortableInstaller (x64/Arm64)",
+      "noteEn": "GitHub direct link"
     }
   ],
-  "sort": 48
+  "sort": 48,
+  "nameEn": "NanaZip"
 }

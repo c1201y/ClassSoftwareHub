@@ -12,7 +12,9 @@
   "size": "约 143 MB",
   "system": "Windows 7 及以上",
   "systemEn": "Windows 7 and later",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://e.seewo.com/product/EasiCamera",
   "author": "希沃（视源股份）",
   "downloads": [
@@ -21,7 +23,9 @@
       "size": "143 MB",
       "note": "官方按产品码下发，永远是最新版",
       "kind": "file",
-      "url": "https://e.seewo.com/download/file?code=EasiCamera"
+      "url": "https://e.seewo.com/download/file?code=EasiCamera",
+      "platformEn": "Windows Installer",
+      "noteEn": "Served by product code; always the latest version"
     }
   ],
   "sort": 25

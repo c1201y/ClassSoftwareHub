@@ -10,7 +10,9 @@
   "version": "v1.7.3",
   "system": "Windows",
   "systemZh": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://windhawk.net",
   "github": "https://github.com/ramensoftware/windhawk",
   "author": "ramensoftware",
@@ -20,14 +22,22 @@
       "platform": "Windows 安装版",
       "note": "windhawk_setup.exe",
       "size": "11.0 MB",
-      "url": "https://github.com/ramensoftware/windhawk/releases/download/v1.7.3/windhawk_setup.exe"
+      "url": "https://github.com/ramensoftware/windhawk/releases/download/v1.7.3/windhawk_setup.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "windhawk_setup.exe"
     },
     {
       "platform": "Windows 安装版",
       "note": "windhawk_setup_offline.exe",
       "size": "142 MB",
-      "url": "https://github.com/ramensoftware/windhawk/releases/download/v1.7.3/windhawk_setup_offline.exe"
+      "url": "https://github.com/ramensoftware/windhawk/releases/download/v1.7.3/windhawk_setup_offline.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "windhawk_setup_offline.exe"
     }
   ],
-  "sort": 79
+  "sort": 79,
+  "nameEn": "windhawk",
+  "taglineEn": "The customization marketplace for Windows programs…",
+  "descriptionEn": "The customization marketplace for Windows programs: https://windhawk.net/",
+  "systemEn": "Windows"
 }

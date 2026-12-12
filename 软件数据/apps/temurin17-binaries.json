@@ -12,7 +12,9 @@
   "size": "约 30 MB（x64 MSI 安装版）",
   "system": "Windows 10 / 11（x64）",
   "systemEn": "Windows 10 / 11 (x64)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://adoptium.net",
   "github": "https://github.com/adoptium/temurin17-binaries",
   "author": "adoptium",
@@ -22,13 +24,17 @@
       "platform": "Windows x64（MSI 安装版）",
       "note": "OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.msi",
       "size": "30.2 MB",
-      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.msi"
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.msi",
+      "platformEn": "Windows x64 (MSI Installer)",
+      "noteEn": "OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.msi"
     },
     {
       "platform": "Windows x64 压缩包",
       "note": "OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.zip",
       "size": "41.8 MB",
-      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.zip"
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.zip",
+      "platformEn": "Windows x64 Archive",
+      "noteEn": "OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.zip"
     }
   ],
   "sort": 81,

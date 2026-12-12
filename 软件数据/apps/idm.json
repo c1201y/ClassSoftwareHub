@@ -20,8 +20,10 @@
   "downloads": [
     {
       "platform": "Windows X64",
-      "url": "https://download.internetdownloadmanager.com/idman643build15.exe"
+      "url": "https://download.internetdownloadmanager.com/idman643build15.exe",
+      "platformEn": "Windows X64"
     }
   ],
-  "sort": 116
+  "sort": 116,
+  "nameEn": "Internet Download Manager"
 }

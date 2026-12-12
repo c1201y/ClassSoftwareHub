@@ -11,7 +11,9 @@
   "version": "1.0.4.26081",
   "size": "<1mb",
   "system": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "github": "https://github.com/cjhdevact/CountDownControl",
   "author": "cjhdevact",
   "license": "GPL-3.0",
@@ -20,20 +22,27 @@
       "platform": "x86 x64 安装包",
       "note": "CountDownControl-1.0.4.26081-Bin.7z",
       "size": "287 KB",
-      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControl-1.0.4.26081-Bin.7z"
+      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControl-1.0.4.26081-Bin.7z",
+      "platformEn": "x86 x64 Installer",
+      "noteEn": "CountDownControl-1.0.4.26081-Bin.7z"
     },
     {
       "platform": "Windows XP 组策略文件",
       "note": "CountDownControl.adm",
       "size": "7.0 KB",
-      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControl.adm"
+      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControl.adm",
+      "platformEn": "Windows XP Group Policy file",
+      "noteEn": "CountDownControl.adm"
     },
     {
       "platform": "Windows Vista+ 组策略文件",
       "note": "CountDownControlAdmxs.exe",
       "size": "363 KB",
-      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControlAdmxs.exe"
+      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControlAdmxs.exe",
+      "platformEn": "Windows Vista+ Group Policy file",
+      "noteEn": "CountDownControlAdmxs.exe"
     }
   ],
-  "sort": 20
+  "sort": 20,
+  "systemEn": "Windows"
 }

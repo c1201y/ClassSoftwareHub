@@ -26,25 +26,29 @@
       "platform": "Windows ARM64 安装版",
       "size": "19.3 MB",
       "url": "https://github.com/abbodi1406/vcredist/releases/download/v0.107.0/VisualCppRedist_AIO-arm64.exe",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Windows ARM64 Installer"
     },
     {
       "platform": "Windows x86 安装版",
       "size": "18.1 MB",
       "url": "https://github.com/abbodi1406/vcredist/releases/download/v0.107.0/VisualCppRedist_AIO_x86only.exe",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Windows x86 Installer"
     },
     {
       "platform": "Windows x64 安装版",
       "size": "31.1 MB",
       "url": "https://github.com/abbodi1406/vcredist/releases/download/v0.107.0/VisualCppRedist_AIO_x86_x64.exe",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Windows x64 Installer"
     },
     {
       "platform": "其他 x64 压缩包",
       "size": "31.1 MB",
       "url": "https://github.com/abbodi1406/vcredist/releases/download/v0.107.0/VisualCppRedist_AIO_x86_x64_107.zip",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Other x64 Archive"
     }
   ],
   "sort": 53

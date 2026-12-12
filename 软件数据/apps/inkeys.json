@@ -24,19 +24,25 @@
       "platform": "x64",
       "note": "Github 下载源",
       "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-x64.zip",
-      "size": "36.3 MB"
+      "size": "36.3 MB",
+      "platformEn": "x64",
+      "noteEn": "GitHub download source"
     },
     {
       "platform": "x86",
       "note": "Github 下载源",
       "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-x86.zip",
-      "size": "35.5 MB"
+      "size": "35.5 MB",
+      "platformEn": "x86",
+      "noteEn": "GitHub download source"
     },
     {
       "platform": "Arm64",
       "note": "Github 下载源",
       "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-arm64.zip",
-      "size": "35.8 MB"
+      "size": "35.8 MB",
+      "platformEn": "Arm64",
+      "noteEn": "GitHub download source"
     }
   ],
   "sort": 16

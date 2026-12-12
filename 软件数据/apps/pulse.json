@@ -19,11 +19,15 @@
       "platform": "其他 LZMS",
       "note": "ai-win81-Pulse.AI.exe.lzms",
       "size": "158 KB",
-      "url": "https://github.com/jimmgreen/pulse/releases/download/v1.0.62/ai-win81-Pulse.AI.exe.lzms"
+      "url": "https://github.com/jimmgreen/pulse/releases/download/v1.0.62/ai-win81-Pulse.AI.exe.lzms",
+      "platformEn": "Other LZMS",
+      "noteEn": "ai-win81-Pulse.AI.exe.lzms"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "pulse",
+  "systemEn": "Windows 10+"
 }

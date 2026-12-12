@@ -11,7 +11,9 @@
   "size": "约 64 MB",
   "system": "Windows 10 / 11（32 / 64 位）",
   "systemEn": "Windows 10 / 11 (32 / 64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "github": "https://github.com/clansty/ClassTools",
   "author": "clansty",
   "license": "GPL-3.0",
@@ -20,26 +22,35 @@
       "platform": "其他 便携版",
       "note": "ClassTools-3.1.0-portable-32.7z",
       "size": "63.7 MB",
-      "url": "https://github.com/clansty/ClassTools/releases/download/v3.1.0/ClassTools-3.1.0-portable-32.7z"
+      "url": "https://github.com/clansty/ClassTools/releases/download/v3.1.0/ClassTools-3.1.0-portable-32.7z",
+      "platformEn": "Other Portable",
+      "noteEn": "ClassTools-3.1.0-portable-32.7z"
     },
     {
       "platform": "其他 便携版",
       "note": "ClassTools-3.1.0-portable-64.7z",
       "size": "66.9 MB",
-      "url": "https://github.com/clansty/ClassTools/releases/download/v3.1.0/ClassTools-3.1.0-portable-64.7z"
+      "url": "https://github.com/clansty/ClassTools/releases/download/v3.1.0/ClassTools-3.1.0-portable-64.7z",
+      "platformEn": "Other Portable",
+      "noteEn": "ClassTools-3.1.0-portable-64.7z"
     },
     {
       "platform": "其他 x64 APPX",
       "note": "ClassTools_3.1.0.0_x64.Appx",
       "size": "98.6 MB",
-      "url": "https://github.com/clansty/ClassTools/releases/download/v3.1.0/ClassTools_3.1.0.0_x64.Appx"
+      "url": "https://github.com/clansty/ClassTools/releases/download/v3.1.0/ClassTools_3.1.0.0_x64.Appx",
+      "platformEn": "Other x64 APPX",
+      "noteEn": "ClassTools_3.1.0.0_x64.Appx"
     },
     {
       "platform": "其他 x86 APPX",
       "note": "ClassTools_3.1.0.0_x86.Appx",
       "size": "93.4 MB",
-      "url": "https://github.com/clansty/ClassTools/releases/download/v3.1.0/ClassTools_3.1.0.0_x86.Appx"
+      "url": "https://github.com/clansty/ClassTools/releases/download/v3.1.0/ClassTools_3.1.0.0_x86.Appx",
+      "platformEn": "Other x86 APPX",
+      "noteEn": "ClassTools_3.1.0.0_x86.Appx"
     }
   ],
-  "sort": 7
+  "sort": 7,
+  "nameEn": "ClassTools"
 }

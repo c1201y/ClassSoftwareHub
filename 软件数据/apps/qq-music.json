@@ -11,7 +11,9 @@
   "version": "",
   "size": "≈110MB",
   "system": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://y.qq.com/download/download.html",
   "github": "",
   "author": "腾讯",
@@ -20,8 +22,11 @@
       "platform": "Windows",
       "note": "此处仅提供Windows平台如需其他平台还请移步官网",
       "size": "≈110MB",
-      "url": "https://y.qq.com/download/download.html"
+      "url": "https://y.qq.com/download/download.html",
+      "platformEn": "Windows",
+      "noteEn": "Only the Windows platform is provided here; see the official site for others"
     }
   ],
-  "sort": 109
+  "sort": 109,
+  "systemEn": "Windows"
 }

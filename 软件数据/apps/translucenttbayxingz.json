@@ -23,26 +23,35 @@
       "platform": "其他 MSIXBUNDLE",
       "note": "bundle.msixbundle",
       "size": "4.1 MB",
-      "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/bundle.msixbundle"
+      "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/bundle.msixbundle",
+      "platformEn": "Other MSIXBUNDLE",
+      "noteEn": "bundle.msixbundle"
     },
     {
       "platform": "其他 ARM64 便携版",
       "note": "TranslucentTB-portable-arm64.zip",
       "size": "1.7 MB",
-      "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-arm64.zip"
+      "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-arm64.zip",
+      "platformEn": "Other ARM64 Portable",
+      "noteEn": "TranslucentTB-portable-arm64.zip"
     },
     {
       "platform": "其他 x64 便携版",
       "note": "TranslucentTB-portable-x64.zip",
       "size": "1.7 MB",
-      "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-x64.zip"
+      "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-x64.zip",
+      "platformEn": "Other x64 Portable",
+      "noteEn": "TranslucentTB-portable-x64.zip"
     },
     {
       "platform": "其他 APPINSTALLER",
       "note": "TranslucentTB.appinstaller",
       "size": "2.5 KB",
-      "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB.appinstaller"
+      "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB.appinstaller",
+      "platformEn": "Other APPINSTALLER",
+      "noteEn": "TranslucentTB.appinstaller"
     }
   ],
-  "sort": 96
+  "sort": 96,
+  "nameEn": "TranslucentTB"
 }

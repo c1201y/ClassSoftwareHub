@@ -22,26 +22,36 @@
       "platform": "Android ARM64（APK）",
       "note": "bbplayer-v2.7.0-prod-arm64-v8a.apk",
       "size": "58 MB",
-      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-arm64-v8a.apk"
+      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-arm64-v8a.apk",
+      "platformEn": "Android ARM64（APK）",
+      "noteEn": "bbplayer-v2.7.0-prod-arm64-v8a.apk"
     },
     {
       "platform": "Android（APK）",
       "note": "bbplayer-v2.7.0-prod-armeabi-v7a.apk",
       "size": "56 MB",
-      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-armeabi-v7a.apk"
+      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-armeabi-v7a.apk",
+      "platformEn": "Android（APK）",
+      "noteEn": "bbplayer-v2.7.0-prod-armeabi-v7a.apk"
     },
     {
       "platform": "Android x86（APK）",
       "note": "bbplayer-v2.7.0-prod-x86.apk",
       "size": "60 MB",
-      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-x86.apk"
+      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-x86.apk",
+      "platformEn": "Android x86（APK）",
+      "noteEn": "bbplayer-v2.7.0-prod-x86.apk"
     },
     {
       "platform": "Android x64（APK）",
       "note": "bbplayer-v2.7.0-prod-x86_64.apk",
       "size": "59 MB",
-      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-x86_64.apk"
+      "url": "https://github.com/bbplayer-app/BBPlayer/releases/download/v2.9.0/bbplayer-v2.9.0-prod-x86_64.apk",
+      "platformEn": "Android x64（APK）",
+      "noteEn": "bbplayer-v2.7.0-prod-x86_64.apk"
     }
   ],
-  "sort": 122
+  "sort": 122,
+  "nameEn": "BBPlayer",
+  "systemEn": "Android"
 }

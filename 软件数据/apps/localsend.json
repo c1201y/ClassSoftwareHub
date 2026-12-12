@@ -26,32 +26,43 @@
       "platform": "Android ARM64（APK）",
       "note": "LocalSend-1.18.2-android-arm64v8.apk",
       "size": "45 MB",
-      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-arm64v8.apk"
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-arm64v8.apk",
+      "platformEn": "Android ARM64（APK）",
+      "noteEn": "LocalSend-1.18.2-android-arm64v8.apk"
     },
     {
       "platform": "Linux x64（.deb）",
       "note": "LocalSend-1.18.2-linux-x86-64.deb",
       "size": "23 MB",
-      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-x86-64.deb"
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-x86-64.deb",
+      "platformEn": "Linux x64（.deb）",
+      "noteEn": "LocalSend-1.18.2-linux-x86-64.deb"
     },
     {
       "platform": "Windows x64 安装版",
       "note": "LocalSend-1.18.2-windows-x86-64.exe",
       "size": "19 MB",
-      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.exe"
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "LocalSend-1.18.2-windows-x86-64.exe"
     },
     {
       "platform": "macOS",
       "note": "LocalSend-1.18.2.dmg",
       "size": "50 MB",
-      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0.dmg"
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0.dmg",
+      "platformEn": "macOS",
+      "noteEn": "LocalSend-1.18.2.dmg"
     },
     {
       "platform": "windows-arm-64.zip",
       "note": "LocalSend-1.18.2-windows-arm-64.zip",
       "size": "23 MB",
-      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-arm-64.zip"
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-arm-64.zip",
+      "platformEn": "windows-arm-64.zip",
+      "noteEn": "LocalSend-1.18.2-windows-arm-64.zip"
     }
   ],
-  "sort": 78
+  "sort": 78,
+  "nameEn": "localsend"
 }

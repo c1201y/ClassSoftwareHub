@@ -27,74 +27,99 @@
       "platform": "Linux ARM64（AppImage）",
       "note": "Bili23-Downloader_2.15.0_linux_aarch64.AppImage",
       "size": "55 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_aarch64.AppImage"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_aarch64.AppImage",
+      "platformEn": "Linux ARM64（AppImage）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_aarch64.AppImage"
     },
     {
       "platform": "Linux ARM64（.rpm）",
       "note": "Bili23-Downloader_2.15.0_linux_aarch64.rpm",
       "size": "60 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_aarch64.rpm"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_aarch64.rpm",
+      "platformEn": "Linux ARM64（.rpm）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_aarch64.rpm"
     },
     {
       "platform": "Linux x64（.deb）",
       "note": "Bili23-Downloader_2.15.0_linux_amd64.deb",
       "size": "48 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_amd64.deb"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_amd64.deb",
+      "platformEn": "Linux x64（.deb）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_amd64.deb"
     },
     {
       "platform": "Linux x64 便携版",
       "note": "Bili23-Downloader_2.15.0_linux_amd64_portable.tar.gz",
       "size": "65 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_amd64_portable.tar.gz"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_amd64_portable.tar.gz",
+      "platformEn": "Linux x64 Portable",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_amd64_portable.tar.gz"
     },
     {
       "platform": "Linux ARM64（.deb）",
       "note": "Bili23-Downloader_2.15.0_linux_arm64.deb",
       "size": "46 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_arm64.deb"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_arm64.deb",
+      "platformEn": "Linux ARM64（.deb）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_arm64.deb"
     },
     {
       "platform": "Linux ARM64 便携版",
       "note": "Bili23-Downloader_2.15.0_linux_arm64_portable.tar.gz",
       "size": "60 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_arm64_portable.tar.gz"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_arm64_portable.tar.gz",
+      "platformEn": "Linux ARM64 Portable",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_arm64_portable.tar.gz"
     },
     {
       "platform": "Linux x64（AppImage）",
       "note": "Bili23-Downloader_2.15.0_linux_x86_64.AppImage",
       "size": "59 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_x86_64.AppImage"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_x86_64.AppImage",
+      "platformEn": "Linux x64（AppImage）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_x86_64.AppImage"
     },
     {
       "platform": "Linux x64（.rpm）",
       "note": "Bili23-Downloader_2.15.0_linux_x86_64.rpm",
       "size": "49 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_x86_64.rpm"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_x86_64.rpm",
+      "platformEn": "Linux x64（.rpm）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_x86_64.rpm"
     },
     {
       "platform": "macOS（Apple 芯片）（磁盘映像）",
       "note": "Bili23-Downloader_2.15.0_macos_aarch64.dmg",
       "size": "59 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_macos_aarch64.dmg"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_macos_aarch64.dmg",
+      "platformEn": "macOS (Apple silicon) (disk image)",
+      "noteEn": "Bili23-Downloader_2.15.0_macos_aarch64.dmg"
     },
     {
       "platform": "macOS（Intel）（磁盘映像）",
       "note": "Bili23-Downloader_2.15.0_macos_x86_64.dmg",
       "size": "60 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_macos_x86_64.dmg"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_macos_x86_64.dmg",
+      "platformEn": "macOS (Intel) (Disk image)",
+      "noteEn": "Bili23-Downloader_2.15.0_macos_x86_64.dmg"
     },
     {
       "platform": "Windows x64 安装版",
       "note": "Bili23-Downloader_2.15.0_windows_x64.exe",
       "size": "31 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64.exe"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "Bili23-Downloader_2.15.0_windows_x64.exe"
     },
     {
       "platform": "Windows x64 安装版",
       "note": "Bili23-Downloader_2.15.0_windows_x64_for_win7.exe",
       "size": "32 MB",
-      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64_for_win7.exe"
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64_for_win7.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "Bili23-Downloader_2.15.0_windows_x64_for_win7.exe"
     }
   ],
-  "sort": 117
+  "sort": 117,
+  "nameEn": "Bili23-Downloader"
 }

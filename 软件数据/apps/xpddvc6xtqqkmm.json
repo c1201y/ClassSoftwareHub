@@ -12,18 +12,23 @@
   "size": "198 MB",
   "system": "Windows 7+",
   "systemEn": "Windows 7+",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://app.bilibili.com/",
   "author": "哔哩哔哩",
   "downloads": [
     {
       "platform": "通过 Microsoft Store 下载",
-      "url": "https://apps.microsoft.com/detail/xpddvc6xtqqkmm?launch=true&mode=full&hl=zh-CN&gl=CN&ocid=bingwebsearch"
+      "url": "https://apps.microsoft.com/detail/xpddvc6xtqqkmm?launch=true&mode=full&hl=zh-CN&gl=CN&ocid=bingwebsearch",
+      "platformEn": "Download via Microsoft Store"
     },
     {
       "platform": "Windows",
       "note": "官网下载页面",
-      "url": "https://dl.hdslb.com/mobile/fixed/bili_win/bili_win-install.exe?v=1.18.0-3&spm_id_from=333.47.b_646f776e6c6f61642d6c696e6b.9"
+      "url": "https://dl.hdslb.com/mobile/fixed/bili_win/bili_win-install.exe?v=1.18.0-3&spm_id_from=333.47.b_646f776e6c6f61642d6c696e6b.9",
+      "platformEn": "Windows",
+      "noteEn": "Official download page"
     }
   ],
   "sort": 120

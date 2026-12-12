@@ -21,28 +21,38 @@
       "note": "推荐；官方「始终最新」离线包，装机不用联网等",
       "size": "约 159 MB",
       "kind": "file",
-      "url": "https://dl.google.com/chrome/install/standalonesetup64.exe"
+      "url": "https://dl.google.com/chrome/install/standalonesetup64.exe",
+      "platformEn": "Windows 64-bit offline installer",
+      "noteEn": "Recommended; official \"always latest\" offline package, no internet needed during installation"
     },
     {
       "platform": "Windows 64位 在线安装包",
       "note": "体积小、下载快，安装时需要联网",
       "size": "约 12 MB",
       "kind": "file",
-      "url": "https://dl.google.com/chrome/install/latest/chrome_installer.exe"
+      "url": "https://dl.google.com/chrome/install/latest/chrome_installer.exe",
+      "platformEn": "Windows 64-bit online installer",
+      "noteEn": "Small download and fast; internet required during installation"
     },
     {
       "platform": "Windows 64位 企业版 MSI",
       "note": "适合批量静默部署（msiexec /i），同样是官方始终最新地址",
       "size": "约 160 MB",
       "kind": "file",
-      "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi"
+      "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
+      "platformEn": "Windows 64-bit Enterprise MSI",
+      "noteEn": "Suitable for silent bulk deployment (msiexec /i); also an official always-latest address"
     },
     {
       "platform": "官网下载页",
       "note": "如果使用 edge 浏览器打开，收到 edge 浏览器挽留小广告的就是正版！",
       "kind": "page",
-      "url": "https://www.google.cn/chrome/"
+      "url": "https://www.google.cn/chrome/",
+      "platformEn": "Official download page",
+      "noteEn": "If you open it in Edge, the genuine build is the one showing Edge's retention ad!"
     }
   ],
-  "sort": 41
+  "sort": 41,
+  "nameEn": "Google Chrome",
+  "systemEn": "Windows 10+"
 }

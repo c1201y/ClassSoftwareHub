@@ -13,11 +13,16 @@
   "downloads": [
     {
       "platform": "",
-      "url": "oss://releases/2026/11/mwlmlm4j-puuup3-SEEWO桌面.8.1.0.30.exe"
+      "url": "oss://releases/2026/11/mwlmlm4j-puuup3-SEEWO桌面.8.1.0.30.exe",
+      "platformEn": ""
     }
   ],
   "sort": 9,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "Seewo Desktop 3.0",
+  "taglineEn": "A sidebar utility suite from Seewo",
+  "descriptionEn": "A small resident sidebar toolkit: no timetable widget, but it does screenshot annotation and more. It can open something similar to Seewo Whiteboard.",
+  "systemEn": "Windows 10+"
 }

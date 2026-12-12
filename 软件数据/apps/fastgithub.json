@@ -10,7 +10,11 @@
   "version": "v2.1.5",
   "size": "",
   "system": "Windows / macOS / Linux",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
   "website": "",
   "github": "https://github.com/WangGithubUser/FastGitHub",
   "author": "WangGithubUser",
@@ -21,8 +25,12 @@
       "note": "fastgithub_win-x64.zip",
       "size": "16.5 MB",
       "hash": "290a42e5ea8be8c8cc1851abff503f19f5568920256621278634bffbe2bd876b5da3a40648fbc56e5c9f23abe4b43face333c0125d08bda052b62d15a7890d47",
-      "url": "oss://releases/2026/10/mv2ehxzf-u5aulp-FastGithub.UI.exe"
+      "url": "oss://releases/2026/10/mv2ehxzf-u5aulp-FastGithub.UI.exe",
+      "platformEn": "Windows x64 Archive",
+      "noteEn": "fastgithub_win-x64.zip"
     }
   ],
-  "sort": 98
+  "sort": 98,
+  "nameEn": "FastGitHub",
+  "systemEn": "Windows / macOS / Linux"
 }

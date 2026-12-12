@@ -16,12 +16,19 @@
       "note": "ToolsGCP.exe",
       "size": "36.9 MB",
       "hash": "75995f4982c494eb763dc5c482ba0d6a74f1155ef9d5aa32b5b4fe2e0583916b",
-      "url": "https://github.com/Galen563/ToolsGCP/releases/download/v1.0.0-beta.4/ToolsGCP.exe"
+      "url": "https://github.com/Galen563/ToolsGCP/releases/download/v1.0.0-beta.4/ToolsGCP.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "ToolsGCP.exe"
     }
   ],
   "sort": 99,
   "notice": "当前提交的为预发布版本（v1.0.0-beta.4），稳定版需等待正式发布。",
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "ToolsGCP",
+  "taglineEn": "A curated collection of useful software and websites, avoiding pirated or infected downloads",
+  "descriptionEn": "A curated collection of practical software and websites across the web, avoiding pirated and infected downloads. Recommended by the founder of ClassSoftwareHub.",
+  "noticeEn": "The current submission is a pre-release (v1.0.0-beta.4); please wait for the stable release.",
+  "systemEn": "Windows"
 }

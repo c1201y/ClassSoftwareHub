@@ -11,7 +11,9 @@
   "version": "v2.4.0",
   "size": "25MB",
   "system": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://b23.tv/1MfOimB",
   "github": "https://github.com/HelloGaoo/SeevvoDownloader",
   "author": "HelloGaoo",
@@ -19,8 +21,10 @@
   "downloads": [
     {
       "platform": "网盘下载(官方下载链接)",
-      "url": "https://wwbrf.lanzoul.com/tp/i4rXK3j22vve?webtp=ADEFZQ9rD2pTMwFjBWQHPlEzDjkDIFRkADBTYAFrUGEAMlQzDGcEZActBWJQPFdlViJTZFM5U2JSe1RjUD4AMQAuBWMPag9iU3kBZAVpB2JROA47AzpUZgAwUzcBO1BhAGJUNwxnBGEHZwU2UD1XN1ZqU2VTNFNlUmVUZlA6AGcAMgVqD2YPa1M1ASsFYQ_c_c"
+      "url": "https://wwbrf.lanzoul.com/tp/i4rXK3j22vve?webtp=ADEFZQ9rD2pTMwFjBWQHPlEzDjkDIFRkADBTYAFrUGEAMlQzDGcEZActBWJQPFdlViJTZFM5U2JSe1RjUD4AMQAuBWMPag9iU3kBZAVpB2JROA47AzpUZgAwUzcBO1BhAGJUNwxnBGEHZwU2UD1XN1ZqU2VTNFNlUmVUZlA6AGcAMgVqD2YPa1M1ASsFYQ_c_c",
+      "platformEn": "Cloud drive (official download link)"
     }
   ],
-  "sort": 27
+  "sort": 27,
+  "systemEn": "Windows"
 }

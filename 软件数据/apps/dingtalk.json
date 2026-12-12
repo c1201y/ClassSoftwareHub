@@ -11,14 +11,18 @@
   "version": "9.0.1",
   "size": "约 294 MB",
   "system": "Windows 7+",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.dingtalk.com/",
   "author": "阿里巴巴",
   "downloads": [
     {
       "platform": "该应用更新频繁，其他版本下载故引导至官网",
-      "url": "https://www.dingtalk.com/download"
+      "url": "https://www.dingtalk.com/download",
+      "platformEn": "This app updates frequently; other versions are redirected to the official site"
     }
   ],
-  "sort": 39
+  "sort": 39,
+  "systemEn": "Windows 7+"
 }

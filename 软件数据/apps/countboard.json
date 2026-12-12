@@ -11,7 +11,9 @@
   "size": "约 18 MB",
   "system": "Windows（64 位）",
   "systemEn": "Windows (64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "github": "https://github.com/Gaoyongxian666/CountBoard",
   "author": "Gaoyongxian666",
   "downloads": [
@@ -19,8 +21,11 @@
       "platform": "Windows 安装版",
       "note": "CountBoard_1.3.0.2.exe",
       "size": "17.7 MB",
-      "url": "https://github.com/Gaoyongxian666/CountBoard/releases/download/V1.3.0.2/CountBoard_1.3.0.2.exe"
+      "url": "https://github.com/Gaoyongxian666/CountBoard/releases/download/V1.3.0.2/CountBoard_1.3.0.2.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "CountBoard_1.3.0.2.exe"
     }
   ],
-  "sort": 14
+  "sort": 14,
+  "nameEn": "CountBoard"
 }

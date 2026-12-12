@@ -17,7 +17,8 @@
   "downloads": [
     {
       "platform": "Windows x64 安装版",
-      "url": "oss://releases/2026/11/mwfuy6ny-0iinbx-鸿合投屏_发送端_windows_316-20261030013709979.exe"
+      "url": "oss://releases/2026/11/mwfuy6ny-0iinbx-鸿合投屏_发送端_windows_316-20261030013709979.exe",
+      "platformEn": "Windows x64 Installer"
     }
   ],
   "sort": 99,

@@ -10,7 +10,11 @@
   "version": "",
   "size": "",
   "system": "Windows / macOS / Linux",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
   "website": "https://www.python.org/downloads/",
   "github": "",
   "author": "Python Software Foundation",
@@ -18,8 +22,12 @@
     {
       "platform": "无平台限制",
       "size": "视版本变化",
-      "url": "https://www.python.org/downloads/"
+      "url": "https://www.python.org/downloads/",
+      "platformEn": "No platform restriction"
     }
   ],
-  "sort": 80
+  "sort": 80,
+  "nameEn": "Python",
+  "taglineEn": "Python",
+  "systemEn": "Windows / macOS / Linux"
 }

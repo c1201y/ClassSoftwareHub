@@ -10,7 +10,11 @@
   "version": "2.1.0.1",
   "size": "60 MB+",
   "system": "Windows 10/11（x86 / x64 / ARM64）、macOS、Linux",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
   "website": "https://www.classisland.tech/",
   "github": "https://github.com/ClassIsland/ClassIsland",
   "author": "ClassIsland",
@@ -20,71 +24,93 @@
       "platform": "Windows x64 selfContained",
       "note": "主流 64 位系统，含运行时，推荐下载这个！",
       "size": "126 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_selfContained_folder.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_selfContained_folder.zip",
+      "platformEn": "Windows x64 selfContained",
+      "noteEn": "Mainstream 64-bit systems, includes runtime — recommended!"
     },
     {
       "platform": "Windows x86 selfContained",
       "note": "适用于老旧 32 位系统，含运行时",
       "size": "120 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_selfContained_folder.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_selfContained_folder.zip",
+      "platformEn": "Windows x86 selfContained",
+      "noteEn": "For older 32-bit systems, includes runtime"
     },
     {
       "platform": "Windows x64 full_folder",
       "note": "64 位 Windows 系统，不含运行时",
       "size": "64.8 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_full_folder.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_full_folder.zip",
+      "platformEn": "Windows x64 full_folder",
+      "noteEn": "64-bit Windows, without runtime"
     },
     {
       "platform": "Windows x86 full_folder",
       "note": "32 位 Windows 系统，不含运行时",
       "size": "64 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_full_folder.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_full_folder.zip",
+      "platformEn": "Windows x86 full_folder",
+      "noteEn": "32-bit Windows, without runtime"
     },
     {
       "platform": "Windows ARM selfContained",
       "note": "Windows on ARM，含运行时",
       "size": "120 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_selfContained_folder.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_selfContained_folder.zip",
+      "platformEn": "Windows ARM selfContained",
+      "noteEn": "Windows on ARM, includes runtime"
     },
     {
       "platform": "Windows ARM full_folder",
       "note": "Windows on ARM，不含运行时",
       "size": "63.5 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_full_folder.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_full_folder.zip",
+      "platformEn": "Windows ARM full_folder",
+      "noteEn": "Windows on ARM, without runtime"
     },
     {
       "platform": "MacOS x64",
       "note": "MacOS 版本",
       "size": "91.6 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_macos_x64_selfContained_pkg.pkg"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_macos_x64_selfContained_pkg.pkg",
+      "platformEn": "MacOS x64",
+      "noteEn": "macOS version"
     },
     {
       "platform": "MacOS arm64",
       "note": "MacOS 版本",
       "size": "90.1 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_macos_arm64_selfContained_pkg.pkg"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_macos_arm64_selfContained_pkg.pkg",
+      "platformEn": "MacOS arm64",
+      "noteEn": "macOS version"
     },
     {
       "platform": "Linux x64 含运行时",
       "size": "88.5 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_x64_selfContained_folder.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_x64_selfContained_folder.zip",
+      "platformEn": "Linux x64 with runtime"
     },
     {
       "platform": "Linux arm64 含运行时",
       "size": "86 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_arm64_selfContained_folder.zip"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_arm64_selfContained_folder.zip",
+      "platformEn": "Linux arm64 with runtime"
     },
     {
       "platform": "Linux x64 便携版",
       "size": "64.9 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_x64_selfContained_deb.deb"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_x64_selfContained_deb.deb",
+      "platformEn": "Linux x64 Portable"
     },
     {
       "platform": "Linux arm64 便携版",
       "size": "62 MB",
-      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_arm64_selfContained_deb.deb"
+      "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_arm64_selfContained_deb.deb",
+      "platformEn": "Linux arm64 Portable"
     }
   ],
   "sort": 0,
-  "维护备注": "⚠️ 注意：ClassIsland 分多个平台/架构，官方发布包含 x64 / x86 / ARM64， 且同时提供「安装版」和「便携版」（便携版免安装，适合教室大屏直接解压使用）。 下面按官方发布格式列出，url 请分别填入对应架构的直链。"
+  "维护备注": "⚠️ 注意：ClassIsland 分多个平台/架构，官方发布包含 x64 / x86 / ARM64， 且同时提供「安装版」和「便携版」（便携版免安装，适合教室大屏直接解压使用）。 下面按官方发布格式列出，url 请分别填入对应架构的直链。",
+  "nameEn": "ClassIsland",
+  "systemEn": "Windows 10/11 (x86 / x64 / ARM64), macOS, Linux"
 }

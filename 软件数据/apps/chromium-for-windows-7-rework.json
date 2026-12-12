@@ -17,17 +17,23 @@
       "platform": "Windows 32 位",
       "note": "mini_installer.exe",
       "size": "115.9 MB",
-      "url": "https://github.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK/releases/download/160.0.8166.0/mini_installer.exe"
+      "url": "https://github.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK/releases/download/160.0.8166.0/mini_installer.exe",
+      "platformEn": "Windows 32-bit",
+      "noteEn": "mini_installer.exe"
     },
     {
       "platform": "Windows 64 位",
       "note": "mini_installer_x64.exe",
       "size": "131.0 MB",
-      "url": "https://github.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK/releases/download/160.0.8166.0/mini_installer_x64.exe"
+      "url": "https://github.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK/releases/download/160.0.8166.0/mini_installer_x64.exe",
+      "platformEn": "Windows 64-bit",
+      "noteEn": "mini_installer_x64.exe"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "Chromium-for-windows-7-REWORK",
+  "systemEn": "Windows"
 }

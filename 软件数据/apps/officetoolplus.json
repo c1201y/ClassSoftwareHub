@@ -11,7 +11,9 @@
   "size": "10 MB ~ 78 MB",
   "system": "Windows 7+",
   "systemEn": "Windows 7+",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.officetool.plus/zh-cn/",
   "github": "https://github.com/YerongAI/Office-Tool",
   "author": "YerongAI",
@@ -23,7 +25,9 @@
       "size": "77.7 MB",
       "kind": "file",
       "hash": "91fa23e06334836b6864d0df26390264792baf9bfc74b78a34ec36292f213250",
-      "url": "https://github.com/YerongAI/Office-Tool/releases/download/v11.9.15.0/Office_Tool_with_runtime_v11.9.15.0_x64.zip"
+      "url": "https://github.com/YerongAI/Office-Tool/releases/download/v11.9.15.0/Office_Tool_with_runtime_v11.9.15.0_x64.zip",
+      "platformEn": "Windows x64 with runtime (recommended)",
+      "noteEn": "Bundles the .NET runtime, unzip and run; the official site also offers a 7z build and other mirrors"
     },
     {
       "platform": "Windows x64 精简版",
@@ -31,14 +35,19 @@
       "size": "10.3 MB",
       "kind": "file",
       "hash": "58a359104d99f39f001adeb7aec4c92f998250b3fc176c5fa3622f610b6ac19d",
-      "url": "https://github.com/YerongAI/Office-Tool/releases/download/v11.9.15.0/Office_Tool_v11.9.15.0_x64.zip"
+      "url": "https://github.com/YerongAI/Office-Tool/releases/download/v11.9.15.0/Office_Tool_v11.9.15.0_x64.zip",
+      "platformEn": "Windows x64 Lite",
+      "noteEn": "No runtime included, smaller; choose this if the system already has .NET"
     },
     {
       "platform": "官网介绍 / 下载页",
       "note": "有多条国内镜像源，官网下载慢时可以走这里",
       "kind": "page",
-      "url": "https://www.officetool.plus/zh-cn/introduction/download.html"
+      "url": "https://www.officetool.plus/zh-cn/introduction/download.html",
+      "platformEn": "Official intro / download page",
+      "noteEn": "Multiple domestic mirrors; use these when the official site is slow"
     }
   ],
-  "sort": 34
+  "sort": 34,
+  "nameEn": "Office Tool Plus"
 }

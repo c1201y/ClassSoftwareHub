@@ -24,19 +24,25 @@
       "platform": "安装版（64 位）",
       "note": "推荐；常规 64 位系统选这个",
       "size": "11 MB",
-      "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WIN64.exe"
+      "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WIN64.exe",
+      "platformEn": "Installer (64-bit)",
+      "noteEn": "Recommended; choose this for regular 64-bit systems"
     },
     {
       "platform": "安装版（32 位）",
       "note": "老机器 / 32 位系统用",
       "size": "8.3 MB",
-      "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WINDOWS.exe"
+      "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WINDOWS.exe",
+      "platformEn": "Installer (32-bit)",
+      "noteEn": "For older machines / 32-bit systems"
     },
     {
       "platform": "便携版（64 位）",
       "note": "免安装，解压即用",
       "size": "16 MB",
-      "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip_portable-11.5.0.WIN64.zip"
+      "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip_portable-11.5.0.WIN64.zip",
+      "platformEn": "Portable (64-bit)",
+      "noteEn": "No installation needed, unzip and run"
     }
   ],
   "sort": 49

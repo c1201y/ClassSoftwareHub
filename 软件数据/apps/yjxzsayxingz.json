@@ -12,14 +12,17 @@
   "size": "353.7MB",
   "system": "Windows系统(一般建议Windows10)",
   "systemEn": "Windows (Windows 10 recommended)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.hik-cloud.com/teach-prepare-web/download.html#/download",
   "author": "海康威视",
   "downloads": [
     {
       "platform": "Windows安装版",
       "size": "353.7MB",
-      "url": "https://yunmdload.hik-cloud.com/teach/download/cvtNew/setupPackage/V1.26.4/CloudviewTeach_V1.26.4.exe"
+      "url": "https://yunmdload.hik-cloud.com/teach/download/cvtNew/setupPackage/V1.26.4/CloudviewTeach_V1.26.4.exe",
+      "platformEn": "Windows Installer"
     }
   ],
   "sort": 29

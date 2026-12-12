@@ -22,20 +22,28 @@
       "platform": "Windows x64 安装版",
       "note": "LightC_2.16.11_x64-setup.exe",
       "size": "5.8 MB",
-      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.4/LightC_2.19.4_x64-setup.exe"
+      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.4/LightC_2.19.4_x64-setup.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "LightC_2.16.11_x64-setup.exe"
     },
     {
       "platform": "其他 x64 便携版",
       "note": "LightC_portable_x64_v2.16.11.zip",
       "size": "7.8 MB",
-      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.4/LightC_portable_x64_v2.19.4.zip"
+      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.4/LightC_portable_x64_v2.19.4.zip",
+      "platformEn": "Other x64 Portable",
+      "noteEn": "LightC_portable_x64_v2.16.11.zip"
     },
     {
       "platform": "Windows x64 离线安装版",
       "note": "LightC_webview2_offline_x64_v2.16.11.exe（可在离线时安装）",
       "size": "290 MB",
-      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.4/LightC_webview2_offline_x64_v2.19.4.exe"
+      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.4/LightC_webview2_offline_x64_v2.19.4.exe",
+      "platformEn": "Windows x64 offline installer",
+      "noteEn": "LightC_webview2_offline_x64_v2.16.11.exe (installable offline)"
     }
   ],
-  "sort": 67
+  "sort": 67,
+  "nameEn": "light-c",
+  "systemEn": "Windows"
 }

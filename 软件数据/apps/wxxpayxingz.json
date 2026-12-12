@@ -12,7 +12,9 @@
   "size": "约 130 MB",
   "system": "Windows XP 及以上",
   "systemEn": "Windows XP and later",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://pc.qq.com/detail/9/detail_27349.html",
   "author": "腾讯",
   "downloads": [
@@ -20,7 +22,9 @@
       "platform": "Windows安装版",
       "note": "腾讯官方 CDN 稳定地址，无需签名、不会过期",
       "size": "130.4MB",
-      "url": "https://dldir1.qq.com/weixin/Windows/WeChat_for_XP_SP3_To_Vista.exe"
+      "url": "https://dldir1.qq.com/weixin/Windows/WeChat_for_XP_SP3_To_Vista.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "Stable official Tencent CDN address that needs no signature and never expires"
     }
   ],
   "sort": 36

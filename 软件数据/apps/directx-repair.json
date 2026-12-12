@@ -12,32 +12,42 @@
   "size": "116 MB（7z）/ 198 MB（zip）",
   "system": "Windows XP ~ 11（32 / 64 位）",
   "systemEn": "Windows XP ~ 11 (32 / 64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.zysoftware.top/post/10.html",
   "downloads": [
     {
       "platform": "增强版（蓝奏云）",
       "note": "推荐；自带离线数据包，断网也能修复。官方发布页：zysoftware.top/post/10.html",
       "size": "116 MB",
-      "url": "https://zhangyue667.lanzouh.com/DirectXRepairEnhanced"
+      "url": "https://zhangyue667.lanzouh.com/DirectXRepairEnhanced",
+      "platformEn": "Enhanced (Lanzou Cloud)",
+      "noteEn": "Recommended; bundled offline data package, works without internet. Official release page: zysoftware.top/post/10.html"
     },
     {
       "platform": "标准版（蓝奏云）",
       "note": "体积更小；C++ 组件需联网下载",
       "size": "30.7 MB",
-      "url": "https://zhangyue667.lanzouh.com/DirectXRepair"
+      "url": "https://zhangyue667.lanzouh.com/DirectXRepair",
+      "platformEn": "Standard (Lanzou Cloud)",
+      "noteEn": "Smaller download; the C++ component is downloaded online"
     },
     {
       "platform": "增强版（百度网盘）",
       "note": "提取码：rty6；蓝奏云打不开时用这个",
       "size": "198 MB",
-      "url": "https://pan.baidu.com/s/1CcqrsALafsSf4OCGC2FlXA?pwd=rty6"
+      "url": "https://pan.baidu.com/s/1CcqrsALafsSf4OCGC2FlXA?pwd=rty6",
+      "platformEn": "Enhanced (Baidu Netdisk)",
+      "noteEn": "Access code: rty6; use this when Lanzou Cloud is unreachable"
     },
     {
       "platform": "官方发布页",
       "note": "作者 VBcom 官网，可查最新版号与校验值（还有在线修复版等）",
       "size": "官网页面",
-      "url": "https://www.zysoftware.top/post/10.html"
+      "url": "https://www.zysoftware.top/post/10.html",
+      "platformEn": "Official release page",
+      "noteEn": "Author VBcom's official site: latest version and checksums (plus an online repair build)"
     }
   ],
   "sort": 52

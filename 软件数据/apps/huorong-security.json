@@ -18,7 +18,9 @@
     {
       "platform": "Windows x64 安装版（官方直链）",
       "note": "官网下载入口的固定地址，会自动 301 到当前最新版；64 位系统选这条",
-      "url": "https://www.huorong.cn/product/downloadHr60.php?pro=hr60&plat=x64UrlAll"
+      "url": "https://www.huorong.cn/product/downloadHr60.php?pro=hr60&plat=x64UrlAll",
+      "platformEn": "Windows x64 Installer (Official direct link)",
+      "noteEn": "Fixed official download address that 301-redirects to the current latest build; choose this for 64-bit systems"
     }
   ],
   "sort": 59

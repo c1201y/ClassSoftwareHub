@@ -15,12 +15,19 @@
       "platform": "Windows x64 便携版",
       "note": "MyComputerManager-x64.exe",
       "size": "2.1 MB",
-      "url": "https://github.com/1357310795/MyComputerManager/releases/download/v1.03/MyComputerManager-x64.exe"
+      "url": "https://github.com/1357310795/MyComputerManager/releases/download/v1.03/MyComputerManager-x64.exe",
+      "platformEn": "Windows x64 Portable",
+      "noteEn": "MyComputerManager-x64.exe"
     }
   ],
   "sort": 99,
   "notice": "软件日期2022-可能不支持win7及其他旧版系统-请验证后使用",
   "platforms": [
     "windows"
-  ]
+  ],
+  "nameEn": "MyComputerManager",
+  "taglineEn": "Manage the stubborn shortcuts in \"This PC\" (including the sidebar) and add your own",
+  "descriptionEn": "Manage the stubborn shortcuts in \"This PC\" (including the sidebar) and add your own such shortcuts.",
+  "noticeEn": "Released in 2022 — Windows 7 and other old systems may not be supported. Please verify before use.",
+  "systemEn": "Windows"
 }

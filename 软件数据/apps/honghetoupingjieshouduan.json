@@ -17,7 +17,8 @@
   "downloads": [
     {
       "platform": "Windows x64 安装版",
-      "url": "https://cast.hitecloud.cn/"
+      "url": "https://cast.hitecloud.cn/",
+      "platformEn": "Windows x64 Installer"
     }
   ],
   "sort": 99,

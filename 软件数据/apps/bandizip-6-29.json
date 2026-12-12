@@ -10,7 +10,9 @@
   "version": "6.29",
   "size": "约 7 MB",
   "system": "Windows 7 ~ 11",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.bandisoft.com/",
   "author": "Bandisoft",
   "downloads": [
@@ -19,8 +21,12 @@
       "note": "最后一个官方无广告版，强烈推荐收藏",
       "size": "约 7 MB",
       "kind": "file",
-      "url": "https://it.bandisoft.com/bandizip/dl.php?old"
+      "url": "https://it.bandisoft.com/bandizip/dl.php?old",
+      "platformEn": "Windows Installer",
+      "noteEn": "The last official ad-free build — strongly recommended to keep"
     }
   ],
-  "sort": 50
+  "sort": 50,
+  "nameEn": "Bandizip 6.29",
+  "systemEn": "Windows 7 ~ 11"
 }

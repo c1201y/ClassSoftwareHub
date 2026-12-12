@@ -15,9 +15,15 @@
       "platform": "文件",
       "note": "该版本为 v1204 新版请去原作者仓库查看 我(上传者MIRU)并没有对文件进行改动",
       "size": "9MB",
-      "url": "oss://upload/2026/12/mxh422j6-p4fug8-V261204.zip"
+      "url": "oss://upload/2026/12/mxh422j6-p4fug8-V261204.zip",
+      "platformEn": "File",
+      "noteEn": "This is the new v1204 build; please check the original author's repository. I (uploader MIRU) have not modified the files."
     }
   ],
   "sort": 99,
-  "notice": "该版本为 v1204 新版请自己去原作者仓库下载 我(上传者MIRU)并没有对文件进行改动"
+  "notice": "该版本为 v1204 新版请自己去原作者仓库下载 我(上传者MIRU)并没有对文件进行改动",
+  "nameEn": "LX / IKUN Music Sources",
+  "taglineEn": "Music source files for LX Music & IKUN Music",
+  "descriptionEn": "Music source collection for LX Music & IKUN Music, from GitHub: https://github.com/Macrohard0001/lx-ikun-music-sources",
+  "noticeEn": "This is the new v1204 build. Please download from the original author's repository; I (uploader MIRU) have not modified any files."
 }

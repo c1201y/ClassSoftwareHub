@@ -9,7 +9,9 @@
   "descriptionEn": "Decorate everything with a custom launcher!",
   "version": "V4.0",
   "system": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "github": "https://github.com/SRInternet-Studio/Seewo-Custom_Start",
   "author": "SRInternet-Studio",
   "downloads": [
@@ -17,8 +19,12 @@
       "platform": "Windows 安装版",
       "note": "SeewoStart-Installer.exe",
       "size": "121 MB",
-      "url": "https://github.com/SRInternet-Studio/Seewo-Custom_Start/releases/download/V4.0/SeewoStart-Installer.exe"
+      "url": "https://github.com/SRInternet-Studio/Seewo-Custom_Start/releases/download/V4.0/SeewoStart-Installer.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "SeewoStart-Installer.exe"
     }
   ],
-  "sort": 30
+  "sort": 30,
+  "nameEn": "Seewo-Custom_Start",
+  "systemEn": "Windows"
 }

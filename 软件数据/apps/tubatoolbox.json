@@ -27,25 +27,33 @@
       "platform": "安装版（x64）",
       "note": "推荐；自带完整工具集，安装即用",
       "size": "284 MB",
-      "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Setup_1.9.3_x64.exe"
+      "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Setup_1.9.3_x64.exe",
+      "platformEn": "Installer (x64)",
+      "noteEn": "Recommended; bundles the full toolset, ready after installation"
     },
     {
       "platform": "便携版（x64）",
       "note": "免安装，解压即用",
       "size": "381 MB",
-      "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Portable_1.9.3_x64.zip"
+      "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Portable_1.9.3_x64.zip",
+      "platformEn": "Portable (x64)",
+      "noteEn": "No installation needed, unzip and run"
     },
     {
       "platform": "精简版（x64）",
       "note": "内置工具较少，体积更小",
       "size": "203 MB",
-      "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Lite_1.9.3_x64.zip"
+      "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Lite_1.9.3_x64.zip",
+      "platformEn": "Lite (x64)",
+      "noteEn": "Fewer built-in tools, smaller size"
     },
     {
       "platform": "安装版（ARM64）",
       "note": "ARM 设备（骁龙本等）选这个",
       "size": "276 MB",
-      "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Setup_1.9.3_arm64.exe"
+      "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Setup_1.9.3_arm64.exe",
+      "platformEn": "Installer (ARM64)",
+      "noteEn": "Choose this for ARM devices (Snapdragon laptops, etc.)"
     }
   ],
   "sort": 72

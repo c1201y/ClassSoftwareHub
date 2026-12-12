@@ -11,7 +11,10 @@
   "descriptionEn": "Free, open-source, offline OCR software. It supports screenshots and batch image import, PDF recognition, watermark/header/footer exclusion, and scanning or generating QR codes. Multilingual libraries are included.",
   "version": "v2.1.5",
   "system": "Windows / Linux",
-  "platforms": ["windows", "linux"],
+  "platforms": [
+    "windows",
+    "linux"
+  ],
   "github": "https://github.com/hiroi-sora/Umi-OCR",
   "author": "hiroi-sora",
   "license": "MIT",
@@ -20,20 +23,28 @@
       "platform": "Linux XZ",
       "note": "Umi-OCR_Linux_Paddle_2.1.5.tar.xz",
       "size": "265 MB",
-      "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v2.1.5/Umi-OCR_Linux_Paddle_2.1.5.tar.xz"
+      "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v2.1.5/Umi-OCR_Linux_Paddle_2.1.5.tar.xz",
+      "platformEn": "Linux XZ",
+      "noteEn": "Umi-OCR_Linux_Paddle_2.1.5.tar.xz"
     },
     {
       "platform": "Windows 安装版",
       "note": "Umi-OCR_Paddle_v2.1.5.7z.exe",
       "size": "128 MB",
-      "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v2.1.5/Umi-OCR_Paddle_v2.1.5.7z.exe"
+      "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v2.1.5/Umi-OCR_Paddle_v2.1.5.7z.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "Umi-OCR_Paddle_v2.1.5.7z.exe"
     },
     {
       "platform": "Windows 安装版",
       "note": "Umi-OCR_Rapid_v2.1.5.7z.exe",
       "size": "98.6 MB",
-      "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v2.1.5/Umi-OCR_Rapid_v2.1.5.7z.exe"
+      "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v2.1.5/Umi-OCR_Rapid_v2.1.5.7z.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "Umi-OCR_Rapid_v2.1.5.7z.exe"
     }
   ],
-  "sort": 77
+  "sort": 77,
+  "nameEn": "Umi-OCR",
+  "systemEn": "Windows / Linux"
 }

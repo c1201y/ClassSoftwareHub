@@ -10,7 +10,9 @@
   "version": "17ac32f",
   "size": "41 MB",
   "system": "Windows",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "",
   "github": "https://github.com/Aero8m/ClassTopLand",
   "author": "Aero8m",
@@ -20,8 +22,11 @@
       "platform": "Windows x64 安装版",
       "size": "41.1 MB",
       "url": "https://github.com/Aero8m/ClassTopLand/releases/download/17ac32f/ClassTopLand-setup_build_17ac32f-amd64.exe",
-      "kind": "file"
+      "kind": "file",
+      "platformEn": "Windows x64 Installer"
     }
   ],
-  "sort": 8
+  "sort": 8,
+  "nameEn": "ClassTopLand",
+  "systemEn": "Windows"
 }

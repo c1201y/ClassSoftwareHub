@@ -17,24 +17,30 @@
   "downloads": [
     {
       "platform": "wiliwili-Windows-arm64.zip",
-      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-arm64.zip"
+      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-arm64.zip",
+      "platformEn": "wiliwili-Windows-arm64.zip"
     },
     {
       "platform": "wiliwili-Windows-x86-OldGPU.zip",
-      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86-OldGPU.zip"
+      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86-OldGPU.zip",
+      "platformEn": "wiliwili-Windows-x86-OldGPU.zip"
     },
     {
       "platform": "wiliwili-Windows-x86.zip",
-      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86.zip"
+      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86.zip",
+      "platformEn": "wiliwili-Windows-x86.zip"
     },
     {
       "platform": "wiliwili-Windows-x86_64-OldGPU.zip",
-      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86_64-OldGPU.zip"
+      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86_64-OldGPU.zip",
+      "platformEn": "wiliwili-Windows-x86_64-OldGPU.zip"
     },
     {
       "platform": "wiliwili-Windows-x86_64.zip",
-      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86_64.zip"
+      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86_64.zip",
+      "platformEn": "wiliwili-Windows-x86_64.zip"
     }
   ],
-  "sort": 121
+  "sort": 121,
+  "nameEn": "wiliwili"
 }

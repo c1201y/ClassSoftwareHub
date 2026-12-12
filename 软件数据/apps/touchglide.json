@@ -20,8 +20,12 @@
       "platform": "Windows 安装版",
       "note": "TouchGlide.exe",
       "size": "1.0 MB",
-      "url": "https://github.com/likangxian1007/TouchGlide/releases/download/v0.1.0/TouchGlide.exe"
+      "url": "https://github.com/likangxian1007/TouchGlide/releases/download/v0.1.0/TouchGlide.exe",
+      "platformEn": "Windows Installer",
+      "noteEn": "TouchGlide.exe"
     }
   ],
-  "sort": 99
+  "sort": 99,
+  "nameEn": "TouchGlide",
+  "systemEn": "Windows"
 }

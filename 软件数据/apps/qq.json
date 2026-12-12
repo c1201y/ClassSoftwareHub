@@ -20,8 +20,11 @@
       "platform": "Windows 安装版",
       "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_x64.exe",
       "kind": "file",
-      "size": "319 MB"
+      "size": "319 MB",
+      "platformEn": "Windows Installer"
     }
   ],
-  "sort": 38
+  "sort": 38,
+  "nameEn": "QQ",
+  "systemEn": "Windows 7+"
 }

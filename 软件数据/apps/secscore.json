@@ -11,7 +11,12 @@
   "size": "约 5 MB ~ 79 MB（视平台）",
   "system": "Windows 10/11（x64）、macOS（Intel）、Linux（x64）、Android",
   "systemEn": "Windows 10/11 (x64), macOS (Intel), Linux (x64), Android",
-  "platforms": ["windows", "macos", "linux", "android"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
   "website": "https://secscore.sectl.cn",
   "github": "https://github.com/SECTL/SecScore",
   "author": "SECTL",
@@ -24,56 +29,73 @@
       "note": "主流 64 位系统，推荐下载这个",
       "size": "4.8 MB",
       "hash": "51EF95F5D75E68344334B44B9F779ED2D66691455268AC6D5B38CF29577E5408",
-      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_x64-setup.exe"
+      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_x64-setup.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "Mainstream 64-bit systems — recommended"
     },
     {
       "platform": "Windows x64 MSI 安装包",
       "note": "适合机房 / 多机批量部署",
       "size": "6.5 MB",
       "hash": "264E172F3243947DAA13376832FCDA14263099CB08594601563C38B40ED6CA72",
-      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_x64_en-US.msi"
+      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_x64_en-US.msi",
+      "platformEn": "Windows x64 MSI Installer",
+      "noteEn": "Suitable for computer labs / multi-machine bulk deployment"
     },
     {
       "platform": "macOS（.dmg）",
       "note": "Intel 版；Apple 芯片需 Rosetta 转译运行",
       "size": "6.1 MB",
       "hash": "022109ACDE23FFD427CE4D5D5E8DB2F634422B72D9C990498124124593F8C9BA",
-      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_x64.dmg"
+      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_x64.dmg",
+      "platformEn": "macOS（.dmg）",
+      "noteEn": "Intel build; Apple silicon requires Rosetta"
     },
     {
       "platform": "Android（APK）",
       "note": "通用安装包，安卓手机 / 平板",
       "size": "39.9 MB",
       "hash": "41E213BBD8AA0EA8F6CA812A78BDF5D8B48FC07CF057F52956B1224BD1950318",
-      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/app-universal-release.apk"
+      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/app-universal-release.apk",
+      "platformEn": "Android（APK）",
+      "noteEn": "Universal package for Android phones / tablets"
     },
     {
       "platform": "Linux x64（.deb）",
       "note": "Debian / Ubuntu 等，双击安装",
       "size": "6.3 MB",
       "hash": "18133C25AD9ABD0E353D04A38A4C2706FB4C623AB96907EEC9D7970486F30ECD",
-      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_amd64.deb"
+      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_amd64.deb",
+      "platformEn": "Linux x64（.deb）",
+      "noteEn": "Debian / Ubuntu, etc.; double-click to install"
     },
     {
       "platform": "Linux x64（.rpm）",
       "note": "Fedora / openSUSE 等",
       "size": "6.3 MB",
       "hash": "494937E2C0A312A3E4838018D1D0F38ED955D3A4CD6EB9B4535E623DFE4A312B",
-      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore-1.0.0-1.x86_64.rpm"
+      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore-1.0.0-1.x86_64.rpm",
+      "platformEn": "Linux x64（.rpm）",
+      "noteEn": "Fedora / openSUSE, etc."
     },
     {
       "platform": "Linux x64（.AppImage）",
       "note": "免安装，赋予执行权限后直接运行",
       "size": "75.6 MB",
       "hash": "8A832ABD31A3B5DB755F6205F48C65F06BA9347AFFC9579D5589B0A766805B06",
-      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_amd64.AppImage"
+      "url": "https://stk.sectl.cn/d/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/SecScore_1.0.0_amd64.AppImage",
+      "platformEn": "Linux x64（.AppImage）",
+      "noteEn": "No installation; grant execute permission and run"
     },
     {
       "platform": "全部平台 / 更多版本",
       "note": "网页：镜像目录（可浏览全部文件；注意 v1.0.x 目录为未发布的草稿构建，无法下载）。GitHub 原站：github.com/SECTL/SecScore/releases",
-      "url": "https://stk.sectl.cn/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/"
+      "url": "https://stk.sectl.cn/SecScore/%E6%80%9D%E6%8B%93%E5%88%9B%E8%81%94%20Gihub%20%E9%95%9C%E5%83%8F%E6%BA%90/v0.9.0/",
+      "platformEn": "All platforms / more versions",
+      "noteEn": "Web: mirror directory (browse all files; note the v1.0.x folder contains unpublished draft builds and cannot be downloaded). GitHub: github.com/SECTL/SecScore/releases"
     }
   ],
   "sort": 14,
-  "维护备注": "信息采集于 2026-09-14。官网 https://secscore.sectl.cn（VitePress 英文文档站，无版本号）；GitHub SECTL/SecScore（GPL-3.0，约 20 stars，默认分支 main，最后推送 2026-09-11）。公开 release 只有 v0.9.0（Latest，2026-03-28）与 v0.0.2（2026-03-29）；v0.9.0 的资源文件名却标的是 1.0.0，属 SECTL CI 命名习惯，非站点写错。⚠️ 镜像站 /SecScore/思拓创联 Gihub 镜像源/ 下另有 v1.0.0 / v1.0.2 / v1.0.3 / v1.0.4 目录，但其上游 raw_url 指向 GitHub 草稿 release（releases/download/untagged-0513251378121e56fc17/...），实测 404 无法下载，故一律不收录；将来若官方正式发布 1.0.x，再把 TAG 与 SHA256 换掉即可。下载链接为思拓创联 GitHub 镜像源（stk.sectl.cn），形式 https://stk.sectl.cn/d/SecScore/思拓创联 Gihub 镜像源/v0.9.0/<文件名>（「/d/」是下载端点，必需）。体积取自镜像文件字节数；SHA256 取自 GitHub release 页面自动摘要。图标取自仓库 src-tauri/icons/128x128.png（128×128 PNG，实测可访问）。同类 SECTL 软件：SecRandom（站内已有）。"
+  "维护备注": "信息采集于 2026-09-14。官网 https://secscore.sectl.cn（VitePress 英文文档站，无版本号）；GitHub SECTL/SecScore（GPL-3.0，约 20 stars，默认分支 main，最后推送 2026-09-11）。公开 release 只有 v0.9.0（Latest，2026-03-28）与 v0.0.2（2026-03-29）；v0.9.0 的资源文件名却标的是 1.0.0，属 SECTL CI 命名习惯，非站点写错。⚠️ 镜像站 /SecScore/思拓创联 Gihub 镜像源/ 下另有 v1.0.0 / v1.0.2 / v1.0.3 / v1.0.4 目录，但其上游 raw_url 指向 GitHub 草稿 release（releases/download/untagged-0513251378121e56fc17/...），实测 404 无法下载，故一律不收录；将来若官方正式发布 1.0.x，再把 TAG 与 SHA256 换掉即可。下载链接为思拓创联 GitHub 镜像源（stk.sectl.cn），形式 https://stk.sectl.cn/d/SecScore/思拓创联 Gihub 镜像源/v0.9.0/<文件名>（「/d/」是下载端点，必需）。体积取自镜像文件字节数；SHA256 取自 GitHub release 页面自动摘要。图标取自仓库 src-tauri/icons/128x128.png（128×128 PNG，实测可访问）。同类 SECTL 软件：SecRandom（站内已有）。",
+  "nameEn": "SecScore"
 }

@@ -12,7 +12,12 @@
   "size": "",
   "system": "Windows / macOS / Linux / Android",
   "systemEn": "Windows / macOS / Linux / Android",
-  "platforms": ["windows", "macos", "linux", "android"],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
   "website": "",
   "github": "https://github.com/ShiGuangSchedule/shiguangschedule",
   "author": "ShiGuangSchedule",
@@ -22,31 +27,41 @@
       "platform": "Android ARM64（APK）",
       "note": "shiguangschedule-v2.1.0-arm64-v8a-release.apk",
       "size": "5.2 MB",
-      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-arm64-v8a-release.apk"
+      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-arm64-v8a-release.apk",
+      "platformEn": "Android ARM64（APK）",
+      "noteEn": "shiguangschedule-v2.1.0-arm64-v8a-release.apk"
     },
     {
       "platform": "Linux x64（.deb）",
       "note": "shiguangschedule-v2.1.0-linux-x64-release.deb",
       "size": "71.9 MB",
-      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-linux-x64-release.deb"
+      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-linux-x64-release.deb",
+      "platformEn": "Linux x64（.deb）",
+      "noteEn": "shiguangschedule-v2.1.0-linux-x64-release.deb"
     },
     {
       "platform": "macOS（Apple 芯片）（磁盘映像）",
       "note": "shiguangschedule-v2.1.0-macos-arm64-release.dmg",
       "size": "87.3 MB",
-      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-macos-arm64-release.dmg"
+      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-macos-arm64-release.dmg",
+      "platformEn": "macOS (Apple silicon) (disk image)",
+      "noteEn": "shiguangschedule-v2.1.0-macos-arm64-release.dmg"
     },
     {
       "platform": "Windows x64 安装版",
       "note": "shiguangschedule-v2.1.0-windows-x64-release.exe",
       "size": "78.4 MB",
-      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-windows-x64-release.exe"
+      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-windows-x64-release.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "shiguangschedule-v2.1.0-windows-x64-release.exe"
     },
     {
       "platform": "Windows x64（MSI 安装版）",
       "note": "shiguangschedule-v2.1.0-windows-x64-release.msi",
       "size": "77.7 MB",
-      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-windows-x64-release.msi"
+      "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-windows-x64-release.msi",
+      "platformEn": "Windows x64 (MSI Installer)",
+      "noteEn": "shiguangschedule-v2.1.0-windows-x64-release.msi"
     }
   ],
   "sort": 5

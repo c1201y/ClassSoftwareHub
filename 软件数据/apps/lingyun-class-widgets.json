@@ -11,7 +11,9 @@
   "size": "约 76 MB",
   "system": "Windows（64 位）",
   "systemEn": "Windows (64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://t.me/ECSchedule",
   "github": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets",
   "author": "Yamikani-Flipped",
@@ -21,14 +23,19 @@
       "platform": "Windows x64 安装版",
       "note": "LingYun_Class_Widgets_v1.6.18_Install_x64.exe",
       "size": "76.4 MB",
-      "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets/releases/download/v1.6.18/LingYun_Class_Widgets_v1.6.18_Install_x64.exe"
+      "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets/releases/download/v1.6.18/LingYun_Class_Widgets_v1.6.18_Install_x64.exe",
+      "platformEn": "Windows x64 Installer",
+      "noteEn": "LingYun_Class_Widgets_v1.6.18_Install_x64.exe"
     },
     {
       "platform": "其他 x64 压缩包",
       "note": "LingYun_Class_Widgets_v1.6.18_x64.zip",
       "size": "65.0 MB",
-      "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets/releases/download/v1.6.18/LingYun_Class_Widgets_v1.6.18_x64.zip"
+      "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets/releases/download/v1.6.18/LingYun_Class_Widgets_v1.6.18_x64.zip",
+      "platformEn": "Other x64 Archive",
+      "noteEn": "LingYun_Class_Widgets_v1.6.18_x64.zip"
     }
   ],
-  "sort": 4
+  "sort": 4,
+  "nameEn": "LingYun-Class-Widgets"
 }

@@ -20,8 +20,11 @@
     {
       "platform": "Windows",
       "kind": "store",
-      "url": "https://apps.microsoft.com/detail/xp8k4rgx25g3gm?hl=zh-CN&gl=CN"
+      "url": "https://apps.microsoft.com/detail/xp8k4rgx25g3gm?hl=zh-CN&gl=CN",
+      "platformEn": "Windows"
     }
   ],
-  "sort": 99
+  "sort": 99,
+  "nameEn": "CrystalDiskInfo",
+  "systemEn": "Windows 10+"
 }

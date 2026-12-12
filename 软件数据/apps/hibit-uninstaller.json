@@ -11,7 +11,9 @@
   "size": "4.32 MB",
   "system": "Windows Vista / 7 / 8 / 10 / 11（32 / 64 位）",
   "systemEn": "Windows Vista / 7 / 8 / 10 / 11 (32 / 64-bit)",
-  "platforms": ["windows"],
+  "platforms": [
+    "windows"
+  ],
   "website": "https://www.hibitsoft.ir/",
   "author": "HiBitSoft",
   "downloads": [
@@ -19,8 +21,11 @@
       "platform": "Windows 安装版（始终最新）",
       "note": "官方固定文件名地址，每次都指向最新版",
       "size": "4.32 MB",
-      "url": "https://www.hibitsoft.ir/HiBitUninstaller/HiBitUninstaller-setup.exe"
+      "url": "https://www.hibitsoft.ir/HiBitUninstaller/HiBitUninstaller-setup.exe",
+      "platformEn": "Windows Installer (Always latest)",
+      "noteEn": "Official fixed-filename address that always points to the latest build"
     }
   ],
-  "sort": 63
+  "sort": 63,
+  "nameEn": "HiBit Uninstaller"
 }

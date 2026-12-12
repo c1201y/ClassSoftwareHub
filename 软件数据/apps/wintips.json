@@ -18,18 +18,23 @@
       "platform": "Windows 64 位便携版",
       "note": "WinTips.exe",
       "size": "173 MB",
-      "url": "https://github.com/DoYouNatureQ/WinTips/releases/download/V0.72/WinTips.exe"
+      "url": "https://github.com/DoYouNatureQ/WinTips/releases/download/V0.72/WinTips.exe",
+      "platformEn": "Windows 64-bitPortable",
+      "noteEn": "WinTips.exe"
     },
     {
       "platform": "Windows 64 位安装版",
       "note": "WinTipsSetup-0.71.exe",
       "size": "59 MB",
-      "url": "https://github.com/DoYouNatureQ/WinTips/releases/download/V0.72/WinTipsSetup-0.72.exe"
+      "url": "https://github.com/DoYouNatureQ/WinTips/releases/download/V0.72/WinTipsSetup-0.72.exe",
+      "platformEn": "Windows 64-bitInstaller",
+      "noteEn": "WinTipsSetup-0.71.exe"
     }
   ],
   "sort": 99,
   "platforms": [
     "windows"
   ],
-  "store": "https://apps.microsoft.com/detail/9nj5xdw5pd79"
+  "store": "https://apps.microsoft.com/detail/9nj5xdw5pd79",
+  "nameEn": "WinTips"
 }
