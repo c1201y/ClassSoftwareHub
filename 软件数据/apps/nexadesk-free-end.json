@@ -1,7 +1,7 @@
 {
   "id": "nexadesk-free-end",
   "name": "NexaDesk",
-  "icon": "",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxlncaqe-8ov4x5-1000111993.png",
   "category": "network",
   "tagline": "一款免费且开源的远程控制软件",
   "description": "这是一款免费且开源的远程控制软件，其核心优势是最高支持4k120Hz，支持局域网、Tailscale、内网穿透和自建中转服务器链接，\n主持浏览器输入ip链接\n注意: 不适合对网络和外网连接不熟悉的新手使用，局域网访问时请保证联机设备都处在同一局域网",
@@ -14,17 +14,8 @@
     {
       "platform": "Windows10/11  x64",
       "size": "100",
-      "kind": "netdisk",
-      "url": "http://tw-1.qwq.fan:63508/s/ccaaa01636434515a5",
-      "platformEn": "Windows10/11  x64"
+      "url": "http://tw-1.qwq.fan:63508/s/ccaaa01636434515a5"
     }
   ],
-  "sort": 99,
-  "platforms": [
-    "windows"
-  ],
-  "nameEn": "NexaDesk",
-  "taglineEn": "A free and open-source remote control tool",
-  "descriptionEn": "A free and open-source remote control tool whose highlights include up to 4K 120 Hz, and support for LAN, Tailscale, NAT traversal and self-hosted relay servers. The host can be reached by entering its IP in a browser.\nNote: not suitable for users unfamiliar with networking and public-internet connections. For LAN access, make sure all devices are on the same LAN.",
-  "systemEn": "Windows 10+"
+  "sort": 99
 }
