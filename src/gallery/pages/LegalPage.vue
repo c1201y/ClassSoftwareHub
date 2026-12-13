@@ -54,7 +54,6 @@ const route = useRoute();
 const { locale } = useI18n();
 
 // 默认展示《用户协议》（三份中的总纲）；支持 #/agreement?doc=privacy 直达某份
-// （设置页「关于」区的三个链接即跳转至此）
 const docIndexByInitialKey = (() => {
   const wanted = String(route.query.doc ?? '');
   const idx = legalDocs.findIndex((doc) => doc.key === wanted);

@@ -15,10 +15,8 @@ function readRaw(): string[] {
     if (!raw) return [];
     const parsed: unknown = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
-    // 容错：历史记录里可能混进非字符串（旧版本 / 手改过的 localStorage）
     return parsed.filter((v): v is string => typeof v === 'string' && v.trim().length > 0);
   } catch {
-    // 无痕模式 / JSON 损坏：都当作空历史，不影响搜索本身
     return [];
   }
 }
@@ -27,7 +25,6 @@ function writeRaw(list: string[]): void {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
   } catch {
-    // 写入失败（配额满 / 无痕）：静默放弃，功能退化为「没有历史」
   }
 }
 
@@ -43,7 +40,6 @@ export function pushSearchHistory(term: string, hadResult = true): string[] {
   if (!value || !hadResult) return readSearchHistory();
 
   const key = norm(value);
-  // 已存在就提到最前（不新增重复项）
   const rest = readRaw().filter((item) => norm(item) !== key);
   const next = [value, ...rest].slice(0, HISTORY_MAX);
   writeRaw(next);
@@ -135,11 +131,9 @@ export function matchesInitials(text: string, query: string): boolean {
 
   const initials = toPinyinInitials(text);
 
-  // ① 直接子串
   if (initials.includes(q)) return true;
 
   // ② 逐字累加比对：q 必须是 initials 逐字符累加串的前缀
-  //    （即 q 的每个字符依次对应 initials 里的字符，允许跳着取）
   let qi = 0;
   for (const ch of initials) {
     if (ch === q[qi]) qi++;

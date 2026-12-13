@@ -82,14 +82,12 @@
 <script setup lang="ts">
 import { ref, computed, watch, onMounted, onBeforeUnmount, nextTick } from 'vue'
 
-// Enums
 type ScrollViewerZoomMode = 'Disabled' | 'Enabled'
 type ScrollViewerScrollMode = 'Disabled' | 'Enabled' | 'Auto'
 type ScrollViewerScrollBarVisibility = 'Disabled' | 'Auto' | 'Hidden' | 'Visible'
 type ScrollViewerHorizontalAlignment = 'Left' | 'Center' | 'Right' | 'Stretch'
 type ScrollViewerVerticalAlignment = 'Top' | 'Center' | 'Bottom' | 'Stretch'
 
-// Props - 100% aligned with official WinUI API
 interface Props {
   ZoomMode?: ScrollViewerZoomMode
   MinZoomFactor?: number
@@ -126,7 +124,6 @@ const props = withDefaults(defineProps<Props>(), {
   VerticalAlignment: 'Stretch'
 })
 
-// Events - 100% aligned with official WinUI API
 interface ScrollViewerView {
   HorizontalOffset: number
   VerticalOffset: number
@@ -150,7 +147,6 @@ const emit = defineEmits<{
   DirectManipulationCompleted: [args: Record<string, never>]
 }>()
 
-// Refs
 const rootRef = ref<HTMLDivElement>()
 const scrollViewerRef = ref<HTMLDivElement>()
 const contentRef = ref<HTMLDivElement>()
@@ -171,7 +167,6 @@ const velocityExpectedTop = ref<number | null>(null)
 const isWheelScrolling = ref(false)
 const isDirectManipulationActive = ref(false)
 
-// Touch/Gesture state
 const touchStartDistance = ref(0)
 const touchStartZoom = ref(1)
 const scrollTimer = ref<number>()
@@ -184,7 +179,6 @@ const horizontalContractAnimationTimer = ref<number>()
 const isVerticalPointerOver = ref(false)
 const isHorizontalPointerOver = ref(false)
 
-// Drag state for custom scrollbars
 const isDraggingVertical = ref(false)
 const isDraggingHorizontal = ref(false)
 const verticalInteractionToken = ref(0)
@@ -244,7 +238,6 @@ const cssSize = (value: number | string | undefined) => (
     : value
 )
 
-// Computed styles
 const scrollViewerStyle = computed(() => {
   const styles: Record<string, string> = {}
 
@@ -288,9 +281,6 @@ const viewportStyle = computed(() => {
 const contentStyle = computed(() => {
   const styles: Record<string, string> = {}
 
-  // CSS zoom participates in layout, so extent and scrollbar geometry follow the
-  // same scaled content size as ScrollPresenter instead of merely painting a
-  // transform over an unscaled extent.
   const zoom = Math.max(effectiveMinZoomFactor.value, Math.min(effectiveMaxZoomFactor.value, currentZoomFactor.value))
   styles.zoom = String(zoom)
 
@@ -307,7 +297,6 @@ const computedVerticalScrollBarVisibility = computed(() => {
   if (effectiveVerticalScrollBarVisibility.value === 'Hidden') return 'hidden'
   if (effectiveVerticalScrollBarVisibility.value === 'Visible') return 'visible'
 
-  // Auto mode - show only when content overflows
   if (!scrollViewerRef.value) return 'hidden'
   return scrollViewerRef.value.scrollHeight > scrollViewerRef.value.clientHeight ? 'auto' : 'hidden'
 })
@@ -318,7 +307,6 @@ const computedHorizontalScrollBarVisibility = computed(() => {
   if (effectiveHorizontalScrollBarVisibility.value === 'Hidden') return 'hidden'
   if (effectiveHorizontalScrollBarVisibility.value === 'Visible') return 'visible'
 
-  // Auto mode
   if (!scrollViewerRef.value) return 'hidden'
   return scrollViewerRef.value.scrollWidth > scrollViewerRef.value.clientWidth ? 'auto' : 'hidden'
 })
@@ -362,7 +350,6 @@ const horizontalThumbStyle = computed(() => {
   }
 })
 
-// Helper functions
 function getOverflowValue(scrollMode: ScrollViewerScrollMode, visibility: ScrollViewerScrollBarVisibility): string {
   if (scrollMode === 'Disabled' || visibility === 'Disabled') return 'hidden'
   if (visibility === 'Hidden') return 'scroll'
@@ -420,7 +407,6 @@ function getScrollBarMetrics(orientation: 'vertical' | 'horizontal') {
   return { trackStart, trackLength }
 }
 
-// Scroll handling
 function handleScroll() {
   stopSmoothWheelScrollIfExternalScroll()
   stopScrollVelocityIfExternalScroll()
@@ -430,22 +416,18 @@ function handleScroll() {
   beginDirectManipulation()
   isScrolling.value = true
 
-  // Clear previous timer
   if (scrollTimer.value) {
     clearTimeout(scrollTimer.value)
   }
 
-  // Emit intermediate event
   emitViewChanged(true)
 
-  // Set timer for final event
   scrollTimer.value = window.setTimeout(() => {
     isScrolling.value = false
     emitViewChanged(false)
     completeDirectManipulation()
   }, 150)
 
-  // Update scrollbar visibility
   updateScrollBarVisibility()
 }
 
@@ -548,7 +530,6 @@ function triggerScrollBarHapticFeedback(event: PointerEvent) {
   try {
     navigator.vibrate?.(12)
   } catch {
-    // Some browsers expose vibrate but reject it silently outside supported hardware.
   }
 }
 
@@ -730,11 +711,9 @@ function cancelLineScroll(shouldScheduleContract: boolean) {
   }
 }
 
-// Zoom handling (wheel/pinch)
 function handleWheel(event: WheelEvent) {
   cancelPendingAnimatedScrollForDirectInput()
 
-  // Ctrl+Wheel for zoom (standard browser behavior)
   if (event.ctrlKey && effectiveZoomMode.value !== 'Disabled') {
     const delta = -event.deltaY
     const zoomDelta = delta > 0 ? 1.1 : 0.9
@@ -744,7 +723,6 @@ function handleWheel(event: WheelEvent) {
     return
   }
 
-  // Handle scroll chaining
   if (!effectiveIsVerticalScrollChainingEnabled.value && scrollViewerRef.value) {
     const atTop = scrollViewerRef.value.scrollTop === 0
     const atBottom = scrollViewerRef.value.scrollTop + scrollViewerRef.value.clientHeight >= scrollViewerRef.value.scrollHeight
@@ -922,7 +900,6 @@ function stopSmoothWheelScrollIfExternalScroll() {
   }
 }
 
-// Touch/Pinch handling
 function handleTouchStart(event: TouchEvent) {
   cancelPendingAnimatedScrollForDirectInput()
 
@@ -964,7 +941,6 @@ function handleTouchEnd() {
   }
 }
 
-// Public methods (exposed for programmatic control)
 function zoomToFactor(factor: number) {
   const clampedFactor = Math.max(effectiveMinZoomFactor.value, Math.min(effectiveMaxZoomFactor.value, factor))
   currentZoomFactor.value = clampedFactor
@@ -1106,7 +1082,6 @@ function AddScrollVelocity(
   return 0
 }
 
-// Custom scrollbar dragging
 function startVerticalDrag(event: PointerEvent) {
   cancelPendingAnimatedScrollForDirectInput()
   markNonMouseScrollBarPointer(event)
@@ -1195,12 +1170,10 @@ function stopHorizontalDrag(event?: PointerEvent) {
   }
 }
 
-// Watch for external zoomFactor changes
 watch(effectiveZoomFactor, (newValue) => {
   currentZoomFactor.value = newValue
 })
 
-// Expose methods for parent components
 defineExpose({
   zoomToFactor,
   ChangeView,
@@ -1231,7 +1204,6 @@ defineExpose({
   clientWidth: computed(() => scrollViewerRef.value?.clientWidth || 0)
 })
 
-// Lifecycle
 onMounted(() => {
   void nextTick(() => {
     updateScrollBarVisibility()

@@ -155,7 +155,6 @@ const onDragOverNode = (e, idx) => {
   e.stopPropagation();
   e.dataTransfer.dropEffect = 'move';
 
-  // 计算鼠标在节点元素内的相对位置
   const rect = e.currentTarget.getBoundingClientRect();
   const y = e.clientY - rect.top;
   let pos = 'inside';

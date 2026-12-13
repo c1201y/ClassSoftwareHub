@@ -143,7 +143,6 @@ import {
 } from '../utils/navigationTransitionInfo';
 
 const { t, locale } = useI18n();
-// 数据文件出错提示条：默认显示，可点 ✕ 关闭
 const showDataIssueBanner = ref(true);
 const readStoredSetting = (key: string, fallback: string, allowedValues: string[]) => {
   try {
@@ -167,13 +166,11 @@ const persistSetting = (key: string, source: Ref<string>) => {
 const route = useRoute();
 const router = useRouter();
 const currentPage = computed(() => (typeof route.name === 'string' ? route.name : 'home'));
-// 欢迎弹窗：进入网站（初始落在首页）时弹出一次；#/download/xxx 等直达链接不弹
 const welcomeDialogOpen = ref(false);
 router.isReady().then(() => {
   if (currentPage.value === 'home') welcomeDialogOpen.value = true;
 }).catch(() => {});
 
-// ── 全站搜索（标题栏真输入框 + 就地下拉；Ctrl + K / Ctrl + F 聚焦；匹配逻辑见 searchIndex.ts）──
 const titleBarRef = ref<{ isCompact?: boolean; isNarrow?: boolean } | null>(null);
 /** 搜索下拉组件句柄：标题栏输入框的 ↑↓ / Enter 转发给它 */
 const searchRef = ref<{
@@ -181,8 +178,6 @@ const searchRef = ref<{
   activateActive: () => boolean;
 } | null>(null);
 const searchInputRef = ref<HTMLInputElement | null>(null);
-/** 搜索框容器（输入框 + 图标 + 清空按钮外包的那块）：下拉面板锚定到它，
- *  这样面板左右边缘与搜索框对齐，而不是锚定到被内缩的输入框。 */
 const searchContainerRef = ref<HTMLElement | null>(null);
 const searchQuery = ref('');
 const searchOpen = ref(false);
@@ -191,7 +186,6 @@ const openSearch = () => {
   searchOpen.value = true;
 };
 const onSearchFocus = () => openSearch();
-// 点容器任意处（放大镜图标 / 内边距）都聚焦到输入框
 const onSearchContainerClick = () => searchInputRef.value?.focus();
 const onSearchInput = (event: Event) => {
   searchQuery.value = (event.target as HTMLInputElement).value;
@@ -213,7 +207,6 @@ const onSearchKeydown = (event: KeyboardEvent) => {
       searchRef.value?.moveActive(-1);
       break;
     case 'Enter':
-      // 有选中项时打开并拦截回车；无结果时不拦截
       if (searchRef.value?.activateActive()) event.preventDefault();
       break;
     case 'Escape':
@@ -225,7 +218,6 @@ const onSearchKeydown = (event: KeyboardEvent) => {
       break;
   }
 };
-// 下拉关闭后清空关键词并收回焦点，下次点进来回到「页面快捷入口」的初始状态
 watch(searchOpen, (open) => {
   if (open) return;
   if (searchQuery.value) searchQuery.value = '';
@@ -244,7 +236,6 @@ const onWindowKeydown = (event: KeyboardEvent) => {
     searchOpen.value = false;
   }
 };
-// 导航窗格固定左侧停靠（“导航窗格位置”设置项已按需求移除；Auto = 宽屏展开在左，窄屏收为汉堡按钮）
 const isPaneOpen = ref(true);
 const themeSetting = ref(readStoredSetting('winui-theme-setting', 'system', ['system', 'light', 'dark']));
 const materialSetting = ref(readStoredSetting('winui-material-setting', 'mica', ['mica', 'acrylic']));
@@ -258,7 +249,6 @@ const storedHolidaySkin = (() => {
 const holidaySkinEnabled = ref(storedHolidaySkin ? storedHolidaySkin === 'on' : isHolidaySeason());
 const systemThemeQuery = window.matchMedia('(prefers-color-scheme: dark)');
 const systemDark = ref(systemThemeQuery.matches);
-// 当前实际是不是深色：用户显式选的优先，否则跟随系统
 const isDarkMode = computed(() => {
   const setting = themeSetting.value;
   if (setting === 'dark') return true;
@@ -275,14 +265,12 @@ watch(holidaySkinEnabled, (enabled) => {
   try {
     localStorage.setItem('winui-holiday-skin', enabled ? 'on' : 'off');
   } catch {
-    // 同上：写入失败时仅当次生效，不影响节日皮肤的显示
   }
 });
 refreshActiveHoliday();
 provide('holidaySkinEnabled', holidaySkinEnabled);
 provide('activeHoliday', activeHoliday);
 
-// 页面过渡固定使用默认动画（“页面过渡”设置项已按需求移除）
 const navigationTransitionInfo = DefaultNavigationTransitionInfo;
 const pageTransitionEnter = ref(getNavigationTransitionInfoClassName(navigationTransitionInfo, NavigationTrigger_NavigatingTo));
 const pageTransitionLeave = ref(getNavigationTransitionInfoClassName(navigationTransitionInfo, NavigationTrigger_NavigatingAway));
@@ -323,7 +311,6 @@ const syncNavigationFreezeState = (frozen: boolean) => {
 watch(isNavigationFrozen, syncNavigationFreezeState, { flush: 'post' });
 const removeNavigationBeforeEach = router.beforeEach((to, from) => {
   freezeNavigation();
-  // 记住离开页的滚动位置，返回时恢复（GitHub Issue #117）
   rememberScroll(from);
 });
 const removeNavigationAfterEach = router.afterEach((to, from, failure) => {
@@ -334,7 +321,6 @@ const removeNavigationAfterEach = router.afterEach((to, from, failure) => {
   const historyState = router.options.history.state;
   canGoBack.value = Boolean(historyState?.back);
   releaseNavigation();
-  // 到达新页面：恢复这个页面上次的滚动位置（没有记录则保持顶部）
   restoreScroll(to);
 });
 const removeNavigationErrorHandler = router.onError(() => releaseNavigation());
@@ -353,7 +339,6 @@ provide('materialSetting', materialSetting);
 provide('currentPage', currentPage);
 provide('isHostedInUwpWebView', isHostedInUwpWebView);
 
-// ── 导航菜单：首页 + 每个分类（分类下挂该分类的软件）────────────────
 interface NavItem {
   Tag: string;
   Content: string;
@@ -364,9 +349,7 @@ interface NavItem {
 
 const pageTags = new Set(['home', 'settings', 'submit', 'tools', 'ai', 'feedback']);
 const footerMenuItems = computed<NavItem[]>(() => [
-  // 图标 E99A(Robot)：AI 导航
   { Tag: 'ai', Icon: '\uE99A', Content: t('nav.ai') },
-  // 图标用 EC7A(DeveloperTools)：E90F(Repair) 与左侧「系统工具」分类图标重复
   { Tag: 'tools', Icon: '\uEC7A', Content: t('nav.tools') },
   { Tag: 'submit', Icon: '\uE11C', Content: t('nav.submit') },
   // 图标 E7BA(警告三角)：反馈中心。SEGOEICONS.TTF 是重映射过的子集，
@@ -400,7 +383,6 @@ const selectedNavigationItem = computed<NavItem | null>({
       }
     }
     if (currentPage.value === 'home') return navMenuItems.value[0] ?? null;
-    // 内置工具及其所有子工具页（tool-xxx）→ 高亮 Footer 里的「内置工具」
     if (currentPage.value === 'tools' || (currentPage.value ?? '').startsWith('tool-')) {
       return footerMenuItems.value.find((item) => item.Tag === 'tools') ?? null;
     }
@@ -414,7 +396,6 @@ const selectedNavigationItem = computed<NavItem | null>({
   }
 });
 
-// ── 导航执行 ────────────────────────────────────────────────────────
 const navigateToRoute = async (location: Parameters<typeof router.push>[0], prepareTransition: (() => void) | null = null) => {
   if (isNavigationFrozen.value) return false;
   let target;
@@ -480,7 +461,6 @@ const onTopBarToggle = () => {
   isPaneOpen.value = !isPaneOpen.value;
 };
 
-// ── 主题 / 配色 ─────────────────────────────────────────────────────
 function applyTheme(mode: string) {
   const html = document.documentElement;
   html.classList.remove('theme-light', 'theme-dark');
@@ -501,7 +481,6 @@ const updateThemeColor = () => {
   }
   meta.setAttribute('content', color);
 };
-// 系统深浅色变化 → systemDark 变 → isDarkMode 变 → 节日皮肤 / 主题色一起刷新
 const onSystemThemeChange = () => {
   systemDark.value = systemThemeQuery.matches;
 };
@@ -524,8 +503,6 @@ onMounted(() => {
   isHostedInUwpWebView.value = Boolean(
     (window as unknown as { __WINUI_ON_WEB_UWP_APP__?: boolean }).__WINUI_ON_WEB_UWP_APP__
   );
-  // 首屏兜底：路由 afterEach 通常已上报；若极端情况下没报，等路由解析完再补一次。
-  // 用 setTimeout 延后，确保此时路由已解析（否则 route.name 为空会和真实 key 对不上、重复计数）。
   window.setTimeout(() => {
     if (hasTracked()) return;
     const current = router.currentRoute.value;
@@ -534,7 +511,6 @@ onMounted(() => {
   syncNavigationFreezeState(isNavigationFrozen.value);
   postUwpSetting('theme', themeSetting.value);
   postUwpSetting('material', materialSetting.value);
-  // 搜索快捷键：Ctrl + K（也支持 Ctrl + F）打开全站搜索面板
   window.addEventListener('keydown', onWindowKeydown);
 });
 
@@ -716,8 +692,6 @@ watch(materialSetting, (value) => postUwpSetting('material', value));
     white-space: nowrap;
   }
 
-  /* 标题栏实际宽度过窄 / 内容放不下时（WinTitleBar 按自身宽度打 is-narrow/is-compact
-     标记，不依赖视口媒体查询，PWA/WebView2 下同样生效）收成 40px 的图标按钮 */
   .gallery-titlebar.is-narrow .gallery-titlebar-search,
   .gallery-titlebar.is-compact .gallery-titlebar-search {
     position: relative;
@@ -759,8 +733,6 @@ watch(materialSetting, (value) => postUwpSetting('material', value));
   }
 
   /* 聚焦 / 打开后，图标态展开回正常搜索框 */
-  /* 展开态：脱离布局流，absolute 相对标题栏锚定右缘（与放大镜原位重合，无跳变），
-     宽度从 40px 平滑向左展开并覆盖标题区；每帧只重排自身，移动端不卡顿。 */
   .gallery-titlebar.is-narrow .gallery-titlebar-search.is-open,
   .gallery-titlebar.is-compact .gallery-titlebar-search.is-open {
     position: absolute;

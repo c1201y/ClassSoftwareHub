@@ -68,8 +68,6 @@ const handleClick = (event: MouseEvent) => {
 </script>
 
 <style>
-/* AppBarToggleButton reuses AppBarButton's layout and interaction states.
-   These are the toggle-only checked resources from the WinUI theme. */
 .win-appbar-button.win-appbar-toggle-button {
   --AppBarButtonBorderThickness: 1px;
 }

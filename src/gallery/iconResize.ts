@@ -19,7 +19,6 @@ async function decode(source: File): Promise<ImageBitmap | HTMLImageElement | nu
     try {
       return await createImageBitmap(source);
     } catch {
-      // 部分浏览器对 SVG / HEIC 无法生成位图，回退至下方的 <img> 路径
     }
   }
 
@@ -46,9 +45,7 @@ function encode(canvas: HTMLCanvasElement): Promise<Blob | null> {
 }
 export async function shrinkIcon(source: File): Promise<File> {
   try {
-    // 非图片直接返回（accept 已限定 image/*，此处为防御性校验）
     if (!/^image\//i.test(source.type)) return source;
-    // 原图已足够小，跳过一次解码与编码
     if (source.size <= SKIP_BELOW_BYTES) return source;
 
     const bitmap = await decode(source);
@@ -56,7 +53,6 @@ export async function shrinkIcon(source: File): Promise<File> {
 
     const sourceWidth = bitmap.width || 0;
     const sourceHeight = bitmap.height || 0;
-    // SVG 无内在尺寸时此处为 0，无法计算缩放比例，直接放弃
     if (sourceWidth <= 0 || sourceHeight <= 0) {
       if (typeof ImageBitmap !== 'undefined' && bitmap instanceof ImageBitmap) bitmap.close();
       return source;
@@ -81,7 +77,6 @@ export async function shrinkIcon(source: File): Promise<File> {
     if (typeof ImageBitmap !== 'undefined' && bitmap instanceof ImageBitmap) bitmap.close();
 
     const blob = await encode(canvas);
-    // 无法编码，或压缩后反而更大（小尺寸高细节图会出现此情况），此时返回原文件
     if (!blob || blob.size >= source.size) return source;
 
     const ext = blob.type === 'image/webp' ? 'webp' : 'png';

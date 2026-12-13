@@ -1,7 +1,3 @@
-// 公共的 flyout 裁剪展开动画：通过 Web Animations API 把 clip-path 从起始
-// 矩形展开到完整弹层矩形，可用于任何自带弹出层的控件。
-// 对应官方 WinUI Flyout/AutoSuggestBox/ComboBox 等弹层的裁剪展开动画行为；
-// 属于 Web 公共动画工具，官方没有同名文件。
 import { onBeforeUnmount, ref, type Ref } from 'vue';
 
 export type FlyoutAnimationOrigin = 'element' | 'edge' | 'rect' | 'center';
@@ -61,7 +57,6 @@ const resolveOriginElement = (
   return null;
 };
 
-// 边缘条带起始矩形：Direction 表示展开增长的边，条带贴着该边。
 const getEdgeStartRect = (
   targetRect: DOMRect,
   direction: FlyoutAnimationDirection,
@@ -83,7 +78,6 @@ const getEdgeStartRect = (
   }
 };
 
-// 正中间起始矩形：从弹层垂直中心的一条横带沿 Y 轴展开，宽度不参与动画。
 const getCenterStartRect = (targetRect: DOMRect): FlyoutAnimationRect => {
   const stripHeight = 2;
   return {
@@ -94,7 +88,6 @@ const getCenterStartRect = (targetRect: DOMRect): FlyoutAnimationRect => {
   };
 };
 
-// 元素对齐起始矩形：取目标内部某元素相对目标的矩形并 clamp 到目标边界。
 const getElementStartRect = (
   target: HTMLElement | null,
   targetRect: DOMRect,
@@ -110,7 +103,6 @@ const getElementStartRect = (
   return bottom - top > 0 && right - left > 0 ? { left, right, top, bottom } : null;
 };
 
-// 显式起始矩形：支持静态矩形或 (targetRect) => rect 函数。
 const getRectStartRect = (
   targetRect: DOMRect,
   startRect: FlyoutAnimationOptions['StartRect']
@@ -205,7 +197,6 @@ export const useFlyoutAnimation = (
             { clipPath: getClipPolygon(startRect) },
             { clipPath: getClipPolygon(endRect) }
           ],
-      // 不用 forwards 填充：结束帧本来就覆盖整个弹层（含 margin），动画
       // 结束后让效果自然失效即可，避免残留 clip-path 裁掉阴影外圈。
       { duration, easing, fill: 'none' }
     );
@@ -215,8 +206,6 @@ export const useFlyoutAnimation = (
     current.onfinish = () => {
       if (animation !== current) return;
       animation = null;
-      // clip-path clips the box-shadow as well; remove it once the reveal
-      // finishes so the popup shadow is rendered fully.
       target.style.clipPath = '';
       isPlaying.value = false;
     };

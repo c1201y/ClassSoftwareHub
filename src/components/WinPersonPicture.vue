@@ -79,8 +79,6 @@ const pictureDimension = (value: unknown): string => {
   return dimension && dimension !== 'auto' ? dimension : '96px';
 };
 
-// WinUI keeps PersonPicture circular by applying the smaller arranged dimension
-// to both axes. CSS min() preserves that rule for numeric and relative sizes.
 const pictureSize = computed(() => {
   const width = pictureDimension(props.Width);
   const height = pictureDimension(props.Height);

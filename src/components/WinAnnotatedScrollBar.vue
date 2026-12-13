@@ -53,24 +53,18 @@
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue';
 
 const props = defineProps({
-  // 标签集合 - 对齐官方API: Labels (IVector<AnnotatedScrollBarLabel>)
   Labels: {
     type: Array,
     default: () => []
-    // 每个label: { text: string, offset: number }
   },
-  // 滚动控制器 - 对齐官方API: ScrollController (IScrollController)
   ScrollController: {
     type: Object,
     default: null
-    // { scrollOffset: number, maxScrollOffset: number, viewport: number }
   },
-  // 最大高度 - 对齐官方API: MaxHeight
   MaxHeight: {
     type: Number,
     default: NaN
   },
-  // 水平对齐 - 对齐官方API: HorizontalAlignment
   HorizontalAlignment: {
     type: String,
     default: 'Stretch',
@@ -87,7 +81,6 @@ const emit = defineEmits([
   'scrollOffsetChanged'
 ]);
 
-// 状态管理
 const containerRef = ref(null);
 const railRef = ref(null);
 const labelsRef = ref(null);
@@ -105,14 +98,12 @@ const dragState = ref({
   startScrollOffset: 0
 });
 
-// 视觉状态类 - 对齐官方VisualStates
 const stateClasses = computed(() => ({
   'is-disabled': props.disabled,
   'is-pointer-over': isPointerOver.value && !props.disabled,
   'is-pressed': isPressed.value && !props.disabled
 }));
 
-// 容器样式
 const containerStyle = computed(() => {
   const styles = {};
 
@@ -139,7 +130,6 @@ const containerStyle = computed(() => {
   return styles;
 });
 
-// 计算滚动比例
 const scrollRatio = computed(() => {
   if (!props.ScrollController) return 0;
   const { scrollOffset = 0, maxScrollOffset = 1 } = props.ScrollController;
@@ -147,7 +137,6 @@ const scrollRatio = computed(() => {
   return Math.max(0, Math.min(1, scrollOffset / maxScrollOffset));
 });
 
-// 计算滑块大小和位置
 const thumbStyle = computed(() => {
   if (!props.ScrollController || !railRef.value) {
     return { height: '0px', transform: 'translateY(0px)' };
@@ -157,10 +146,8 @@ const thumbStyle = computed(() => {
   const contentSize = viewport + maxScrollOffset;
   const railHeight = railRef.value.clientHeight;
 
-  // 滑块高度 = (视口高度 / 内容总高度) * 轨道高度
   const thumbHeight = Math.max(40, (viewport / contentSize) * railHeight);
 
-  // 滑块位置 = 滚动比例 * (轨道高度 - 滑块高度)
   const maxThumbOffset = railHeight - thumbHeight;
   const thumbOffset = scrollRatio.value * maxThumbOffset;
 
@@ -170,14 +157,12 @@ const thumbStyle = computed(() => {
   };
 });
 
-// 可见标签（处理碰撞隐藏）
 const visibleLabels = computed(() => {
   if (!props.Labels || props.Labels.length === 0) return [];
 
   const railHeight = railRef.value?.clientHeight || 0;
   if (railHeight === 0) return props.Labels;
 
-  // 当高度受限时，计算标签碰撞
   if (!isNaN(props.MaxHeight) && railHeight < props.MaxHeight) {
     return calculateVisibleLabels(props.Labels, railHeight);
   }
@@ -185,7 +170,6 @@ const visibleLabels = computed(() => {
   return props.Labels;
 });
 
-// 计算可见标签（碰撞检测）
 const calculateVisibleLabels = (labels, railHeight) => {
   const LABEL_HEIGHT = 20; // 标签高度
   const LABEL_SPACING = 4; // 最小间距
@@ -197,7 +181,6 @@ const calculateVisibleLabels = (labels, railHeight) => {
   for (const label of sorted) {
     const position = (label.offset / 100) * railHeight;
 
-    // 检查是否与上一个标签碰撞
     if (position - lastPosition >= LABEL_HEIGHT + LABEL_SPACING) {
       visible.push(label);
       lastPosition = position;
@@ -207,7 +190,6 @@ const calculateVisibleLabels = (labels, railHeight) => {
   return visible;
 };
 
-// 获取标签样式
 const getLabelStyle = (label) => {
   const railHeight = railRef.value?.clientHeight || 0;
   const position = (label.offset / 100) * railHeight;
@@ -217,7 +199,6 @@ const getLabelStyle = (label) => {
   };
 };
 
-// 详细标签样式
 const detailLabelStyle = computed(() => {
   const railHeight = railRef.value?.clientHeight || 0;
   const position = (detailLabelOffset.value / 100) * railHeight;
@@ -227,7 +208,6 @@ const detailLabelStyle = computed(() => {
   };
 });
 
-// 鼠标进入/离开
 const handleMouseEnter = () => {
   if (!props.disabled) {
     isPointerOver.value = true;
@@ -239,7 +219,6 @@ const handleMouseLeave = () => {
   showDetailLabel.value = false;
 };
 
-// 轨道移动 - 触发DetailLabelRequested事件
 const handleRailMove = (e) => {
   if (props.disabled || !railRef.value) return;
 
@@ -248,11 +227,9 @@ const handleRailMove = (e) => {
   const offsetY = e.clientY - rect.top;
   const ratio = Math.max(0, Math.min(1, offsetY / railHeight));
 
-  // 计算滚动偏移
   const maxScrollOffset = props.ScrollController?.maxScrollOffset || 0;
   const scrollOffset = ratio * maxScrollOffset;
 
-  // 触发DetailLabelRequested事件
   const eventArgs = {
     ScrollOffset: scrollOffset,
     Content: null
@@ -260,7 +237,6 @@ const handleRailMove = (e) => {
 
   emit('DetailLabelRequested', eventArgs);
 
-  // 如果事件处理器设置了Content，显示详细标签
   if (eventArgs.Content) {
     detailLabelContent.value = eventArgs.Content;
     detailLabelOffset.value = ratio * 100;
@@ -270,7 +246,6 @@ const handleRailMove = (e) => {
   }
 };
 
-// 轨道点击 - 跳转到位置
 const handleRailClick = (e) => {
   if (props.disabled || !railRef.value || !props.ScrollController) return;
 
@@ -285,7 +260,6 @@ const handleRailClick = (e) => {
   emit('scrollOffsetChanged', newScrollOffset);
 };
 
-// 标签点击 - 跳转到标签位置
 const handleLabelClick = (label) => {
   if (props.disabled || !props.ScrollController) return;
 
@@ -295,7 +269,6 @@ const handleLabelClick = (label) => {
   emit('scrollOffsetChanged', newScrollOffset);
 };
 
-// 滑块拖拽开始
 const handleThumbMouseDown = (e) => {
   if (props.disabled || !props.ScrollController) return;
 
@@ -312,7 +285,6 @@ const handleThumbMouseDown = (e) => {
   document.addEventListener('mouseup', handleThumbMouseUp);
 };
 
-// 滑块拖拽中
 const handleThumbMouseMove = (e) => {
   if (!dragState.value.isDragging || !railRef.value || !props.ScrollController) return;
 
@@ -331,7 +303,6 @@ const handleThumbMouseMove = (e) => {
   emit('scrollOffsetChanged', newScrollOffset);
 };
 
-// 滑块拖拽结束
 const handleThumbMouseUp = () => {
   isPressed.value = false;
   dragState.value.isDragging = false;
@@ -340,13 +311,11 @@ const handleThumbMouseUp = () => {
   document.removeEventListener('mouseup', handleThumbMouseUp);
 };
 
-// 清理事件监听器
 onBeforeUnmount(() => {
   document.removeEventListener('mousemove', handleThumbMouseMove);
   document.removeEventListener('mouseup', handleThumbMouseUp);
 });
 
-// 暴露ScrollController接口供外部使用
 defineExpose({
   scrollTo: (offset) => {
     emit('scrollOffsetChanged', offset);

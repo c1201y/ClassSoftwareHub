@@ -51,13 +51,11 @@ const html = computed(() => {
   try {
     const raw = marked.parse(input.value, { async: false }) as string;
     return DOMPurify.sanitize(raw, {
-      // 仅保留 Markdown 可生成的标签，不含 script / iframe / form / style
       ALLOWED_TAGS: [
         'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'br', 'hr', 'blockquote', 'pre', 'code',
         'ul', 'ol', 'li', 'strong', 'em', 'del', 's', 'a', 'img', 'table', 'thead', 'tbody',
         'tr', 'th', 'td', 'span', 'div', 'sup', 'sub', 'input'
       ],
-      // input 为任务列表复选框所用标签，其余属性一律不保留
       ALLOWED_ATTR: ['href', 'title', 'alt', 'src', 'class', 'type', 'checked', 'disabled', 'align'],
       ALLOW_DATA_ATTR: false,
     });

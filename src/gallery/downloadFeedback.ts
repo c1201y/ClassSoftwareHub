@@ -1,5 +1,3 @@
-// 下载体验反馈：自建加速下载开始 15 秒后弹小悬浮窗，结果发往观测台。
-// 同一浏览器 48 小时内最多提示一次（展示/关闭/提交都会写入冷却时间）。
 
 import { runningBuild } from './appUpdate';
 
@@ -39,7 +37,6 @@ export function markDownloadFeedbackShown(at = Date.now()): void {
   try {
     localStorage.setItem(LAST_KEY, String(at));
   } catch {
-    // 存储被禁用时放弃冷却
   }
 }
 

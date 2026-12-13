@@ -457,8 +457,6 @@ const hasOssDownload = computed(() =>
   (app.value?.downloads || []).some((item) => /^oss:\/\//i.test(String(item.url || '')))
 );
 
-// 本站 OSS 对象不是能直接点的地址：先换一张短时票据，再触发下载。
-// 换票期间按钮上显示「正在准备下载…」，失败就在下载区顶部说明原因。
 const downloadPreparing = ref('');
 const downloadError = ref('');
 /** 直连通道的额外说明（有效期短，中断了要重新点）—— 与错误提示分开显示 */
@@ -487,8 +485,6 @@ const openDownload = async (download: DownloadItem) => {
   try {
     const detail = await resolveDownloadDetail(url);
     triggerDownload(detail.url);
-    // direct 是一条**不带设备凭据**的短时地址，有效期按体积分档；relay 走票据中继，
-    // 仅下载开始时校验一次，中断后不复验；direct 需提示
     if (detail.mode === 'direct') downloadNotice.value = t('detail.download-expired');
   } catch (error) {
     downloadError.value = downloadErrorText(error);
@@ -561,7 +557,6 @@ const mirrorHintUrl = ref('');
 /** 当前展开着「换个镜像」面板的那条链接；空串表示都没展开 */
 const mirrorOpenUrl = ref('');
 
-// 组件按 ref 复用：切换软件时收起面板并重置复制状态
 watch(
   () => route.params.id,
   () => {
@@ -600,7 +595,6 @@ const accelerateDownload = async (download: DownloadItem) => {
         href = signed;
         noteAcceleratedDownload({ app: app.value ? appName(app.value, locale) : undefined, target: download.url });
       } else {
-        // 签名获取失败：退回第一条公益镜像（自建节点不在「换个镜像」清单中，此处手动选取）
         const fallback = usableChannels().find((item) => !item.self);
         if (fallback) href = mirrorUrl(download.url, fallback);
       }
@@ -632,10 +626,6 @@ const onMirrorClick = (download: DownloadItem, channel: MirrorChannel) => {
   mirrorOpenUrl.value = '';
 };
 
-/* ── 兼容性判断 ───────────────────────────────────────────────────
-   浏览器能识别系统族（Windows / macOS / …）和架构，但**读不到**真实硬件，
-   也分不清 Win10 与 Win11（UA 从 Win10 起就冻结在 NT 10.0）。
-   所以这里只在有把握时给结论，拿不准就显示「无法确定」。 */
 
 const device: DeviceProfile = detectDevice();
 
@@ -703,7 +693,6 @@ const copyShare = async (kind: 'text' | 'link') => {
     }, 2000);
   } catch {
     // 剪贴板不可用（http / 权限被拒）：textarea 只读但可选中，
-    // 用户仍能手动复制 —— 这里不误报成功。
   }
 };
 
@@ -720,7 +709,6 @@ const selectAll = () => {
   shareBox.value?.SelectAll();
 };
 
-// 组件复用时状态不自动重置：切换软件需收起面板
 watch(
   () => route.params.id,
   () => {

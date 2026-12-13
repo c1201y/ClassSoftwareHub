@@ -962,8 +962,6 @@ html.theme-dark {
   --ToolTipBackgroundBrush: var(--AcrylicInAppFillColorDefaultBrush);
 }
 
-/* Chromium keeps backdrop sampling reliable when the tint is painted in a
-   separate layer inside an isolated stacking context. */
 :where(
   .win-asb-popup,
   .win-combo-flyout,

@@ -31,7 +31,6 @@ const STATS_BASE =
 
 function apiBases(repo: string): string[] {
   return [
-    // 本站统计 Worker 的反代：国内可达、Cloudflare 服务端代调，固定排最前
     `${STATS_BASE}/api/gh/repos/${repo}/releases`,
     `https://gh-proxy.com/https://api.github.com/repos/${repo}/releases`
   ];
@@ -142,7 +141,6 @@ interface RawRelease {
 
 /** 从一个 Release 列表里挑出指定通道的安装包 */
 function pickBuild(releases: RawRelease[], channel: DesktopChannel): DesktopBuild | null {
-  // Win7 移植版只有正式通道，取最新正式版；不跟随原版的 Insider 预览
   const wantPrerelease = channel === 'insider';
   const repo = repoOf(channel);
   for (const release of releases) {
@@ -205,7 +203,6 @@ async function fetchReleases(repo: string): Promise<RawRelease[]> {
     const controller = new AbortController();
     const timer = window.setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
     try {
-      // 不带自定义请求头，保证是「简单请求」、不触发 CORS 预检
       const response = await fetch(`${base}?per_page=10`, {
         cache: 'no-store',
         signal: controller.signal
@@ -272,7 +269,6 @@ export async function fetchReleaseHistory(repo: string): Promise<ReleaseHistoryI
           };
         });
     } catch (error) {
-      // 换下一个入口；全部失败时返回空
       void error;
     } finally {
       window.clearTimeout(timer);
@@ -309,7 +305,6 @@ let inFlight: Promise<DesktopBuilds> | null = null;
 /** 执行一次版本获取；无论成败均以 resolve 结束（失败时返回兜底版本） */
 async function loadBuilds(): Promise<DesktopBuilds> {
   const builds: DesktopBuilds = { ...FALLBACK };
-  // 两个仓库并行取；任一仓库失败都不影响另一个仓库的版本更新
   const [desktop, win7] = await Promise.all([
     fetchReleases(REPO).catch(() => null),
     fetchReleases(WIN7_REPO).catch(() => null)
@@ -332,7 +327,6 @@ export async function resolveDesktopBuilds(): Promise<DesktopBuilds> {
     return cached;
   }
   // 同上：inFlight 用完必须清空。loadBuilds 失败时也 resolve（返回兜底版本），
-  // 不清空的话兜底结果会被永久缓存，本次会话内刷新页面都拿不到真实版本。
   if (!inFlight) {
     inFlight = loadBuilds().finally(() => {
       inFlight = null;
@@ -363,7 +357,6 @@ const EMPTY_ENTRIES: DownloadEntries = {
 };
 
 async function loadEntries(): Promise<DownloadEntries> {
-  // 三个仓库并行取；任一失败只让它自己那几条留空，不牵连同行的其它平台
   const [desktop, win7, android] = await Promise.all([
     fetchReleases(REPO).catch(() => null),
     fetchReleases(WIN7_REPO).catch(() => null),
@@ -384,11 +377,9 @@ async function loadEntries(): Promise<DownloadEntries> {
   }
   if (android) {
     entries.android = pickAsset(android, () => true, isApk, 'stable', ANDROID_REPO);
-    // 安卓仓库不区分预览通道，最新一条 release 就是它；改标签只为让类型对得上
     if (entries.android) entries.android = { ...entries.android, channel: 'stable' };
   }
 
-  // 一条都没取到就不写缓存：本次会话空着，刷新后会重试
   const gotSomething = Object.values(entries).some(Boolean);
   if (gotSomething) {
     try {
@@ -411,8 +402,6 @@ function readEntriesCache(): DownloadEntries | null {
 
     /**
      * 老缓存没有 `repo` 字段（它是随 AtomGit 通道一起加进来的）。
-     * 直接复用的话，atomgitTagOf(undefined) 会返回 null、可用性被判成 'no'，
-     * 页面会错误地告诉用户「这个版本还没同步到 AtomGit」并全程走慢线路。
      * 缓存只是加速手段，字段对不上就整份丢弃重取，比逐条修补简单也安全。
      */
     const builds = Object.values(parsed.entries).filter(
@@ -433,7 +422,6 @@ export async function resolveDownloadEntries(): Promise<DownloadEntries> {
     return cached;
   }
   // 同 atomgitChannel.ensureAtomGitIndex：inFlight 用完必须清空，
-  // 否则一次失败会被永久记住，本次会话内再也没有重试的机会。
   if (!entriesInFlight) {
     entriesInFlight = loadEntries().finally(() => {
       entriesInFlight = null;
@@ -497,7 +485,6 @@ function probeMirror(url: string): Promise<boolean> {
 function candidateChannels(): MirrorChannel[] {
   const all = orderedChannels();
   const self = all.find((channel) => channel.self);
-  // 自建节点固定排最前 —— 即使用户上次选择了其他通道并存储在 localStorage，默认仍走自建节点
   return self ? [self, ...all.filter((channel) => channel !== self)] : all;
 }
 async function pickWorkingMirror(target: string): Promise<string | null> {
@@ -545,12 +532,6 @@ export interface SourceChoice {
   self?: boolean;
 }
 
-/**
- * 下载线路清单：AtomGit 固定排第一并作为默认选项。
- * 后面依次是本站自建节点、各公益镜像，最后是 GitHub 官方源。
- * AtomGit 排首位的原因：它托管在国内，实测下载速度是 GitHub 直链的数倍到数十倍，
- * 而且不需要像自建节点那样换票据（少一次接口往返）。
- */
 export function sourceChoices(): SourceChoice[] {
   const mirrors = mirrorChoices();
   return [
@@ -566,14 +547,6 @@ export function mirrorChoices(): MirrorChannel[] {
   return self ? [self, ...usable.filter((channel) => channel !== self)] : usable;
 }
 
-/**
- * AtomGit 能不能服务这个版本。
- * 只有接口明确说「没有」才返回 false；接口没取到时返回 true（直链是拼出来的，照用）。
- * 页面据此决定默认线路，以及要不要提示「已改走本站节点」。
- *
- * 这里主动读一次 atomgitRevision()：让任何把它写进 computed 的调用方
- * 都能在清单到达后自动重算，而不是依赖调用方自己记得先读一次。
- */
 export function atomGitAvailable(build: DesktopBuild | null): boolean {
   void atomgitRevision();
   if (!build) return false;
@@ -585,20 +558,10 @@ export async function warmUpAtomGit(): Promise<void> {
   await ensureAtomGitIndex();
 }
 
-/**
- * 清单版本号（响应式）。
- * 清单本身是模块级普通变量，页面里的 computed 读不到它的变化；
- * 在 computed 开头调一次这个函数，清单到达后提示条与校验值链接才会重算。
- */
 export { atomgitRevision };
 
 /**
- * 「校验值」要不要显示。
  *
- * 两条判据叠加：
- *   ① 发布流程的固定约定 —— 桌面版与 Win7 版的每个产物都随包带同名 .md5，安卓 APK 从来没有。
- *      原先只看 AtomGit 清单里「有没有说没有」，于是接口限流（unknown）时安卓也会冒出
- *      一个校验值按钮，点了必然 404。
  *   ② 清单明确说这个版本没有 .md5（同步时漏推了校验文件）时也藏起来，避免死链。
  */
 export function hasChecksum(build: DesktopBuild | null): boolean {
@@ -607,14 +570,6 @@ export function hasChecksum(build: DesktopBuild | null): boolean {
   return atomgitAvailability(build.repo, build.tag, `${build.name}.md5`) !== 'no';
 }
 
-/**
- * 「校验值」链接的目标：优先 AtomGit，和主下载按钮保持同一条线路
- * —— 主按钮能从 AtomGit 下、校验文件却指向 GitHub 的话，国内用户点校验值就打不开了。
- *
- * 只有清单**明确说 AtomGit 上没有**这个 .md5 时才退回 GitHub 原地址
- * （比如某个版本同步时漏推了校验文件）；清单没取到（unknown）时仍走 AtomGit，
- * 与主按钮在同样情形下的选择保持一致。
- */
 export function checksumUrlOf(build: DesktopBuild): string {
   const name = `${build.name}.md5`;
   const atomGit = atomgitDownloadUrl(build.repo, build.tag, name);
@@ -643,8 +598,6 @@ async function useSelfChannel(build: DesktopBuild): Promise<string | null> {
 }
 
 /**
- * 按选定的线路下载一个产物。
- * AtomGit 优先；接口明确说「这个版本没推过去」时，自动改走本站节点而不是直接报错
  * —— 用户点「下载」的意图是拿到文件，不是必须走某一条线路。
  */
 export async function downloadViaSource(
@@ -669,7 +622,6 @@ export async function downloadViaSource(
       triggerDownload(self);
       return { via: 'self', fellBack: true };
     }
-    // 连本站节点都用不了：AtomGit 直链仍比没有强，照发
     if (href) {
       triggerDownload(href);
       noteAcceleratedDownload({ target: build.url });
@@ -696,7 +648,6 @@ export function downloadBuildDirect(build: DesktopBuild): void {
 
 export type DesktopDownloadResult = SourceDownloadOutcome['via'];
 async function downloadBuild(build: DesktopBuild): Promise<DesktopDownloadResult> {
-  // 1. AtomGit：能下就直接下，最快
   await ensureAtomGitIndex();
   const atomGit = atomgitDownloadUrl(build.repo, build.tag, build.name);
   if (atomGit && atomGitAvailable(build)) {
@@ -705,15 +656,12 @@ async function downloadBuild(build: DesktopBuild): Promise<DesktopDownloadResult
     return 'atomgit';
   }
 
-  // 2. 本站自建节点 / 公益镜像
   const working = await pickWorkingMirror(build.url);
   if (working) {
     triggerDownload(working);
     return 'mirror';
   }
 
-  // 3. 全都不通：退到该版本的 Release 页。新标签页被拦截时改为当前页跳转，确保到达。
-  // 同时携带 noopener —— releaseUrl 虽为内部拼接的 GitHub 地址，但不依赖 open() 的返回值做隔离。
   const opened = window.open(build.releaseUrl, '_blank', 'noopener,noreferrer');
   if (opened) opened.opener = null;
   else window.location.href = build.releaseUrl;

@@ -323,8 +323,6 @@ const onScroll = () => {
   const now = performance.now();
   lastScrollTime = now;
   if (gestureMode === 'touch') {
-    // Native touch momentum: scroll events that keep arriving after the
-    // finger lifts mean the browser is still flinging the list.
     if (fingerOffConfirmed) momentumDetected = true;
   } else if (gestureMode === 'trackpad' && now - lastWheelTime > MOMENTUM_GAP_MS) {
     momentumDetected = true;
@@ -358,8 +356,6 @@ const maybeSnap = () => {
     ? (momentumDetected ? SNAP_IDLE_MS : 0)
     : (momentumDetected ? SNAP_IDLE_MS : NO_MOMENTUM_SNAP_IDLE_MS);
   const quiet = now - lastScrollTime >= idleNeeded && now - lastWheelTime >= idleNeeded;
-  // For touch, wait a short grace period after the finger lifts so a fling's
-  // first momentum scroll event has a chance to arrive before snapping.
   const touchLiftGrace = gestureMode === 'touch' && fingerOffConfirmed && !momentumDetected
     ? now - lastScrollTime >= TOUCH_LIFT_SNAP_GRACE_MS
     : true;
@@ -367,7 +363,6 @@ const maybeSnap = () => {
     snapTimer = window.setTimeout(maybeSnap, SNAP_POLL_MS);
     return;
   }
-  // scrollend may already have snapped the column; don't run a second snap.
   if (settled.value && selectedIndex() === lastEmitted) return;
   const target = props.wrap
     ? base.value + Math.round(rawFloat()) * ITEM_HEIGHT

@@ -1,7 +1,5 @@
 import { gt, messageLocale } from './localize';
 
-/** GitHub 接口入口：按顺序尝试，第一个成功的胜出。
- *  carriesToken: true 表示该入口可以安全携带令牌（仅 GitHub 官方域名，镜像一律不发送） */
 const STATS_BASE =
   import.meta.env.VITE_CSH_STATS_BASE ?? '';
 
@@ -19,7 +17,6 @@ const BASE_CACHE_KEY = 'csh-gh-api-base';
 const GITHUB_TOKEN = ['ghp_', 'ndynAJTPS87Av2fLjspwoaY0mK81RO35n7oQ'].join('');
 
 function orderedBases(): typeof API_BASES {
-  // 本站代理固定排最前：国内可达、稳定，且不消耗访客的 IP 限额
   const [proxy, ...rest] = API_BASES;
   let preferred = '';
   try {
@@ -99,7 +96,6 @@ interface RawRelease {
   assets?: RawAsset[];
 }
 
-// ── 整理后的数据 ────────────────────────────────────────────────────
 export interface GithubRepoInfo {
   owner: string;
   repo: string;
@@ -251,12 +247,10 @@ export function guessPlatform(fileName: string): string {
                         : /\.(zip|7z|rar|tar\.gz|tgz)$/.test(n) ? (portable ? gt('import.portable') : archive)
                           : (n.match(/\.([a-z0-9]+)$/)?.[1] || '').toUpperCase();
 
-  // 括号里带类型的（.deb / APK / 磁盘映像…），与站内既有数据的写法保持一致
   const parenKind = ['.deb', '.rpm', 'AppImage', 'Snap', 'APK', 'IPA', gt('import.disk-image'), gt('import.package'), gt('import.msi')].includes(kind);
   const wrap = (value: string) => (en ? ` (${value})` : `（${value}）`);
 
   if (os === 'macOS') {
-    // 通用包（universal）无需标注架构，直接显示「macOS」
     const macArch = arch === universal ? '' : arch;
     let label = macArch ? (en ? `macOS (${macArch})` : `macOS（${macArch}）`) : 'macOS';
     if (kind && kind !== archive) label += parenKind ? wrap(kind) : ` ${kind}`;
@@ -299,18 +293,14 @@ async function fetchJson<T>(path: string): Promise<{ data: T; via: string }> {
         cache: 'no-store'
       });
 
-      // 404 表示仓库不存在（镜像上同样不存在），直接返回该错误
       if (res.status === 404) {
         throw new GithubImportError('not-found', `HTTP 404 (${base.label})`, 404);
       }
-      // 403 / 429 且配额清零表示该入口的调用配额已耗尽。
-      // 各镜像出口 IP 不同、额度互不相干，记录后换下一个入口继续尝试。
       if ((res.status === 403 || res.status === 429) && res.headers.get('x-ratelimit-remaining') === '0') {
         rateLimited = true;
         lastError = new GithubImportError('rate-limit', `HTTP ${res.status} (${base.label})`, res.status);
         continue;
       }
-      // 401 表示令牌无效或过期：按普通失败处理，换下一个入口重试
       if (!res.ok) {
         throw new GithubImportError('http', `HTTP ${res.status} (${base.label})`, res.status);
       }
@@ -323,7 +313,6 @@ async function fetchJson<T>(path: string): Promise<{ data: T; via: string }> {
         error instanceof GithubImportError
           ? error
           : new GithubImportError('network', error instanceof Error ? error.message : String(error));
-      // not-found 换入口也无法解决，直接抛出
       if (wrapped.kind === 'not-found') throw wrapped;
       lastError = wrapped;
     } finally {
@@ -375,7 +364,6 @@ export async function importFromGithub(
   const { owner, repo } = ref;
   const maxDownloads = options.maxDownloads ?? 12;
 
-  // ── 仓库信息 ────────────────────────────────────────────────────
   const repoRes = await fetchJson<RawRepo>(`/repos/${owner}/${repo}`);
   const raw = repoRes.data ?? {};
   const info: GithubRepoInfo = {
@@ -393,7 +381,6 @@ export async function importFromGithub(
     ownerAvatar: raw.owner?.avatar_url || `https://github.com/${owner}.png`
   };
 
-  // ── 版本信息（获取失败不视为整体失败，退化为仅填充仓库信息）────────────
   let releases: RawRelease[] = [];
   let releaseFailed = false;
   let via = repoRes.via;
@@ -413,7 +400,6 @@ export async function importFromGithub(
 
   const noRelease = !chosen;
   const usedPrerelease = chosen?.prerelease === true;
-  // 未勾选预发布时：若最新条目为更新的预发布版，记录其标签供界面提示
   const newerPrereleaseTag =
     !usedPrerelease && newest && newest !== chosen && newest.prerelease === true
       ? (newest.tag_name || '').trim()
@@ -429,7 +415,6 @@ export async function importFromGithub(
     }
     : null;
 
-  // ── 安装包列表 ──────────────────────────────────────────────────
   const rawAssets: GithubAsset[] = (chosen?.assets ?? [])
     .filter((asset) => typeof asset.browser_download_url === 'string' && asset.browser_download_url)
     .map((asset) => ({

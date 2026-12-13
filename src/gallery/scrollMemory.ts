@@ -76,7 +76,6 @@ export const restoreScroll = (route: { name?: unknown; params?: unknown }): void
     }
     if (viewport) {
       viewport.scrollTop = saved;
-      // 平滑滚动动画期间用户可能已经开始操作，直接落位更稳
       viewport.style.scrollBehavior = 'auto';
     }
   };

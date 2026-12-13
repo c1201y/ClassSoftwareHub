@@ -397,8 +397,6 @@ html.theme-dark .detail-category-badge {
   font-weight: 400;
   line-height: 1;
 }
-/* 加速后那行兜底小字：「不能下载？点我换个镜像」。
-   故意做得很轻（次要色 + 下划线），不跟主按钮抢注意力 —— 它只在真下不动时才有用。 */
 .detail-mirror-hint {
   margin: 8px 0 0;
 }
@@ -612,15 +610,10 @@ html.theme-dark .detail-category-badge {
   }
 }
 
-/* ── 兼容性提示条 ──────────────────────────────────────────────────
-   底色、图标、描边、亮暗档全交给 WinInfoBar 的 Severity（它用的是系统语义色），
-   这里只剩两件事：与上下文的间距，以及把本机信息推到右端。 */
 .detail-compat {
   margin: 14px 0 4px;
 }
 
-/* 组件默认把 ActionButton 区左对齐（那是给"重试"这类按钮准备的）；
-   这里放的是只读的本机系统信息，贴右端才和左侧结论分得开。 */
 .detail-compat.win-infobar .win-infobar-panel:not(.is-vertical) .win-infobar-action {
   justify-items: end;
 }

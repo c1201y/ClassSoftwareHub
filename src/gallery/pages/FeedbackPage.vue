@@ -276,8 +276,6 @@ import WinComboBox from '../../components/WinComboBox.vue';
 import WinInfoBar from '../../components/WinInfoBar.vue';
 import { useI18n } from '../../components/i18n/index';
 import { apps } from '../data';
-// 类型图标：3D 风格透明底 PNG。走 import 而不是放 public/ ——
-// 内联进单文件版，离线双击可用
 import reportIcon from '../../assets/feedback/report.png';
 import suggestIcon from '../../assets/feedback/suggest.png';
 import {
@@ -302,7 +300,6 @@ import { orderedEndpoints, rememberEndpoint, SUBMIT_TIMEOUT_MS } from '../submit
 const { t } = useI18n();
 const route = useRoute();
 
-// 联系方式公钥统一由 feedback.ts 的 CONTACT_PUBLIC_KEY 提供
 
 /** 大类 -> 图标。键名与 FEEDBACK_KINDS 里各项的 icon 字段一致 */
 const kindIcons: Record<FeedbackKind, string> = {
@@ -353,7 +350,6 @@ const currentKind = computed(() =>
   FEEDBACK_KINDS.find((k) => k.key === activeKind.value) ?? null
 );
 
-// 下拉的数据源要在 computed 里现取：t() 是运行时函数，写在 data 里会拿不到最新语言
 const subKindItems = computed(() =>
   REPORT_SUBKINDS.map((s) => ({ key: s.key, name: t(s.labelKey) }))
 );
@@ -376,8 +372,6 @@ watch(activeKind, (kind) => {
     subKindIndex.value = -1;
   }
   errorText.value = '';
-  // 换类型 = 开始写新的一条：把上一条的回执和兜底按钮一起收起，
-  // 免得「提交成功」的绿条挂在一条还没写完的反馈上面
   submitted.value = false;
   fallback.value = false;
 });
@@ -395,7 +389,6 @@ const applyDraft = (draft: FeedbackDraft) => {
   Object.assign(form, draft);
   if (!draft.kind) return;
   // 顺序敏感：先置 activeKind；watch 对 report 不清子类型
-  // 再把两个下标设好。下标本身也会各自触发 watch 写回 form。
   activeKind.value = draft.kind;
   subKindIndex.value = REPORT_SUBKINDS.findIndex((s) => s.key === draft.subKind);
   appIndex.value = apps.findIndex((a) => a.id === draft.appId);
@@ -415,7 +408,6 @@ async function encryptContact(): Promise<{ cipher: string; failed: boolean }> {
     encrypter.addRecipient(CONTACT_PUBLIC_KEY);
     return { cipher: age.armor.encode(await encrypter.encrypt(contact)), failed: false };
   } catch {
-    // 动态 chunk 加载失败等异常：宁可拦下来让用户重试，也绝不把明文发出去
     return { cipher: '', failed: true };
   }
 }
@@ -434,7 +426,6 @@ const prepareOutgoing = async () => {
     errorText.value = t('feedback.error-encrypt');
     return null;
   }
-  // 兜底路径（复制 / GitHub 预填）要的草稿形态：联系方式已换成密文
   const outgoing: FeedbackDraft = cipher ? { ...form, contact: cipher } : form;
   return {
     outgoing,
@@ -480,7 +471,6 @@ const submitFeedback = async () => {
   const built = await prepareOutgoing();
   if (!built) return;
 
-  // 先存草稿：提交过程中断网 / 关掉页面，回来还能接着改
   saveFeedbackDraft(form);
   submitting.value = true;
   submitted.value = false;
@@ -510,8 +500,6 @@ const submitFeedback = async () => {
     if (reply) {
       submitted.value = true;
       successMessage.value = reply.message?.trim() || t('feedback.success-desc');
-      // 内容已经进仓库了：本地草稿与表单一起清掉 ——
-      // 残留内容会在下次进入时重现
       clearFeedbackDraft();
       hasDraft.value = false;
       form.title = '';
@@ -559,8 +547,6 @@ const copyReport = async () => {
 
 onMounted(() => {
   hasDraft.value = readFeedbackDraft() !== null;
-  // 支持 ?app=<id> 预选软件：详情页当前未放置入口，参数先行预留，
-  // 后续添加时只需在详情页放置 <router-link :to="{name:'feedback', query:{app: app.id}}">
   const preset = String(route.query.app ?? '');
   if (preset) {
     const i = apps.findIndex((a) => a.id === preset);
@@ -884,8 +870,6 @@ onMounted(() => {
   margin-bottom: 16px;
 }
 
-/* 分区之间的分隔线：单独一个 div，不要挂在 WinTextBlock 上 ——
-   组件的 scoped class 落到其根元素时，border 会被组件内部样式比下去而不渲染。 */
 .feedback-section-divider {
   height: 1px;
   margin: 28px 0 24px;

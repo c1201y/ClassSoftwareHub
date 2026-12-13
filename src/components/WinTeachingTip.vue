@@ -274,8 +274,6 @@ const updatePosition = async () => {
   await nextTick();
   const tip = tipRef.value;
   if (!tip) return;
-  // The enter animation scales the element, so getBoundingClientRect() would
-  // measure the transient scaled size and place the tip at the wrong offset.
   const tipRect = {
     width: tip.offsetWidth,
     height: tip.offsetHeight

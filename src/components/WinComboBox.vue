@@ -618,8 +618,6 @@ const UpdateIsPopupPannable = (itemCount, maxAllowedPopupHeight, availableSize) 
 
 const positionFlyout = async () => {
   if (!isOpen.value || !backgroundRef.value || !flyoutRef.value) return;
-  // A re-position (scroll/resize) must not leave the enter clip at stale
-  // coordinates or sizes; cancel it so the flyout shows fully again.
   flyoutAnimation.cancel();
 
   await nextTick();

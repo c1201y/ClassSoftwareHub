@@ -272,7 +272,6 @@ interface WordList {
 
 /* ── 状态 ─────────────────────────────────────────────────────────── */
 
-// 初始词表名跟随界面语言；改名 / 新建时同样走 i18n（见 newList / renameList）
 const lists = reactive<WordList[]>([{ name: t('word-writing.list-default', { n: 1 }), text: '' }]);
 const activeIndex = ref(0);
 const perPageIndex = ref(2); // 默认 10 个
@@ -307,10 +306,8 @@ const words = computed<WordItem[]>(() => {
   const raw = (activeList.value?.text ?? '').split(/\r?\n/);
   const out: WordItem[] = [];
   for (const line of raw) {
-    // 去掉行首序号：「1. 苹果」「1、苹果」「(1) 苹果」「1 苹果」
     let s = line.replace(/^\s*[（(]?\d+[.)、．]?\s*/, '').trim();
     if (!s) continue;
-    // 「苹果 apple」→ cn=苹果 en=apple（英文部分只作提示）
     const m = s.match(/^(.+?)[\s\t,，]+([A-Za-z][A-Za-z\s'\-]*)$/);
     let cn = s;
     let en = '';
@@ -381,7 +378,6 @@ const restore = () => {
       perPageIndex.value = Math.min(Math.max(0, data.perPage), PER_PAGE_OPTIONS.length - 1);
     }
     if (data.ink && typeof data.ink === 'object') {
-      // 只接受形状正确的笔迹：localStorage 被改坏时不能让整个画布崩掉
       for (const [key, strokes] of Object.entries(data.ink)) {
         if (!Array.isArray(strokes)) continue;
         const safe = strokes.filter((stroke): stroke is Stroke =>
@@ -410,7 +406,6 @@ const onListPicked = (index: number) => {
 };
 
 const newList = () => {
-  // 名字不能重复：笔迹按「词表名:页码」索引，重名会让两套词表共用一块画布
   const used = new Set(lists.map((l) => l.name));
   let n = lists.length + 1;
   let name = t('word-writing.list-default', { n });
@@ -462,7 +457,6 @@ const deleteList = () => {
 };
 
 const onListTextChanged = () => {
-  // 词表变了：页码可能越界，收敛到合法范围
   if (page.value > pageCount.value - 1) page.value = Math.max(0, pageCount.value - 1);
   persist();
   void nextTick(redraw);
@@ -532,7 +526,6 @@ const measureBoard = () => {
 const paintStroke = (ctx: CanvasRenderingContext2D, stroke: Stroke) => {
   const pts = stroke.points;
   if (pts.length < 2) {
-    // 单点需绘圆点，否则无痕迹
     if (pts.length === 1) {
       const [nx, ny] = pts[0];
       ctx.beginPath();
@@ -561,7 +554,6 @@ const redraw = () => {
   const canvas = canvasRef.value;
   if (!canvas) return;
   measureBoard();
-  // 设置 width/height 会清空画布，故每次全量重绘
   canvas.width = boardWidth.value;
   canvas.height = boardHeight.value;
   const ctx = canvas.getContext('2d');
@@ -583,7 +575,6 @@ const pointOf = (event: PointerEvent): [number, number] | null => {
   if (!canvas) return null;
   const rect = canvas.getBoundingClientRect();
   if (rect.width <= 0 || rect.height <= 0) return null;
-  // 坐标归一化，窗口尺寸变化后笔迹仍对齐
   return [
     Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width)),
     Math.min(1, Math.max(0, (event.clientY - rect.top) / rect.height))
@@ -593,7 +584,6 @@ const pointOf = (event: PointerEvent): [number, number] | null => {
 const onPointerDown = (event: PointerEvent) => {
   const canvas = canvasRef.value;
   if (!canvas) return;
-  // 手掌误触不做特殊处理（浏览器已区分笔/触摸的 pointerType）
   canvas.setPointerCapture(event.pointerId);
 
   if (tool.value === 'eraser') {
@@ -616,7 +606,6 @@ const onPointerMove = (event: PointerEvent) => {
   const pt = pointOf(event);
   if (!pt) return;
   const prev = drawing.points[drawing.points.length - 1];
-  // 抽稀：距离过近的点不记，省空间也让线条更顺
   if (Math.hypot(pt[0] - prev[0], pt[1] - prev[1]) * boardWidth.value < 1.5) return;
   drawing.points.push(pt);
 
@@ -637,7 +626,6 @@ const onPointerMove = (event: PointerEvent) => {
 
 const onPointerUp = () => {
   if (!drawing) return;
-  // 单点亦视为一笔
   const list = ink[inkKey.value] ?? (ink[inkKey.value] = []);
   list.push(drawing);
   if (list.length > 400) list.shift(); // 防御：单页最多留 400 笔
@@ -738,7 +726,6 @@ const toggleFullscreen = async () => {
       await boardWrapRef.value.requestFullscreen();
     }
   } catch {
-    // 浏览器拒绝（如 iOS Safari 不支持元素全屏）：静默失败，不影响书写
   }
 };
 
@@ -750,7 +737,6 @@ onMounted(() => {
     measureBoard();
     redraw();
   });
-  // 窗口 / 侧栏变化时重新量宽并重画
   resizeObserver = new ResizeObserver(() => {
     measureBoard();
     redraw();
@@ -763,15 +749,12 @@ onBeforeUnmount(() => {
   resizeObserver = null;
 });
 
-// 页码 / 词表变化都要重画（画布内容是跟着页走的）
 watch(() => [inkKey.value, pageWords.value.length], () => {
   void nextTick(redraw);
 });
 
-// 窗口缩放时笔迹要跟着重画
 watch(boardWidth, () => redraw());
 
-// 全屏状态以浏览器为准：Esc 退出时也要同步回来
 onMounted(() => {
   document.addEventListener('fullscreenchange', syncFullscreenState);
 });

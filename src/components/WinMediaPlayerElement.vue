@@ -322,9 +322,6 @@ const clearMediaLoadTimer = () => {
 const armMediaLoadTimer = () => {
   clearMediaLoadTimer();
   if (!sourceUri.value) return;
-  // Chromium/WebView2 does not report a decode failure for every unsupported
-  // container immediately (WMV is a common example). Match WinUI's Error
-  // state instead of leaving the transport controls in Loading forever.
   mediaLoadTimer = window.setTimeout(() => {
     if (isMediaLoading.value && !mediaError.value) onMediaError({ type: 'error', target: videoRef.value });
   }, 12000);
@@ -436,7 +433,6 @@ const exitFullWindow = async () => {
   try {
     if (document.fullscreenElement && document.exitFullscreen) await document.exitFullscreen();
   } catch {
-    // The browser may already have left fullscreen (for example through Esc).
   } finally {
     fullWindowState.value = false;
     syncFullscreenState();
@@ -484,7 +480,6 @@ const onCastRequested = async () => {
       await remote.prompt();
       return;
     } catch {
-      // Fall through to the WebView2 host bridge when native casting is unavailable.
     }
   }
   postCastRequestToWebView();

@@ -65,7 +65,6 @@ const openTool = (tool: ToolDef) => {
   void router.push({ name: `tool-${tool.id}` });
 };
 
-// 工具卡片按分组显示（搜索统一走全站搜索面板，见 GlobalSearch.vue）
 const allGroups = toolGroups();
 const totalCount = TOOLS.length;
 </script>
@@ -141,8 +140,6 @@ const totalCount = TOOLS.length;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 10px;
-  /* 同一行的卡片拉成等高：说明压成一行后，卡片内容高度本来就一样，
-     这样看起来才是一排整齐的块，而不是一块块高低不一 */
   align-items: stretch;
 }
 
@@ -211,8 +208,6 @@ const totalCount = TOOLS.length;
   line-height: 20px;
 }
 
-/* 说明只给一行。之前是两行 + 长句，把页面撑得很长，
-   而且每张卡高度不等，看起来乱。一句能讲清做什么就够了。 */
 .tools-card-desc {
   font-size: 12.5px;
   line-height: 18px;

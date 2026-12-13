@@ -11,8 +11,6 @@ export interface FeedbackKindDef {
   titleKey: string;
   /** 卡片下方那句说明的文案 key */
   descKey: string;
-  /** GitHub Issue 标签名。必须与仓库 Labels 中的名称完全一致（含空格），
-   *  不匹配的标签会被 GitHub 静默忽略——既不标注也不报错，难以察觉 */
   label: string;
   /** 标题前缀，便于维护者快速识别类别（标签缺失时仍可分辨） */
   tag: string;
@@ -62,8 +60,6 @@ export interface FeedbackDraft {
   appId: string;
   title: string;
   detail: string;
-  /** 联系方式：选填，明文只留在本机（内存 + 本地草稿）；
-   *  提交时由页面层在内存里加密成 age 密文，离开本机的那份永远是密文 */
   contact: string;
 }
 
@@ -76,19 +72,16 @@ export const emptyDraft = (): FeedbackDraft => ({
   contact: ''
 });
 
-// ── 目标仓库与站点地址 ──────────────────────────────────────────────────
 export const FEEDBACK_REPO = 'c1201y/ClassSoftwareHub';
 export const REPO_URL = `https://github.com/${FEEDBACK_REPO}`;
 export const SITE_ORIGIN = 'https://classsoftwarehub.cn/';
 
-// ── 长度上限 ────────────────────────────────────────────────────────────
 /** 标题软上限：超出时提示用户压缩（标题过长会影响 Issue 列表的可读性） */
 export const TITLE_MAX = 80;
 /** 正文里描述部分的软上限：超过会在拼 URL 时被截断 */
 export const DETAIL_MAX = 1800;
 export const URL_MAX = 7000;
 
-// ── 正文 / 标题 / URL 拼装 ──────────────────────────────────────────────
 
 /** 取「大类 + 子类型」的中文标签，用于标题前缀与正文表格（suggestion 只有前半段） */
 function kindTag(draft: FeedbackDraft): string {
@@ -178,10 +171,8 @@ export function buildIssueUrl(
   let truncated = false;
 
   if (url.length > URL_MAX) {
-    // 只砍描述，其余保持原样
     const note = '\n\n（描述过长，已截断；完整内容请点页面上的「复制反馈内容」。）';
     let detail = draft.detail.trim();
-    // 二分查找使 URL 落入上限的最大描述长度，优于逐字递减
     let lo = 0;
     let hi = detail.length;
     while (lo < hi) {
@@ -239,7 +230,6 @@ export function clearFeedbackDraft(): void {
   try {
     window.localStorage.removeItem(DRAFT_KEY);
   } catch {
-    // 同上，忽略
   }
 }
 

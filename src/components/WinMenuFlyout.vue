@@ -328,8 +328,6 @@ const MenuFlyoutItems = defineComponent({
           class: 'win-menu-flyout-leading-slot win-menu-flyout-icon-slot',
           'aria-hidden': true
         }, icon
-          // 图片型图标（http(s)://、data:image/、站点相对路径）渲染为 <img>；
-          // 其余按图标字体字形渲染。判定规则与 WinNavigationView.isIconImage 一致。
           ? isIconImage(icon)
             ? h('img', {
                 class: 'win-menu-flyout-icon-img',
@@ -623,10 +621,6 @@ watch(() => props.Open, (value) => {
   } else if (visible.value) {
     isClosing.value = true;
     if (props.CloseAnimation === 'Reverse' || props.CloseAnimation === 'CommandBar') animationKey.value += 1;
-    // CommandBar closes by playing the same MenuPopupThemeTransition used to
-    // open the presenter in reverse. Keep the host mounted for the full
-    // transition so clip-path/transform and the presenter shadow finish
-    // together instead of disappearing halfway through.
     const closeDuration = props.CloseAnimation === 'Reverse'
       ? 250
       : props.CloseAnimation === 'CommandBar' ? 167 : 83;
@@ -788,9 +782,6 @@ const isItemChecked = (item) => Boolean(item?.IsChecked);
   pointer-events: auto;
   border-radius: 8px;
   overflow: visible;
-  /* The presenter (the animated child) owns its shadow, like WinUI's
-     MenuFlyoutPresenter. Keeping it off the positioning wrapper makes the
-     shadow participate in the same opacity/clip transition as the panel. */
   box-shadow: none;
 }
 
@@ -843,9 +834,6 @@ const isItemChecked = (item) => Boolean(item?.IsChecked);
   border-radius: 8px;
   isolation: isolate;
   background: transparent;
-  /* WinUI's presenter shadow is part of the popup visual. A drop shadow is
-     applied after the presenter is clipped, so it remains visible while the
-     popup is opening or dismissing instead of being clipped away. */
   box-shadow: none;
   filter: none;
   z-index: 1;
@@ -885,8 +873,6 @@ const isItemChecked = (item) => Boolean(item?.IsChecked);
   animation-name: flyout-menu-open-up, flyout-menu-opacity;
 }
 
-/* CommandBar uses the same MenuPopupThemeTransition as MenuFlyout. Its
-   dismiss transition is exactly the opening transition played backwards. */
 .win-menu-flyout-wrap.commandbar-close.is-closing .win-menu-flyout-motion {
   animation: none;
 }
@@ -1204,8 +1190,6 @@ const isItemChecked = (item) => Boolean(item?.IsChecked);
   animation-name: flyout-menu-open-up, flyout-menu-opacity;
 }
 
-/* Teleported presenters no longer inherit the page's theme wrapper. Keep the
-   official light/dark flyout stroke on the presenter and every submenu. */
 .win-menu-flyout-wrap.win-theme-scope.theme-light,
 .win-menu-flyout-wrap.win-theme-scope.theme-light .win-menu-flyout,
 .win-menu-flyout-wrap.win-theme-scope.theme-light .win-menu-submenu-flyout {
@@ -1296,8 +1280,6 @@ const isItemChecked = (item) => Boolean(item?.IsChecked);
   }
 }
 
-/* The shadow has its own unclipped copy of the popup motion. This mirrors the
-   presenter's translate/opacity timing while remaining outside its clip path. */
 @keyframes flyout-shadow-open-down {
   from {
     transform: translateY(-50%);

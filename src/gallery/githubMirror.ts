@@ -84,7 +84,6 @@ export function warmUpDownloadOrigin(): void {
   const self = MIRROR_CHANNELS.find((channel) => channel.self);
   if (!self || self.insecure || window.location.protocol !== 'https:') return;
   downloadOriginWarmed = true;
-  // no-cors：只需要头，不需要读响应体；跨域 204 也不会被 CORS 拦掉
   fetch(`${self.prefix}__h3`, { mode: 'no-cors', cache: 'no-store', keepalive: true }).catch(() => {});
 }
 export function isMirrorableUrl(url?: string): boolean {
@@ -120,7 +119,6 @@ export async function fetchSelfSignedUrl(target: string): Promise<string | null>
     const controller = new AbortController();
     const timer = window.setTimeout(() => controller.abort(), SIGN_TIMEOUT_MS);
     try {
-      // 不带自定义头，保持「简单请求」，不触发 CORS 预检
       const response = await fetch(
         `${base}/api/mirror-sign?url=${encodeURIComponent(target)}`,
         { cache: 'no-store', signal: controller.signal }

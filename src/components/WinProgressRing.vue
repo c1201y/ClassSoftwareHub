@@ -210,8 +210,6 @@ const updateMeasuredSize = () => {
 };
 
 const officialEasing = (value) => {
-  // Official control points are (.167,.167) and (.833,.833), which lie on
-  // the diagonal and therefore produce a linear progress mapping.
   return value;
 };
 
@@ -233,8 +231,6 @@ const renderIndeterminateFrame = (timestamp) => {
   const rotation = rotationProgress * 900 - 90;
   const transform = `rotate(${rotation} 50 50)`;
 
-  // ProgressRingIndeterminate.cpp: the same rotation is applied to both
-  // shapes while their trim values are changed by the shared Progress.
   indeterminateRef.value?.setAttribute('transform', transform);
   indeterminateBRef.value?.setAttribute('transform', transform);
 

@@ -27,14 +27,12 @@ export function kindOf(download?: DownloadItem | null): DownloadKind {
     return declared as DownloadKind;
   }
 
-  // 无 url 的项（数据清理后的残留）按网页处理，跳转时不会产生异常
   if (!url) return 'page';
   if (!SAFE_URL_RE.test(url) && !OSS_OBJECT_RE.test(url)) return 'page';
 
   if (STORE_RE.test(url) || /^ms-windows-store:/i.test(url)) return 'store';
   if (NETDISK_RE.test(url)) return 'netdisk';
   // 本站 OSS 对象一律视为文件：对象键末段是否带扩展名无法约束，
-  // 但读取方式（换票据后下载）是确定的，交给详情页的 openDownload 处理。
   if (OSS_OBJECT_RE.test(url)) return 'file';
   if (FILE_EXT_RE.test(url)) return 'file';
   return 'page';

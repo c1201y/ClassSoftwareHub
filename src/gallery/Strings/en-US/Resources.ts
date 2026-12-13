@@ -1,4 +1,3 @@
-// 下载站英文（en-US）文案资源。
 export default {
     "app.title": "Class IT Commissioner Software Download Site",
     "text.back": "Back",
@@ -67,8 +66,6 @@ export default {
     "about.repository-url": "https://github.com/c1201y/ClassSoftwareHub",
     "about.ui-kernel": "UI framework (WinUIonWeb)",
     "about.ui-kernel-url": "https://github.com/Furry-Xiyi/WinUIonWeb",
-    // 设置页 "Echo Cave" 展开区（数据存放在 回声洞/messages/ ，每条消息一个文件）
-    // "echo-cave.subtitle" 仍被 /echo-cave 页面使用，须保留
     "echo-cave.title": "Echo Cave",
     "echo-cave.subtitle": "Funny/absurd messages from our QQ groups. Click to get another one.",
     "echo-cave.description": "Click here to watch the wild things ClassSoftwareHub group members said!",
@@ -77,7 +74,6 @@ export default {
     "echo-cave.submit": "Submit a message",
     "echo-cave.submit-note": "Opens the submissions folder on GitHub — add a .json draft; it goes live after review.",
     "echo-cave.count": "{total} in total",
-    // 提交浮层（设置页展开的 Echo Cave 卡片右侧按钮）
     "echo-cave.submit-short": "Submit",
     "echo-cave.submit-title": "Submit to Echo Cave",
     "echo-cave.submit-placeholder": "Write something that makes people laugh",
@@ -392,7 +388,6 @@ export default {
     "submit.fallback-restore": "Restore last input",
     "submit.fallback-restore-title": "Input restored",
     "submit.fallback-restored": "Your previous input has been filled back in — hit Submit to retry.",
-// ── 合并自上游（2026-11-15）──
     "submit.kind-title": "What kind of app is this?",
     "submit.kind-desc": "Pick the closest match — only the fields relevant to that kind are shown. You can switch any time without losing what you typed.",
     "submit.kind-commercial": "Commercial app",
@@ -477,10 +472,8 @@ export default {
   "desktop.note-win7-portable": "Unzip and run the launcher in the root folder",
   "desktop.note-android": "Allow “unknown sources” when prompted",
 
-  // Global search entry for the desktop download page
   "search.page-desktop": "Download the desktop app",
   "search.page-desktop-desc": "Installers for Windows 10/11, Windows 7 and Android",
-  // Chemical equation balancer
   "chem.balanced": "Balanced",
   "chem.copy": "Copy equation",
   "chem.copied": "Copied",
@@ -493,7 +486,6 @@ export default {
   "chem.error-empty-side": "Both sides of the equals sign need at least one substance",
   "chem.error-formula": "Cannot parse the formula “{formula}” — check parentheses and subscripts",
   "chem.error-unsolvable": "This equation cannot be balanced: a substance may be mistyped, or it is not a balanceable reaction",
-  // Detail page sharing (web-only: the shared link opens that app directly)
   "share.button": "Share",
       "compat.match": "This computer can run it ({os})",
       "compat.match.phone": "This phone can run it ({os})",
@@ -560,7 +552,6 @@ export default {
   "share.copy-link": "Copy link",
   "share.copied": "Copied",
   "share.open": "Preview",
-  // Global search: history and suggestions
   "search.history-title": "Recent searches",
   "search.history-clear": "Clear",
   "search.history-remove": "Remove this entry",

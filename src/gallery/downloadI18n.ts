@@ -1,5 +1,3 @@
-// 下载项标签 / 说明的英文映射（覆盖 apps 数据中的中文文案，DeepSeek 批量翻译后人工复核）。
-// 只影响英文界面；中文界面直接使用 JSON 原文。
 export const DOWNLOAD_TEXT_EN: Record<string, string> = {
   ".NET版本可能不是最新": ".NET version may not be the latest",
   "123云盘": "123 Cloud Drive",

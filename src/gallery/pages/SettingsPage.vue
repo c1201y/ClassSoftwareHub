@@ -249,7 +249,6 @@ import { readLocaleChoice, writeLocaleChoice, type LocaleChoice } from '../local
 
 const { t, locale } = useI18n();
 
-// 连接方式：由同源 /api/conn 按服务端看到的远端地址判定，只显示 IPv6/IPv4。
 const connectionFamily = ref<'ipv6' | 'ipv4' | 'unknown'>('unknown');
 const connectionText = computed(() => {
   if (connectionFamily.value === 'ipv6') return t('text.connection-ipv6');
@@ -259,7 +258,6 @@ const connectionText = computed(() => {
 
 const pick = (zh: string, en?: string) => (locale === 'en-US' && en ? en : zh);
 
-// 鸣谢分组：按「鸣谢文本.ts」的 groupOrder / groupTitles 渲染（开发团队 / 赞助人员）
 const creditGroups = computed(() =>
   credits.groupOrder
     .map((key) => ({
@@ -275,7 +273,6 @@ const creditGroups = computed(() =>
 const themeSetting = inject('themeSetting') as Ref<string>;
 const materialSetting = inject('materialSetting') as Ref<string>;
 const isHostedInUwpWebView = inject('isHostedInUwpWebView') as Ref<boolean>;
-// 节日皮肤开关（补丁模块，App.vue 提供）
 const holidaySkinEnabled = inject('holidaySkinEnabled') as Ref<boolean>;
 const onHolidaySkinToggled = ({ IsOn }: { IsOn: boolean }) => {
   holidaySkinEnabled.value = IsOn;
@@ -401,7 +398,6 @@ const uptimeText = computed(() => {
 
 onMounted(() => {
   nowTick.value = Date.now();
-  // 显示到「秒」，每秒刷新一次
   uptimeTimer = window.setInterval(() => {
     nowTick.value = Date.now();
   }, 1000);
@@ -412,7 +408,6 @@ onMounted(() => {
       if (f === 'ipv6' || f === 'ipv4') connectionFamily.value = f;
     })
     .catch(() => {});
-  // 进入设置页时比对一次版本（失败静默，不打扰用户）
   void refreshUpdate();
   stopInstallWatch = onInstallAvailability((available) => {
     installAvailable.value = available;
@@ -671,8 +666,6 @@ onBeforeUnmount(() => {
   white-space: nowrap;
 }
 
-/* 可点击的贡献者名字：用两个类提高优先级，覆盖 WinHyperlinkButton 自带的
-   内边距与字号，使其在列表中与普通名字样式一致，仅颜色为强调色 */
 .credits-person .credits-person-link {
   padding: 0;
   min-height: 0;

@@ -176,8 +176,6 @@ let contentObserver = null;
 const hasContent = computed(() => Boolean(slots.Content || slots.default));
 const isTallHeight = computed(() => props.PreferredHeightOption === 'Tall');
 const hasExpandedHeight = computed(() => isTallHeight.value || hasContent.value || Boolean(slots.LeftHeader || slots.RightHeader));
-// 标题/副标题始终跟随图标显示，不随紧凑模式隐藏；
-// 空间不足时由网格收缩 + 省略号处理，而不是直接丢掉标题。
 const showTitle = computed(() => props.Title !== '');
 const showSubtitle = computed(() => props.Subtitle !== '');
 const isNegativeInsetSpacing = computed(() => props.IsBackButtonVisible !== props.IsPaneToggleButtonVisible);
@@ -351,8 +349,6 @@ const updateCompactMode = () => {
   const content = contentAreaRef.value;
   if (!root || !content) return;
 
-  // 记录 Content 第一个子元素曾达到的宽度作为“期望宽度”，
-  // 等价于官方的 contentArea.DesiredSize().Width。
   const contentChild = content.firstElementChild;
   if (contentChild) {
     const childWidth = contentChild.getBoundingClientRect().width;
@@ -361,8 +357,6 @@ const updateCompactMode = () => {
 
   const available = content.clientWidth;
   const rootWidth = root.getBoundingClientRect().width;
-  // 标题栏实际宽度过窄时标记 is-narrow（不依赖视口媒体查询），
-  // 让 PWA overlay / WebView2 里标题栏区域比视口窄的情况也能隐藏搜索框、保住标题。
   isNarrow.value = rootWidth < NARROW_TITLEBAR_WIDTH;
   const overflows = available < contentDesiredWidth - 1;
 
@@ -529,8 +523,6 @@ watch(() => props.Title, (newTitle, oldTitle) => {
 });
 
 watch(() => props.IsBackButtonVisible, (isVisible) => {
-  // v-if removes the icon before animationend can clear its state. Reset the
-  // state as it is hidden so a later mount cannot resume a stale press cycle.
   if (!isVisible) resetBackAnimationState();
 }, { flush: 'sync' });
 

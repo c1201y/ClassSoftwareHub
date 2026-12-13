@@ -79,7 +79,6 @@ const CapturePhoto = () => {
   canvas.height = video.videoHeight;
   const context = canvas.getContext('2d');
   if (!context) return null;
-  // The WinUI sample mirrors only the live preview; captured photos keep the camera orientation.
   context.drawImage(video, 0, 0, canvas.width, canvas.height);
   const source = canvas.toDataURL('image/jpeg', .92);
   const photo = { id: `${Date.now()}-${snapshots.value.length}`, source };

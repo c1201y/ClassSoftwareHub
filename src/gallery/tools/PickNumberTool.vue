@@ -176,7 +176,6 @@ const hi = computed(() => Math.max(Math.floor(from.value || 0), Math.floor(to.va
 /** 生成加密随机整数 [0, n)，使用 getRandomValues 保证分布均匀 */
 const randInt = (n: number) => {
   if (!(n >= 1)) return 0;
-  // n 超过 2^32 时 limit 为 0，while 循环条件恒成立会卡死页面，此时退化为 Math.random 兜底。
   if (n > 4294967295) return Math.floor(Math.random() * n);
   const limit = Math.floor(4294967295 / n) * n;
   const buf = new Uint32Array(1);
@@ -205,7 +204,6 @@ const pickOnce = (k: number): number[] | null => {
   } else {
     for (let n = lo.value; n <= hi.value; n++) available.push(n);
   }
-  // Fisher–Yates（加密随机）
   for (let i = available.length - 1; i > 0; i--) {
     const j = randInt(i + 1);
     const t = available[i];
@@ -312,7 +310,6 @@ const runFairCheck = () => {
     const end = lo.value + Math.round(((i + 1) * size) / buckets) - 1;
     return { label: start === end ? String(start) : `${start}-${end}`, count: c, pct: Math.round((c / max) * 100) };
   });
-  // 卡方值小于 27.9（自由度 9、p=0.001 的临界值）时视为分布均匀
   const normal = chi < 27.9;
   fairCheck.value = {
     bars,

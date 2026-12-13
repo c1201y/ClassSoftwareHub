@@ -96,12 +96,6 @@ const statusText = ref('');
 
 let searchToken = 0;
 
-/**
- * 查词。
- *
- * 每次查询递增 token，异步返回时对不上就丢弃 —— 用户连续打字时，
- * 慢的那个请求不能覆盖快的结果。
- */
 const doSearch = async (raw: string) => {
   const token = ++searchToken;
   const q = raw.trim();
@@ -139,12 +133,6 @@ const doSearch = async (raw: string) => {
   }
 };
 
-/**
- * 输入即查。
- *
- * 用 watch 而不是 @Update:Text：与 v-model:Text 同时绑定时，
- * 事件和 v-model 的写入顺序不稳定，容易读到旧值。
- */
 watch(query, (value) => {
   void doSearch(value);
 });
@@ -167,12 +155,6 @@ const pick = (item: DictEntry) => {
   void doSearch(item.word);
 };
 
-/**
- * 朗读单词。
- *
- * 用浏览器自带的 SpeechSynthesis（无网络请求、无第三方服务）。
- * 不是所有环境都有英文语音包，失败时静默。
- */
 const speak = (word: string) => {
   try {
     const synth = window.speechSynthesis;

@@ -24,7 +24,6 @@ export function initPwaInstall(): void {
   if (initialized || typeof window === 'undefined') return;
   initialized = true;
   window.addEventListener('beforeinstallprompt', (event) => {
-    // 拦下浏览器自带的迷你提示条，改由设置页统一提供入口
     event.preventDefault();
     deferredPrompt = event as BeforeInstallPromptEvent;
     notify();

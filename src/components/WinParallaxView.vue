@@ -29,15 +29,12 @@ import { ref, computed, onMounted, onBeforeUnmount, watch } from 'vue';
 import WinScrollViewer from './WinScrollViewer.vue';
 
 const props = defineProps({
-  // Source - the scrollable foreground element (handled via default slot)
-  // Child - the background element with parallax effect (handled via child slot)
 
   HorizontalShift: {
     type: Number,
     default: undefined
   },
 
-  // 官方属性：HorizontalShift
   horizontalShift: {
     type: Number,
     default: 0
@@ -48,7 +45,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：VerticalShift
   verticalShift: {
     type: Number,
     default: 0
@@ -59,7 +55,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：IsHorizontalShiftClamped
   isHorizontalShiftClamped: {
     type: Boolean,
     default: true
@@ -70,7 +65,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：IsVerticalShiftClamped
   isVerticalShiftClamped: {
     type: Boolean,
     default: true
@@ -81,7 +75,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：MaxHorizontalShiftRatio
   maxHorizontalShiftRatio: {
     type: Number,
     default: 1.0
@@ -92,7 +85,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：MaxVerticalShiftRatio
   maxVerticalShiftRatio: {
     type: Number,
     default: 1.0
@@ -103,7 +95,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：HorizontalSourceStartOffset
   horizontalSourceStartOffset: {
     type: Number,
     default: 0
@@ -114,7 +105,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：HorizontalSourceEndOffset
   horizontalSourceEndOffset: {
     type: Number,
     default: 0
@@ -125,7 +115,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：VerticalSourceStartOffset
   verticalSourceStartOffset: {
     type: Number,
     default: 0
@@ -136,7 +125,6 @@ const props = defineProps({
     default: undefined
   },
 
-  // 官方属性：VerticalSourceEndOffset
   verticalSourceEndOffset: {
     type: Number,
     default: 0
@@ -147,15 +135,12 @@ const containerRef = ref(null);
 const sourceRef = ref(null);
 const childRef = ref(null);
 
-// Current scroll position
 const scrollX = ref(0);
 const scrollY = ref(0);
 
-// Calculated parallax transform
 const parallaxX = ref(0);
 const parallaxY = ref(0);
 
-// Calculate parallax offset based on scroll position
 const getScrollElement = () => {
   const source = sourceRef.value;
   return source?.scrollViewerRef?.value ?? source?.scrollViewerRef ?? null;
@@ -168,12 +153,9 @@ const calculateParallax = (scrollSource = getScrollElement()) => {
   const scrollWidth = source.scrollWidth - source.clientWidth;
   const scrollHeight = source.scrollHeight - source.clientHeight;
 
-  // Calculate scroll progress (0 to 1)
   let horizontalProgress = scrollWidth > 0 ? scrollX.value / scrollWidth : 0;
   let verticalProgress = scrollHeight > 0 ? scrollY.value / scrollHeight : 0;
 
-  // Apply source offsets to adjust when parallax starts/ends
-  // Offsets shift the effective scroll range
   if (scrollWidth > 0) {
     const horizontalSourceStartOffset = props.HorizontalSourceStartOffset ?? props.horizontalSourceStartOffset;
     const horizontalSourceEndOffset = props.HorizontalSourceEndOffset ?? props.horizontalSourceEndOffset;
@@ -190,11 +172,9 @@ const calculateParallax = (scrollSource = getScrollElement()) => {
     verticalProgress = effectiveScrollHeight > 0 ? adjustedScrollY / effectiveScrollHeight : 0;
   }
 
-  // Clamp progress to [0, 1]
   horizontalProgress = Math.max(0, Math.min(1, horizontalProgress));
   verticalProgress = Math.max(0, Math.min(1, verticalProgress));
 
-  // Calculate shift amounts
   const horizontalShift = props.HorizontalShift ?? props.horizontalShift;
   const verticalShift = props.VerticalShift ?? props.verticalShift;
   const maxHorizontalShiftRatio = props.MaxHorizontalShiftRatio ?? props.maxHorizontalShiftRatio;
@@ -202,7 +182,6 @@ const calculateParallax = (scrollSource = getScrollElement()) => {
   let calculatedHorizontalShift = horizontalShift * horizontalProgress * maxHorizontalShiftRatio;
   let calculatedVerticalShift = verticalShift * verticalProgress * maxVerticalShiftRatio;
 
-  // Apply clamping if enabled
   if (props.IsHorizontalShiftClamped ?? props.isHorizontalShiftClamped) {
     const maxShift = Math.abs(horizontalShift * maxHorizontalShiftRatio);
     calculatedHorizontalShift = Math.max(-maxShift, Math.min(maxShift, calculatedHorizontalShift));
@@ -217,13 +196,11 @@ const calculateParallax = (scrollSource = getScrollElement()) => {
   parallaxY.value = calculatedVerticalShift;
 };
 
-// Handle scroll event with performance optimization (requestAnimationFrame)
 let rafId = null;
 const handleScroll = (e) => {
   scrollX.value = e?.horizontalOffset ?? 0;
   scrollY.value = e?.verticalOffset ?? 0;
 
-  // Use requestAnimationFrame for smooth performance
   if (rafId) {
     cancelAnimationFrame(rafId);
   }
@@ -233,7 +210,6 @@ const handleScroll = (e) => {
   });
 };
 
-// Computed style for child element
 const childStyle = computed(() => {
   return {
     transform: `translate3d(${parallaxX.value}px, ${parallaxY.value}px, 0)`,
@@ -241,7 +217,6 @@ const childStyle = computed(() => {
   };
 });
 
-// Watch for property changes and recalculate
 watch([
   () => props.HorizontalShift,
   () => props.horizontalShift,
@@ -267,7 +242,6 @@ watch([
   calculateParallax();
 });
 
-// Initialize
 onMounted(() => {
   calculateParallax();
 });
@@ -278,7 +252,6 @@ onBeforeUnmount(() => {
   }
 });
 
-// Expose methods if needed
 defineExpose({
   refresh: calculateParallax
 });

@@ -31,7 +31,6 @@ export function buildShareText(target: ShareTarget, locale: Locale = 'zh-CN'): s
   const tagline = (target.tagline || '').trim();
   if (tagline) lines.push(tagline);
 
-  // 关键信息压成一行，用 · 分隔，跳过空值
   const facts = [target.version, target.size, target.system]
     .map((v) => (v || '').trim())
     .filter(Boolean);
@@ -41,12 +40,9 @@ export function buildShareText(target: ShareTarget, locale: Locale = 'zh-CN'): s
   return lines.join('\n');
 }
 export function buildQrSvg(text: string): string {
-  // typeNumber 0 = 自动选择最小版本
   const qr = qrcode(0, 'M');
   qr.addData(text);
   qr.make();
-  // 对象形式只接受 cellSize / margin / scalable / alt（库的类型定义所限），
-  // 尺寸交给外层 CSS 控制（.detail-share-qr-img 固定 148px）。
   return qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
 }
 

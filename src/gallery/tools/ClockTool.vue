@@ -289,7 +289,6 @@ const stageStyle = computed<Record<string, string>>(() => {
     '--clock-scale': String(scale.value),
     '--clock-font': fontStack.value
   };
-  // 背景底色 / 文字色：跟随主题时交给 CSS，强制黑白时用变量覆盖
   if (tone.value === 'light') {
     style['--clock-bg'] = '#ffffff';
     style['--clock-fg'] = '#111111';
@@ -297,7 +296,6 @@ const stageStyle = computed<Record<string, string>>(() => {
     style['--clock-bg'] = '#000000';
     style['--clock-fg'] = '#ffffff';
   }
-  // 文字颜色强制：优先级最高（--clock-ink），覆盖底色、主题与背景图
   if (ink.value === 'white') style['--clock-ink'] = '#ffffff';
   else if (ink.value === 'black') style['--clock-ink'] = '#111111';
   if (bgUrl.value) style.backgroundImage = `url("${bgUrl.value}")`;
@@ -495,8 +493,6 @@ onBeforeUnmount(() => {
 .clock-stage {
   position: relative;
   overflow: hidden;
-  /* 默认跟随网站主题：亮色为白底黑字，暗色为黑底白字；
-     可通过「背景底色」以 --clock-bg 强制覆盖 */
   background-color: var(--clock-bg, #ffffff);
   background-size: cover;
   background-position: center;
@@ -575,8 +571,6 @@ html.theme-dark .clock-face {
 }
 
 /* ── 全屏层 ───────────────────────────────────────────────── */
-/* z-index 必须高于站点的标题栏（.gallery-titlebar 是 fixed + 9999），
-   否则返回按钮和搜索框会浮在时钟上面 */
 .clock-stage--full {
   position: fixed;
   inset: 0;

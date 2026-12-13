@@ -160,7 +160,6 @@ const initialsFallback = computed(() => {
   if (groups.value.length) return null;
   const q = effectiveQuery.value.trim();
   if (!q || !/^[a-z]+$/i.test(q)) return null;
-  // 按首字母生成候选词，交常规搜索复跑
   for (const term of suggestions) {
     if (matchesInitials(term, q)) return searchGlobal(term, t, locale, LIMIT_PER_KIND);
   }
@@ -182,7 +181,6 @@ watch(
 watch(
   () => props.query,
   (value) => {
-    // 父组件的 query 变化说明用户在输入框里改了内容
     if (value !== localQuery.value) localQuery.value = '';
   }
 );
@@ -251,10 +249,8 @@ const moveActive = (step: number) => {
 };
 
 const activate = (hit: GlobalHit) => {
-  // 记录「真的点开了」—— 搜索结果同分时常用项会靠前（见 searchRank.ts）
   recordHit(hit.key);
   if (hit.url) {
-    // AI 导航为站外站点：新标签页打开，关闭下拉（当前页面不跳转）
     window.open(hit.url, '_blank', 'noopener,noreferrer');
   } else if (hit.route) {
     void router.push(hit.route);
@@ -291,7 +287,6 @@ const updatePosition = () => {
     };
     return;
   }
-  // 锚点为搜索框容器（含图标/输入框/清空按钮的外包块），面板宽度取容器宽度，
   // 左右边缘与搜索框对齐；不使用固定宽度，避免面板偏右。
   const width = Math.min(rect.width, vw - 16);
   let left = rect.left;
@@ -349,7 +344,6 @@ const onDocPointerDown = (event: PointerEvent) => {
 
 const bindWindowListeners = () => {
   window.addEventListener('resize', updatePosition);
-  // 滚动（含标题栏自身的滚动容器）时跟随更新位置
   window.addEventListener('scroll', updatePosition, true);
   document.addEventListener('pointerdown', onDocPointerDown);
 };
@@ -497,8 +491,6 @@ onBeforeUnmount(unbindWindowListeners);
 
 .gs-item-badge {
   flex: 0 0 auto;
-  /* 此处不可使用百分比 —— grid 的 auto 轨道计算固有尺寸时会把百分比上限视为 0，
-     导致小字被压缩至数像素。使用固定上限，超长时以省略号截断。 */
   max-width: 180px;
   font-size: 11px;
   line-height: 16px;

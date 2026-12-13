@@ -556,7 +556,6 @@ const ICON_WARN_BYTES = 256 * 1024;
 /** 提交失败后本地留存的 key（存 localStorage，刷新或过一段时间重试都不丢填写内容） */
 const DRAFT_KEY = 'csh-submit-draft';
 const REPO_NEW_FILE_URL = 'https://github.com/c1201y/ClassSoftwareHub/new/main/submissions';
-// 联系方式公钥统一由 feedback.ts 的 CONTACT_PUBLIC_KEY 提供
 
 const { t, locale } = useI18n();
 const DOWNLOAD_KINDS = ['', 'file', 'page', 'netdisk', 'store'] as const;
@@ -647,7 +646,6 @@ function focusPlatform(key: string) {
   }
   if (platformDetailKey.value === key) return;
   platformDetailKey.value = key;
-  // 不同系统的版本数量不一样，切换后右栏高度会变
   refreshPlatformFlyoutPosition();
 }
 
@@ -730,7 +728,6 @@ function clampPlatformPickerHeight() {
   const flyout = picker?.closest('.win-flyout') as HTMLElement | null;
   if (!picker || !flyout) return;
   const maxHeight = Number.parseFloat(flyout.style.maxHeight);
-  // WinFlyout 固定 16px 上下内边距
   const available = Number.isFinite(maxHeight) && maxHeight > 0
     ? maxHeight - 32
     : window.innerHeight - 32;
@@ -742,12 +739,10 @@ function refreshPlatformFlyoutPosition() {
     if (!platformFlyoutOpen.value) return;
     clampPlatformPickerHeight();
     window.dispatchEvent(new Event('scroll'));
-    // scroll 后 WinFlyout 异步重算高度，下一帧再按新的 max-height 收一次
     window.requestAnimationFrame(clampPlatformPickerHeight);
   });
 }
 
-// 重新打开时内容可能已经是全展开状态，也要先限高
 watch(platformFlyoutOpen, (open) => {
   if (open) refreshPlatformFlyoutPosition();
 });
@@ -955,7 +950,6 @@ async function onIconPicked(ev: Event) {
   if (!picked) return;
   uploadError.value = '';
   iconUploadWarn.value = '';
-  // 图标体积不应达数十 MB：解码本身会阻塞页面，且该体量的图片在 44 px 磁贴中毫无意义
   if (picked.size > ICON_INPUT_MAX_BYTES) {
     uploadError.value = t('submit.icon-too-large', {
       size: humanSize(picked.size),
@@ -972,7 +966,6 @@ async function onIconPicked(ev: Event) {
     if (file.size > ICON_WARN_BYTES) {
       iconUploadWarn.value = t('submit.upload-large-warn', { size: humanSize(file.size) });
     }
-    // 图标使用 icon/ 前缀：小图，读取走公开的 /api/icon，不经过下载闸门
     const { url, orphanMinutes } = await uploadToOss(file, (p) => { iconUploadPct.value = toPercent(p); }, 'icon');
     form.icon = url;
     iconUploadTtl.value = ttlText(orphanMinutes);
@@ -1080,8 +1073,6 @@ async function onDownloadFilePicked(ev: Event) {
   dlUploading.value[index] = true;
   dlUploadPct.value[index] = -1;
   try {
-    // 软件包走 upload/ 前缀：私有对象，回填的是 `oss://对象键`，
-    // 详情页点下载时由 ossDownload.ts 换一张 15 分钟票据再取流。
     const { url, orphanMinutes } = await uploadToOss(file, (p) => { dlUploadPct.value[index] = toPercent(p); }, 'file');
     form.downloads[index].url = url;
     form.downloads[index].kindIndex = 1; // 本站直链 → 显式按「文件」处理（点击后在当前页直接下载，不跳转）
@@ -1097,7 +1088,6 @@ async function onDownloadFilePicked(ev: Event) {
 }
 
 const addDownload = () => {
-  // 按钮 UI 已禁用超限操作，此处再次校验：上限属于数据约定，不应仅依赖 UI 拦截
   if (form.downloads.length >= MAX_DOWNLOADS) return;
   form.downloads.push(emptyDownload());
 };
@@ -1204,7 +1194,6 @@ function applyImport(result: GithubImportResult) {
   const currentUrls = form.downloads.map((item) => item.url.trim()).filter(Boolean).join('\n');
   const downloadsEditedByUser = currentUrls !== '' && currentUrls !== lastDownloadUrls;
 
-  // ── 软件 ID：由仓库名生成；与站内已有软件冲突时自动追加序号 ──────
   const takenIds = new Set(apps.map((app) => app.id));
   let suggestedId = repoToId(repo.repo);
   if (suggestedId && takenIds.has(suggestedId)) {
@@ -1239,7 +1228,6 @@ function applyImport(result: GithubImportResult) {
     platformDetailKey.value = keys.find((key) =>
       (platforms.find((platform) => platform.key === key)?.versions?.length ?? 0) > 0
     ) ?? keys[0] ?? '';
-    // GitHub 只能看出「支持哪些系统」，看不出具体版本，交给投稿人补选
     if (needsVersions) warnings.push(t('submit.import-warn-system-versions'));
   });
   put(t('submit.website'), form.website, repo.homepage, (text) => { form.website = text; });
@@ -1253,12 +1241,10 @@ function applyImport(result: GithubImportResult) {
   if (repo.homepage.includes('apps.microsoft.com')) {
     put(t('submit.store'), form.store, repo.homepage, (text) => { form.store = text; });
   }
-  // 使用预发布版本时写入 notice，详情页会在下载区上方提示
   if (facts.usedPrerelease && release) {
     put(t('submit.notice'), form.notice, t('submit.import-notice-prerelease', { tag: release.tagName }), (text) => { form.notice = text; });
   }
 
-  // ── 图标：GitHub 接口不提供软件图标，先以仓库所有者头像代替 ──
   const iconLabel = t('submit.icon');
   if (repo.ownerAvatar && form.icon.trim() !== repo.ownerAvatar &&
       (!form.icon.trim() || lastFilled[iconLabel] === form.icon.trim() || overwrite.value)) {
@@ -1270,13 +1256,11 @@ function applyImport(result: GithubImportResult) {
     kept.push(iconLabel);
   }
 
-  // ── 下载项 ────────────────────────────────────────────────────
   if (downloads.length > 0) {
     if (downloadsEditedByUser && !overwrite.value) {
       kept.push(t('submit.section-downloads'));
       warnings.push(t('submit.import-warn-downloads-kept'));
     } else {
-      // 重新「一键读取」时保留表单中已填的校验值：同一链接的校验值原样带入（手动填写的哈希通常仍然有效）
       const hashByUrl = new Map(
         form.downloads.filter((item) => item.hash.trim()).map((item) => [item.url.trim(), item.hash.trim()])
       );
@@ -1285,7 +1269,6 @@ function applyImport(result: GithubImportResult) {
       filled.push(`${t('submit.section-downloads')}（${downloads.length}）`);
     }
   } else if (!facts.releaseFailed) {
-    // 没有附件（没发过 Release，或 Release 里只有源码）→ 填 Release 页面链接
     const url = release ? release.htmlUrl : `${repo.htmlUrl}/releases/latest`;
     if (downloadsEditedByUser && !overwrite.value) {
       kept.push(t('submit.section-downloads'));
@@ -1303,7 +1286,6 @@ function applyImport(result: GithubImportResult) {
     }
   }
 
-  // ── 需要留意的地方 ────────────────────────────────────────────
   if (facts.releaseFailed) warnings.push(t('submit.import-warn-release-failed'));
   if (facts.noRelease) warnings.push(t('submit.import-warn-no-release'));
   if (facts.noAsset) warnings.push(t('submit.import-warn-no-asset'));
@@ -1313,7 +1295,6 @@ function applyImport(result: GithubImportResult) {
   if (facts.newerPrereleaseTag) warnings.push(t('submit.import-warn-newer-prerelease', { tag: facts.newerPrereleaseTag }));
   if (repo.archived) warnings.push(t('submit.import-warn-archived'));
 
-  // 地址栏统一成规范写法，方便用户核对
   repoInput.value = repo.htmlUrl;
 
   let summary = t('submit.import-summary', {
@@ -1369,7 +1350,6 @@ async function buildPayload(): Promise<{ payload: Record<string, unknown> | null
     description: form.description.trim(),
     version: form.version.trim(),
     size: form.size.trim(),
-    // system 是详情页展示用的文本，由平台 + 版本拼出；platforms 是首页筛选用 key 数组
     system: selectedSystemText.value,
     platforms: [...form.platforms],
     website: form.website.trim(),
@@ -1388,8 +1368,6 @@ async function buildPayload(): Promise<{ payload: Record<string, unknown> | null
           size: item.size.trim(),
           url: item.url.trim()
         };
-        // 下载方式：用户显式选了（kindIndex >= 1，索引 0 是「自动」）才写 kind，
-        // 否则交给详情页按链接自动推断
         const kind = DOWNLOAD_KINDS[item.kindIndex];
         if (kind) entry.kind = kind;
         // 校验值选填：归一化后为空则不写入该键，避免生成多余的 `"hash": ""`
@@ -1439,7 +1417,6 @@ async function buildPayload(): Promise<{ payload: Record<string, unknown> | null
     return { payload: null, error: t('submit.error-sort') };
   }
 
-  // 链接校验规则见 downloadUrlRule.ts（可独立跑用例）
   const downloadUrls = (payload.downloads as { url?: string }[]).map((item) => String(item.url || ''));
   if (downloadUrls.some((url) => downloadUrlProblem(url) === 'scheme')) {
     return { payload: null, error: t('submit.error-url-scheme') };
@@ -1486,7 +1463,6 @@ async function postSubmission(base: string, payload: Record<string, unknown>): P
       signal: controller.signal
     });
     const data = (await res.json()) as SubmissionReply;
-    // 提交接口成功时返回 success、校验失败时返回 error，两者均缺失表示响应并非来自提交接口
     if (data?.success !== true && typeof data?.error !== 'string') {
       throw new Error(t('submit.error-unexpected'));
     }
@@ -1498,8 +1474,6 @@ async function postSubmission(base: string, payload: Record<string, unknown>): P
 
 /** 后端给的逐条提示拼成一段可读文本：先 error 消息，再逐条 field/hint */
 function issueLines(list?: SubmissionIssue[]): string[] {
-  // 后端理论上只会给数组，但一份坏掉的响应不该把整次提交变成「网络错误」，
-  // 所以先收窄类型再 map（见 submit() 里 details 的处理）。
   if (!Array.isArray(list)) return [];
   return list
     .map((item) => {
@@ -1512,11 +1486,8 @@ function issueLines(list?: SubmissionIssue[]): string[] {
 }
 
 /**
- * 提交失败时展示的文字。
  *
- * 后端的 `error` 只是把所有 details 用「；」拼起来的摘要，所以「摘要 + 逐条」
  * 等于同一段话贴两遍（多字段报错时尤其难读）。有 details 就按条显示：
- * 一条一行，短、能扫。没有 details（旧版接口）才退回那个 error 串。
  */
 function formatReply(data: SubmissionReply): string {
   const lines = issueLines(
@@ -1534,7 +1505,6 @@ function warningText(data: SubmissionReply): string {
 
 /**
  * 把服务端的字段级错误落回表单状态：分类不对就清掉下拉选择，
- * 用户下次点提交前一定会重新选一次，而不是带着旧值反复撞同一个错误。
  */
 function applyServerIssues(data: SubmissionReply) {
   if (!Array.isArray(data.details)) return;
@@ -1642,12 +1612,10 @@ function applyPayload(data: Record<string, unknown>) {
   form.icon = text('icon');
   form.tagline = text('tagline');
   form.description = text('description');
-  // 联系方式已加密提交，浏览器端无法解密回填；旧版明文草稿仍按原样恢复
   const contact = text('_联系方式');
   form.contact = contact.startsWith('-----BEGIN AGE') ? '' : contact;
   form.version = text('version');
   form.size = text('size');
-  // 新草稿直接带 platforms；旧草稿只有 system 文本，按平台名反推后填回多选
   const savedPlatforms = Array.isArray(data.platforms)
     ? data.platforms.map((key) => String(key))
     : platformKeysFromText(text('system'));
@@ -1655,7 +1623,6 @@ function applyPayload(data: Record<string, unknown>) {
     .filter((platform) => savedPlatforms.includes(platform.key))
     .map((platform) => platform.key);
 
-  // 版本勾选存在 `_系统版本`（审核用元数据）；旧草稿没有这一项，恢复后提示补选
   form.platformVersions = {};
   const savedVersions = data._系统版本 && typeof data._系统版本 === 'object' && !Array.isArray(data._系统版本)
     ? data._系统版本 as Record<string, unknown>
@@ -1695,7 +1662,6 @@ function applyPayload(data: Record<string, unknown>) {
       }))
     : [emptyDownload()];
 
-  // 下拉 watch 会覆写 form.category，分类写入需在其后
   const key = text('category');
   categoryIndex.value = categories.findIndex((item) => item.key === key);
   form.category = key;
@@ -1734,7 +1700,6 @@ async function submit() {
   let data: SubmissionReply | null = null;
   let failure = '';
 
-  // 按顺序试每个入口：拿到提交接口的 JSON 就停手（成功或业务校验失败都算拿到了），
   // 只有这个入口不可用（连不上 / 超时 / 不是提交接口的响应）才换下一个。
   for (const base of orderedEndpoints()) {
     try {
@@ -1755,7 +1720,6 @@ async function submit() {
     if (data.success) {
       ok.value = true;
       messageTitle.value = t('submit.result-success-title');
-      // 旧版分类这类「放行但提示」的内容挂在成功消息后面，别让它悄悄消失
       message.value = [data.message || t('submit.result-success'), warningText(data)]
         .filter(Boolean)
         .join('\n');
@@ -1764,13 +1728,10 @@ async function submit() {
     } else {
       ok.value = false;
       messageTitle.value = t('submit.result-error-title');
-      // 后端把「哪一栏不对 + 合法值有哪些」放在 details 里；拼到提示下面，
-      // 省的投稿人对着「分类不合法」四个字猜（这张提示就是本次报修的起因）
       message.value = formatReply(data);
       applyServerIssues(data);
     }
   } catch (error) {
-    // 连不上：提示 + 兜底（内容存本地，可重试，也可带去 GitHub 提交）
     ok.value = false;
     messageTitle.value = t('submit.result-error-title');
     message.value = t('submit.error-network', {
@@ -1814,8 +1775,6 @@ async function submit() {
   margin-bottom: 4px;
 }
 
-/* 分区卡片：把「基本信息 / 补充信息」各自圈成一张卡（与下载项卡片同风格），
-   否则各分区输入框连成一片，难以区分归属 */
 .submit-section {
   margin-top: 24px;
   padding: 18px 20px 22px;
@@ -2232,7 +2191,6 @@ async function submit() {
 }
 
 /* 结果栏要显示多行内容（摘要一行 + 逐条「· 原因（怎么办）」，兜底提示里也有换行），
-   而 WinTextBlock / .win-infobar-message 的基础样式是 white-space: normal，
    换行会被压成空格 —— 多字段报错时会连成一大坨看不清。这里改回按换行断行。
    只作用于本页的结果栏，不去改 WinUIonWeb 组件本身。 */
 .submit-result :deep(.win-infobar-message),

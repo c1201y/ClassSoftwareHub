@@ -42,11 +42,8 @@ import { ref, computed, onMounted, onUnmounted } from 'vue'
 import WinScrollViewer from './WinScrollViewer.vue'
 import WinRefreshVisualizer from './WinRefreshVisualizer.vue'
 
-// Props - 对齐官方 RefreshContainer API
 interface Props {
-  // 官方属性：拉取阈值
   pullThreshold?: number
-  // 官方属性：RefreshVisualizer 实例（通过 slot 实现）
   visualizer?: unknown
 }
 
@@ -54,25 +51,18 @@ const props = withDefaults(defineProps<Props>(), {
   pullThreshold: 100
 })
 
-// Events - 对齐官方事件
 const emit = defineEmits<{
-  // 官方事件：RefreshRequested - 当用户触发刷新时
   refreshRequested: [args: RefreshRequestedEventArgs]
 }>()
 
-// 官方 RefreshRequestedEventArgs 接口
 interface RefreshRequestedEventArgs {
-  // 获取延迟完成对象
   getDeferral(): Deferral
 }
 
-// 官方 Deferral 接口
 interface Deferral {
-  // 标记异步操作完成
   complete(): void
 }
 
-// Refresh states - 对齐官方 RefreshVisualizerState 枚举
 enum RefreshVisualizerState {
   Idle = 0,           // 空闲状态
   Peeking = 1,        // 开始拉取
@@ -81,7 +71,6 @@ enum RefreshVisualizerState {
   Refreshing = 4      // 正在刷新
 }
 
-// State
 const containerRef = ref<HTMLElement | null>(null)
 const contentRef = ref<InstanceType<typeof WinScrollViewer>>()
 const contentScrollTop = ref(0)
@@ -92,7 +81,6 @@ const startY = ref(0)
 const isDragging = ref(false)
 const deferralCallbacks = ref<(() => void)[]>([])
 
-// Computed styles
 const visualizerStyle = computed(() => ({
   height: `${Math.min(pullDistance.value, props.pullThreshold * 1.5)}px`,
   opacity: pullDistance.value > 0 ? 1 : 0,
@@ -104,7 +92,6 @@ const contentStyle = computed(() => ({
   transition: isDragging.value ? 'none' : 'transform 0.3s ease-out'
 }))
 
-// Touch/Mouse handlers
 const handleTouchStart = (e: TouchEvent) => {
   if (isRefreshing.value) return
 
@@ -140,10 +127,8 @@ const handleTouchEnd = () => {
   isDragging.value = false
 
   if (pullDistance.value >= props.pullThreshold) {
-    // 触发刷新
     triggerRefresh()
   } else {
-    // 未达到阈值，重置
     resetPull()
   }
 }
@@ -192,7 +177,6 @@ const handleMouseDown = (e: MouseEvent) => {
   }
 }
 
-// 官方 Deferral 模式实现
 const triggerRefresh = () => {
   isRefreshing.value = true
   currentRefreshState.value = RefreshVisualizerState.Refreshing
@@ -205,11 +189,9 @@ const triggerRefresh = () => {
       if (deferralCompleted) return
       deferralCompleted = true
 
-      // 执行所有回调
       deferralCallbacks.value.forEach(cb => cb())
       deferralCallbacks.value = []
 
-      // 重置状态
       setTimeout(() => {
         isRefreshing.value = false
         resetPull()
@@ -221,10 +203,8 @@ const triggerRefresh = () => {
     getDeferral: () => deferral
   }
 
-  // 触发官方 RefreshRequested 事件
   emit('refreshRequested', args)
 
-  // 如果 3 秒内未调用 Complete，自动完成
   setTimeout(() => {
     if (!deferralCompleted) {
       deferral.complete()
@@ -241,7 +221,6 @@ const onContentViewChanged = () => {
   contentScrollTop.value = Number(contentRef.value?.VerticalOffset ?? 0)
 }
 
-// RefreshStateChanged 事件处理
 interface RefreshStateChangedEventArgs {
   oldState: RefreshVisualizerState
   newState: RefreshVisualizerState
@@ -249,21 +228,15 @@ interface RefreshStateChangedEventArgs {
 
 const handleRefreshStateChanged = (args: RefreshStateChangedEventArgs) => {
   currentRefreshState.value = args.newState
-  // 可以在这里添加额外的状态变更逻辑
 }
 
-// Lifecycle
 onMounted(() => {
-  // 初始化
 })
 
 onUnmounted(() => {
-  // 清理
 })
 
-// 暴露方法（官方 RefreshContainer 的公共方法）
 defineExpose({
-  // 官方方法：请求刷新
   requestRefresh: () => {
     if (!isRefreshing.value) {
       triggerRefresh()

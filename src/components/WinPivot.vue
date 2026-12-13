@@ -420,7 +420,6 @@ const RunContentAnimations = async (
         try {
           animation.commitStyles?.();
         } catch {
-          // The keyed host is replaced immediately after FlyOut completes.
         }
       }
     }

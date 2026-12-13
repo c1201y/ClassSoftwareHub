@@ -97,13 +97,11 @@ import { SUBMIT_TIMEOUT_MS, orderedEndpoints, rememberEndpoint } from '../submit
 
 const { t } = useI18n();
 
-// ── 常量 ────────────────────────────────────────────────────────
 const DURATIONS = [15, 30, 60] as const;
 
 /** 记住上次发送成功的配对码（同 submitEndpoints 的 endpoint 记忆思路） */
 const CODE_CACHE_KEY = 'csh-announce-code';
 
-// ── 表单状态 ────────────────────────────────────────────────────
 const pairCode = ref(readCachedCode());
 const text = ref('');
 const from = ref('');
@@ -134,7 +132,6 @@ function onCodeInput(v: string) {
   pairCode.value = v.replace(/\D/g, '').slice(0, 6);
 }
 
-// ── 发送 ────────────────────────────────────────────────────────
 async function send() {
   if (sending.value) return;
 
@@ -194,7 +191,6 @@ async function postAnnounce(
         signal: controller.signal
       });
 
-      // 4xx 是"服务端给了明确说法"（无在线设备 / 太快），换入口也没用，直接把话转给用户
       if (res.status === 403) {
         const body = (await res.json().catch(() => null)) as { error?: string } | null;
         if (body?.error === 'no_device') {

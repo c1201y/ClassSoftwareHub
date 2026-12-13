@@ -212,16 +212,6 @@ import {
 
 const { t } = useI18n();
 const slots = useSlots();
-/**
- * 本项目对上游 WinUIonWeb 的**唯一**改动点（见 AGENTS.md 硬规则 3）：允许导航项用图片图标。
- *
- * 判定要认三种写法，否则会把 URL 当成字形**当文字显示**出来（整串 base64 糊在菜单上）：
- *   · `https://…` / `//…`              —— 站点数据里的 `icon` 大多是厂商外链
- *   · `data:image/…`                    —— ★ 本地那批 64px 图标被 Vite 内联后就是这个形态
- *                                          （≤ assetsInlineLimit 的图片一律内联成 data:URL）
- *   · `/…` `./…` `../…`                —— 站内相对路径（没被内联时会走到这里）
- * 其余一律当字形（`\uE80F` 这类）渲染成字体图标。
- */
 const isIconImage = (icon) => /^(?:https?:)?\/\/|^data:image\/|^\.{0,2}\//i.test(String(icon ?? ''));
 
 const officialProps = defineProps({
@@ -307,9 +297,6 @@ const sourceIdentityMap = new WeakMap();
 let nextSourceIdentity = 0;
 const getSourceIdentity = (item, fallbackKey) => {
   if (!item || typeof item !== 'object') return getItemTag(item) ?? fallbackKey;
-  // Props and v-model refs can expose either a Vue proxy or the original
-  // source object. Identity must survive that boundary, especially when
-  // footer items intentionally share a Tag (for example Cart and Help).
   const source = toRaw(item);
   if (!sourceIdentityMap.has(source)) {
     nextSourceIdentity += 1;
@@ -363,7 +350,6 @@ const resolveSelectedValue = (selectedItem) => {
 };
 const selectedValue = computed(() => resolveSelectedValue(internalSelectedItem.value));
 
-// Internal aliases keep the rendering code focused on layout while the public surface mirrors WinUI.
 const props = {
   get paneDisplayMode() { return officialProps.PaneDisplayMode; },
   get selectedValue() { return selectedValue.value; },
@@ -443,8 +429,6 @@ const isLeftCompactMode = computed(() => resolvedPaneDisplayMode.value === 'Left
 const isLeftOverlayMode = computed(() => isLeftMinimalMode.value || isLeftCompactMode.value);
 const isLeftPaneContentVisible = computed(() => !isLeftMinimalMode.value || !isCompact.value || paneTransition.value === 'closing');
 const isClosedCompact = computed(() => !isTopNavigation.value && isCompact.value && !isLeftMinimalMode.value);
-// Preserve expansion state while closed, but animate expanded child presenters
-// out of the layout using the same height transition as a normal group toggle.
 const isPaneGroupChildrenVisible = computed(() => (
   !isClosedCompact.value && (!isLeftMinimalMode.value || !isCompact.value)
 ));
@@ -459,11 +443,6 @@ const itemToolTipAttrs = (item) => {
 
 const isMinimalClosing = computed(() => isLeftMinimalMode.value && isCompact.value && paneTransition.value === 'closing');
 const isFullPaneList = computed(() => isLeftPaneContentVisible.value && !isClosedCompact.value);
-// Minimal is an overlay, so its closing frame keeps the full pane content in
-// the tree while the pane surface plays the reverse of the opening motion.
-// Minimal closed state exposes only the back and hamburger buttons. The title
-// is removed as soon as the pane starts closing so the hamburger keeps its
-// compact hit target while the surface runs the reverse opening animation.
 const showPaneTitle = computed(() => isFullPaneList.value && !isCompact.value);
 const paneTitleSpaceVisible = computed(() => showPaneTitle.value);
 const paneToggleLabel = computed(() => t(isCompact.value ? 'text.open-navigation' : 'text.close-navigation'));
@@ -486,14 +465,9 @@ const settingsIcon = computed(() => props.settingsIcon);
 const showBackButtonResolved = computed(() => {
   if (props.isBackButtonVisible === 'Visible') return true;
   if (props.isBackButtonVisible === 'Collapsed') return false;
-  // WinUI's Auto value follows the platform default (visible outside Xbox),
-  // rather than being limited to the minimal responsive state.
   return true;
 });
 const showBackButtonInLeftNav = computed(() => showBackButtonResolved.value && !isTopNavigation.value);
-// Keep the three left-pane modes on the same transition contracts as the
-// native NavigationView/SplitView template. Left uses CompactInline; the
-// other two modes use the overlay transitions.
 const paneTransitionSpec = computed(() => {
   if (isLeftMinimalMode.value || isLeftCompactMode.value) {
     return {
@@ -505,10 +479,6 @@ const paneTransitionSpec = computed(() => {
 
   return {
     openDurationMs: 200,
-    // CompactInline closes to ClosedCompactLeft. The native template uses
-    // SplitViewPaneAnimationOpenDuration (200ms) for that transition; the
-    // 100ms close resource is only used when the pane leaves the layout
-    // entirely (Closed), which NavigationView does not use for Left.
     closeDurationMs: 200,
     easing: 'cubic-bezier(0, 0.35, 0.15, 1)'
   };
@@ -519,10 +489,6 @@ const paneTransitionDurationMs = (compact, mode = paneTransitionSpec.value) => (
 const paneStyle = computed(() => ({
   '--win-nav-open-pane-length': `${props.openPaneLength}px`,
   '--win-nav-compact-pane-length': `${props.compactPaneLength}px`,
-  // NavigationViewMinimalHeaderMargin is -24,44,0,0 in the native theme and
-  // follows the command-row padding in ContentLeftPadding. The page header
-  // is a direct child here, so apply the resulting effective inset instead
-  // of the raw negative XAML margin.
   '--win-nav-header-margin-left': `${isLeftMinimalMode.value
     ? (isPaneToggleButtonVisible.value ? 40 : 0) + (showBackButtonInLeftNav.value ? 40 : 0) - 24
     : 56}px`,
@@ -564,8 +530,6 @@ let skipTransition = false;
 let indicatorAnimationId = 0;
 let indicatorHiddenByScroll = false;
 let paneTransitionTimer = null;
-// Mirrors NavigationView::m_wasForceClosed: adaptive resize closes do not
-// count as a user close, so Auto can reopen the pane on Expanded.
 let wasForceClosed = officialProps.IsPaneOpen === false;
 let suppressNextTopChildWatcherMove = false;
 let lastNavigationPointerDownTime = Number.NEGATIVE_INFINITY;
@@ -591,9 +555,6 @@ const canGoBack = computed(() => officialProps.IsBackEnabled);
 const INDICATOR_SIZE = 16;
 const EASE_OUT = 'cubic-bezier(0.1, 0.9, 0.2, 1)';
 const EASE_COLLAPSE = 'cubic-bezier(0.4, 0.0, 0.7, 0.3)';
-// The native control uses one stretch path for a same-level move. Generating
-// the path from the ordered endpoints gives the exact spatial mirror for
-// right-to-left and left-to-right motion instead of maintaining two variants.
 const makeStretchIndicatorKeyframes = (axis, from, to) => {
   const distance = Math.abs(to - from);
   const edge = Math.min(from, to);
@@ -606,9 +567,6 @@ const makeStretchIndicatorKeyframes = (axis, from, to) => {
   ];
 };
 
-// Navigation transitions can apply perspective transforms to an ancestor.
-// Screen-space rectangles cannot be converted back with a single scale value,
-// so measure in layout space and account for scrolling explicitly.
 const getLayoutPosition = (element) => {
   let left = 0;
   let top = 0;
@@ -662,10 +620,6 @@ const clearIndicatorMask = (track) => {
   track.style.removeProperty('-webkit-mask-repeat');
 };
 
-// Native NavigationView animates the indicators owned by only the previous
-// and next item containers. Two additive masks reproduce those item-local
-// bounds without the self-intersecting clip polygon that WebKit rasterizes
-// inconsistently while the indicator is stretching.
 const setIndicatorVisibility = (track, axis, targetRect, sourceRect = null) => {
   const trackMetrics = getTrackMetrics(track);
   const extent = axis === 'x' ? trackMetrics.width : trackMetrics.height;
@@ -1135,10 +1089,6 @@ const onNavigationFocusIn = (event) => {
   if (officialProps.SelectionFollowsFocus !== 'Enabled') return;
   const target = event.target?.closest?.('.win-nav-item');
   if (!target || target.classList.contains('is-disabled')) return;
-  // Pointer focus is followed by click invocation. Handling both would move
-  // the indicator during focusin, leaving the click with no distance to animate.
-  // WebKit can report touch focus as :focus-visible, so input modality must be
-  // tracked independently instead of relying on that selector alone.
   if (performance.now() - lastNavigationPointerDownTime < 1000) return;
   if (!target.matches(':focus-visible')) return;
   const value = getValueForElement(target);
@@ -1492,8 +1442,6 @@ const selectSettings = () => {
     return;
   }
   void nextTick(() => {
-    // ItemInvoked is synchronous. If the host did not begin navigation during
-    // this update, leave the normal press/release animation untouched.
     if (gearAwaitingSettingsNavigation && !officialProps.IsNavigationPending) {
       gearAwaitingSettingsNavigation = false;
     }
@@ -1559,8 +1507,6 @@ const onPaneSearchButtonClick = () => {
 const syncDisplayMode = () => {
   const automaticMode = normalizedPaneDisplayMode.value === 'Auto';
   if (automaticMode && isLeftOverlayMode.value) {
-    // Native adaptive layout enters Compact/Minimal already folded. A window
-    // breakpoint is a state sync, not a user pane-toggle animation.
     if (!isCompact.value) {
       if (paneTransitionTimer) clearTimeout(paneTransitionTimer);
       paneTransitionTimer = null;
@@ -1573,16 +1519,10 @@ const syncDisplayMode = () => {
   }
 
   if (automaticMode && resolvedPaneDisplayMode.value === 'Left') {
-    // NavigationView::UpdateAdaptiveLayout calls OpenPane when Auto returns
-    // to Expanded, unless the user explicitly closed the pane.
     if (!wasForceClosed) OpenPane();
     return;
   }
 
-  // Explicit display modes are stable layout contracts. Only Auto is allowed
-  // to resolve a breakpoint into LeftCompact/LeftMinimal. Keep the controlled
-  // IsPaneOpen value for a fixed Left pane, without letting resize state leak
-  // into the display-mode resolver.
   if (normalizedPaneDisplayMode.value === 'Left') {
     if (typeof props.isPaneOpen === 'boolean') isCompact.value = !props.isPaneOpen;
     return;
@@ -1606,8 +1546,6 @@ const onDocumentPointerDown = (event) => {
   const target = event.target;
   if (navRef.value?.contains(target)) return;
   if (target?.closest?.('.win-menu-flyout-wrap')) return;
-  // 标题栏的展开/收起按钮（TitleBar.PaneToggleRequested）属于面板切换控件，
-  // 不应被当成“点击外部关闭面板”处理，否则关闭后按钮 click 又会把它重新打开。
   if (target?.closest?.('[data-nav-pane-toggle]')) return;
   ClosePane();
 };
@@ -1653,9 +1591,6 @@ const queueLayoutRefresh = () => {
   if (layoutObserverFrame) cancelAnimationFrame(layoutObserverFrame);
   layoutObserverFrame = requestAnimationFrame(() => {
     layoutObserverFrame = null;
-    // A child insertion/removal only invalidates measurements. Do not feed it
-    // through the responsive resize path, which can rewrite the top layout and
-    // patch the whole navigation tree again.
     observeLayoutElements();
     measureAllGroups();
     if (isTopNavigation.value) updateTopNavigationLayout();
@@ -1668,15 +1603,10 @@ const getScrollAreaElement = () => scrollArea.value?.scrollViewerRef?.value ?? s
 const synchronizePaneLayoutTransition = ({ restoreScrollOffset = false } = {}) => {
   if (paneLayoutSyncFrame) cancelAnimationFrame(paneLayoutSyncFrame);
   const startTime = performance.now();
-  // The panel transition and the parent/child indicator transition run in
-  // parallel. Keep syncing until both contracts have had time to settle.
   const duration = Math.max(400, paneTransitionDurationMs(isCompact.value) + 200);
   let settlingFrames = 0;
   let trackedIndicatorTarget = null;
   let trackedIndicatorTargetY = null;
-  // Suppress scroll-driven indicator recalculation for the complete pane
-  // transition. The viewport can be clamped while child groups animate to
-  // zero; restoring the saved offset happens only on the opening leg.
   isRestoringPaneScroll = true;
   skipTransition = true;
 
@@ -1771,9 +1701,6 @@ const calcIndicator = ({ animateSelectionChange = false } = {}) => {
         setIndicatorVisibility(track, 'y', freshTargetRect);
         setIndicatorRestingStyle(indicatorEl, { transform: `translateY(${expectedPos}px)`, height: '16px', opacity: '1', transition: 'none' });
       }
-      // WebKit exposes the underlying style for a frame when a fill-forwards
-      // animation is cancelled. Commit the final resting style first so that
-      // handoff cannot replay the stretched intermediate width or height.
       nextIndicatorAnimation(indicatorEl);
     });
   };
@@ -1855,7 +1782,6 @@ const calcIndicator = ({ animateSelectionChange = false } = {}) => {
 
     if (clampedTargetRect.top >= clampedTargetRect.bottom) {
       nextIndicatorAnimation(indicatorEl);
-      // Preserve the off-screen source geometry for the next selection move.
       indicatorHiddenByScroll = true;
       setIndicatorRestingStyle(indicatorEl, {
         transform: `translateY(${newY}px)`,
@@ -1913,8 +1839,6 @@ const calcIndicator = ({ animateSelectionChange = false } = {}) => {
     const animationId = nextIndicatorAnimation(indicatorEl);
 
     indicatorIsChild.value = lastIsChild;
-    // Left menu and footer items share the normal same-level stretch motion.
-    // Only the explicit depth transition above uses the parent/child motion.
     const dur = 600;
 
     const keyframes = makeStretchIndicatorKeyframes('y', oldY, newY);
@@ -1924,8 +1848,6 @@ const calcIndicator = ({ animateSelectionChange = false } = {}) => {
 };
 
 const restoreIndicatorAfterPaneLayout = () => {
-  // Minimal mode intentionally hides the indicator while closed. It must be
-  // recalculated after the pane becomes visible again.
   if (isLeftMinimalMode.value && isCompact.value) return;
   const value = props.selectedValue;
   if (!value || !navRef.value) return;
@@ -1937,9 +1859,6 @@ const restoreIndicatorAfterPaneLayout = () => {
   const indicatorEl = indicatorTrack.value?.querySelector('.win-nav-indicator');
   if (!target || !indicatorEl) return;
   if (indicatorEl.getAnimations().some(animation => animation.playState === 'running')) return;
-  // Layout state changes (ClosedCompact hides headers and labels) move every
-  // item. Always snap/recalculate after the layout settles so the indicator
-  // cannot remain at a stale position or stay hidden after a fold.
   lastSelectedEl = target;
   lastIsChild = !!parentGroup && !isClosedCompact.value && !selectedGroupCollapsed;
   indicatorIsChild.value = lastIsChild;
@@ -1954,18 +1873,12 @@ const onResize = () => {
   const nextShellWidth = shellRef.value?.clientWidth || shellRef.value?.offsetWidth || window.innerWidth;
   const shellWidthChanged = Math.abs(nextShellWidth - lastResizeShellWidth) >= 0.5;
   lastResizeShellWidth = nextShellWidth;
-  // Width participates in display-mode resolution only for Auto. Fixed Left,
-  // LeftCompact, LeftMinimal, and Top instances must not re-enter responsive
-  // mode merely because their parent example is resized.
   if (normalizedPaneDisplayMode.value === 'Auto') {
     containerWidth.value = nextShellWidth || (typeof window === 'undefined' ? props.expandedModeThresholdWidth : window.innerWidth);
   }
   updateTopNavigationLayout();
   const activeIndicator = indicatorTrack.value?.querySelector('.win-nav-indicator');
   const indicatorIsAnimating = activeIndicator?.getAnimations().some(animation => animation.playState === 'running');
-  // iOS changes the visual viewport height as browser chrome moves and emits
-  // resize during a tap. The item geometry is unchanged, so do not cancel and
-  // restart an in-flight selection animation for a height-only resize.
   if (!shellWidthChanged && indicatorIsAnimating) return;
   skipTransition = true;
   if (resizeTimer) cancelAnimationFrame(resizeTimer);
@@ -2102,8 +2015,6 @@ onMounted(() => {
   syncDisplayMode();
   rebindRo();
   layoutObserver = new MutationObserver(queueLayoutRefresh);
-  // Page content is a sibling of the navigation tree. Observing the shell
-  // caused every page switch to refresh navigation layout unnecessarily.
   rebindLayoutMutationObserver();
   window.addEventListener('resize', onResize);
   document.addEventListener('pointerdown', onDocumentPointerDown, true);
@@ -2139,9 +2050,6 @@ watch(resolvedPaneDisplayMode, (value, oldValue) => {
 
 watch(() => props.isPaneOpen, (value) => {
   const compact = !value;
-  // An external IsPaneOpen write is an explicit customer request. An
-  // adaptive close has already updated isCompact before its v-model event
-  // reaches this watcher, so it deliberately does not set the force flag.
   if (compact !== isCompact.value) wasForceClosed = compact;
   if (compact) ClosePane(false); else OpenPane(false);
 });
@@ -2231,8 +2139,6 @@ const animatePaneIndicatorTransition = ({
   };
 
   if (hideSourceImmediately) {
-    // The child repeater is disappearing. Drop its indicator without an
-    // outgoing animation, then retain the parent's original incoming motion.
     animateTarget();
     return true;
   }
@@ -2256,9 +2162,6 @@ watch(isCompact, (compact) => {
   if (compact && scrollElement) expandedPaneVerticalOffset = scrollElement.scrollTop;
   nextTick(() => synchronizePaneLayoutTransition({ restoreScrollOffset: !compact }));
 
-  // LeftMinimal uses an overlay pane, not ClosedCompact. Keep its complete
-  // menu (including expanded children and the child indicator) intact while
-  // the pane surface plays the reverse opening animation.
   if (isLeftMinimalMode.value) {
     if (!compact) {
       const parentGroup = findParentGroup(props.selectedValue);
@@ -2284,14 +2187,7 @@ watch(isCompact, (compact) => {
 
   if (compact) {
     const parentGroup = findParentGroup(props.selectedValue);
-    // ClosedCompact collapses child presenters to height zero, but it must not
-    // discard their expansion state. Native NavigationView restores every
-    // group that was open when the pane is opened again, rather than reopening
-    // only the selected item's parent.
     if (parentGroup && manuallyCollapsedGroups[parentGroup.value]) {
-      // The selected child was already moved to its parent by the manual
-      // group collapse. The pane fold only changes visibility; do not replay
-      // the child-to-parent indicator collapse animation.
       nextTick(() => restoreIndicatorAfterPaneLayout());
     } else if (parentGroup) {
       nextTick(() => {
@@ -2318,8 +2214,6 @@ watch(isCompact, (compact) => {
   } else {
     const parentGroup = findParentGroup(props.selectedValue);
     if (parentGroup && manuallyCollapsedGroups[parentGroup.value]) {
-      // Keep a manually collapsed selected group closed when the pane opens.
-      // Recalculate the parent indicator after the pane layout settles.
       nextTick(() => {
         measureAllGroups();
         restoreIndicatorAfterPaneLayout();
@@ -2449,16 +2343,10 @@ watch(() => props.selectedValue, (val) => {
   }
 
   .win-nav-shell.is-left-compact > .win-nav-content {
-    /* Keep the compact rail in the layout at all times.  The overlay pane
-       opens above this fixed rail, so toggling it never remeasures the page. */
     margin-left: var(--win-nav-compact-pane-length, 48px);
   }
 
   .win-nav-shell.is-left-minimal > .win-nav-content {
-    /* Minimal uses the native overlay composition: ContentGrid remains the
-       full root surface while the pane is layered above it. Keeping this
-       layer out of the flex width negotiation prevents pane open/close from
-       changing the hosted page's available width or its own gutters. */
     position: absolute;
     inset: 0;
     width: 100%;
@@ -2595,9 +2483,6 @@ watch(() => props.selectedValue, (val) => {
     }
 
     .win-nav-shell.is-left-compact > .win-nav-left-panel.is-compact {
-      /* The closed compact pane shares the normal Left rail surface. The
-         shell background supplies the solid fill; the pane itself remains
-         transparent just like PaneNotOverlaying in the native template. */
       background: transparent;
       -webkit-backdrop-filter: none;
       backdrop-filter: none;
@@ -2724,9 +2609,6 @@ watch(() => props.selectedValue, (val) => {
     content: none;
   }
 
-  /* The host acrylic rule has a stronger selector than the minimal reset.
-     Keep minimal to one pane surface instead of stacking a second translucent
-     overlay behind it. */
   .win-nav-shell.is-overlay-left.is-left-minimal > .win-nav-left-panel,
   html.winui-webview-host .win-nav-shell.is-overlay-left.is-left-minimal > .win-nav-left-panel {
     background: transparent;
@@ -2884,9 +2766,6 @@ watch(() => props.selectedValue, (val) => {
     justify-content: flex-start;
     align-self: stretch;
     overflow: hidden;
-    /* PaneFooter is hosted by the same content grid as footer items.  Keep
-       its content edge at the pane's 4px inset; individual controls provide
-       their own content padding, just like NavigationViewItem. */
     padding: 0;
     margin-bottom: 4px;
   }
@@ -3574,9 +3453,6 @@ watch(() => props.selectedValue, (val) => {
     transform: rotate(180deg);
   }
 
-  /* During a pane fold the logical group remains expanded for restoration,
-     while its child presenter is animating closed. Keep the arrow in the
-     same visual state as the height animation. */
   .win-nav-left-panel .win-nav-group:not(.is-expanded) > .win-nav-group-header .win-nav-group-chevron {
     transform: rotate(0deg);
   }
@@ -3748,9 +3624,6 @@ watch(() => props.selectedValue, (val) => {
     padding-left: 28px;
   }
 
-  /* Expanded Compact/Minimal panes use one direct tinted acrylic surface.
-     The Compact pseudo layer is reserved for the closed-pane transition so
-     it cannot hide the material behind a separate stacking context. */
   .win-nav-shell.is-left-compact > .win-nav-left-panel:not(.is-compact),
   html.winui-webview-host .win-nav-shell.is-overlay-left.is-left-compact > .win-nav-left-panel:not(.is-compact) {
     --win-nav-pane-fill: var(--AcrylicInAppFillColorDefaultBrush, var(--host-nav-pane-bg));

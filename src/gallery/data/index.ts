@@ -44,8 +44,6 @@ export interface DownloadItem {
   size?: string;
   /** 中文体积文案（数据原文是英文时用；省略时回退 size） */
   sizeZh?: string;
-  /** 校验值（可选）：只写十六进制，算法按长度识别（64=SHA-256 / 128=SHA-512 等）。
-      详情页只显示首尾几位，点一下可复制完整值。 */
   hash?: string;
   kind?: 'file' | 'store' | 'netdisk' | 'page';
   url?: string;
@@ -113,7 +111,6 @@ export interface DataLoadIssue {
 /** apps/*.json 里的原始对象（可能带额外字段，如 sort / 维护备注） */
 type RawApp = Record<string, unknown> & { sort?: number };
 
-// 以“纯文本”方式收集全部软件文件（不做构建期解析 —— 写坏也不影响打包/启动）
 const appModules = import.meta.glob('../../../软件数据/apps/*.json', {
   eager: true,
   query: '?raw',
@@ -128,7 +125,6 @@ function parseJson(text: string): { ok: true; value: unknown } | { ok: false; li
     return { ok: true, value: JSON.parse(text) };
   } catch (error) {
     const raw = error instanceof Error ? error.message : String(error);
-    // 从浏览器报错里尽量抠出行号/位置
     const lineMatch = raw.match(/line (\d+)/);
     let line = lineMatch ? Number(lineMatch[1]) : undefined;
     if (line === undefined) {
@@ -205,7 +201,6 @@ function toApp(raw: RawApp): SoftwareApp {
   return app;
 }
 
-// ── 逐个容错解析 apps/*.json ──────────────────────────────
 const parsedApps: { raw: RawApp; file: string }[] = [];
 const seenIds = new Map<string, string>();
 
@@ -248,7 +243,6 @@ for (const [filePath, text] of Object.entries(appModules)) {
   parsedApps.push({ raw: obj, file });
 }
 
-// 按 JSON 里的 sort 数字保持原始排列顺序（数字小的在前）
 parsedApps.sort(
   (a, b) =>
     (typeof a.raw.sort === 'number' ? a.raw.sort : Number.MAX_SAFE_INTEGER) -
@@ -258,7 +252,6 @@ parsedApps.sort(
 /** 全部软件（坏文件已自动跳过） */
 export const apps: SoftwareApp[] = parsedApps.map((entry) => toApp(entry.raw));
 
-// ── 分类（容错：categories.json 坏了就用软件里出现的分类临时顶替）──
 function parseCategories(): DownloadCategory[] | null {
   const result = parseJson(categoriesRaw);
   if (!result.ok) return null;
@@ -278,7 +271,6 @@ function parseCategories(): DownloadCategory[] | null {
 
 let categoriesData = parseCategories();
 if (!categoriesData) {
-  // 兜底：从软件数据里现推分类（名称暂时显示为英文 key）
   categoriesData = [];
   for (const app of apps) {
     if (app.category && !categoriesData.some((c) => c.key === app.category)) {
@@ -294,7 +286,6 @@ if (!categoriesData) {
 /** 全部分类（左侧导航按此渲染） */
 export const categories: DownloadCategory[] = categoriesData;
 
-// ── 平台（容错：platforms.json 坏了就不显示「系统」筛选，软件照常展示）──
 function parsePlatforms(): SoftwarePlatform[] {
   const result = parseJson(platformsRaw);
   if (!result.ok || !Array.isArray(result.value)) {

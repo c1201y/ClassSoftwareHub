@@ -54,14 +54,12 @@ function signals(): string {
       String(new Date().getTimezoneOffset()),
       Intl.DateTimeFormat().resolvedOptions().timeZone || ''
     );
-    // WebGL 渲染器字符串区分显卡/驱动，是很强的机器特征；取不到就跳过
     const canvas = document.createElement('canvas');
     const gl = canvas.getContext('webgl') as WebGLRenderingContext | null;
     const debug = gl && gl.getExtension('WEBGL_debug_renderer_info');
     const renderer = debug ? gl.getParameter(debug.UNMASKED_RENDERER_WEBGL) : '';
     if (renderer) parts.push(String(renderer));
   } catch {
-    // 个别信号缺失不影响整体 —— 信号串中仍有持久 ID 兜底
   }
   return parts.join('|');
 }

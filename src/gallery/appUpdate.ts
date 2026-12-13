@@ -39,12 +39,10 @@ export async function applyUpdate(): Promise<void> {
   try {
     await clearBrowserCaches();
   } catch {}
-  // SW 自检可能受网络影响要等好几秒；不要在它上面阻塞重载（用户点了没反应最糟）
   try {
     const reg = await navigator.serviceWorker?.getRegistration();
     void reg?.update().catch(() => {});
   } catch {}
-  // 带上时间戳强制绕过 index.html 的 HTTP 缓存（SW 缓存上面已经清掉）
   const url = new URL(window.location.href);
   url.searchParams.set('_', String(Date.now()));
   window.location.replace(url.href);

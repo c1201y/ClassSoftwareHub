@@ -71,7 +71,6 @@ const SEARCH_PAGES: SearchPageDef[] = [
   {
     key: 'desktop',
     route: 'desktop',
-    // 图标 E896(Download)——与左侧导航栏「下载桌面版」用同一个字形
     titleKey: 'search.page-desktop',
     descKey: 'search.page-desktop-desc',
     icon: '\uE896',
@@ -108,13 +107,11 @@ const normalize = (value: string) => value.trim().toLowerCase();
 const tokenize = (value: string): string[] => {
   const text = normalize(value);
   if (!text) return [];
-  // 先按空白与标点粗切
   const rough = text
     .split(/[\s,，、。;；:：!！?？|｜/\\()（）\[\]【】{}<>《》"'“”‘’·—…~～@#￥$%&*]+/)
     .filter(Boolean);
   const tokens: string[] = [];
   for (const part of rough) {
-    // 保留「C++ / VC++ / msvcp140.dll / 7-zip」这类整体写法
     tokens.push(part);
     if (/[\u4e00-\u9fa5]/.test(part) && part.length > 2) {
       // 只对连续的中文片段切窗口（数字/字母段落不切，避免产生噪声 token）
@@ -125,7 +122,6 @@ const tokenize = (value: string): string[] => {
       }
     }
   }
-  // 去重（保持顺序），并丢掉空串
   return [...new Set(tokens.filter(Boolean))];
 };
 const scoreMatch = (text: string, groups: string[][]): number => {
@@ -226,18 +222,14 @@ export const searchApps = (query: string, locale: Locale = 'zh-CN', limit = 5): 
   });
 
   for (const app of apps) {
-    // 两种语言都参与匹配：英文界面下输入中文软件名也能搜到
     const intro = `${app.tagline ?? ''} ${app.taglineEn ?? ''} ${app.description ?? ''} ${app.descriptionEn ?? ''}`;
     const nameScore = scoreMatch(`${app.name} ${app.nameEn ?? ''}`, groups);
-    // 名称命中（含同义词，宽松）进名称组；否则简介要求每个原词都命中（严格）
     if (nameScore > 0) {
       nameHits.push({ hit: makeHit(app, 'name'), score: nameScore });
     } else if (introMatches(intro, groups)) {
       introHits.push({ hit: makeHit(app, 'intro'), score: groups.length });
     }
   }
-  // 相关度高的在前；同分按数据里的 sort 顺序（apps 已按 sort 排好，稳定排序保持它）
-  // 相关度高的在前；**同分时常用的排前面**（见 searchRank.ts）
   const byScore = (a: { score: number }, b: { score: number }) => b.score - a.score;
   const ranked = [
     ...reorderByHits(nameHits.sort(byScore), (x) => x.score, (x) => x.hit.key),
@@ -298,7 +290,6 @@ export const searchAiSites = (query: string, locale: Locale = 'zh-CN', limit = 5
     }
     const name = locale === 'en-US' ? (site.nameEn ?? site.name) : site.name;
     const desc = locale === 'en-US' ? (site.descEn ?? site.desc) : site.desc;
-    // 匹配时中英都看：英文界面搜中文名、中文界面搜英文名都能命中
     const haystack = `${site.name} ${site.nameEn ?? ''} ${site.desc} ${site.descEn ?? ''} ${host}`;
     const hit: GlobalHit = {
       kind: 'ai',
@@ -330,7 +321,6 @@ export const searchPages = (
   const hits: GlobalHit[] = [];
   for (const page of SEARCH_PAGES) {
     const title = t(page.titleKey);
-    // 空关键词（面板初始状态）时列出全部页面；否则要求任一 token 组命中标题/说明/关键词
     if (groups.length && scoreMatch(`${title} ${t(page.descKey)} ${page.keywords}`, groups) === 0) continue;    hits.push({
       kind: 'page',
       key: page.key,

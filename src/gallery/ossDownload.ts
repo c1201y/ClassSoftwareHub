@@ -117,7 +117,6 @@ async function requestTicket(base: string, key: string): Promise<ResolvedDownloa
       );
     }
     const expiresIn = Number(data.expiresIn) || 900;
-    // 这个 url 会被塞进 <a href> / window.open：服务端被攻破或响应被篡改时，
     // javascript: / data: 一类协议就是存储型 XSS。只认 https。
     if (!/^https:\/\//i.test(data.url)) {
       throw new OssDownloadError('invalid', '服务端返回的下载地址不是 https', res.status);

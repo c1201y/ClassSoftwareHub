@@ -16,11 +16,9 @@ const props = defineProps<{
 
 const resolvedTheme = computed(() => {
   if (!props.theme || props.theme === 'system') {
-    // 使用全局主题
     const html = document.documentElement;
     if (html.classList.contains('theme-dark')) return 'dark';
     if (html.classList.contains('theme-light')) return 'light';
-    // 检查系统偏好
     if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
       return 'dark';
     }

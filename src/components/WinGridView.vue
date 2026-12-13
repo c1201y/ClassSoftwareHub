@@ -131,9 +131,6 @@ const ScrollIntoGroup = (group) => {
   const groupElement = groupElements.get(group);
   if (!groupElement) return false;
 
-  // Keep semantic-zoom navigation inside its own view. scrollIntoView() also
-  // moves the Gallery page's outer ScrollViewer, which shifts the control
-  // itself when a group near the bottom is selected.
   const viewport = groupElement.closest('.win-scroll-viewer-viewport');
   if (viewport instanceof HTMLElement) {
     const groupBounds = groupElement.getBoundingClientRect();

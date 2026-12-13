@@ -36,8 +36,6 @@ import { useI18n } from '../../components/i18n/index';
 
 const { t } = useI18n();
 
-// 一条一个文件：回声洞/messages/message1.json、message2.json……
-// 用 glob 在构建期收整个目录，所以「加一条字条」= 加一个文件，不用改代码。
 const files = import.meta.glob<{ default: { text?: string } }>('../../../回声洞/messages/*.json', {
   eager: true,
 });
@@ -53,8 +51,6 @@ const messages = Object.keys(files)
   .map((path) => String(files[path]?.default?.text ?? '').trim())
   .filter((text) => text.length > 0);
 
-// 打字节奏照 ClassIsland 的 TypingControl：清空 → 停 150ms → 每字 40ms；
-// 光标 "_" 不是逐字闪，是每 10 个字翻一次。
 const CLEAR_DELAY = 150;
 const CHAR_DELAY = 40;
 const BLINK_EVERY = 10;
@@ -111,7 +107,6 @@ const next = async () => {
   await typeOut(text);
 };
 
-// 进入页面先直接显示一条，不做打字动画（同 ClassIsland 的 _isFirstUpdate）
 const first = takeNext();
 if (first) displayText.value = first;
 
@@ -120,8 +115,6 @@ onBeforeUnmount(() => {
   typing.value = false;
 });
 
-// 投稿：打开 GitHub 上投稿目录的「新建文件」页。
-// 草稿落在 submissions/，与「提交软件」同一条审核管道，审核通过后才收进 回声洞/messages/。
 const SUBMIT_URL =
   'https://github.com/c1201y/ClassSoftwareHub/new/main/' + encodeURIComponent('submissions');
 const openSubmit = () => window.open(SUBMIT_URL, '_blank', 'noopener,noreferrer');

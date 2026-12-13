@@ -186,11 +186,8 @@ function candidateScores(pixels: Rgb[]) {
     const l = hsl.l / 100;
     const frequency = box.length / total;
 
-    // 饱和度低于 10% 的灰度色，权重降至 0.15
     const satWeight = s < 0.1 ? 0.15 : 1;
-    // 过暗（<12%）或过亮（>88%）的颜色，权重降至 0.25
     const lightWeight = l < 0.12 || l > 0.88 ? 0.25 : 1;
-    // 饱和度越接近 55% 越加分（最高约 1.6 倍）
     const midSatBonus = 1 + 0.6 * (1 - Math.min(1, Math.abs(s - 0.55) / 0.45));
 
     return {
@@ -212,10 +209,8 @@ export function extractPalette(imageData: ImageData): PaletteResult | null {
   const candidates = candidateScores(pixels);
   if (candidates.length === 0) return null;
 
-  // 打分最高的候选色 = 种子色
   const seed = candidates.reduce((best, item) => (item.score > best.score ? item : best), candidates[0]);
 
-  // 把种子色夹进柔和区间：亮度 25–75，饱和度 30–85
   const baseHsl: Hsl = {
     h: seed.hsl.h,
     s: clamp(seed.hsl.s, BASE_S_RANGE[0], BASE_S_RANGE[1]),
@@ -224,7 +219,6 @@ export function extractPalette(imageData: ImageData): PaletteResult | null {
 
   const variants: PaletteVariant[] = VARIANTS.map(({ key, label, delta }) => {
     const l = clamp(baseHsl.l + delta, 0, 100);
-    // 饱和度随亮度轻微反向调整：越亮越降饱和，越暗略微提饱和
     const s = clamp(baseHsl.s - delta * 0.4, 0, 100);
     const hsl: Hsl = { h: baseHsl.h, s: round(s), l: round(l) };
     const rgb = hslToRgb(hsl.h, hsl.s, hsl.l);

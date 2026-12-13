@@ -1,4 +1,3 @@
-/// <reference types="vite/client" />
 
 import { SUBMIT_TIMEOUT_MS, orderedEndpoints, rememberEndpoint } from './submitEndpoints';
 import { OSS_SCHEME } from './ossDownload';
@@ -87,8 +86,6 @@ async function requestSignedTarget(
           size: file.size,
           contentType: normalizedType(file),
           purpose,
-          // 服务端据此在登记表里记下「这台设备传的」（只存哈希，不存原始指纹），
-          // 将来要按人追溯或清理时才有依据。
           fp: deviceFingerprint()
         }),
         signal: controller.signal
@@ -160,11 +157,9 @@ function putToSignedUrl(
     xhr.setRequestHeader('Content-Type', target.contentType);
     xhr.upload.onprogress = (e) => {
       if (!onProgress) return;
-      // 部分浏览器不提供 lengthComputable（如压缩传输场景），此时以文件大小作为总量兜底
       const total = e.lengthComputable && e.total > 0 ? e.total : file.size;
       onProgress({ loaded: e.loaded, total });
     };
-    // 请求体发送完毕但服务端尚未收尾时，部分浏览器不会触发 100% 进度，此处补齐
     xhr.upload.onload = () => {
       if (onProgress) onProgress({ loaded: file.size, total: file.size });
     };
@@ -183,8 +178,6 @@ function putToSignedUrl(
 /**
  * 经本站后端转发上传：浏览器 → 后端 → ECS 中继(8091) → OSS **内网**端点。
  *
- * 为什么要有这条路：预签名直传是「浏览器 → OSS 公网端点」，走的是 OSS 的公网流量；
- * 而 ECS 中继写的是内网端点，不计公网流量。省流量的关键就在这里。
  *
  * 返回 true 表示这条路上传成功；返回 false / 抛错表示应当回落到预签名直传。
  * 用 XHR 而不是 fetch，是因为要拿 upload.onprogress 画进度条（fetch 没有上传进度）。
@@ -199,7 +192,6 @@ function putViaRelay(
     const xhr = new XMLHttpRequest();
     // key 是对象键（含 /），必须逐个编码；整串 encodeURIComponent 会把 / 变成 %2F
     const encoded = key.split('/').map(encodeURIComponent).join('/');
-    // 带一个短标记，便于后端区分「前端主动来试中继」和别的 PUT
     xhr.open('PUT', `${base}/api/oss-put?key=${encoded}`, true);
     xhr.setRequestHeader('Content-Type', normalizedType(file));
     xhr.timeout = RELAY_UPLOAD_TIMEOUT_MS;
@@ -231,7 +223,6 @@ export async function uploadToOss(
   onProgress?: (p: UploadProgress) => void,
   purpose: OssUploadPurpose = 'file'
 ): Promise<{ key: string; url: string; orphanMinutes?: number }> {
-  // 兜底预检：调用方应先行校验并给出本地化提示，此处再拦截一次以防绕过
   const maxBytes = purpose === 'preview' ? PREVIEW_MAX_BYTES : purpose === 'icon' ? ICON_MAX_BYTES : UPLOAD_MAX_BYTES;
   if (file.size > maxBytes) {
     throw new OssUploadError(
@@ -242,8 +233,6 @@ export async function uploadToOss(
 
   const { base, target } = await pickSignedTarget(file, purpose);
 
-  // 优先走「本站后端 → ECS 中继 → OSS 内网端点」：
-  // 中继写的是内网 Endpoint，不计 OSS 的公网流量（这正是省流量的目的）。
   // 失败时回落到预签名直传（浏览器 → OSS 公网），保证上传不会因为中继抖动而中断。
   let viaRelay = false;
   try {

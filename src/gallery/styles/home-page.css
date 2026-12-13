@@ -9,8 +9,6 @@
   display: grid;
   overflow-x: hidden;
 }
-/* ── 分类推荐卡（整页宽的外链卡片，出现在「教学辅助」分类的软件列表最上方）──
-   文案/网址在根目录 文字设置.ts 的 home.iwb-card-*；title 或 desc 留空即隐藏。 */
 .category-promo-card {
   box-sizing: border-box;
   display: grid;
@@ -98,8 +96,6 @@
     animation: none;
   }
 }
-/* ── 首页「体验桌面应用版」推广卡（整页宽、矮高度，在「内置工具 / AI 导航」上方）──
-   和分类推荐卡同款外链卡片样式，只是压扁一点；文案在 HomePage.vue 的 desktopPromo。 */
 .home-desktop-promo {
   box-sizing: border-box;
   /* 整张卡可点：点了进下载页（唯一入口，导航栏那个已移除） */
@@ -118,8 +114,6 @@
   background: color-mix(in srgb, var(--accent-base, #0067C0) 8%, transparent);
   color: var(--text-primary);
 }
-/* 卡片本身不再是链接（下载动作在右边按钮上），所以没有整卡 hover / focus 态。
-   右侧一栏：三个下载按钮 + 「全部版本」链接；放不下就整体换行。 */
 .home-desktop-promo:hover {
   background: color-mix(in srgb, var(--accent-base, #0067C0) 14%, transparent);
   border-color: color-mix(in srgb, var(--accent-base, #0067C0) 52%, transparent);
@@ -586,8 +580,6 @@ html.theme-dark .category-badge {
     gap: 10px;
     margin: 16px 16px 0;
   }
-  /* 窄屏：桌面应用版推广卡跟着收边距，文字改成上下两行；
-     下载按钮另起一行、靠左排（挤在右边会把标题压没） */
   .home-desktop-promo {
     margin: 16px 16px 0;
     padding: 10px 14px;
@@ -760,9 +752,6 @@ html.theme-dark .category-badge {
   color: var(--text-primary);
 }
 
-/* 选择分享按钮：放在分类筛选条右侧，和平台下拉、软件计数同一行 ——
-   它们都是「在这堆软件里挑」的动作，放一起比塞进页头按钮区更顺。
-   比筛选条上的小字略大一档，但仍是次级按钮（不是主操作）。 */
 .home-pick-btn {
   gap: 5px;
   white-space: nowrap;
@@ -774,9 +763,6 @@ html.theme-dark .category-badge {
   line-height: 1;
 }
 
-/* ── 分享清单横幅 ──────────────────────────────────────────────────
-   别人发来的组合：顶部一条说明 + 两个动作，下面只列清单里的软件。
-   用左侧强调色条而非整块底色，和页面其它 info 条保持同一套语言。 */
 .share-banner {
   display: flex;
   align-items: center;
@@ -862,10 +848,6 @@ html.theme-dark .category-badge {
   color: #C42B1C;
 }
 
-/* ── 卡片的勾选状态 ────────────────────────────────────────────────
-   未选：右上角灰色「＋」
-   已选：卡片描边 + 实心对勾 + 「已选」小标签
-   教室投影下远看也能分辨，不靠一个细小的字符差异。 */
 .download-card {
   position: relative;
 }

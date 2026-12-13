@@ -78,8 +78,6 @@ import { orderedEndpoints, rememberEndpoint, SUBMIT_TIMEOUT_MS } from './submitE
 
 const { t } = useI18n();
 
-// 一条一个文件：回声洞/messages/message1.json、message2.json……
-// 构建期 glob 收集目录：新增字条=新增文件，无需改代码
 const files = import.meta.glob<{ default: { text?: string } }>('../../回声洞/messages/*.json', {
   eager: true,
 });
@@ -95,8 +93,6 @@ const messages = Object.keys(files)
   .map((path) => String(files[path]?.default?.text ?? '').trim())
   .filter((text) => text.length > 0);
 
-// 打字节奏照 ClassIsland 的 TypingControl：清空 → 停 150ms → 每字 40ms；
-// 光标 "_" 不是逐字闪，是每 10 个字翻一次。
 const CLEAR_DELAY = 150;
 const CHAR_DELAY = 40;
 const BLINK_EVERY = 10;
@@ -107,7 +103,6 @@ const typing = ref(false);
 // 展开默认文案（固定，勿改）；首次点击前持续显示
 const displayText = ref(t('echo-cave.placeholder'));
 
-// 打字代数：每次开始 +1，旧过程发现代数变化即自行终止
 let generation = 0;
 
 /** Fisher-Yates 洗牌 */
@@ -170,7 +165,6 @@ const fallbackUrl = () => {
   );
 };
 
-// 面板开关全权交给 WinFlyout（v-model:IsOpen）：置 true 打开、置 false 收起
 const flyoutOpen = ref(false);
 const draftText = ref('');
 const flyoutStatus = ref('');
@@ -204,7 +198,6 @@ async function postEcho(base: string, text: string): Promise<{ message?: string 
   }
 }
 
-// 点面板外收起（轻确认）与 Esc 关闭均由 WinFlyout 处理，此处只负责开关与内容复位。
 
 const closeFlyout = () => {
   flyoutOpen.value = false;
@@ -245,7 +238,6 @@ const submit = async () => {
     for (const base of orderedEndpoints()) {
       try {
         const reply = await postEcho(base, text);
-        // 成功：清空输入，回执就地留在面板内（卡面不显示任何状态文字），到达时限后自动收起
         draftText.value = '';
         flyoutStatus.value = reply.message?.trim() || t('echo-cave.submit-ok');
         flyoutIsError.value = false;

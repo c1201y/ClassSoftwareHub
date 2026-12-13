@@ -29,7 +29,6 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, useAttrs, watch } 
 defineOptions({ inheritAttrs: false });
 
 const props = defineProps({
-  // RangeBase properties used by the official ProgressBar.
   Value: { type: Number, default: 0 },
   Minimum: { type: Number, default: 0 },
   Maximum: { type: Number, default: 100 },
@@ -37,7 +36,6 @@ const props = defineProps({
   ShowError: { type: [Boolean, String], default: false },
   ShowPaused: { type: [Boolean, String], default: false },
 
-  // FrameworkElement, Control and Border properties used by the default style.
   Width: { type: [Number, String], default: '' },
   Height: { type: [Number, String], default: '' },
   MinHeight: { type: [Number, String], default: 3 },
@@ -162,7 +160,6 @@ const rootStyle = computed(() => {
   const borderBrush = brushValue(props.BorderBrush);
   return [attrs.style, {
     width: props.Width === '' ? '100%' : cssLength(props.Width),
-    // The default template binds its grid height to MinHeight (3px).
     height: cssLength(props.Height) || cssLength(props.MinHeight),
     minHeight: cssLength(props.MinHeight),
     margin: xamlThickness(props.Margin),
@@ -185,8 +182,6 @@ const rootStyle = computed(() => {
 
 const determinateIndicatorStyle = computed(() => ({ width: `${progressPercent.value}%` }));
 
-// These are the official ProgressBarTemplateSettings values, expressed in pixels
-// for consumers that inspect the component through the exposed WinUI-shaped API.
 const TemplateSettings = computed(() => {
   const width = measuredSize.value.width;
   const height = measuredSize.value.height;

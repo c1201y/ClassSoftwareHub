@@ -282,8 +282,6 @@ const toggleOverflow = async () => {
   await open();
 };
 
-// Overflow is the transient expanded state of CommandBar. Once its flyout
-// closes, the bar must leave the active/open visual state as well.
 const closeOverflow = () => {
   overflowIsOpen.value = false;
   if (effectiveIsOpen.value) void close(true);
@@ -315,9 +313,6 @@ const handleKeyDown = (event: KeyboardEvent) => {
   }
 };
 
-// A CommandBar with no secondary items has no MenuFlyout overlay to receive
-// outside clicks. Keep its expanded state dismissible in the same way as the
-// overflow presenter, while preserving interactions inside the bar itself.
 const closeOnDocumentPointerDown = (event: PointerEvent) => {
   if (!effectiveIsOpen.value || overflowMenuItems.value.length || effectiveIsSticky.value) return;
   const path = event.composedPath?.() || [];

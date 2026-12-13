@@ -21,7 +21,6 @@ const props = defineProps({
   IsEnabled: { type: Boolean, default: true },
   icon: {
     type: String,
-    // 使用 \u 前缀确保 JS 正确识别 Unicode 字符
     default: '\uE72C'
   }
 });
@@ -69,7 +68,6 @@ const iconStyle = computed(() => {
   const opacity = 0.3 + (progress.value * 0.7);
 
   return {
-    // 合并 transform 解决浏览器 origin 偏移问题
     transform: `rotate(${rotation}deg) scale(${scale})`,
     opacity: opacity,
     transition: isPulling.value

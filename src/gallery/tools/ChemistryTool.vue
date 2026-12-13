@@ -133,7 +133,6 @@ function parseFormula(raw: string): Record<string, number> | null {
   let i = 0;
   const total: Record<string, number> = {};
 
-  // 解析一段（可递归处理括号），返回该段的元素计数
   const parseGroup = (): Record<string, number> | null => {
     const out: Record<string, number> = {};
     while (i < s.length) {
@@ -144,7 +143,6 @@ function parseFormula(raw: string): Record<string, number> | null {
         if (!inner) return null;
         if (s[i] !== ')') return null;
         i++;
-        // 括号后的下标
         let num = '';
         while (i < s.length && /\d/.test(s[i])) num += s[i++];
         const mult = num ? Number(num) : 1;
@@ -161,7 +159,6 @@ function parseFormula(raw: string): Record<string, number> | null {
         out[el] = (out[el] ?? 0) + (num ? Number(num) : 1);
         continue;
       }
-      // 其他字符（如空格、·、未知符号）视为非法
       return null;
     }
     return out;
@@ -180,7 +177,6 @@ function solveCoefficients(terms: Term[]): number[] | null {
   const n = terms.length;
   if (!n) return null;
 
-  // 构造矩阵：每个元素一行，每列是该物质在该元素上的净贡献（左边正、右边负）
   const rows: number[][] = [];
   for (const el of elements) {
     const row: number[] = terms.map((term) => {
@@ -191,7 +187,6 @@ function solveCoefficients(terms: Term[]): number[] | null {
   }
   if (!rows.length) return null;
 
-  // 高斯消元 → 行最简形
   const mat = rows.map((r) => [...r]);
   const pivotCols: number[] = [];
   let row = 0;
@@ -216,20 +211,16 @@ function solveCoefficients(terms: Term[]): number[] | null {
 
   const freeCols = [...Array(n).keys()].filter((c) => !pivotCols.includes(c));
 
-  // 没有自由变量：只有全零解，说明方程本身不成立
   if (!freeCols.length) {
-    // 检查是否已经全零（所有系数取 0 才成立 → 无意义）
     return null;
   }
 
-  // 自由变量从 1 起，上限 30（化学式系数范围）
   const MAX = 30;
   const freeValues = new Array(freeCols.length).fill(1);
 
   const trySolve = (): number[] | null => {
     const coef = new Array(n).fill(0);
     freeCols.forEach((c, idx) => { coef[c] = freeValues[idx]; });
-    // 从下往上回代：每个主元列由自由变量决定
     for (let r = pivotCols.length - 1; r >= 0; r--) {
       const pc = pivotCols[r];
       let sum = 0;
@@ -241,7 +232,6 @@ function solveCoefficients(terms: Term[]): number[] | null {
     return coef;
   };
 
-  // 枚举自由变量组合（通常 1~2 个，规模可控）
   const search = (depth: number): number[] | null => {
     if (depth === freeCols.length) {
       const coef = trySolve();
@@ -302,7 +292,6 @@ function parseEquation(input: string): { terms: Term[]; error: string } {
     if (!chunks.length) return { terms: [], error: t('chem.error-empty-side') };
 
     for (const chunk of chunks) {
-      // 去掉手写的系数（配平会重新算）
       const body = chunk.replace(/^\d+/, '').trim();
       const atoms = parseFormula(body);
       if (!atoms) return { terms: [], error: t('chem.error-formula', { formula: chunk }) };
@@ -337,7 +326,6 @@ const balance = () => {
     return;
   }
 
-  // 组装显示序列
   const display: { label: string; coef: number; op: '+' | '=' }[] = [];
   terms.forEach((term, idx) => {
     display.push({
@@ -347,7 +335,6 @@ const balance = () => {
     });
   });
 
-  // 元素守恒表
   const elements = [...new Set(terms.flatMap((x) => Object.keys(x.atoms)))].sort();
   const rows = elements.map((symbol) => {
     let left = 0;

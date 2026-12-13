@@ -24,7 +24,6 @@
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue';
 
 const props = defineProps({
-  // Official WinUI ScrollBar properties
   orientation: {
     type: String,
     default: 'Vertical', // 'Vertical' | 'Horizontal'
@@ -59,7 +58,6 @@ const props = defineProps({
     type: Number,
     default: 10
   },
-  // Visual mode
   visualMode: {
     type: String,
     default: 'Normal', // 'Thin' | 'Normal'
@@ -80,7 +78,6 @@ const isVertical = computed(() => props.orientation === 'Vertical');
 const orientationClass = computed(() => isVertical.value ? 'vertical' : 'horizontal');
 const indicatorModeClass = computed(() => `mode-${props.indicatorMode.toLowerCase()}`);
 
-// Calculate thumb size as percentage of track
 const thumbSizePercent = computed(() => {
   const range = props.maximum - props.minimum;
   if (range === 0) return 100;
@@ -88,7 +85,6 @@ const thumbSizePercent = computed(() => {
   return Math.max(10, Math.min(100, size)); // Min 10%, max 100%
 });
 
-// Calculate thumb position as percentage of available space
 const thumbPositionPercent = computed(() => {
   const range = props.maximum - props.minimum;
   if (range === 0) return 0;
@@ -130,7 +126,6 @@ const onTrackDown = (e) => {
     clickPosition = (e.clientX - rect.left) / rect.width;
   }
 
-  // Calculate available space for thumb movement
   const availableSpace = 1 - (thumbSizePercent.value / 100);
   const targetPosition = Math.max(0, Math.min(availableSpace, clickPosition - (thumbSizePercent.value / 200)));
 

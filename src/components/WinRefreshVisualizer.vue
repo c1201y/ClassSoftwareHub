@@ -30,7 +30,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 
-// RefreshVisualizerState 枚举 - 对齐官方
 enum RefreshVisualizerState {
   Idle = 0,
   Peeking = 1,
@@ -39,13 +38,9 @@ enum RefreshVisualizerState {
   Refreshing = 4
 }
 
-// Props - 对齐官方 RefreshVisualizer API
 interface Props {
-  // 官方属性：刷新状态
   refreshState?: RefreshVisualizerState
-  // 官方属性：方向（官方支持 Top/Bottom/Left/Right）
   orientation?: 'Top' | 'Bottom' | 'Left' | 'Right'
-  // 官方属性：Content（通过 slot 实现）
   content?: any
 }
 
@@ -54,19 +49,15 @@ const props = withDefaults(defineProps<Props>(), {
   orientation: 'Top'
 })
 
-// Events - 对齐官方事件
 const emit = defineEmits<{
-  // 官方事件：RefreshStateChanged
   refreshStateChanged: [args: RefreshStateChangedEventArgs]
 }>()
 
-// 官方 RefreshStateChangedEventArgs 接口
 interface RefreshStateChangedEventArgs {
   oldState: RefreshVisualizerState
   newState: RefreshVisualizerState
 }
 
-// Computed
 const isRefreshing = computed(() => props.refreshState === RefreshVisualizerState.Refreshing)
 
 const stateClass = computed(() => {
@@ -100,7 +91,6 @@ const visualizerStyle = computed(() => {
 })
 
 const iconColor = computed(() => {
-  // 根据状态改变颜色
   switch (props.refreshState) {
     case RefreshVisualizerState.Pending:
       return 'var(--win-accent-color, #0078d4)'
@@ -111,7 +101,6 @@ const iconColor = computed(() => {
   }
 })
 
-// Watch state changes and emit RefreshStateChanged
 let previousState = props.refreshState
 
 const emitStateChanged = (newState: RefreshVisualizerState) => {
@@ -125,7 +114,6 @@ const emitStateChanged = (newState: RefreshVisualizerState) => {
   }
 }
 
-// Watch props.refreshState
 import { watch } from 'vue'
 watch(() => props.refreshState, (newState) => {
   emitStateChanged(newState)

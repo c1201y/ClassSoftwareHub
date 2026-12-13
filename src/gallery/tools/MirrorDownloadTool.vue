@@ -41,7 +41,6 @@
 import ToolShell from './ToolShell.vue';
 import WinInfoBar from '../../components/WinInfoBar.vue';
 import { useI18n } from '../../components/i18n/index';
-// 站点清单与页面文字位于同目录「系统镜像网站.ts」，增删站点需修改该文件
 import mirror from './系统镜像网站';
 import type { MirrorSite } from './系统镜像网站';
 

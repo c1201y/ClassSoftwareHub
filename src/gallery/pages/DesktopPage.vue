@@ -271,7 +271,6 @@ const onChannelChanged = (sender: { SelectedItem?: { Tag?: string } } | null) =>
   const tag = sender?.SelectedItem?.Tag as ChannelId | undefined;
   if (!tag) return;
   activeChannel.value = tag;
-  // 换通道等于换了一批产物，上一条回退提示已经不再适用
   atomGitFallback.value = false;
   downloadFailed.value = false;
 };
@@ -282,11 +281,6 @@ const sourceOptions = sourceChoices();
 const sourceIndex = ref(0);
 const selectedSourceId = computed(() => sourceOptions[sourceIndex.value]?.id ?? '');
 
-/**
- * 当前这一屏的产物是不是都推到了 AtomGit。
- * 只看**当前通道真正显示**的那几条 —— 隐藏的预览版条目没同步过去不该弹提示，
- * 否则切到正式版也会看到「已改走本站节点」，而实际上没有任何一项回退过。
- */
 const atomGitCoversEverything = computed(() => {
   void atomgitRevision();
   const visible = editions.value
@@ -381,9 +375,7 @@ const editions = computed<EditionDef[]>(() => {
     mk('win7', '\uE7F8', 'desktop.win7-title', 'desktop.win7-desc', 'desktop.win7-requirement', WIN7_RELEASES_URL, win7Rows, {
       badgeKey: ch === 'insider' ? 'desktop.channel-insider' : ''
     }),
-    // 安卓与桌面版并列展示（文档站也是把非桌面端作为独立那张卡）
     mk('android', '\uE8EA', 'desktop.android-title', 'desktop.android-desc', 'desktop.android-requirement', ANDROID_RELEASES_URL, androidRows),
-    // Linux 占位卡：与文档站「coming soon」同一位置
     {
       id: 'win10',
       icon: '\uE7F8',
@@ -462,13 +454,6 @@ const buildColumn = (
     total: all.length
   };
 };
-/**
- * 历史版本的下载链接。
- *
- * ⚠️ 原先一律拼 `github.com/...`。下载页的默认线路是 AtomGit，主按钮早就不走 GitHub 了，
- * 而历史版本这一段却仍然把用户送到 GitHub 直链 —— 国内大概率打不开。
- * 现在与主按钮保持一致：AtomGit 有就优先用它，接口明确说没有才退回 GitHub。
- */
 const assetUrl = (
   item: ReleaseHistoryItem,
   repo: string,
@@ -564,8 +549,6 @@ const download = async (id: DownloadId) => {
 };
 
 onMounted(async () => {
-  // 三件事互相不依赖，全部并行：AtomGit 清单、当前产物清单、历史版本。
-  // 历史版本过去被排在两个 await 之后，最坏要多等十几秒才出。
   const atomGitReady = warmUpAtomGit();
   const historyReady = Promise.all([
     fetchReleaseHistory(DESKTOP_REPO),
@@ -580,8 +563,6 @@ onMounted(async () => {
 
   await atomGitReady;
 
-  // 历史版本是次要信息：不参与上面的 loading 态，拿到再渲染。
-  // 接口挂了就返回空数组，页面底部那一段直接不显示，不影响下载。
   const [desktopHist, win7Hist] = await historyReady;
   history.value = { desktop: desktopHist, win7: win7Hist };
 });

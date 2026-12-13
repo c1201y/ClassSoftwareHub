@@ -1,6 +1,5 @@
 import { reactive } from 'vue';
 
-// 打包时收集 icons 目录下的全部图片（?url 获取地址；单文件构建下会被内联成 data:URL）
 const localIconFiles = import.meta.glob('../assets/icons/*.{png,webp,svg,jpg,jpeg}', {
   eager: true,
   query: '?url',

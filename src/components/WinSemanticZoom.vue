@@ -192,7 +192,6 @@ const xamlThickness = (value: number | string | undefined) => {
 const rootStyle = computed<CSSProperties>(() => ({
   width: cssLength(props.Width),
   height: cssLength(props.Height),
-  // Keep the host borderless; the WinUI template does not draw a frame.
   border: '0 solid transparent'
 }))
 
@@ -415,9 +414,6 @@ const onWheel = (event: WheelEvent) => {
     props['ScrollViewer.ZoomMode'] === 'Disabled'
   ) return
 
-  // Browser deltaY is negative for wheel-up. WinUI's mouse wheel delta is
-  // positive for wheel-up, which switches from the zoomed-out view to the
-  // zoomed-in view.
   const targetIsZoomedInView = event.deltaY < 0
   if (targetIsZoomedInView === isZoomedIn.value) return
   if (beginViewChange(targetIsZoomedInView)) event.preventDefault()

@@ -356,13 +356,11 @@ import {
 } from '../collection';
 import { buildQrSvg } from '../share';
 import '../styles/home-page.css';
-// AI 导航入口卡片的文字：根目录 AI导航文本.ts（和导航页共用同一份，方便改）
 import aiNav from '../../../AI导航文本';
 
 const { t, locale } = useI18n();
 const router = useRouter();
 
-// 当前节日皮肤（App.vue 提供；关闭节日皮肤或不在档期时为 null）
 const activeHoliday = inject<Ref<HolidayTheme | null>>('activeHoliday', ref(null));
 
 /** 筛选条项目：第一个是“全部”，后面按分类顺序排 */
@@ -385,15 +383,6 @@ const platformItems = computed(() => [
 const platformIndex = ref(0);
 const activePlatform = computed(() => platformItems.value[platformIndex.value]?.key ?? 'all');
 
-/**
- * 列表里显示的软件。
- *
- * 分类与系统是「且」的关系；没写 platforms 的软件只在「全部系统」下出现。
- *
- * ⚠️ 分享视图下**只显示清单里的那几个**（顺序按清单）。
- * 原来的做法是「进挑选模式 + 仍然显示全部软件」，收链接的人要在
- * 一百多个软件里自己找对方挑的是哪几个 —— 这就是分享链接「没用」的原因。
- */
 const filteredApps = computed(() => {
   if (shareView.value) {
     return picked.value
@@ -428,23 +417,11 @@ const showIwbCard = computed(
     Boolean(t('home.iwb-card-url')?.trim())
 );
 
-/* ── 选择分享 ───────────────────────────────────────────────────
-   在首页就地勾选软件，生成一条可分享的清单链接。 */
 
 const pickMode = ref(false);
 
 const route = useRoute();
 
-/**
- * 打开时带 ?ids= 就是别人分享来的清单。
- *
- * 两种视图分开：
- *   · shareView  —— 看别人的清单：只显示那几个软件 + 清单标题 + 「全部安装/编辑」入口
- *   · pickMode   —— 自己挑：显示全部软件，卡片可勾选
- *
- * 原来的实现把这两件事混成一件（带 ids 就进挑选模式），
- * 结果分享链接打开后看到的仍是一百多个软件，等于没起作用。
- */
 const incoming = decodeIds(String(route.query.ids ?? ''));
 
 /** true = 正在看别人的分享清单 */
@@ -461,13 +438,6 @@ let pickLimitTimer = 0;
 
 const isPicked = (id: string) => picked.value.includes(id);
 
-/**
- * 刚被点中的那个软件 id。
- *
- * 用途：让刚选中的卡片闪一下边框 —— 勾选角标本身很小，
- * 手指点下去如果没有即时反馈，会让人怀疑「到底选上没有」。
- * 动画结束后自动清空（见 togglePick）。
- */
 const justPickedId = ref('');
 let justPickedTimer = 0;
 
@@ -523,7 +493,6 @@ const togglePick = (id: string) => {
     // 选中时闪一下 —— 取消选中不闪（避免「刚点掉又亮」的错觉）
     flashPicked(id);
   } else {
-    // 到上限了：告诉用户为什么点不动，而不是静默忽略
     pickLimitHit.value = true;
     window.clearTimeout(pickLimitTimer);
     pickLimitTimer = window.setTimeout(() => {
@@ -593,7 +562,6 @@ const openDetail = (app: SoftwareApp) => {
   void router.push({ name: 'download-detail', params: { id: app.id } });
 };
 
-// 空闲预取详情页 chunk（首页主要跳转路径）
 type NoticeType = 'notice' | 'info' | 'success';
 type HomeNotice = {
   id: string;
@@ -625,7 +593,6 @@ function saveNoticeDismissed() {
       JSON.stringify(Array.from(noticeDismissed.value).slice(-50))
     );
   } catch {
-    // 无痕模式下仅本次生效
   }
 }
 

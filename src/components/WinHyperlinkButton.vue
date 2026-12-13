@@ -62,9 +62,7 @@ const isDisabled = computed(() => props.IsEnabled === false);
 /**
  * NavigateUri 的协议白名单。
  *
- * 这个组件的调用方有的会把**用户投稿里抄来的字符串**直接传进来（比如详情页
  * 的官网/商店链接）。`javascript:` 一类的 href 点一下就是 XSS —— 所以白名单
- * 以外的「链接」一律不渲染成 <a>，降级成下面那个惰性 <button>（点了没反应）。
  */
 const SAFE_URI_RE = /^(?:https?:\/\/|ms-windows-store:)/i;
 const safeUri = computed(() => {

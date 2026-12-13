@@ -155,7 +155,6 @@ const words = computed<Word[]>(() => {
       if (en) out.push({ en, zh });
       continue;
     }
-    // 无分隔符：贪婪匹配开头的英文单词（含空格短语），其余视为释义
     const match = line.match(/^([A-Za-z][A-Za-z'’.\- ]*)\s+(.+)$/);
     if (match) {
       out.push({ en: match[1].trim(), zh: match[2].trim() });
@@ -244,7 +243,6 @@ const speak = (text: string) =>
     };
     utterance.onend = finish;
     utterance.onerror = finish;
-    // onend 在部分浏览器切到后台时不触发，按字数兜底
     timer = window.setTimeout(finish, Math.max(4000, text.length * 1000));
     synth.speak(utterance);
   });

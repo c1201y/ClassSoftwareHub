@@ -253,9 +253,6 @@ defineExpose({
   min-height: 100%;
 }
 
-/* A vertical StackPanel measures Uniform images against its available width.
- * Keep the WinImage host and bitmap in that same 400px viewport instead of
- * allowing a larger natural bitmap to overflow to the left. */
 .win-scroll-view.content-orientation-vertical :deep(.scroll-content > .win-stack-panel > .win-image-host) {
   width: 100%;
   max-width: 100%;

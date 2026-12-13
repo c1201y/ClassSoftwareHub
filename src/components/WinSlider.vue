@@ -131,7 +131,6 @@ const formatSliderValue = (value) => {
             : undefined;
       if (converted !== undefined && converted !== null) return String(converted);
     } catch {
-      // Fall back to the platform's default numeric formatter.
     }
   }
   return Number(value).toFixed(sliderValueDecimals.value);
