@@ -1,6 +1,4 @@
 {
-  "_提交时间": "2026-12-13T05:59:41.256Z",
-  "_原始ID冲突": false,
   "id": "download",
   "name": "Ghost download",
   "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F12%2Fmxlfoqgu-vnt1e6-icon.png",
@@ -27,5 +25,8 @@
     }
   ],
   "sort": 99,
-  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBnaythZ21QZWVIUGxjTkpv\nKzN1NmlGcUpUQVp3VWtYZEo5UnRqWlN0WnhrCmlYNWU1SlVvUlEyR0dUeUJVdzlt\na3FDMFJBcDQ5Q0RZbU1NR3VLUmtzb1EKLS0tIDg2OVZaZHhkVFU0RkFlSTdSS25W\naGZaaW10RWNwenJ0YlhJYWpwTGhCblkK6A8MpY6Ea/HVzX6B2DbHVzJ5KuNHnkxT\nLzIXAYGW89wzfcS7SyQGkrSy\n-----END AGE ENCRYPTED FILE-----"
+  "platforms": [
+    "windows",
+    "android"
+  ]
 }
