@@ -196,8 +196,9 @@ async function resolveUpstream(slug) {
   const all = Array.isArray(rl.data) ? rl.data : []
   out.releases = all
   out.tags = all.map((r) => cur(r.tag_name)).filter(Boolean)
-  out.stable = all.find((r) => !isPre(r)) || null      // 跳过草稿与预发布（含 tag 名里的 alpha/beta）
-  out.any = all.find((r) => !r.draft) || null
+  const byPublishedDesc = (a, b) => Date.parse(b.published_at || 0) - Date.parse(a.published_at || 0)
+  out.stable = all.filter((r) => !isPre(r)).sort(byPublishedDesc)[0] || null      // 按发布时间取最新稳定版
+  out.any = all.filter((r) => !r.draft).sort(byPublishedDesc)[0] || null
   out.source = 'releases'
 
   if (!out.any) {
