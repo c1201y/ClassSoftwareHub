@@ -1,7 +1,7 @@
 {
   "id": "secscore",
   "name": "SecScore",
-  "icon": "https://raw.githubusercontent.com/SECTL/SecScore/main/src-tauri/icons/128x128.png",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fsecscore-1b2c81fd.webp",
   "category": "classroom",
   "tagline": "班级个人积分管理：加分扣分、排行榜、结算一步到位",
   "taglineEn": "Class points management: add/deduct points, leaderboards and settlement in one place",

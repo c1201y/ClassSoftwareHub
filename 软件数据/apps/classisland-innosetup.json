@@ -1,7 +1,7 @@
 {
   "id": "classisland-innosetup",
   "name": "ClassIsland",
-  "icon": "https://cdn.jsdelivr.net/gh/ClassIsland/ClassIsland@master/ClassIsland/Assets/AppLogo.png",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fclassisland-innosetup-2c40ebc5.webp",
   "category": "classroom",
   "tagline": "用InnoSetup制作的CI安装包…",
   "taglineEn": "Inno Setup installer for ClassIsland",

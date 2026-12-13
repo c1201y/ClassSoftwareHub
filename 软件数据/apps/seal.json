@@ -1,7 +1,7 @@
 {
   "id": "seal",
   "name": "Seal",
-  "icon": "https://tse2-mm.cn.bing.net/th/id/OIP-C.5A-YGjy5TLiWqYYNMhtkjQAAAA?w=150&h=150&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fseal-b9fb9ff4.webp",
   "category": "network",
   "tagline": "一个简单的 Android 视频/音频下载器，使用 Jetpack Compose 进行开发",
   "taglineEn": "A simple Android video/audio downloader built with Jetpack Compose",

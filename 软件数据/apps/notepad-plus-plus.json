@@ -1,7 +1,7 @@
 {
   "id": "notepad-plus-plus",
   "name": "Notepad",
-  "icon": "https://avatars.githubusercontent.com/u/12589084?s=60&v=4",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fnotepad-plus-plus-9d15c7c4.webp",
   "category": "system",
   "tagline": "比系统自带更好用的记事本",
   "description": "Notepad++ 是一款免费的源代码编辑器和记事本替代品，支持多种编程语言。\n它运行于微软 Windows 环境中，其使用遵循 GNU 通用公共许可证。\n\n基于强大的编辑组件 Scintilla，Notepad++ 使用 C++ 编写，并采用纯 Win32 API 和 STL，从而确保更高的执行速度和更小的程序体积。通过在不失用户友好性的前提下尽可能优化更多例程，Notepad++ 正努力减少全球二氧化碳排放。当使用更少的 CPU 功耗时，PC 可以降频并降低功耗，从而带来更环保的环境。",

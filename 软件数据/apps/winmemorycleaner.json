@@ -2,7 +2,7 @@
   "id": "winmemorycleaner",
   "name": "Windows Memory Cleaner",
   "nameZh": "Windows 内存清理",
-  "icon": "https://cdn.jsdelivr.net/gh/IgorMundstein/WinMemoryCleaner@main/docs/assets/images/win-memory-cleaner.png",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwinmemorycleaner-818526c5.webp",
   "category": "system",
   "tagline": "开源轻量的内存清理小工具，一键释放被占用的内存",
   "taglineEn": "Open-source lightweight memory cleaner with one-click release",

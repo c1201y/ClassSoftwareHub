@@ -2,7 +2,7 @@
   "id": "virus-detector",
   "name": "反银狐病毒浏览器插件VirusDetector",
   "nameEn": "VirusDetector",
-  "icon": "https://cdn.jsdelivr.net/gh/Lolitide/VirusDetector@main/icons/icon128.png",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fvirus-detector-ec8e2be0.webp",
   "category": "system",
   "tagline": "检测网页是否含银狐木马的浏览器插件",
   "taglineEn": "Browser extension that detects Silver Fox trojan pages",

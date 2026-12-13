@@ -1,7 +1,7 @@
 {
   "id": "imageglass",
   "name": "ImageGlass",
-  "icon": "https://cdn.jsdelivr.net/gh/d2phap/ImageGlass@develop/source/__assets/logo_c_512.png",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fimageglass-0d4a4ae6.webp",
   "category": "media",
   "tagline": "开源看图软件，原生支持 90+ 图片格式，Windows / macOS / Linux 通用",
   "taglineEn": "Open-source image viewer with native support for 90+ formats, available for Windows / macOS / Linux",

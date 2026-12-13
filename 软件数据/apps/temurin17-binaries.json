@@ -2,7 +2,7 @@
   "id": "temurin17-binaries",
   "name": "Eclipse Temurin 17（Java 运行环境）",
   "nameEn": "Eclipse Temurin 17 (Java Runtime)",
-  "icon": "https://adoptium.net/images/adoptium-icon.png",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftemurin17-binaries-a5ec6bf8.webp",
   "category": "system",
   "tagline": "免费开源的 Java 17 运行环境（OpenJDK 官方构建）",
   "taglineEn": "Free open-source Java 17 runtime (official OpenJDK build)",
