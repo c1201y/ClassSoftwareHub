@@ -187,6 +187,7 @@ async function main() {
   let uploaded = 0
   let normalized = 0
   let failed = 0
+  let skippedSvg = 0
   const details = []
   const items = []
   const warningMessages = []
@@ -252,17 +253,23 @@ async function main() {
         } else {
           const got = await fetchIcon(icon)
           if (got) {
-            const res = await uploadIcon(got.buf, got.mime, `${appId}${extForMime(got.mime)}`)
-            if (res.key) {
-              mirror = normalizeMirror(`oss://${res.key}`)
-              app.iconMirror = mirror
-              dirty = true
-              uploaded++
-              item(appId, '已上传 OSS 镜像', res.key)
-              line(`[mirror] ${appId} -> ${res.key}`)
+            if (got.mime === 'image/svg+xml') {
+              // 图标中继只收 PNG / JPEG / GIF / WebP / BMP / ICO，SVG 保留原始外链，不生成坏镜像
+              skippedSvg++
+              line(`[skip] ${appId} 图标是 SVG（中继只收位图），保留原始外链：${icon}`)
             } else {
-              failed++
-              noteWarning(`${appId} 图标上传失败：${res.error}`)
+              const res = await uploadIcon(got.buf, got.mime, `${appId}${extForMime(got.mime)}`)
+              if (res.key) {
+                mirror = normalizeMirror(`oss://${res.key}`)
+                app.iconMirror = mirror
+                dirty = true
+                uploaded++
+                item(appId, '已上传 OSS 镜像', res.key)
+                line(`[mirror] ${appId} -> ${res.key}`)
+              } else {
+                failed++
+                noteWarning(`${appId} 图标上传失败：${res.error}`)
+              }
             }
           } else {
             failed++
@@ -278,7 +285,7 @@ async function main() {
     }
   }
 
-  line(`auto-icons: files=${scanned} changed=${changedFiles} uploaded=${uploaded} normalized=${normalized} warnings=${failed}${DRY ? ' (dry-run)' : ''}`)
+  line(`auto-icons: files=${scanned} changed=${changedFiles} uploaded=${uploaded} normalized=${normalized} skippedSvg=${skippedSvg} warnings=${failed}${DRY ? ' (dry-run)' : ''}`)
   const rows = details.length ? details.join('\n') : '| - | 无需变更 |'
   summary(`### 图标双接口自动同步\n\n- 扫描软件：${scanned}\n- 修改文件：${changedFiles}\n- 新上传 OSS 镜像：${uploaded}\n- 归一化/补齐字段：${normalized}\n- 警告：${failed}\n\n| 软件 | 处理 |\n| --- | --- |\n${rows.slice(0, 40)}`)
   if (!DRY) {
@@ -293,6 +300,7 @@ async function main() {
         changed: changedFiles,
         uploaded,
         normalized,
+        skippedSvg,
         warningCount: failed,
         warningMessages: warningMessages.slice(0, 30),
         items: items.slice(0, 80),

@@ -82,6 +82,7 @@ function collectReferences(root) {
       }
       const rel = `${path.basename(dir)}/${name}`
       add(ossKeyOfUrl(data.icon), rel)
+      add(ossKeyOfUrl(data.iconMirror), rel)
       for (const item of Array.isArray(data.downloads) ? data.downloads : []) {
         add(ossKeyOfUrl(item && item.url), rel)
       }
