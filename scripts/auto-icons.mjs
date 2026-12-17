@@ -102,11 +102,16 @@ function sniffImage(buf) {
   if (buf.length >= 12 && buf.subarray(0, 4).toString('ascii') === 'RIFF' && buf.subarray(8, 12).toString('ascii') === 'WEBP') return 'image/webp'
   if (buf[0] === 0x00 && buf[1] === 0x00 && buf[2] === 0x01 && buf[3] === 0x00) return 'image/x-icon'
   if (buf[0] === 0x42 && buf[1] === 0x4d) return 'image/bmp'
+  // 不少软件官网只给 SVG 图标；按文本头部识别，避免被当成无效图片回退首字
+  if (buf.length <= 512 * 1024) {
+    const head = buf.subarray(0, Math.min(buf.length, 600)).toString('utf8').replace(/^\uFEFF/, '').trimStart()
+    if (/^(?:<\?xml[\s\S]*?\?>\s*)?(?:<!--[\s\S]*?-->\s*)*<svg[\s>]/i.test(head)) return 'image/svg+xml'
+  }
   return ''
 }
 
 function extForMime(mime) {
-  return ({ 'image/png': '.png', 'image/jpeg': '.jpg', 'image/gif': '.gif', 'image/webp': '.webp', 'image/x-icon': '.ico', 'image/bmp': '.bmp' })[mime] || '.img'
+  return ({ 'image/png': '.png', 'image/jpeg': '.jpg', 'image/gif': '.gif', 'image/webp': '.webp', 'image/x-icon': '.ico', 'image/bmp': '.bmp', 'image/svg+xml': '.svg' })[mime] || '.img'
 }
 
 async function fetchIcon(url) {
