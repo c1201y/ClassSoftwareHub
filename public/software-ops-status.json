@@ -1,18 +1,18 @@
 {
   "version": 1,
   "iconSync": {
-    "runId": "50075414740",
+    "runId": "50076908284",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "push",
-    "sha": "f26bbc9",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50075414740",
-    "startedAt": "2026-12-17T14:25:57.724Z",
-    "finishedAt": "2026-12-17T14:26:06.148Z",
-    "durationMs": 8424,
+    "sha": "a3480ed",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50076908284",
+    "startedAt": "2026-12-17T14:33:09.243Z",
+    "finishedAt": "2026-12-17T14:33:12.509Z",
+    "durationMs": 3266,
     "ok": false,
     "scanned": 152,
-    "changed": 4,
-    "uploaded": 4,
+    "changed": 0,
+    "uploaded": 0,
     "normalized": 0,
     "warningCount": 5,
     "warningMessages": [
@@ -22,39 +22,18 @@
       "umi-ocr 外链图标无法下载（保持首字兜底）：https://camo.githubusercontent.com/1d1968417347550c063e70118aa094507238a9a5670f13b1e62e6f21edc611d4/68747470733a2f2f74757069616e2e6c692f696d616765732f323032322f31302f32372f69636f6e2d2d2d3235362e706e67",
       "wiliwili 外链图标无法下载（保持首字兜底）：https://imgproxy.flathub.org/insecure/dpr:2/f:avif/q:100/rs:fit:128:128/aHR0cHM6Ly9kbC5mbGF0aHViLm9yZy9tZWRpYS9jbi94ZmFuZ2Zhbmcvd2lsaXdpbGkvMDFmYTQyYjZlMTg1YjYwYmNkOTE0MTExZTU4YTcyYjgvaWNvbnMvMTI4eDEyOC9jbi54ZmFuZ2Zhbmcud2lsaXdpbGkucG5n"
     ],
-    "items": [
-      {
-        "app": "chrome",
-        "action": "已上传 OSS 镜像",
-        "key": "icon/2026/12/mxrnjkpd-swp64o-chrome.svg"
-      },
-      {
-        "app": "luminalium",
-        "action": "已上传 OSS 镜像",
-        "key": "icon/2026/12/mxrnjog4-kr1jdw-luminalium.svg"
-      },
-      {
-        "app": "lx-music-desktop",
-        "action": "已上传 OSS 镜像",
-        "key": "icon/2026/12/mxrnjpau-kao8m0-lx-music-desktop.svg"
-      },
-      {
-        "app": "lx-music-mobile",
-        "action": "已上传 OSS 镜像",
-        "key": "icon/2026/12/mxrnjpt4-1obygx-lx-music-mobile.svg"
-      }
-    ]
+    "items": []
   },
-  "updatedAt": "2026-12-17T14:26:06.207Z",
+  "updatedAt": "2026-12-17T14:33:12.566Z",
   "translate": {
-    "runId": "50075414740",
+    "runId": "50076908284",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "push",
-    "sha": "f26bbc9",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50075414740",
-    "startedAt": "2026-12-17T14:26:06.194Z",
-    "finishedAt": "2026-12-17T14:26:06.206Z",
-    "durationMs": 12,
+    "sha": "a3480ed",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50076908284",
+    "startedAt": "2026-12-17T14:33:12.555Z",
+    "finishedAt": "2026-12-17T14:33:12.566Z",
+    "durationMs": 11,
     "status": "ok",
     "ok": true,
     "reason": "全部软件双语言文字段已齐全，无需调用 API",
@@ -86,6 +65,32 @@
     "items": [],
     "dryRun": false,
     "history": [
+      {
+        "runId": "50076908284",
+        "workflow": "部署站点（GitHub Pages）",
+        "trigger": "push",
+        "sha": "a3480ed",
+        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50076908284",
+        "startedAt": "2026-12-17T14:33:12.555Z",
+        "finishedAt": "2026-12-17T14:33:12.566Z",
+        "durationMs": 11,
+        "status": "ok",
+        "ok": true,
+        "reason": "全部软件双语言文字段已齐全，无需调用 API",
+        "scannedApps": 152,
+        "neededApps": 0,
+        "neededFields": 0,
+        "updatedApps": 0,
+        "updatedFields": 0,
+        "failedFields": 0,
+        "skippedFields": 0,
+        "pendingApps": 0,
+        "pendingFields": 0,
+        "apiRequests": 0,
+        "apiFailures": 0,
+        "apiRetries": 0,
+        "totalTokens": 0
+      },
       {
         "runId": "50075414740",
         "workflow": "部署站点（GitHub Pages）",
