@@ -33,6 +33,40 @@ function summary(md) {
 }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
+const STATUS_FLAG = process.argv.find((a) => a.startsWith('--status='))
+const STATUS_PATH = STATUS_FLAG ? path.resolve(process.cwd(), STATUS_FLAG.slice('--status='.length)) : path.resolve(process.cwd(), 'docs', 'software-ops-status.json')
+
+function runContext() {
+  const server = process.env.GITHUB_SERVER_URL || ''
+  const repo = process.env.GITHUB_REPOSITORY || ''
+  const runId = process.env.GITHUB_RUN_ID || ''
+  return {
+    runId: runId || `local-${Date.now()}`,
+    workflow: process.env.GITHUB_WORKFLOW || 'local',
+    trigger: process.env.GITHUB_EVENT_NAME || 'manual',
+    sha: (process.env.GITHUB_SHA || '').slice(0, 7),
+    runUrl: server && repo && runId ? `${server}/${repo}/actions/runs/${runId}` : '',
+  }
+}
+
+function writeIconStatus(run) {
+  let prev = {}
+  try {
+    if (fs.existsSync(STATUS_PATH)) {
+      const parsed = JSON.parse(fs.readFileSync(STATUS_PATH, 'utf8'))
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) prev = parsed
+    }
+  } catch { /* ignore broken status */ }
+  const next = { version: 1, ...prev, iconSync: run, updatedAt: new Date().toISOString() }
+  fs.mkdirSync(path.dirname(STATUS_PATH), { recursive: true })
+  fs.writeFileSync(STATUS_PATH, `${JSON.stringify(next, null, 2)}\n`)
+}
+
+function serializeLike(raw, app) {
+  const eol = raw.includes('\r\n') ? '\r\n' : '\n'
+  return `${JSON.stringify(app, null, 2).replace(/\n/g, eol)}${eol}`
+}
+
 /** 从 oss:// 或 /api/icon?k= 地址里取出对象键 */
 function iconKeyOfUrl(raw) {
   const url = String(raw ?? '').trim()
@@ -132,8 +166,15 @@ async function uploadIcon(buf, mime, name) {
 }
 
 async function main() {
+  const startedAt = new Date()
+  const t0 = Date.now()
   if (!fs.existsSync(APPS_DIR)) {
     warn(`未找到 ${APPS_DIR}，跳过图标镜像同步`)
+    if (!DRY) {
+      try {
+        writeIconStatus({ ...runContext(), startedAt: startedAt.toISOString(), finishedAt: new Date().toISOString(), durationMs: Date.now() - t0, ok: false, scanned: 0, changed: 0, uploaded: 0, normalized: 0, warningCount: 1, warningMessages: [`未找到 ${APPS_DIR}`], items: [] })
+      } catch { /* ignore */ }
+    }
     return
   }
   const files = fs.readdirSync(APPS_DIR).filter((f) => f.endsWith('.json')).sort()
@@ -142,20 +183,34 @@ async function main() {
   let normalized = 0
   let failed = 0
   const details = []
+  const items = []
+  const warningMessages = []
+  const noteWarning = (s) => { warningMessages.push(s); warn(s) }
+  const item = (app, action, key) => {
+    const row = { app, action }
+    if (key) row.key = key
+    items.push(row)
+    details.push(`| ${app} | ${action}${key ? `：${key}` : ''} |`)
+  }
+  let scanned = 0
 
   for (const file of files) {
     if (file.startsWith('_')) continue
     const full = path.join(APPS_DIR, file)
+    let raw = ''
     let app
     try {
-      app = JSON.parse(fs.readFileSync(full, 'utf8'))
+      raw = fs.readFileSync(full, 'utf8')
+      app = JSON.parse(raw)
     } catch (e) {
-      warn(`解析失败 ${file}：${e.message}`)
+      noteWarning(`解析失败 ${file}：${e.message}`)
       failed++
       continue
     }
     if (!app || typeof app !== 'object' || Array.isArray(app)) continue
     if (String(app.id || '').startsWith('_')) continue
+    scanned++
+    const appId = app.id || file.replace(/\.json$/i, '')
 
     let dirty = false
     let icon = typeof app.icon === 'string' ? app.icon.trim() : ''
@@ -165,7 +220,7 @@ async function main() {
       app.icon = fixedIcon
       dirty = true
       normalized++
-      details.push(`| ${app.id || file} | 修正原始图标地址（blob → raw） |`)
+      item(appId, '修正原始图标地址（blob → raw）')
     }
     let mirror = normalizeMirror(app.iconMirror || '')
     if (app.iconMirror && mirror !== app.iconMirror) {
@@ -182,31 +237,31 @@ async function main() {
         app.iconMirror = m
         dirty = true
         normalized++
-        details.push(`| ${app.id || file} | 补齐 iconMirror |`)
+        item(appId, '补齐 iconMirror', iconKey)
       }
     } else if (icon) {
       // 有外链原图：旧版桌面端继续读 icon；新版网页/客户端优先读 iconMirror
       if (!mirror) {
         if (DRY) {
-          line(`[plan] ${app.id || file} 需要镜像外链图标：${icon}`)
+          line(`[plan] ${appId} 需要镜像外链图标：${icon}`)
         } else {
           const got = await fetchIcon(icon)
           if (got) {
-            const res = await uploadIcon(got.buf, got.mime, `${app.id || file.replace(/\.json$/, '')}${extForMime(got.mime)}`)
+            const res = await uploadIcon(got.buf, got.mime, `${appId}${extForMime(got.mime)}`)
             if (res.key) {
               mirror = normalizeMirror(`oss://${res.key}`)
               app.iconMirror = mirror
               dirty = true
               uploaded++
-              details.push(`| ${app.id || file} | 已上传 OSS 镜像：${res.key} |`)
-              line(`[mirror] ${app.id || file} -> ${res.key}`)
+              item(appId, '已上传 OSS 镜像', res.key)
+              line(`[mirror] ${appId} -> ${res.key}`)
             } else {
               failed++
-              warn(`${app.id || file} 图标上传失败：${res.error}`)
+              noteWarning(`${appId} 图标上传失败：${res.error}`)
             }
           } else {
             failed++
-            warn(`${app.id || file} 外链图标无法下载（保持首字兜底）：${icon}`)
+            noteWarning(`${appId} 外链图标无法下载（保持首字兜底）：${icon}`)
           }
         }
       }
@@ -214,16 +269,41 @@ async function main() {
 
     if (dirty) {
       changedFiles++
-      if (!DRY) fs.writeFileSync(full, `${JSON.stringify(app, null, 2)}\n`)
+      if (!DRY) fs.writeFileSync(full, serializeLike(raw, app))
     }
   }
 
-  line(`auto-icons: files=${files.length} changed=${changedFiles} uploaded=${uploaded} normalized=${normalized} warnings=${failed}${DRY ? ' (dry-run)' : ''}`)
+  line(`auto-icons: files=${scanned} changed=${changedFiles} uploaded=${uploaded} normalized=${normalized} warnings=${failed}${DRY ? ' (dry-run)' : ''}`)
   const rows = details.length ? details.join('\n') : '| - | 无需变更 |'
-  summary(`### 图标双接口自动同步\n\n- 扫描软件：${files.length}\n- 修改文件：${changedFiles}\n- 新上传 OSS 镜像：${uploaded}\n- 归一化/补齐字段：${normalized}\n- 警告：${failed}\n\n| 软件 | 处理 |\n| --- | --- |\n${rows.slice(0, 40)}`)
+  summary(`### 图标双接口自动同步\n\n- 扫描软件：${scanned}\n- 修改文件：${changedFiles}\n- 新上传 OSS 镜像：${uploaded}\n- 归一化/补齐字段：${normalized}\n- 警告：${failed}\n\n| 软件 | 处理 |\n| --- | --- |\n${rows.slice(0, 40)}`)
+  if (!DRY) {
+    try {
+      writeIconStatus({
+        ...runContext(),
+        startedAt: startedAt.toISOString(),
+        finishedAt: new Date().toISOString(),
+        durationMs: Date.now() - t0,
+        ok: failed === 0,
+        scanned,
+        changed: changedFiles,
+        uploaded,
+        normalized,
+        warningCount: failed,
+        warningMessages: warningMessages.slice(0, 30),
+        items: items.slice(0, 80),
+      })
+    } catch (e) {
+      warn(`图标运行状态写入失败：${e.message}`)
+    }
+  }
 }
 
 main().catch((e) => {
   warn(`auto-icons 异常：${e && e.stack ? e.stack : e}`)
+  try {
+    if (!DRY) {
+      writeIconStatus({ ...runContext(), startedAt: new Date().toISOString(), finishedAt: new Date().toISOString(), durationMs: 0, ok: false, scanned: 0, changed: 0, uploaded: 0, normalized: 0, warningCount: 1, warningMessages: [`auto-icons 异常：${e && e.message ? e.message : e}`], items: [] })
+    }
+  } catch { /* ignore */ }
   process.exitCode = 0
 })

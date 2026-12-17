@@ -41,21 +41,33 @@ jobs:
         # 失败只告警不挡构建，下次巡检自动重试；网页端始终有首字兜底。
         run: node scripts/auto-icons.mjs
 
-      - name: 提交自动修复的图标字段
+      - name: 自动中英互译（DeepSeek）
+        # 只补缺失的中文/英文字段，已有人工翻译不覆盖；没有 Key / 限流 / 超时 / 返回非法 JSON 时
+        # 回退不写数据，并把调用明细与失败项写进 docs/software-ops-status.json，供观测台展示与下次巡检重试。
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: node scripts/auto-translate.mjs
+
+      - name: 提交自动修复的数据与软件上传运行状态
         # 使用 GITHUB_TOKEN 推送的提交不会再触发 push 工作流；[skip ci] 再兜一层，避免死循环。
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config core.quotePath false
-          git add 软件数据/apps
+          mkdir -p docs public
+          if [ ! -f docs/software-ops-status.json ]; then
+            printf '{"version":1}\n' > docs/software-ops-status.json
+          fi
+          cp docs/software-ops-status.json public/software-ops-status.json
+          git add 软件数据/apps docs/software-ops-status.json public/software-ops-status.json
           if git diff --cached --quiet; then
-            echo "图标双接口字段无需变更"
+            echo "软件数据与上传运行状态无需变更"
             exit 0
           fi
-          git commit -m "chore(data): 自动同步图标双接口字段 [skip ci]"
+          git commit -m "chore(data): 自动同步图标、中英互译与运行状态 [skip ci]"
           if ! git push origin HEAD:main; then
-            echo "::warning::图标字段自动提交推送失败（可能并发更新），本次仍以当前工作区内容继续构建发布"
+            echo "::warning::自动数据提交推送失败（可能并发更新），本次仍以当前工作区内容继续构建发布"
           fi
 
       - name: 安装依赖
