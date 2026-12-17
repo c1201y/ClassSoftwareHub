@@ -3,10 +3,14 @@ name: 部署站点（GitHub Pages）
 on:
   push:
     branches: [main]
+  # 每日兜底巡检：补全新软件图标镜像、双接口字段归一化；无变更时照常构建发布
+  schedule:
+    - cron: '20 19 * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  # 自动图标同步会在构建前把 iconMirror 写回主分支（[skip ci]），因此需要写权限
+  contents: write
   pages: write
   id-token: write
 
@@ -31,6 +35,28 @@ jobs:
         with:
           node-version: 22
           cache: npm
+
+      - name: 自动同步图标双接口（原站 icon + OSS 镜像 iconMirror）
+        # 新软件入库/体检更新后自动执行：修正原始图标地址、补齐 iconMirror、把外链图标上传到 OSS。
+        # 失败只告警不挡构建，下次巡检自动重试；网页端始终有首字兜底。
+        run: node scripts/auto-icons.mjs
+
+      - name: 提交自动修复的图标字段
+        # 使用 GITHUB_TOKEN 推送的提交不会再触发 push 工作流；[skip ci] 再兜一层，避免死循环。
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config core.quotePath false
+          git add 软件数据/apps
+          if git diff --cached --quiet; then
+            echo "图标双接口字段无需变更"
+            exit 0
+          fi
+          git commit -m "chore(data): 自动同步图标双接口字段 [skip ci]"
+          if ! git push origin HEAD:main; then
+            echo "::warning::图标字段自动提交推送失败（可能并发更新），本次仍以当前工作区内容继续构建发布"
+          fi
 
       - name: 安装依赖
         run: npm ci

@@ -87,6 +87,7 @@ jobs:
     permissions:
       contents: write
       issues: write
+      actions: write
     env:
       # 定时任务默认写回；手动触发看勾选。同一个表达式在多个步骤里复用，避免两处判断不一致
       AUTO_APPLY: ${{ github.event_name == 'schedule' || inputs.apply }}
@@ -241,3 +242,19 @@ jobs:
               })
               core.info(`已新建待人工确认 Issue #${created.data.number}（${count} 条）`)
             }
+
+      - name: 触发站点自动构建部署
+        # GITHUB_TOKEN 推送的 main 提交不会触发 push 工作流，这里显式派发 deploy.yml：
+        # 图标自动同步 → 构建 → GitHub Pages → deploy-ecs 分支 → ECS csh-web-sync 自动上线。
+        if: steps.apply.outputs.changed == 'true'
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'deploy.yml',
+              ref: 'main',
+            })
+            core.info('已派发 deploy.yml（图标镜像自动补全 + 站点构建 + ECS/GitHub Pages 自动上线）')

@@ -32,6 +32,7 @@ jobs:
     permissions:
       contents: write
       issues: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -809,3 +810,19 @@ jobs:
               -H "X-Purge-Token: $PURGE_TOKEN" \
               -d "$PREVIEW_BODY" || echo "::warning::旧预览图清理失败，稍后由对账任务报出"
           fi
+
+      - name: 触发站点自动构建部署
+        # GITHUB_TOKEN 推送的 main 提交不会触发 push 工作流，这里显式派发 deploy.yml：
+        # 图标自动同步 → 构建 → GitHub Pages → deploy-ecs 分支 → ECS csh-web-sync 自动上线。
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'deploy.yml',
+              ref: 'main',
+            })
+            core.info('已派发 deploy.yml（图标镜像自动补全 + 站点构建 + ECS/GitHub Pages 自动上线）')
