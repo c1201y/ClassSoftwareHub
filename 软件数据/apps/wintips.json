@@ -36,5 +36,6 @@
     "windows"
   ],
   "store": "https://apps.microsoft.com/detail/9nj5xdw5pd79",
-  "nameEn": "WinTips"
+  "nameEn": "WinTips",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxrm57e5-6eu0ro-wintips.png"
 }
