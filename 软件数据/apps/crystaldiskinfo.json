@@ -26,5 +26,6 @@
   ],
   "sort": 99,
   "nameEn": "CrystalDiskInfo",
-  "systemEn": "Windows 10+"
+  "systemEn": "Windows 10+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxrmo64x-6ukjmn-crystaldiskinfo.ico"
 }
