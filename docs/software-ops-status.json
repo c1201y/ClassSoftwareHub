@@ -1,664 +1,117 @@
 {
   "version": 1,
   "iconSync": {
-    "runId": "50074660202",
+    "runId": "50075414740",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "push",
-    "sha": "063998a",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50074660202",
-    "startedAt": "2026-12-17T14:22:20.326Z",
-    "finishedAt": "2026-12-17T14:22:24.030Z",
-    "durationMs": 3704,
+    "sha": "f26bbc9",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50075414740",
+    "startedAt": "2026-12-17T14:25:57.724Z",
+    "finishedAt": "2026-12-17T14:26:06.148Z",
+    "durationMs": 8424,
     "ok": false,
     "scanned": 152,
-    "changed": 0,
-    "uploaded": 0,
+    "changed": 4,
+    "uploaded": 4,
     "normalized": 0,
-    "warningCount": 9,
+    "warningCount": 5,
     "warningMessages": [
       "bbplayer 外链图标无法下载（保持首字兜底）：https://bbplayer.roitium.com/icon.png",
-      "chrome 外链图标无法下载（保持首字兜底）：https://www.google.cn/chrome/static/images/chrome-logo-m100.svg",
       "lingyun-class-widgets 外链图标无法下载（保持首字兜底）：https://www.yamikani.cn/assets/logo-BvjMWvo_.svg",
-      "luminalium 外链图标无法下载（保持首字兜底）：https://cdn.jsdelivr.net/gh/SECTL/Luminalium@default/icons/logo.svg",
-      "lx-music-desktop 外链图标无法下载（保持首字兜底）：https://lxmusic.toside.cn/img/logo.svg",
-      "lx-music-mobile 外链图标无法下载（保持首字兜底）：https://lxmusic.toside.cn/img/logo.svg",
       "musicfree 外链图标无法下载（保持首字兜底）：https://musicfree.catcat.work/",
       "umi-ocr 外链图标无法下载（保持首字兜底）：https://camo.githubusercontent.com/1d1968417347550c063e70118aa094507238a9a5670f13b1e62e6f21edc611d4/68747470733a2f2f74757069616e2e6c692f696d616765732f323032322f31302f32372f69636f6e2d2d2d3235362e706e67",
       "wiliwili 外链图标无法下载（保持首字兜底）：https://imgproxy.flathub.org/insecure/dpr:2/f:avif/q:100/rs:fit:128:128/aHR0cHM6Ly9kbC5mbGF0aHViLm9yZy9tZWRpYS9jbi94ZmFuZ2Zhbmcvd2lsaXdpbGkvMDFmYTQyYjZlMTg1YjYwYmNkOTE0MTExZTU4YTcyYjgvaWNvbnMvMTI4eDEyOC9jbi54ZmFuZ2Zhbmcud2lsaXdpbGkucG5n"
     ],
-    "items": []
+    "items": [
+      {
+        "app": "chrome",
+        "action": "已上传 OSS 镜像",
+        "key": "icon/2026/12/mxrnjkpd-swp64o-chrome.svg"
+      },
+      {
+        "app": "luminalium",
+        "action": "已上传 OSS 镜像",
+        "key": "icon/2026/12/mxrnjog4-kr1jdw-luminalium.svg"
+      },
+      {
+        "app": "lx-music-desktop",
+        "action": "已上传 OSS 镜像",
+        "key": "icon/2026/12/mxrnjpau-kao8m0-lx-music-desktop.svg"
+      },
+      {
+        "app": "lx-music-mobile",
+        "action": "已上传 OSS 镜像",
+        "key": "icon/2026/12/mxrnjpt4-1obygx-lx-music-mobile.svg"
+      }
+    ]
   },
-  "updatedAt": "2026-12-17T14:22:30.718Z",
+  "updatedAt": "2026-12-17T14:26:06.207Z",
   "translate": {
-    "runId": "50074660202",
+    "runId": "50075414740",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "push",
-    "sha": "063998a",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50074660202",
-    "startedAt": "2026-12-17T14:22:24.076Z",
-    "finishedAt": "2026-12-17T14:22:30.717Z",
-    "durationMs": 6642,
+    "sha": "f26bbc9",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50075414740",
+    "startedAt": "2026-12-17T14:26:06.194Z",
+    "finishedAt": "2026-12-17T14:26:06.206Z",
+    "durationMs": 12,
     "status": "ok",
     "ok": true,
-    "reason": "中英互译已自动完成",
+    "reason": "全部软件双语言文字段已齐全，无需调用 API",
     "model": "deepseek-chat",
     "apiBase": "https://api.deepseek.com",
     "api": {
       "configured": true,
-      "requests": 7,
-      "succeeded": 7,
+      "requests": 0,
+      "succeeded": 0,
       "failures": 0,
       "retries": 0,
-      "promptTokens": 3671,
-      "completionTokens": 1036,
-      "totalTokens": 4707,
-      "batches": 7,
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "batches": 0,
       "failedBatches": 0
     },
     "scannedApps": 152,
-    "neededApps": 49,
-    "neededFields": 60,
-    "updatedApps": 49,
-    "updatedFields": 60,
-    "sameFields": 20,
+    "neededApps": 0,
+    "neededFields": 0,
+    "updatedApps": 0,
+    "updatedFields": 0,
+    "sameFields": 0,
     "skippedFields": 0,
     "failedFields": 0,
     "pendingApps": 0,
     "pendingFields": 0,
     "pendingSample": [],
-    "items": [
-      {
-        "app": "class-optimizer",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "dingtalk",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "download",
-        "status": "updated",
-        "updated": [
-          "taglineEn",
-          "descriptionEn",
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "driver-ceo",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "huorong-security",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "light-c",
-        "status": "updated",
-        "updated": [
-          "licenseEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "maxhub-whiteboard",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "qq-music",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "qq",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "rustdesk",
-        "status": "updated",
-        "updated": [
-          "taglineEn",
-          "descriptionEn",
-          "systemEn",
-          "platformEn",
-          "platformEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "seewo-assistant",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "temurin17-binaries",
-        "status": "updated",
-        "updated": [
-          "licenseEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "tencent-meeting",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "todesk",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "uu-remote",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "wechat-input",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "wechat",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "wps-edu-exam-edition",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "wps",
-        "status": "updated",
-        "updated": [
-          "authorEn",
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "wps2019ayxingz",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "wxxpayxingz",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "xiwopinke",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "xpddvc6xtqqkmm",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "xrkayxingz",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "xwbb5",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "xwgjayxingz",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "xwspztayxingz",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "yjxzsayxingz",
-        "status": "updated",
-        "updated": [
-          "authorEn"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "9wzdncrfjbmp",
-        "status": "updated",
-        "updated": [
-          "platformZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "bandizip-6-29",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "chrome",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "classisland-17",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "classisland",
-        "status": "updated",
-        "updated": [
-          "platformZh",
-          "platformZh",
-          "platformZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "classwidgets2",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "easy-pdf",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "geek-uninstaller",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "gomplayer",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "gopeed",
-        "status": "updated",
-        "updated": [
-          "platformZh",
-          "platformZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "hibit-uninstaller",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "icc-ce",
-        "status": "updated",
-        "updated": [
-          "platformZh",
-          "platformZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "platformZh",
-          "platformZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "idm",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "iobitunlockerayxingz",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "lively",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "microsoft-edge",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "officetoolplus",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "ppt-touch-assist",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "shiroha-quiz",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "vlc",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      },
-      {
-        "app": "watttoolkit",
-        "status": "updated",
-        "updated": [
-          "nameZh"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [
-          "nameZh"
-        ],
-        "error": ""
-      }
-    ],
+    "items": [],
     "dryRun": false,
     "history": [
+      {
+        "runId": "50075414740",
+        "workflow": "部署站点（GitHub Pages）",
+        "trigger": "push",
+        "sha": "f26bbc9",
+        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/50075414740",
+        "startedAt": "2026-12-17T14:26:06.194Z",
+        "finishedAt": "2026-12-17T14:26:06.206Z",
+        "durationMs": 12,
+        "status": "ok",
+        "ok": true,
+        "reason": "全部软件双语言文字段已齐全，无需调用 API",
+        "scannedApps": 152,
+        "neededApps": 0,
+        "neededFields": 0,
+        "updatedApps": 0,
+        "updatedFields": 0,
+        "failedFields": 0,
+        "skippedFields": 0,
+        "pendingApps": 0,
+        "pendingFields": 0,
+        "apiRequests": 0,
+        "apiFailures": 0,
+        "apiRetries": 0,
+        "totalTokens": 0
+      },
       {
         "runId": "50074660202",
         "workflow": "部署站点（GitHub Pages）",

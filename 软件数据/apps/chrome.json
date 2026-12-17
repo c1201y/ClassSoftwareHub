@@ -55,5 +55,6 @@
   "sort": 41,
   "nameEn": "Google Chrome",
   "nameZh": "Google Chrome",
-  "systemEn": "Windows 10+"
+  "systemEn": "Windows 10+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxrnjkpd-swp64o-chrome.svg"
 }
