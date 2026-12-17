@@ -19,6 +19,7 @@
   "notice": "驱动总裁的下载直链文件名里带版本号，官方一更新旧链接就会失效；如果点不开，请走下面的官网下载页。",
   "noticeEn": "The direct download file name includes a version number, so old links expire when the vendor updates. If a link stops working, use the official download page below.",
   "author": "系统总裁",
+  "authorEn": "SysCeo",
   "downloads": [
     {
       "platform": "在线版（26.5 MB）",

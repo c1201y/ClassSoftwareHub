@@ -19,6 +19,7 @@
   "github": "https://github.com/adoptium/temurin17-binaries",
   "author": "adoptium",
   "license": "GPL-2.0（含 Classpath 例外）",
+  "licenseEn": "GPL-2.0 (with Classpath Exception)",
   "downloads": [
     {
       "platform": "Windows x64（MSI 安装版）",

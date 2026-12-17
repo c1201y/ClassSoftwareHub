@@ -16,6 +16,7 @@
   ],
   "website": "https://www.wps.cn/",
   "author": "金山办公",
+  "authorEn": "Kingsoft Office",
   "downloads": [
     {
       "platform": "Windows 安装版",
@@ -27,5 +28,6 @@
   ],
   "sort": 31,
   "nameEn": "WPS Office",
+  "nameZh": "WPS Office",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwps-cd3c1cba.webp"
 }

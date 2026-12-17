@@ -4,10 +4,13 @@
   "icon": "https://avatars.githubusercontent.com/u/71636191?v=4",
   "category": "network",
   "tagline": "快速开源远程访问和支持软件",
+  "taglineEn": "Fast open-source remote access and support software",
   "description": "快速开源远程访问和支持软件\n从 TeamViewer、向日葵切换到 RustDesk，享受安全可靠的远程桌面体验，使用您自己的自建服务器。",
+  "descriptionEn": "Fast open-source remote access and support software\nSwitch from TeamViewer or Sunlogin to RustDesk and enjoy a secure and reliable remote desktop experience with your own self-hosted server.",
   "version": "1.5.5",
   "size": "",
   "system": "Windows 7+ / macOS（其他） / Linux（其他） / Android 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15 / 其他",
+  "systemEn": "Windows 7+ / macOS (Other) / Linux (Other) / Android 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15 / Other",
   "website": "https://rustdesk.com",
   "github": "https://github.com/rustdesk/rustdesk",
   "downloads": [
@@ -25,12 +28,14 @@
     },
     {
       "platform": "macOS（Apple 芯片）（磁盘映像）",
+      "platformEn": "macOS (Apple Silicon) (Disk Image)",
       "note": "rustdesk-1.5.5-aarch64.dmg",
       "size": "30.0 MB",
       "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg"
     },
     {
       "platform": "Windows ARM64 安装版",
+      "platformEn": "Windows ARM64 Installer",
       "note": "rustdesk-1.5.5-aarch64.exe",
       "size": "23.2 MB",
       "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe"

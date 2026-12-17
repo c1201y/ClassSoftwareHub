@@ -22,7 +22,8 @@
     {
       "platform": "Download",
       "url": "https://apps.microsoft.com/detail/9wzdncrfjbmp?hl=zh-CN&gl=CN",
-      "platformEn": "Download"
+      "platformEn": "Download",
+      "platformZh": "下载"
     }
   ],
   "sort": 102,

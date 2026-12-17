@@ -26,6 +26,7 @@
       "size": "126 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_selfContained_folder.zip",
       "platformEn": "Windows x64 selfContained",
+      "platformZh": "Windows x64 含运行时",
       "noteEn": "Mainstream 64-bit systems, includes runtime — recommended!"
     },
     {
@@ -34,6 +35,7 @@
       "size": "120 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_selfContained_folder.zip",
       "platformEn": "Windows x86 selfContained",
+      "platformZh": "Windows x86 含运行时",
       "noteEn": "For older 32-bit systems, includes runtime"
     },
     {
@@ -58,6 +60,7 @@
       "size": "120 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_selfContained_folder.zip",
       "platformEn": "Windows ARM selfContained",
+      "platformZh": "Windows ARM 含运行时",
       "noteEn": "Windows on ARM, includes runtime"
     },
     {

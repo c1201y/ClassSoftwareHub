@@ -23,7 +23,8 @@
       "platform": "InkCanvasForClass.CE.1.8.0.4-x64.Setup.exe",
       "size": "62 MB",
       "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.2/InkCanvasForClass.CE.1.8.1.2-x64.Setup.exe",
-      "platformEn": "InkCanvasForClass.CE.1.8.0.4-x64.Setup.exe"
+      "platformEn": "InkCanvasForClass.CE.1.8.0.4-x64.Setup.exe",
+      "platformZh": "InkCanvasForClass.CE.1.8.0.4-x64.Setup.exe"
     },
     {
       "platform": "InkCanvasForClass.CE.1.8.0.4-x64.zip",
@@ -35,7 +36,8 @@
       "platform": "InkCanvasForClass.CE.1.8.0.4.Setup.exe",
       "size": "63 MB",
       "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.2/InkCanvasForClass.CE.1.8.1.2.Setup.exe",
-      "platformEn": "InkCanvasForClass.CE.1.8.0.4.Setup.exe"
+      "platformEn": "InkCanvasForClass.CE.1.8.0.4.Setup.exe",
+      "platformZh": "InkCanvasForClass.CE.1.8.0.4.Setup.exe"
     },
     {
       "platform": "InkCanvasForClass.CE.1.8.0.4.zip",
