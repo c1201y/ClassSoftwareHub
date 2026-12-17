@@ -2,7 +2,7 @@
   "id": "huorong-security",
   "name": "火绒安全软件",
   "nameEn": "Huorong Security",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fhuorong-security-33158739.webp",
+  "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBcroYGWjOABlhKf2AVUi0WZ9KDmMjsPpPVSOyV6XCwMSy3166ItTkU_VT5s2cwTPeEHuCqaPdlw9P7j94tTzKto-&format=source&h=134",
   "category": "system",
   "tagline": "轻量无弹窗的安全软件，教室大屏防护首选",
   "taglineEn": "Lightweight, ad-free security suite — a top choice for classroom displays",
@@ -23,5 +23,6 @@
       "noteEn": "Fixed official download address that 301-redirects to the current latest build; choose this for 64-bit systems"
     }
   ],
-  "sort": 59
+  "sort": 59,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fhuorong-security-33158739.webp"
 }

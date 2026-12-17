@@ -1,7 +1,7 @@
 {
   "id": "seewo-custom-start",
   "name": "Seewo-Custom_Start",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fseewo-custom-start-f531bafa.webp",
+  "icon": "https://raw.githubusercontent.com/SRInternet-Studio/Seewo-Custom_Start/master/en.png",
   "category": "classroom",
   "tagline": "用定制启动器点缀万物！",
   "taglineEn": "Decorate everything with a custom launcher!",
@@ -26,5 +26,6 @@
   ],
   "sort": 30,
   "nameEn": "Seewo-Custom_Start",
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fseewo-custom-start-f531bafa.webp"
 }

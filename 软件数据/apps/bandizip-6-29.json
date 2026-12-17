@@ -1,7 +1,7 @@
 {
   "id": "bandizip-6-29",
   "name": "Bandizip 6.29",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fbandizip-6-29-fcfc6793.webp",
+  "icon": "https://pc3.gtimg.com/softmgr/logo/48/10268_48_1775185920.jpg",
   "category": "system",
   "tagline": "Bandizip 最后一个无广告的官方免费版",
   "taglineEn": "The last ad-free free version of Bandizip",
@@ -28,5 +28,6 @@
   ],
   "sort": 50,
   "nameEn": "Bandizip 6.29",
-  "systemEn": "Windows 7 ~ 11"
+  "systemEn": "Windows 7 ~ 11",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fbandizip-6-29-fcfc6793.webp"
 }

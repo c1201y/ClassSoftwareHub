@@ -1,7 +1,7 @@
 {
   "id": "localsend",
   "name": "localsend",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Flocalsend-f4e0a6c1.webp",
+  "icon": "https://localsend.org/img/logo.png",
   "category": "network",
   "tagline": "面向所有人的开源跨平台文件共享",
   "taglineEn": "Open-source cross-platform file sharing for everyone",
@@ -64,5 +64,6 @@
     }
   ],
   "sort": 78,
-  "nameEn": "localsend"
+  "nameEn": "localsend",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Flocalsend-f4e0a6c1.webp"
 }

@@ -1,7 +1,7 @@
 {
   "id": "geek-uninstaller",
   "name": "Geek Uninstaller",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fgeek-uninstaller-cab286b7.webp",
+  "icon": "https://ts4.tc.mm.bing.net/th/id/ODF.ytgfeSURamIxStoRL-3p_w?w=32&h=32&qlt=90&pcl=fffffa&r=0&o=6&pid=1.2",
   "category": "system",
   "tagline": "单文件免安装的深度卸载工具，清残留很干净",
   "taglineEn": "Single-file, portable deep uninstaller that cleans leftovers",
@@ -28,5 +28,6 @@
   "sort": 62,
   "维护备注": "闭源软件，无 GitHub",
   "nameEn": "Geek Uninstaller",
-  "systemEn": "Windows 7 ~ 11"
+  "systemEn": "Windows 7 ~ 11",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fgeek-uninstaller-cab286b7.webp"
 }

@@ -1,7 +1,7 @@
 {
   "id": "wintips",
   "name": "WinTips",
-  "icon": "https://github.com/DoYouNatureQ/WinTips/blob/main/Resources/app-icon-512.png",
+  "icon": "https://raw.githubusercontent.com/DoYouNatureQ/WinTips/main/Resources/app-icon-512.png",
   "category": "system",
   "tagline": "简洁的 Win 10/11 键盘状态提示工具",
   "taglineEn": "Simple keyboard status indicator for Windows 10/11",

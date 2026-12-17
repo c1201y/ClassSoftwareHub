@@ -1,7 +1,7 @@
 {
   "id": "microsoft-edge",
   "name": "Microsoft Edge",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmicrosoft-edge-722794af.webp",
+  "icon": "https://ts3.tc.mm.bing.net/th/id/OIP-C.jpJ_nRsuWnOpLIHCQ9QonAHaHa?w=108&h=108&c=1&bgcl=963369&r=0&o=7&dpr=2&pid=ImgRC&rm=3",
   "category": "office",
   "tagline": "微软官方浏览器（附企业版 MSI 离线包）",
   "taglineEn": "Microsoft's browser (enterprise MSI offline packages included)",
@@ -44,5 +44,6 @@
     }
   ],
   "sort": 42,
-  "nameEn": "Microsoft Edge"
+  "nameEn": "Microsoft Edge",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmicrosoft-edge-722794af.webp"
 }

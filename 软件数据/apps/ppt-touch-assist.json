@@ -1,7 +1,7 @@
 {
   "id": "ppt-touch-assist",
   "name": "PPT Touch Assist",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fppt-touch-assist-3a18ba81.webp",
+  "icon": "https://cdn.jsdelivr.net/gh/RinLit-233-shiroko/PowerPoint-Touch-Assist@main/img/logo.png",
   "category": "classroom",
   "tagline": "触控屏 PPT 授课小助手",
   "taglineEn": "PPT teaching assistant for touchscreens",
@@ -28,5 +28,6 @@
     }
   ],
   "sort": 18,
-  "nameEn": "PPT Touch Assist"
+  "nameEn": "PPT Touch Assist",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fppt-touch-assist-3a18ba81.webp"
 }

@@ -1,7 +1,7 @@
 {
   "id": "klite",
   "name": "K-Lite",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fklite-eb6857e2.webp",
+  "icon": "https://www.codecguide.com/mpc_logo.png",
   "category": "media",
   "tagline": "视频播放缺少HEVC支持的可以试试",
   "taglineEn": "Try it if videos fail to play due to missing HEVC support",
@@ -61,5 +61,6 @@
   ],
   "sort": 114,
   "nameEn": "K-Lite",
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fklite-eb6857e2.webp"
 }

@@ -1,7 +1,7 @@
 {
   "id": "memreduct",
   "name": "MemReduct",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmemreduct-40f296aa.webp",
+  "icon": "https://img.32r.com/logo/201116/202011161631543933.png",
   "category": "system",
   "tagline": "体积小巧的内存清理工具，老电脑救星",
   "taglineEn": "Tiny memory cleaner — a lifesaver for older PCs",
@@ -29,5 +29,6 @@
     }
   ],
   "sort": 64,
-  "nameEn": "MemReduct"
+  "nameEn": "MemReduct",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmemreduct-40f296aa.webp"
 }

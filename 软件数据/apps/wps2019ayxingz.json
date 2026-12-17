@@ -1,7 +1,7 @@
 {
   "id": "wps2019ayxingz",
   "name": "WPS2019",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwps2019ayxingz-2d2abf45.webp",
+  "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxkCe.4p63xIvr1qDSfuSWK.sz.keIN7E0AXJzohbfNte2GW79d7U08faV1_X.54FqyQjYHOZ8CqMpfQcnu0kDAQ-&format=source&h=134",
   "category": "office",
   "tagline": "WPS Office老版本",
   "taglineEn": "An older WPS Office version",
@@ -27,5 +27,6 @@
     }
   ],
   "sort": 33,
-  "nameEn": "WPS Office 2019"
+  "nameEn": "WPS Office 2019",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwps2019ayxingz-2d2abf45.webp"
 }

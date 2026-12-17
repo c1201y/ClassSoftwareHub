@@ -2,7 +2,7 @@
   "id": "seewo-assistant",
   "name": "希沃课堂助手",
   "nameEn": "Seewo Classroom Assistant",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fseewo-assistant-02322411.webp",
+  "icon": "https://ts2.tc.mm.bing.net/th/id/OIP-C.qgw6ICv5s8k08zfenUmQJAAAAA?w=108&h=108&c=1&bgcl=ae6748&r=0&o=7&dpr=2&pid=ImgRC&rm=3",
   "category": "classroom",
   "tagline": "希沃官方出品的 PPT 授课辅助工具",
   "taglineEn": "Seewo's official PPT teaching assistant",
@@ -29,5 +29,6 @@
     }
   ],
   "sort": 22,
-  "维护备注": "商业软件，无 GitHub"
+  "维护备注": "商业软件，无 GitHub",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fseewo-assistant-02322411.webp"
 }

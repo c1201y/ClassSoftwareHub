@@ -2,7 +2,7 @@
   "id": "sxsrfayxingz",
   "name": "手心输入法",
   "nameEn": "ShouXin Input Method",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fsxsrfayxingz-ce348b13.webp",
+  "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBYq1fHxXhqEWuIJH37nPg.8FwshR70oacXWWUHr4z4AFvojMrAs5fNvj99FI.fQYsKI7ZAimdUqvCPk.JBxi2bk-&format=source&h=134",
   "category": "utility",
   "tagline": "无广告纯净输入法",
   "taglineEn": "Clean input method with no ads",
@@ -21,5 +21,6 @@
       "platformEn": "Official download"
     }
   ],
-  "sort": 82
+  "sort": 82,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fsxsrfayxingz-ce348b13.webp"
 }

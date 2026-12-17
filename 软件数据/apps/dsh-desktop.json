@@ -1,7 +1,7 @@
 {
   "id": "dsh-desktop",
   "name": "dsh-desktop",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fdsh-desktop-76a5d9b3.webp",
+  "icon": "https://avatars.githubusercontent.com/u/286827603?v=4",
   "category": "utility",
   "tagline": "为 DeepSeek Harness (DSH)…",
   "taglineEn": "Modern desktop shell for the DeepSeek Harness (DSH) plugin ecosystem",
@@ -63,5 +63,6 @@
   ],
   "sort": 100,
   "nameEn": "dsh-desktop",
-  "systemEn": "Windows / macOS / Linux"
+  "systemEn": "Windows / macOS / Linux",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fdsh-desktop-76a5d9b3.webp"
 }

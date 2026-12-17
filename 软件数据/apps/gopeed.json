@@ -1,7 +1,7 @@
 {
   "id": "gopeed",
   "name": "Gopeed",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fgopeed-0caac64f.webp",
+  "icon": "https://cdn.jsdelivr.net/gh/GopeedLab/gopeed@main/ui/flutter/assets/icon/icon_512.png",
   "category": "network",
   "tagline": "高速开源下载器，支持 HTTP / BT / 磁力 / ed2k",
   "taglineEn": "Fast open-source downloader supporting HTTP, BT, magnet and ed2k",
@@ -44,5 +44,6 @@
     }
   ],
   "sort": 115,
-  "nameEn": "Gopeed"
+  "nameEn": "Gopeed",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fgopeed-0caac64f.webp"
 }

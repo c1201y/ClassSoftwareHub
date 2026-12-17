@@ -1,7 +1,7 @@
 {
   "id": "easiauto",
   "name": "EasiAuto",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Feasiauto-f864d1de.webp",
+  "icon": "https://easiauto.0xabcd.dev/images/EasiAuto.webp",
   "category": "classroom",
   "tagline": "自动登录希沃白板的小工具，省掉每次手动输账号密码",
   "taglineEn": "Automatically signs in to Seewo Whiteboard so you do not type the password every time",
@@ -29,5 +29,6 @@
     }
   ],
   "sort": 20,
-  "nameEn": "EasiAuto"
+  "nameEn": "EasiAuto",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Feasiauto-f864d1de.webp"
 }

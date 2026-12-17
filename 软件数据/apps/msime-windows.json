@@ -1,7 +1,7 @@
 {
   "id": "msime-windows",
   "name": "msime-windows",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmsime-windows-86211a5e.webp",
+  "icon": "https://msime.app/msime-logo.png",
   "category": "utility",
   "tagline": "大学生的第二款输入法·水杉输入法",
   "taglineEn": "A second Chinese IME for students — Metasequoia IME",
@@ -31,5 +31,6 @@
   ],
   "sort": 83,
   "nameEn": "msime-windows",
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmsime-windows-86211a5e.webp"
 }

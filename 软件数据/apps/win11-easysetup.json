@@ -46,5 +46,6 @@
   "nameEn": "Win11 Easy Setup",
   "taglineEn": "Exactly what the name says",
   "descriptionEn": "1. Manage Windows settings such as updates and backups with one click\n2. Disable Windows Defender with one click\n3. Install Microsoft Store apps online\n4. Install some commonly used applications",
-  "systemEn": "Windows 10+"
+  "systemEn": "Windows 10+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxb57d5u-rgxkqp-1000001733.webp"
 }

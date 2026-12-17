@@ -2,7 +2,7 @@
   "id": "directx-repair",
   "name": "DirectX 修复工具",
   "nameEn": "DirectX Repair",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fdirectx-repair-bd34fd7a.webp",
+  "icon": "https://res.callmysoft.com/wc/image/2025-07/f32eed17110e554b.png",
   "category": "system",
   "tagline": "一键检测修复 DirectX / C++ 运行库缺失",
   "taglineEn": "One-click detection and repair for DirectX and C++ runtimes",
@@ -50,5 +50,6 @@
       "noteEn": "Author VBcom's official site: latest version and checksums (plus an online repair build)"
     }
   ],
-  "sort": 52
+  "sort": 52,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fdirectx-repair-bd34fd7a.webp"
 }

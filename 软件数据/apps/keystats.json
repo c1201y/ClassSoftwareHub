@@ -1,7 +1,7 @@
 {
   "id": "keystats",
   "name": "keyStats",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fkeystats-528a3537.webp",
+  "icon": "https://avatars.githubusercontent.com/u/62830430?v=4",
   "category": "utility",
   "tagline": "Keyboard & Mouse Stats for macOS/Windows",
   "taglineZh": "macOS / Windows 键盘与鼠标使用统计",
@@ -57,5 +57,6 @@
   "nameEn": "keyStats",
   "taglineEn": "Keyboard & Mouse Stats for macOS/Windows",
   "descriptionEn": "Keyboard & Mouse Stats for macOS/Windows.",
-  "systemEn": "Windows / macOS"
+  "systemEn": "Windows / macOS",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fkeystats-528a3537.webp"
 }

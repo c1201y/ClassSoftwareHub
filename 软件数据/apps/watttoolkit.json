@@ -1,7 +1,7 @@
 {
   "id": "watttoolkit",
   "name": "Watt Toolkit",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwatttoolkit-19d86bb4.webp",
+  "icon": "https://store-images.s-microsoft.com/image/apps.49815.13810726275500961.53450795-b99b-437a-849b-6599bed03235.164e92bb-9c74-4d22-8a35-7e1530f9dc4e?h=170",
   "category": "network",
   "tagline": "开源跨平台工具箱（Steam / GitHub 加速等）",
   "taglineEn": "Open-source cross-platform toolbox (Steam/GitHub acceleration and more)",
@@ -30,5 +30,6 @@
     }
   ],
   "sort": 99,
-  "nameEn": "Watt Toolkit"
+  "nameEn": "Watt Toolkit",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwatttoolkit-19d86bb4.webp"
 }

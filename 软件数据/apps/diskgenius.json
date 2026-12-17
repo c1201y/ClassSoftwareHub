@@ -1,7 +1,7 @@
 {
   "id": "diskgenius",
   "name": "DiskGenius",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fdiskgenius-ce8dc5cd.webp",
+  "icon": "https://ts1.tc.mm.bing.net/th/id/OIP-C.2vFw6BHgZ39fhVnJpH0TKQAAAA?w=108&h=108&c=1&bgcl=5523ff&r=0&o=7&dpr=2&pid=ImgRC&rm=3",
   "category": "system",
   "tagline": "分区管理 / 数据恢复 / 坏道检测",
   "taglineEn": "Partition management, data recovery and bad-sector testing",
@@ -36,5 +36,6 @@
   ],
   "sort": 70,
   "nameEn": "DiskGenius",
-  "systemEn": "Windows 2000+"
+  "systemEn": "Windows 2000+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fdiskgenius-ce8dc5cd.webp"
 }

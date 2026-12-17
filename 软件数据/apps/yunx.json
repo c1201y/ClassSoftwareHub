@@ -2,7 +2,7 @@
   "id": "yunx",
   "name": "云析",
   "nameEn": "YunX",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fyunx-d2af5ede.webp",
+  "icon": "https://pic.appskong.com/up/202608/10_1786339703329.webp",
   "category": "network",
   "tagline": "✨一个安卓网盘解析下载app✨",
   "taglineEn": "Android cloud-drive link parser and downloader",
@@ -24,5 +24,6 @@
     }
   ],
   "sort": 119,
-  "systemEn": "Android"
+  "systemEn": "Android",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fyunx-d2af5ede.webp"
 }

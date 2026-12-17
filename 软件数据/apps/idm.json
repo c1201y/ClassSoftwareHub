@@ -1,7 +1,7 @@
 {
   "id": "idm",
   "name": "Internet Download Manager",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fidm-5469699b.webp",
+  "icon": "https://ts1.tc.mm.bing.net/th/id/OSAAS.61465FDED8BC78170F7B4F9D07858BA7?w=42&h=42&c=17&rs=1&o=6&oif=webp&pid=TechQna",
   "category": "network",
   "tagline": "超强的下载工具，将下载速度加速至8倍！",
   "taglineEn": "Powerful download manager that can accelerate downloads up to 8×",
@@ -25,5 +25,6 @@
     }
   ],
   "sort": 116,
-  "nameEn": "Internet Download Manager"
+  "nameEn": "Internet Download Manager",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fidm-5469699b.webp"
 }

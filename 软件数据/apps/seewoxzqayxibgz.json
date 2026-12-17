@@ -2,7 +2,7 @@
   "id": "seewoxzqayxibgz",
   "name": "SEEVVO全家桶一剑下崽弃",
   "nameEn": "Seewo All-in-One Downloader",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fseewoxzqayxibgz-30bd175f.webp",
+  "icon": "https://cdn.jsdelivr.net/gh/HelloGaoo/SeevvoDownloader@main/icon/002.png",
   "category": "classroom",
   "tagline": "一键下载希沃全家桶",
   "taglineEn": "One-click downloader for Seewo's app suite",
@@ -26,5 +26,6 @@
     }
   ],
   "sort": 27,
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fseewoxzqayxibgz-30bd175f.webp"
 }

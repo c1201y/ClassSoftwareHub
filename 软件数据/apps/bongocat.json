@@ -1,7 +1,7 @@
 {
   "id": "bongocat",
   "name": "BongoCat",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fbongocat-c3721f18.webp",
+  "icon": "https://store-images.s-microsoft.com/image/apps.30957.14597939646592532.54d62e1a-9978-49ee-98c4-772b926c384a.97e06195-28c4-459a-abfe-166debd64a17?h=134",
   "category": "utility",
   "tagline": "🐱 跨平台互动桌宠，按键时小猫跟着一起敲",
   "taglineEn": "Cross-platform interactive desktop pet that types along with you",
@@ -29,5 +29,6 @@
   ],
   "sort": 124,
   "nameEn": "BongoCat",
-  "systemEn": "Windows / macOS"
+  "systemEn": "Windows / macOS",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fbongocat-c3721f18.webp"
 }

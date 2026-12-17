@@ -2,7 +2,7 @@
   "id": "9wzdncrfjbmp",
   "name": "Microsoft Store",
   "nameZh": "微软应用商店",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2F9wzdncrfjbmp-814ac3a7.webp",
+  "icon": "https://store-images.s-microsoft.com/image/apps.23920.9007199266252480.ef650c0b-5855-42e5-95aa-16fe9d95c138.a336dde8-771a-4160-a7dc-b2f0cc3f4b6b?h=170",
   "category": "system",
   "tagline": "微软应用商店，正版软件一键装",
   "taglineEn": "Microsoft's app store with one-click genuine apps",
@@ -27,5 +27,6 @@
   ],
   "sort": 102,
   "nameEn": "Microsoft Store",
-  "systemEn": "Windows 10+"
+  "systemEn": "Windows 10+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2F9wzdncrfjbmp-814ac3a7.webp"
 }

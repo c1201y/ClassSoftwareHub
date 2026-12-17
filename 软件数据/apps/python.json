@@ -1,7 +1,7 @@
 {
   "id": "python",
   "name": "Python",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fpython-62ec7b1f.webp",
+  "icon": "https://avatars.githubusercontent.com/u/1525981?v=4",
   "category": "system",
   "tagline": "Python",
   "taglineZh": "Python 语言",
@@ -29,5 +29,6 @@
   "sort": 80,
   "nameEn": "Python",
   "taglineEn": "Python",
-  "systemEn": "Windows / macOS / Linux"
+  "systemEn": "Windows / macOS / Linux",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fpython-62ec7b1f.webp"
 }

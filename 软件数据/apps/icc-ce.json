@@ -1,7 +1,7 @@
 {
   "id": "icc-ce",
   "name": "ICC-CE",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ficc-ce-613bc530.webp",
+  "icon": "https://ts4.tc.mm.bing.net/th/id/OIP-C.ubO6mUEw2mBvl2YxUB7CigHaHa?w=108&h=108&c=1&bgcl=c4655a&r=0&o=7&dpr=2&pid=ImgRC&rm=3",
   "category": "classroom",
   "tagline": "课堂评价互动工具（加减分 / 随机抽选 / 计时）",
   "taglineEn": "Classroom evaluation and interaction tool (points, random pick, timer)",
@@ -45,5 +45,6 @@
     }
   ],
   "sort": 5,
-  "nameEn": "ICC-CE"
+  "nameEn": "ICC-CE",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ficc-ce-613bc530.webp"
 }

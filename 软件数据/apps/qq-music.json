@@ -2,7 +2,7 @@
   "id": "qq-music",
   "name": "QQ音乐",
   "nameEn": "QQ Music",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fqq-music-95e03c98.webp",
+  "icon": "https://bee-reg-ab.imagency.cn/mr/6874/26/6ac4a93c2efeb.png",
   "category": "media",
   "tagline": "QQ音乐",
   "taglineEn": "QQ Music",
@@ -28,5 +28,6 @@
     }
   ],
   "sort": 109,
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fqq-music-95e03c98.webp"
 }

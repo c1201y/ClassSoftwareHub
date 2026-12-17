@@ -57,6 +57,8 @@ export interface SoftwareApp {
   /** 中文显示名（数据原文是英文时用；省略时回退 name） */
   nameZh?: string;
   icon?: string;
+  /** 第二套图标接口：OSS 镜像地址（/api/icon?k=…）；旧客户端只读 icon */
+  iconMirror?: string;
   category: string;
   tagline?: string;
   taglineEn?: string;
@@ -155,6 +157,7 @@ const PICK = [
   'nameEn',
   'nameZh',
   'icon',
+  'iconMirror',
   'category',
   'tagline',
   'taglineEn',

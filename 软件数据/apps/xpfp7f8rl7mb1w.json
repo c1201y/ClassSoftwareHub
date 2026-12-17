@@ -2,7 +2,7 @@
   "id": "xpfp7f8rl7mb1w",
   "name": "Bing Wallpaper",
   "nameZh": "必应壁纸",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fxpfp7f8rl7mb1w-9d06416b.webp",
+  "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBeRogmRf1xieDJbrjYvc.hUvqidNQtgZY7VtoCuVM31yHuXAFled7S57y0AM6xx1XMCHawJ_zIRORv7SCOGYUFs-&format=source&h=307",
   "category": "media",
   "tagline": "必应每日壁纸，自动更换桌面背景",
   "taglineEn": "Bing's daily wallpaper, automatically changing your desktop background",
@@ -25,5 +25,6 @@
     }
   ],
   "sort": 105,
-  "nameEn": "Bing Wallpaper"
+  "nameEn": "Bing Wallpaper",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fxpfp7f8rl7mb1w-9d06416b.webp"
 }

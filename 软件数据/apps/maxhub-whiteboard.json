@@ -2,7 +2,7 @@
   "id": "maxhub-whiteboard",
   "name": "MAXHUB 白板书写",
   "nameEn": "MAXHUB Whiteboard",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmaxhub-whiteboard-80798508.webp",
+  "icon": "https://ts4.tc.mm.bing.net/th/id/ODF.ewg9Rbksu5iWIOduz1yp8w?w=32&h=32&qlt=90&pcl=fffffa&r=0&o=6&pid=1.2",
   "category": "classroom",
   "tagline": "MAXHUB白板书写，企业级白板，轻量，好用",
   "taglineEn": "MAXHUB whiteboard: lightweight, easy-to-use enterprise whiteboard",
@@ -27,5 +27,6 @@
       "platformEn": "Windows x64 Installer"
     }
   ],
-  "sort": 28
+  "sort": 28,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmaxhub-whiteboard-80798508.webp"
 }

@@ -2,7 +2,7 @@
   "id": "todesk",
   "name": "ToDesk 远程控制",
   "nameEn": "ToDesk Remote Control",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftodesk-93f1acce.webp",
+  "icon": "https://tse2-mm.cn.bing.net/th/id/OIP-C.4mfqF40daBM46zyM6mMOAQAAAA?w=135&h=150&c=7&r=0&o=7&pid=1.7&rm=3",
   "category": "network",
   "tagline": "国产远程控制软件，远程帮老师/同学修电脑",
   "taglineEn": "Chinese remote control software for helping teachers and classmates fix PCs",
@@ -41,5 +41,6 @@
       "noteEn": "Use this for offline installers or versions for other systems"
     }
   ],
-  "sort": 73
+  "sort": 73,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftodesk-93f1acce.webp"
 }

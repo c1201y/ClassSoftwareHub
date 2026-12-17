@@ -1,7 +1,7 @@
 {
   "id": "rustdesk",
   "name": "rustdesk",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Frustdesk-955a32e0.webp",
+  "icon": "https://avatars.githubusercontent.com/u/71636191?v=4",
   "category": "network",
   "tagline": "快速开源远程访问和支持软件",
   "description": "快速开源远程访问和支持软件\n从 TeamViewer、向日葵切换到 RustDesk，享受安全可靠的远程桌面体验，使用您自己的自建服务器。",
@@ -48,5 +48,6 @@
     "macos",
     "linux",
     "android"
-  ]
+  ],
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Frustdesk-955a32e0.webp"
 }

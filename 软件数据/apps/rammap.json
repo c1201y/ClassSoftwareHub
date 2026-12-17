@@ -2,7 +2,7 @@
   "id": "rammap",
   "name": "RAMMap 内存分析",
   "nameEn": "RAMMap",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Frammap-b3830612.webp",
+  "icon": "https://soft-img.30405.com/2025/0924/09241648159407.jpg?resize=p_5,w_128",
   "category": "system",
   "tagline": "微软官方内存分析工具，看清内存到底被谁占了",
   "taglineEn": "Microsoft's official memory analysis tool — see what is using your RAM",
@@ -27,5 +27,6 @@
       "noteEn": "Microsoft official direct link; after extracting, run RAMMap.exe (right-click, run as administrator)"
     }
   ],
-  "sort": 66
+  "sort": 66,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Frammap-b3830612.webp"
 }

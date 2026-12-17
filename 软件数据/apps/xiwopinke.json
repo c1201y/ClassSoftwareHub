@@ -2,7 +2,7 @@
   "id": "xiwopinke",
   "name": "希沃品课",
   "nameEn": "Seewo Pinco",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fxiwopinke-30a17be8.webp",
+  "icon": "https://imlizhi-store-https.seewo.com/12f46683065e40e5b6d5db8a8b1cbab2",
   "category": "classroom",
   "tagline": "希沃品课官方正版下载",
   "taglineEn": "Official Seewo Pinco download",
@@ -26,5 +26,6 @@
       "platformEn": "Windows"
     }
   ],
-  "sort": 23
+  "sort": 23,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fxiwopinke-30a17be8.webp"
 }

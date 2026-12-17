@@ -1,7 +1,7 @@
 {
   "id": "classtopland",
   "name": "ClassTopLand",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fclasstopland-9fffc7ff.webp",
+  "icon": "https://avatars.githubusercontent.com/u/98873438?v=4",
   "category": "classroom",
   "tagline": "一个使用Qt6构建的跨平台桌面课程表与倒计时组件",
   "taglineEn": "Cross-platform Qt6 timetable and countdown widget",
@@ -28,5 +28,6 @@
   ],
   "sort": 8,
   "nameEn": "ClassTopLand",
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fclasstopland-9fffc7ff.webp"
 }

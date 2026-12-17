@@ -1,7 +1,7 @@
 {
   "id": "gomplayer",
   "name": "GOM Player Plus(mefcl)",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fgomplayer-6007fa99.webp",
+  "icon": "https://ts2.tc.mm.bing.net/th/id/OIP-C.9xxpDrXp0w_Hsl3gAxUu_AHaHa?r=0&dpr=2.5&pid=ImgDetMain&o=7&rm=3",
   "category": "media",
   "tagline": "老牌视频播放器，功能强大",
   "taglineEn": "Veteran video player with strong playback features",
@@ -34,5 +34,6 @@
     }
   ],
   "sort": 113,
-  "nameEn": "GOM Player Plus"
+  "nameEn": "GOM Player Plus",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fgomplayer-6007fa99.webp"
 }

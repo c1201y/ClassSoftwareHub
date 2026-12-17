@@ -2,7 +2,7 @@
   "id": "uu-remote",
   "name": "UU 远程（网易）",
   "nameEn": "UU Remote (NetEase)",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fuu-remote-e2b5d0f6.webp",
+  "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBXLW6UXVgyMcBgDjRrbSmRx2YaFESoVn9cNxtclJttNF.5qlZCqvoOZ7fvZu9MWBCFvjbxgtBX0rAW22W5XVjlI-&format=source",
   "category": "network",
   "tagline": "网易免费远程控制软件，4K/144 帧、超低延迟",
   "taglineEn": "Free remote control from NetEase with 4K/144 fps and ultra-low latency",
@@ -41,5 +41,6 @@
       "noteEn": "Also available for macOS / mobile"
     }
   ],
-  "sort": 75
+  "sort": 75,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fuu-remote-e2b5d0f6.webp"
 }

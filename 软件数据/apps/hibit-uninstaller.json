@@ -1,7 +1,7 @@
 {
   "id": "hibit-uninstaller",
   "name": "HiBit Uninstaller",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fhibit-uninstaller-71ed31a6.webp",
+  "icon": "https://www.hibitsoft.ir/images/Uninstaller-icon.png",
   "category": "system",
   "tagline": "HiBit Uninstaller 是一款免费专业的软件卸载工具",
   "taglineEn": "Free professional software uninstaller",
@@ -27,5 +27,6 @@
     }
   ],
   "sort": 63,
-  "nameEn": "HiBit Uninstaller"
+  "nameEn": "HiBit Uninstaller",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fhibit-uninstaller-71ed31a6.webp"
 }

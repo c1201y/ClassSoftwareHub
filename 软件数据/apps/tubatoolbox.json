@@ -2,7 +2,7 @@
   "id": "tubatoolbox",
   "name": "图吧工具箱（WinUI3 版）",
   "nameEn": "Tuba Toolbox (WinUI 3)",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftubatoolbox-643b9a7e.webp",
+  "icon": "https://cdn.jsdelivr.net/gh/luolangaga/tubatools@master/StoreAssets/AppTileIcon_300x300.png",
   "category": "system",
   "tagline": "硬件检测 / 系统维护工具箱，经典「图吧工具箱」的 WinUI3 重制版",
   "taglineEn": "Hardware diagnostics and system maintenance toolbox, rebuilt with WinUI 3",
@@ -56,5 +56,6 @@
       "noteEn": "Choose this for ARM devices (Snapdragon laptops, etc.)"
     }
   ],
-  "sort": 72
+  "sort": 72,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftubatoolbox-643b9a7e.webp"
 }

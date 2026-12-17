@@ -1,7 +1,7 @@
 {
   "id": "classisland-innosetup",
   "name": "ClassIsland",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fclassisland-innosetup-2c40ebc5.webp",
+  "icon": "https://cdn.jsdelivr.net/gh/ClassIsland/ClassIsland@master/ClassIsland/Assets/AppLogo.png",
   "category": "classroom",
   "tagline": "用InnoSetup制作的CI安装包…",
   "taglineEn": "Inno Setup installer for ClassIsland",
@@ -29,5 +29,6 @@
   ],
   "sort": 15,
   "nameEn": "ClassIsland",
-  "systemEn": "Windows 10/11 (x64)"
+  "systemEn": "Windows 10/11 (x64)",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fclassisland-innosetup-2c40ebc5.webp"
 }

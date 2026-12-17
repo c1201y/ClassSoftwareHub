@@ -2,7 +2,7 @@
   "id": "wxxpayxingz",
   "name": "微信老版本",
   "nameEn": "WeChat (older version)",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwxxpayxingz-a21be1e6.webp",
+  "icon": "https://pc3.gtimg.com/softmgr/logo/48/27349_48_1623835272.png",
   "category": "office",
   "tagline": "微信 3.2.1 老版本，给带不动新版微信的老电脑用",
   "taglineEn": "WeChat 3.2.1 for older PCs that cannot run the current version",
@@ -27,5 +27,6 @@
       "noteEn": "Stable official Tencent CDN address that needs no signature and never expires"
     }
   ],
-  "sort": 36
+  "sort": 36,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwxxpayxingz-a21be1e6.webp"
 }

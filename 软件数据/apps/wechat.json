@@ -2,7 +2,7 @@
   "id": "wechat",
   "name": "微信",
   "nameEn": "WeChat",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwechat-2349ddd6.webp",
+  "icon": "https://ts4.tc.mm.bing.net/th/id/OIP-C.Q3gcrpIwxi7eNGhb-MMC8gHaHa?w=108&h=108&c=1&bgcl=cc5a44&r=0&o=7&dpr=2&pid=ImgRC&rm=3",
   "category": "office",
   "tagline": "微信 Windows 版官方下载",
   "taglineEn": "Official WeChat for Windows",
@@ -36,5 +36,6 @@
       "noteEn": "Use this to pick a version yourself or for other platforms"
     }
   ],
-  "sort": 35
+  "sort": 35,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwechat-2349ddd6.webp"
 }

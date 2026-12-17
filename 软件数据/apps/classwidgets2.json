@@ -1,7 +1,7 @@
 {
   "id": "classwidgets2",
   "name": "Class Widgets 2",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fclasswidgets2-9b3fb8a7.webp",
+  "icon": "https://github.com/RinLit-233-shiroko/Class-Widgets-2/raw/main/assets/images/logo.png",
   "category": "classroom",
   "tagline": "小组件风格的桌面课表，支持多周课表与考试倒计时",
   "taglineEn": "Widget-style desktop timetable with multi-week schedules and exam countdowns",
@@ -35,5 +35,6 @@
   ],
   "sort": 3,
   "nameEn": "Class Widgets 2",
-  "systemEn": "Windows 10/11, macOS (x64 / ARM64)"
+  "systemEn": "Windows 10/11, macOS (x64 / ARM64)",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fclasswidgets2-9b3fb8a7.webp"
 }

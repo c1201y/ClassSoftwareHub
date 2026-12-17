@@ -1,7 +1,7 @@
 {
   "id": "cheeseschedule",
   "name": "CheeseSchedule",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fcheeseschedule-dddd8702.webp",
+  "icon": "https://github.com/xwzkj/CheeseSchedule/raw/main/src-tauri/icons/64x64.png",
   "category": "classroom",
   "tagline": "教室大屏的电子课表：多周轮换、桌面小组件、随机抽选一应俱全",
   "taglineEn": "Electronic timetable for classroom displays: multi-week rotation, widgets and random picking",
@@ -29,5 +29,6 @@
     }
   ],
   "sort": 9,
-  "nameEn": "CheeseSchedule"
+  "nameEn": "CheeseSchedule",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fcheeseschedule-dddd8702.webp"
 }

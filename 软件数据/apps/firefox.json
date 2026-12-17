@@ -2,7 +2,7 @@
   "id": "firefox",
   "name": "Firefox 火狐浏览器",
   "nameEn": "Firefox",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ffirefox-05bd1377.webp",
+  "icon": "https://store-images.s-microsoft.com/image/apps.7279.14473293538384797.bcb417dc-ffbe-444e-9589-e6a25f04ad52.156eed19-aa35-4e69-96a7-c11abd7f887d?h=134",
   "category": "office",
   "tagline": "注重隐私的开源浏览器（提供 MSI 安装包）",
   "taglineEn": "Privacy-focused open-source browser (MSI installer available)",
@@ -62,5 +62,6 @@
       "noteEn": "Also available for macOS / Linux and in multiple languages"
     }
   ],
-  "sort": 43
+  "sort": 43,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ffirefox-05bd1377.webp"
 }

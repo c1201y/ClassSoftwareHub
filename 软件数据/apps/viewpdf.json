@@ -1,7 +1,7 @@
 {
   "id": "viewpdf",
   "name": "ViewPDF",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fviewpdf-a073cf4c.webp",
+  "icon": "https://github.com/SECTL/ViewPDF/raw/main/src-tauri/icons/Square1024x1024Logo.png",
   "category": "office",
   "tagline": "轻量的演示批注工具：图片、PDF、Word 都能讲能画",
   "taglineEn": "Lightweight presentation annotation tool for images, PDFs and Word",
@@ -54,5 +54,6 @@
     }
   ],
   "sort": 19,
-  "nameEn": "ViewPDF"
+  "nameEn": "ViewPDF",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fviewpdf-a073cf4c.webp"
 }

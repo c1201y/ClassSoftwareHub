@@ -1,7 +1,7 @@
 {
   "id": "spacesniffer",
   "name": "SpaceSniffer",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fspacesniffer-35e89c8a.webp",
+  "icon": "https://tse1-mm.cn.bing.net/th/id/OIP-C.JmbGPptZDUtTRksUs9N_bgAAAA?w=172&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3",
   "category": "system",
   "tagline": "免费便携的磁盘空间分析工具，方块图一眼看出谁占满了磁盘",
   "taglineEn": "Free portable disk space analyzer with an at-a-glance treemap",
@@ -25,5 +25,6 @@
   ],
   "sort": 58,
   "维护备注": "官网首页推荐的主镜像 dAppCDN 对脚本/爬虫恒 403（带 Referer 也没用），所以直链取官网「备用下载」页的版本化 zip，已登记进 scripts/resolve-direct-links.mjs（kind=probe，pickUrlMax 取最高版本）。原 github 字段指向 redtrillix/SpaceSniffer —— 那是别人建的**非官方**镜像（仓库自己写明 unofficial），2022-06 起停更，会让体检报告误以为「有人在跟」，故移除。图标原本是那个镜像站的头像（显示 RedTrillix），已换成 src/assets/icons/spacesniffer.webp。",
-  "nameEn": "SpaceSniffer"
+  "nameEn": "SpaceSniffer",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fspacesniffer-35e89c8a.webp"
 }

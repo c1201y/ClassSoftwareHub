@@ -1,7 +1,7 @@
 {
   "id": "shiroha-quiz",
   "name": "Shiroha Quiz",
-  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fshiroha-quiz-0a862fbf.webp",
+  "icon": "https://avatars.githubusercontent.com/u/93467189?v=4",
   "category": "utility",
   "tagline": "支持自定义题库导入、练习刷题、模拟考试与错题复习的轻量级刷题应用（现已支持AI核对、AI解析）",
   "description": "Shiroha Quiz 是一个轻量、开源的刷题工具，支持自导入题库、练习、考试与多端使用。\n\n你手里有 Word、Excel、TXT、JSON，或者题目和答案分开的文件。Shiroha Quiz 尝试把这些内容自动识别成可练习、可考试、可复盘的个人题库。",
@@ -36,5 +36,6 @@
   "nameEn": "Shiroha Quiz",
   "taglineEn": "A lightweight quiz app with custom question banks, practice, mock exams and mistake review (now with AI checking and explanations)",
   "descriptionEn": "Shiroha Quiz is a lightweight, open-source quiz tool supporting custom question banks, practice, exams and use across devices.\n\nYou may have Word, Excel, TXT or JSON files, or files with questions and answers in separate places. Shiroha Quiz tries to recognize them automatically into a personal question bank you can practice, test and review.",
-  "systemEn": "Android 8 / 9 / 10 / other / web"
+  "systemEn": "Android 8 / 9 / 10 / other / web",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fshiroha-quiz-0a862fbf.webp"
 }
