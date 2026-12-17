@@ -493,7 +493,7 @@ async function main() {
           const r = touchResult(appId)
           r.errors.push(msg)
           for (const t of batch.items.filter((x) => x.appId === appId)) {
-            r.failed.push(t.fieldPath)
+            r.failed.push(t.targetField)
             stats.failedFields++
           }
         }
