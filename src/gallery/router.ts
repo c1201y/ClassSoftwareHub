@@ -1,63 +1,78 @@
 import { createRouter, createWebHashHistory } from 'vue-router';
 import type { RouteRecordRaw } from 'vue-router';
 import { TOOLS } from './tools';
+const lazyRoute = <T extends () => Promise<unknown>>(loader: T): T => {
+  return (async () => {
+    let lastError: unknown;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      try {
+        return await loader();
+      } catch (error) {
+        lastError = error;
+        if (attempt < 2) await new Promise((resolve) => setTimeout(resolve, 350 * (attempt + 1)));
+      }
+    }
+    throw lastError;
+  }) as T;
+};
+
 const routes: RouteRecordRaw[] = [
   { path: '/', redirect: '/home' },
   {
     path: '/home',
     name: 'home',
-    component: () => import('./pages/HomePage.vue')
+    component: lazyRoute(() => import('./pages/HomePage.vue'))
   },
   {
     path: '/download/:id',
     name: 'download-detail',
-    component: () => import('./pages/DownloadDetailPage.vue')
+    component: lazyRoute(() => import('./pages/DownloadDetailPage.vue'))
   },
   {
     path: '/settings',
     name: 'settings',
-    component: () => import('./pages/SettingsPage.vue')
+    component: lazyRoute(() => import('./pages/SettingsPage.vue'))
   },
   {
     // 条款页（用户协议 / 隐私政策 / 免责声明）：内容在根目录「法律文本.ts」，
     path: '/agreement',
     name: 'agreement',
-    component: () => import('./pages/LegalPage.vue')
+    component: lazyRoute(() => import('./pages/LegalPage.vue'))
   },
   {
     path: '/echo-cave',
     name: 'echo-cave',
-    component: () => import('./pages/EchoCavePage.vue')
+    component: lazyRoute(() => import('./pages/EchoCavePage.vue'))
   },
   {
     path: '/submit',
     name: 'submit',
-    component: () => import('./pages/SubmitPage.vue')
+    component: lazyRoute(() => import('./pages/SubmitPage.vue'))
   },
   {
     path: '/feedback',
     name: 'feedback',
-    component: () => import('./pages/FeedbackPage.vue')
+    component: lazyRoute(() => import('./pages/FeedbackPage.vue'))
   },
   {
     path: '/ai',
     name: 'ai',
-    component: () => import('./pages/AiNavPage.vue')
+    component: lazyRoute(() => import('./pages/AiNavPage.vue'))
   },
   {
     path: '/desktop',
     name: 'desktop',
-    component: () => import('./pages/DesktopPage.vue')
+    component: lazyRoute(() => import('./pages/DesktopPage.vue'))
   },
   {
     path: '/tools',
     name: 'tools',
-    component: () => import('./tools/ToolsPage.vue')
+    component: lazyRoute(() => import('./tools/ToolsPage.vue'))
   },
   ...TOOLS.map<RouteRecordRaw>((tool) => ({
     path: `/tools/${tool.id}`,
     name: `tool-${tool.id}`,
-    component: tool.load
+    component: lazyRoute(tool.load)
   })),
   { path: '/:pathMatch(.*)*', redirect: '/home' }
 ];
