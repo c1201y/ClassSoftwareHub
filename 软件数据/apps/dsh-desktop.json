@@ -7,7 +7,7 @@
   "taglineEn": "Modern desktop shell for the DeepSeek Harness (DSH) plugin ecosystem",
   "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
   "descriptionEn": "A modern desktop solution for the DeepSeek Harness (DSH) plugin ecosystem. Everything is a plugin — including the desktop itself.",
-  "version": "v2.0.25-next",
+  "version": "v2.0.29-next",
   "size": "",
   "system": "Windows / macOS / Linux",
   "platforms": [
@@ -23,40 +23,40 @@
     {
       "platform": "Linux x64（.deb）",
       "note": "DSH-NEXT-2.0.24-next-amd64.deb",
-      "size": "393 MB",
-      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.25-next/DSH-NEXT-2.0.25-next-amd64.deb",
+      "size": "396 MB",
+      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-amd64.deb",
       "platformEn": "Linux x64（.deb）",
       "noteEn": "DSH-NEXT-2.0.24-next-amd64.deb"
     },
     {
       "platform": "Linux x64 压缩包",
       "note": "DSH-NEXT-2.0.24-next-linux-x64.tar.gz",
-      "size": "506 MB",
-      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.25-next/DSH-NEXT-2.0.25-next-linux-x64.tar.gz",
+      "size": "512 MB",
+      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-linux-x64.tar.gz",
       "platformEn": "Linux x64 Archive",
       "noteEn": "DSH-NEXT-2.0.24-next-linux-x64.tar.gz"
     },
     {
       "platform": "macOS（磁盘映像）",
       "note": "DSH-NEXT-2.0.24-next-x64.dmg",
-      "size": "473 MB",
-      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.25-next/DSH-NEXT-2.0.25-next-x64.dmg",
+      "size": "479 MB",
+      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-x64.dmg",
       "platformEn": "macOS (Disk image)",
       "noteEn": "DSH-NEXT-2.0.24-next-x64.dmg"
     },
     {
       "platform": "Windows x64 安装版",
       "note": "DSH-NEXT-2.0.24-next-x64-Setup.exe",
-      "size": "353 MB",
-      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.25-next/DSH-NEXT-2.0.25-next-x64-Setup.exe",
+      "size": "360 MB",
+      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-x64-Setup.exe",
       "platformEn": "Windows x64 Installer",
       "noteEn": "DSH-NEXT-2.0.24-next-x64-Setup.exe"
     },
     {
       "platform": "Linux x64（AppImage）",
       "note": "DSH-NEXT-2.0.24-next-x86_64.AppImage",
-      "size": "462 MB",
-      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.25-next/DSH-NEXT-2.0.25-next-x86_64.AppImage",
+      "size": "468 MB",
+      "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-x86_64.AppImage",
       "platformEn": "Linux x64（AppImage）",
       "noteEn": "DSH-NEXT-2.0.24-next-x86_64.AppImage"
     }

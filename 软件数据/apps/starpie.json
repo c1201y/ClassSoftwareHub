@@ -7,7 +7,7 @@
   "taglineEn": "Modern mouse-wheel gesture system for Windows",
   "description": "StarPie 现代化 Windows 鼠标轮盘手势系统",
   "descriptionEn": "A modern mouse-wheel gesture system for Windows.",
-  "version": "v2.0.0",
+  "version": "v2.0.1",
   "size": "",
   "system": "Windows",
   "platforms": [
@@ -21,24 +21,24 @@
     {
       "platform": "Windows x64 轻量包",
       "note": "需系统已安装 .NET 8 Desktop Runtime x64",
-      "size": "12 MB",
-      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.0/StarPie-v2.0.0-Lightweight-win-x64.zip",
+      "size": "13 MB",
+      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.1/StarPie-v2.0.1-Lightweight-win-x64.zip",
       "platformEn": "Windows x64 light package",
       "noteEn": "Requires .NET 8 Desktop Runtime x64 on the system"
     },
     {
       "platform": "Windows x64 安装版",
       "note": "含 .NET 运行时，支持开始菜单与桌面快捷方式",
-      "size": "53.6 MB",
-      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.0/StarPie-v2.0.0-Setup-win-x64.exe",
+      "size": "54 MB",
+      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.1/StarPie-v2.0.1-Setup-win-x64.exe",
       "platformEn": "Windows x64 Installer",
       "noteEn": "Bundles the .NET runtime and supports Start menu / desktop shortcuts"
     },
     {
       "platform": "Windows x64 免安装完整包",
       "note": "含 .NET 运行时，解压即用",
-      "size": "76.4 MB",
-      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.0/StarPie-v2.0.0-Standalone-win-x64.zip",
+      "size": "77 MB",
+      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.1/StarPie-v2.0.1-Standalone-win-x64.zip",
       "platformEn": "Windows x64 portable full package",
       "noteEn": "Bundles the .NET runtime, unzip and run"
     }
