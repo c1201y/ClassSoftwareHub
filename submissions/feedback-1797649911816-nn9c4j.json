@@ -1,0 +1,10 @@
+{
+  "_类型": "反馈",
+  "kind": "report",
+  "subKind": "interaction",
+  "appId": "",
+  "title": "ppt触控优化反应缓慢",
+  "detail": "在dv1.2.4版本中，正常启用ppt触控优化，并使用Microsoft PowerPoint（Office 2024 专业增强版零售版）​版本号16.0.20625.20232进行放映时（已安装希沃课堂助手，触摸单击翻页时会有0.1～1秒的不稳定延迟\n\n——\n\n本机信息：客户端版本 dv1.2.4 · 系统版本 Windows 11 专业版 26H2 · OS内部版本号 26300.10251 · CPU型号 Intel(R) Core(TM) i5-10400 · 更新通道 正式版 · 主题颜色 深色",
+  "contact": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByQWx6dzNUYi9KVmJpSEcz\nN3l1QnZXb0FHTFppUVlYcmc2VldpNWlYNEVjCkdSU3hZVkFqSFlJM0M5a0I1TlEr\nY3ptSmZuS0VVZG1TRkFuZmh3Yk1iVXMKLS0tIGtqRlBWRUYvUjBsQ2lrV2RrV2ll\naVdNa2ZqVWNvNUFCVXFxZ2czbklIMVEK3yyGuUndHmZIWjKLvwhhgovmrSgOLf4+\nuTM4n7BW/dIAQcVo72n/2EAiOC+Hxm+Z\n-----END AGE ENCRYPTED FILE-----",
+  "_提交时间": "2026-12-19T03:11:51.816Z"
+}
