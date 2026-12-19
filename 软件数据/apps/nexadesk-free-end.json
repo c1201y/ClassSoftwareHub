@@ -28,3 +28,4 @@
   "descriptionEn": "A free and open-source remote control tool whose highlights include up to 4K 120 Hz, and support for LAN, Tailscale, NAT traversal and self-hosted relay servers. The host can be reached by entering its IP in a browser.\nNote: not suitable for users unfamiliar with networking and public-internet connections. For LAN access, make sure all devices are on the same LAN.",
   "systemEn": "Windows 10+"
 }
+
