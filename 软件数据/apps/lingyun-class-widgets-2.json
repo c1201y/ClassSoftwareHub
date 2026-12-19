@@ -1,6 +1,4 @@
 {
-  "_提交时间": "2026-12-19T03:32:48.398Z",
-  "_原始ID冲突": false,
   "id": "lingyun-class-widgets-2",
   "name": "凌云班级组件 2",
   "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F12%2Fmxtuuex8-4cwgit-csh-icon-f3ecd90576f24cfc97713028346c8972.png",
@@ -28,5 +26,7 @@
   ],
   "sort": 99,
   "notice": "官网下载【https://www.yamikani.cn/download】",
-  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBvSllCSUUycDFraWh2cmpx\nUmEwTGJFQXZlbXM3RjRvSXM1TFZHRzdtcldBCnVDWjBwNlBUeEZteXpvZEZwelJO\nYXZveStEUmdDdkRERTBOcThhN05XS1EKLS0tIEF1eDY4dytNYTY2QXFRdExNVjFP\nN1d3YUlueUFaemV2NXRKbUc5aHVtc0UKcNjEcYvSLWLTn3nB8cvGujQe82D2bSGB\nZ1ddkYbEfiFBGq+4aGLUf5Nl\n-----END AGE ENCRYPTED FILE-----"
+  "platforms": [
+    "windows"
+  ]
 }
