@@ -17,6 +17,7 @@
   ],
   "website": "https://e.seewo.com/product/EasiCamera",
   "author": "希沃（视源股份）",
+  "authorEn": "Seewo (CVTE)",
   "downloads": [
     {
       "platform": "Windows安装版",
@@ -28,5 +29,6 @@
       "noteEn": "Served by product code; always the latest version"
     }
   ],
-  "sort": 25
+  "sort": 25,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fxwspztayxingz-41e3131f.webp"
 }

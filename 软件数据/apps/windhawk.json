@@ -39,5 +39,6 @@
   "nameEn": "windhawk",
   "taglineEn": "The customization marketplace for Windows programs…",
   "descriptionEn": "The customization marketplace for Windows programs: https://windhawk.net/",
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwindhawk-9107fd98.webp"
 }

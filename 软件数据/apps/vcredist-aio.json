@@ -45,5 +45,6 @@
       "noteEn": "Choose this for ARM devices (Snapdragon laptops, etc.)"
     }
   ],
-  "sort": 54
+  "sort": 54,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fvcredist-aio-b205adc7.webp"
 }

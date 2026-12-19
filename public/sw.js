@@ -2,34 +2,50 @@
 //
 // 缓存范围：
 //   · 页面外壳（index.html）与构建产物里**全部**哈希资源（precache.json 清单）
-//     —— 安装时一次预缓存，离线打开任何页面 / 内置工具都不缺 chunk
-//   · /assets/* 后续新增资源 —— 用后即缓存
-//   · /api/icon 图标、/legal.json —— stale-while-revalidate
-//   · /offline.html —— 导航失败时的兜底页
-// 不缓存：/version.json 与 /precache.json（必须实时）、/api/ 其它接口、
-// 以及所有跨域请求（下载节点等）。
-const VERSION = 'csh-sw-v3';
+//     —— 安装时预缓存（有时间预算，慢网也不阻塞激活），之后 /assets/* 用后即缓存
+//   · /api/icon、/api/preview 图标与预览图 —— stale-while-revalidate
+//   · 跨域图片（原站图标 / 外部预览图 / 截图）—— 同样进入浏览器缓存，避免每次重新下载
+//   · /legal.json —— stale-while-revalidate；/offline.html —— 导航失败兜底
+// 不缓存：/version.json 与 /precache.json（必须实时）、/api/ 其它接口、以及非图片跨域请求。
+const VERSION = 'csh-sw-v5';
 const SHELL = `${VERSION}-shell`;
 const ASSETS = `${VERSION}-assets`;
 const ICONS = `${VERSION}-icons`;
+const IMAGES = `${VERSION}-images`;
 const OFFLINE = `${VERSION}-offline`;
 const CACHE_PREFIX = 'csh-sw-';
 
-const ICON_LIMIT = 800;
-const ASSET_LIMIT = 900;
+// 扩大浏览器缓存项容量：图标、预览图和哈希资源都留足空间
+const ICON_LIMIT = 3000;
+const IMAGE_LIMIT = 2000;
+const ASSET_LIMIT = 2500;
 const NAV_TIMEOUT = 4000;
-const PRECACHE_PARALLEL = 6;
+const PRECACHE_PARALLEL = 3;
+// 预缓存最多占用安装阶段这么久；超出预算的文件等页面访问时再 cacheFirst 补上，避免慢网把 SW 激活拖到几十秒
+const PRECACHE_BUDGET_MS = 4000;
 
 /** 站点根（兼容子目录部署） */
 const SCOPE = self.registration.scope;
+let shellHtmlFallback = '';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
-      await precache().catch(() => {
-        /* 首次安装离线也允许，后续导航再填充 */
-      });
+      try {
+        await cacheShell();
+      } catch {
+        /* 外壳缓存失败也允许继续，后续导航再填充 */
+      }
       await self.skipWaiting();
+      // 剩余哈希资源在时间预算内尽力预缓存；不阻塞激活
+      try {
+        await Promise.race([
+          precacheAssets().catch(() => {}),
+          new Promise((resolve) => setTimeout(resolve, PRECACHE_BUDGET_MS)),
+        ]);
+      } catch {
+        /* 忽略预缓存异常 */
+      }
     })()
   );
 });
@@ -65,6 +81,30 @@ self.addEventListener('message', (event) => {
 
 const abs = (name) => new URL(name, SCOPE).href;
 
+const waitMs = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/** 带重试的 fetch：429 / 5xx / 网络抖动时退避重试，避免单次失败导致路由模块加载失败 */
+async function fetchWithRetry(request, attempts = 3) {
+  let lastError = null;
+  let lastResponse = null;
+  for (let attempt = 0; attempt < attempts; attempt += 1) {
+    try {
+      const response = await fetch(request);
+      if (response.ok) return response;
+      lastResponse = response;
+      if (response.status >= 400 && response.status < 500 && response.status !== 429 && response.status !== 408) {
+        return response;
+      }
+    } catch (error) {
+      lastError = error;
+    }
+    if (attempt < attempts - 1) await waitMs(300 * (attempt + 1));
+  }
+  if (lastResponse) return lastResponse;
+  throw lastError || new Error('fetch failed');
+}
+
+
 async function mapLimit(items, limit, fn) {
   let cursor = 0;
   const workers = Array.from({ length: Math.min(limit, items.length) || 0 }, async () => {
@@ -77,18 +117,30 @@ async function mapLimit(items, limit, fn) {
   await Promise.all(workers);
 }
 
-/** 安装时预缓存外壳与构建清单里的全部资源 */
-async function precache() {
+/** 先缓存页面外壳与离线页（只发 2 个请求，确保 SW 能很快激活接管） */
+async function cacheShell() {
   const shellCache = await caches.open(SHELL);
-  const response = await fetch(new Request(SCOPE, { cache: 'reload' }));
-  if (response.ok) {
-    await shellCache.put(new Request(SCOPE), response.clone());
+  try {
+    const response = await fetchWithRetry(new Request(SCOPE, { cache: 'reload' }));
+    if (response.ok) {
+      shellHtmlFallback = await response.clone().text();
+      await shellCache.put(new Request(SCOPE), response);
+    }
+  } catch {
+    /* ignore */
   }
-
-  const assets = await caches.open(ASSETS);
   const offlineCache = await caches.open(OFFLINE);
+  try {
+    const offline = await fetch(new Request(abs('offline.html'), { cache: 'reload' }));
+    if (offline.ok) await offlineCache.put(abs('offline.html'), offline);
+  } catch {
+    /* ignore */
+  }
+}
 
-  // 1) 构建清单（推荐路径）：一次拿全所有哈希产物
+/** 按 precache.json 清单补全哈希资源（已缓存的跳过，使用 HTTP 缓存加速） */
+async function precacheAssets() {
+  const assets = await caches.open(ASSETS);
   let files = [];
   try {
     const manifest = await fetch(new Request(abs('precache.json'), { cache: 'reload' }));
@@ -102,36 +154,30 @@ async function precache() {
     /* 清单缺失：退回解析 index.html */
   }
 
-  // 2) 兜底：解析 index.html 里引用的入口资源
-  if (!files.length) {
-    try {
-      const html = await response.clone().text();
-      for (const match of html.matchAll(/(?:src|href)="([^"]*\/assets\/[^"]+)"/g)) {
-        try {
-          files.push(new URL(match[1], SCOPE).pathname.replace(/^\//, ''));
-        } catch {
-          /* 忽略畸形地址 */
-        }
+  if (!files.length && shellHtmlFallback) {
+    for (const match of shellHtmlFallback.matchAll(/(?:src|href)="([^"]*\/assets\/[^"]+)"/g)) {
+      try {
+        files.push(new URL(match[1], SCOPE).pathname.replace(/^\//, ''));
+      } catch {
+        /* 忽略畸形地址 */
       }
-    } catch {
-      /* 忽略 */
     }
   }
 
   await mapLimit(files, PRECACHE_PARALLEL, async (name) => {
     const url = abs(name);
     try {
-      const res = await fetch(new Request(url, { cache: 'reload' }));
+      if (name.endsWith('offline.html')) return;
+      const hit = await assets.match(url);
+      if (hit) return;
+      const res = await fetchWithRetry(url);
       if (!res.ok) return;
-      if (name.endsWith('offline.html')) {
-        await offlineCache.put(url, res.clone());
-        return;
-      }
       await assets.put(url, res);
     } catch {
-      /* 单个文件失败不影响安装 */
+      /* 单个文件失败不影响其他资源 */
     }
   });
+  void trim(ASSETS, ASSET_LIMIT);
 }
 
 async function trim(cacheName, limit) {
@@ -141,26 +187,31 @@ async function trim(cacheName, limit) {
   await Promise.all(keys.slice(0, keys.length - limit).map((key) => cache.delete(key)));
 }
 
-async function cacheFirst(request, cacheName) {
+async function cacheFirst(request, cacheName, limit = ASSET_LIMIT) {
   const cache = await caches.open(cacheName);
   const hit = await cache.match(request);
   if (hit) return hit;
-  const response = await fetch(request);
+  const response = await fetchWithRetry(request);
   if (response.ok) {
     await cache.put(request, response.clone());
-    void trim(cacheName, ASSET_LIMIT);
+    void trim(cacheName, limit);
   }
   return response;
 }
 
-async function staleWhileRevalidate(request, cacheName, limit) {
+async function staleWhileRevalidate(request, cacheName, limit, allowOpaque = false) {
   const cache = await caches.open(cacheName);
   const hit = await cache.match(request);
   const network = fetch(request)
     .then(async (response) => {
-      if (response.ok) {
-        await cache.put(request, response.clone());
-        void trim(cacheName, limit);
+      const cacheable = response && (response.ok || (allowOpaque && response.type === 'opaque'));
+      if (cacheable) {
+        try {
+          await cache.put(request, response.clone());
+          void trim(cacheName, limit);
+        } catch {
+          /* 跨域不透明响应个别情况下不可写，忽略 */
+        }
       }
       return response;
     })
@@ -185,7 +236,14 @@ async function networkFirstNavigation(event) {
   try {
     // navigationPreload 已启用时直接用预发的请求，省一次等待
     const preload = await event.preloadResponse;
-    const response = preload || (await fetchWithTimeout(event.request, NAV_TIMEOUT));
+    let response = preload;
+    if (!response) {
+      try {
+        response = await fetchWithTimeout(event.request, NAV_TIMEOUT);
+      } catch {
+        response = await fetchWithTimeout(event.request, NAV_TIMEOUT);
+      }
+    }
     if (response.ok) {
       await cache.put(new Request(SCOPE), response.clone());
     }
@@ -208,7 +266,16 @@ self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
+
+  // 跨域图片（原站图标 / 外部预览图 / 截图）也走浏览器缓存
+  if (url.origin !== self.location.origin) {
+    if (request.destination === 'image') {
+      event.respondWith(staleWhileRevalidate(request, IMAGES, IMAGE_LIMIT, true));
+    }
+    return;
+  }
+
   if (url.pathname.endsWith('/sw.js') || url.pathname.endsWith('/version.json') || url.pathname.endsWith('/precache.json')) {
     return;
   }
@@ -218,10 +285,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   if (url.pathname.includes('/assets/')) {
-    event.respondWith(cacheFirst(request, ASSETS));
+    event.respondWith(cacheFirst(request, ASSETS, ASSET_LIMIT));
     return;
   }
-  if (url.pathname === '/api/icon') {
+  if (url.pathname === '/api/icon' || url.pathname === '/api/preview') {
     event.respondWith(staleWhileRevalidate(request, ICONS, ICON_LIMIT));
     return;
   }
@@ -230,11 +297,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   if (url.pathname.endsWith('/offline.html')) {
-    event.respondWith(cacheFirst(request, OFFLINE));
+    event.respondWith(cacheFirst(request, OFFLINE, 8));
     return;
   }
   const name = url.pathname.split('/').pop() || '';
   if (/^(favicon\.ico|apple-touch-icon\.png|og-cover\.png|BingSiteAuth\.xml|da15f3394d7ab9b0701c2e8f4db9cc40\.txt)$/.test(name)) {
-    event.respondWith(cacheFirst(request, ASSETS));
+    event.respondWith(cacheFirst(request, ASSETS, ASSET_LIMIT));
   }
 });

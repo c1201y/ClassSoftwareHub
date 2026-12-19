@@ -30,5 +30,6 @@
   "notice": "收录的是 GitHub 上的最新正式版；官方另有每日 dev-build 预发布（更新更勤但可能不稳定），需要的话可到 Releases 页自行下载。",
   "noticeEn": "This entry tracks the latest stable release on GitHub. The project also publishes daily dev builds (updated more often but potentially unstable); download them from the Releases page if needed.",
   "nameEn": "azusa-player-mobile",
-  "systemEn": "Android"
+  "systemEn": "Android",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fazusa-player-mobile-ad4db4b1.webp"
 }

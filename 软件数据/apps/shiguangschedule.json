@@ -64,5 +64,6 @@
       "noteEn": "shiguangschedule-v2.1.0-windows-x64-release.msi"
     }
   ],
-  "sort": 5
+  "sort": 5,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fshiguangschedule-e5acf6c2.webp"
 }

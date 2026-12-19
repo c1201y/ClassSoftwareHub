@@ -17,6 +17,7 @@
   ],
   "website": "https://e.seewo.com/#/",
   "author": "希沃（视源股份）",
+  "authorEn": "Seewo (CVTE)",
   "downloads": [
     {
       "platform": "Windows 安装版",
@@ -29,5 +30,6 @@
     }
   ],
   "sort": 22,
-  "维护备注": "商业软件，无 GitHub"
+  "维护备注": "商业软件，无 GitHub",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fseewo-assistant-02322411.webp"
 }

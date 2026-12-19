@@ -6,16 +6,16 @@
     <div class="gallery-page-content download-detail-page">
       <template v-if="app">
         <div class="detail-heading">
-          <div class="detail-app-icon">
-            <!-- 图标：本地优先（appIcons.ts），外链失败回退首字 -->
+          <div class="detail-app-icon" :class="{ 'is-loaded': isIconLoaded(app) }">
+            <span class="detail-app-icon-fallback" aria-hidden="true">{{ appName(app, locale).slice(0, 1) }}</span>
             <img
               v-if="appIconUrlSafe(app)"
               :src="appIconUrlSafe(app)"
               :alt="appName(app, locale)"
               decoding="async"
               referrerpolicy="no-referrer"
-              @error="markIconBroken(app.id)" />
-            <span v-else class="detail-app-icon-fallback" aria-hidden="true">{{ appName(app, locale).slice(0, 1) }}</span>
+              @load="markIconLoaded(app.id, appIconUrlSafe(app))"
+              @error="markIconBroken(app.id, appIconUrlSafe(app))" />
           </div>
           <div class="detail-heading-text">
             <h1 class="detail-title">{{ appName(app, locale) }}</h1>
@@ -345,7 +345,7 @@ import {
   downloadSize
 } from '../data';
 import type { DownloadItem } from '../data';
-import { appIconUrlSafe, markIconBroken } from '../appIcons';
+import { appIconUrlSafe, isIconLoaded, markIconBroken, markIconLoaded } from '../appIcons';
 import { checkCompat, detectDevice, platformNames, type CompatResult, type DeviceProfile } from '../compatibility';
 import { isSafeNavigateUrl, kindOf, triggerDownload } from '../downloadLink';
 import { OssDownloadError, ossKeyOf, resolveDownloadDetail } from '../ossDownload';

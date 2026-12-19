@@ -35,5 +35,7 @@
   ],
   "sort": 3,
   "nameEn": "Class Widgets 2",
-  "systemEn": "Windows 10/11, macOS (x64 / ARM64)"
+  "nameZh": "Class Widgets 2",
+  "systemEn": "Windows 10/11, macOS (x64 / ARM64)",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fclasswidgets2-9b3fb8a7.webp"
 }

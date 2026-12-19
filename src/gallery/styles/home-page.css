@@ -526,6 +526,7 @@
   line-height: 16px;
 }
 .download-app-icon {
+  position: relative;
   background: var(--control-fill-color-secondary, var(--ctrl-fill-secondary));
   border: 1px solid var(--control-stroke-color-default, var(--ctrl-border));
   border-radius: 10px;
@@ -539,12 +540,20 @@
   overflow: hidden;
 }
 .download-app-icon img {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
   object-fit: cover;
   width: 100%;
   height: 100%;
+  opacity: 0;
+  transition: opacity 0.12s ease;
 }
-/* 图标没加载出来时的兜底：显示软件名首字，不开天窗 */
+.download-app-icon.is-loaded img { opacity: 1; }
+/* 图标未加载完成或全部失败时始终显示首字兜底，不再开天窗 */
 .download-app-icon-fallback {
+  position: absolute;
+  inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -554,7 +563,9 @@
   font-weight: 600;
   color: var(--accent-base);
   background: color-mix(in srgb, var(--accent-base) 14%, transparent);
+  transition: opacity 0.12s ease;
 }
+.download-app-icon.is-loaded .download-app-icon-fallback { opacity: 0; }
 .category-badge {
   color: var(--accent-base);
   background: color-mix(in srgb, var(--accent-base) 12%, transparent);

@@ -23,6 +23,7 @@
   "notice": "这里给的是 ToDesk 官网「始终最新」的在线安装器直链（安装时会联网取最新版）。如果要离线安装包，请走下面的官网下载页按版本下载。",
   "noticeEn": "This is ToDesk's official “always latest” online installer (it fetches the latest version during installation). For offline installers, use the official download page below and pick a version.",
   "author": "青岛飞扬",
+  "authorEn": "Qingdao Feiyang",
   "downloads": [
     {
       "platform": "Windows 在线安装器",
@@ -41,5 +42,6 @@
       "noteEn": "Use this for offline installers or versions for other systems"
     }
   ],
-  "sort": 73
+  "sort": 73,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftodesk-93f1acce.webp"
 }

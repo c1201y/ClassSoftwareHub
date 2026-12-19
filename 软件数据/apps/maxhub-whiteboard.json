@@ -19,6 +19,7 @@
   "notice": "更新频繁，直链易失效",
   "noticeEn": "Updates frequently; direct links may expire.",
   "author": "MAXHUB（视源股份）",
+  "authorEn": "MAXHUB (CVTE)",
   "downloads": [
     {
       "platform": "Windows x64 安装版",
@@ -27,5 +28,6 @@
       "platformEn": "Windows x64 Installer"
     }
   ],
-  "sort": 28
+  "sort": 28,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmaxhub-whiteboard-80798508.webp"
 }

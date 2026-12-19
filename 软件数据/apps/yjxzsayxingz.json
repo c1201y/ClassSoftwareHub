@@ -17,6 +17,7 @@
   ],
   "website": "https://www.hik-cloud.com/teach-prepare-web/download.html#/download",
   "author": "海康威视",
+  "authorEn": "Hikvision",
   "downloads": [
     {
       "platform": "Windows安装版",
@@ -25,5 +26,6 @@
       "platformEn": "Windows Installer"
     }
   ],
-  "sort": 29
+  "sort": 29,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxrmog1g-pl5ger-yjxzsayxingz.ico"
 }

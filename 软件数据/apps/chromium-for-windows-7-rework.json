@@ -1,7 +1,7 @@
 {
   "id": "chromium-for-windows-7-rework",
   "name": "Chromium-for-windows-7-REWORK",
-  "icon": "https://github.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK/blob/main/product_logo_256.png",
+  "icon": "https://raw.githubusercontent.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK/main/product_logo_256.png",
   "category": "office",
   "tagline": "让老系统也能用上新版 Chromium 内核的浏览器",
   "taglineEn": "A modern Chromium build for older Windows versions",
@@ -35,5 +35,6 @@
     "windows"
   ],
   "nameEn": "Chromium-for-windows-7-REWORK",
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxrm56e9-ma88ox-chromium7.png"
 }

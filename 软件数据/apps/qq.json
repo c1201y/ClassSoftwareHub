@@ -15,6 +15,7 @@
   ],
   "website": "https://im.qq.com/index/#/",
   "author": "腾讯",
+  "authorEn": "Tencent",
   "downloads": [
     {
       "platform": "Windows 安装版",
@@ -26,5 +27,6 @@
   ],
   "sort": 38,
   "nameEn": "QQ",
-  "systemEn": "Windows 7+"
+  "systemEn": "Windows 7+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fqq-29032103.webp"
 }

@@ -56,5 +56,6 @@
       "noteEn": "Choose this for ARM devices (Snapdragon laptops, etc.)"
     }
   ],
-  "sort": 72
+  "sort": 72,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftubatoolbox-643b9a7e.webp"
 }

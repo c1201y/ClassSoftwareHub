@@ -30,5 +30,6 @@
   "taglineEn": "A curated collection of useful software and websites, avoiding pirated or infected downloads",
   "descriptionEn": "A curated collection of practical software and websites across the web, avoiding pirated and infected downloads. Recommended by the founder of ClassSoftwareHub.",
   "noticeEn": "The current submission is a pre-release (v1.0.0-beta.4); please wait for the stable release.",
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftoolsgcp-31deb230.webp"
 }

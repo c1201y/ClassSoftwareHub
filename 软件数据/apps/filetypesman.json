@@ -23,5 +23,6 @@
   "sort": 35,
   "nameEn": "FileTypesMan",
   "taglineEn": "Manage which program opens a file extension",
-  "descriptionEn": "Pick a file extension such as .unitypack; when Windows asks which program to use, options like Unity 2022.3.22f1 or Unity 2022.3.62f1 may appear. This tool removes unwanted open-with entries. If you already set a permanent default, deleting the extras mostly just keeps the next prompt clean. Removing the current handler may make the file unopenable; this is done by editing the registry (not tested — do not try it)."
+  "descriptionEn": "Pick a file extension such as .unitypack; when Windows asks which program to use, options like Unity 2022.3.22f1 or Unity 2022.3.62f1 may appear. This tool removes unwanted open-with entries. If you already set a permanent default, deleting the extras mostly just keeps the next prompt clean. Removing the current handler may make the file unopenable; this is done by editing the registry (not tested — do not try it).",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxfm795u-4pccmy-csh-icon-cad844cc50574d83bf0daa11ce260805.png"
 }

@@ -36,5 +36,6 @@
   ],
   "sort": 70,
   "nameEn": "DiskGenius",
-  "systemEn": "Windows 2000+"
+  "systemEn": "Windows 2000+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fdiskgenius-ce8dc5cd.webp"
 }

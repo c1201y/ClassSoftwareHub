@@ -17,6 +17,7 @@
   "website": "https://y.qq.com/download/download.html",
   "github": "",
   "author": "腾讯",
+  "authorEn": "Tencent",
   "downloads": [
     {
       "platform": "Windows",
@@ -28,5 +29,6 @@
     }
   ],
   "sort": 109,
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fqq-music-95e03c98.webp"
 }

@@ -17,6 +17,7 @@
   ],
   "website": "https://easinote.seewo.com/",
   "author": "希沃（视源股份）",
+  "authorEn": "Seewo (CVTE)",
   "downloads": [
     {
       "platform": "Windows",
@@ -28,5 +29,6 @@
       "noteEn": "The Linux build is available from the official site; served by product code, always the latest version"
     }
   ],
-  "sort": 21
+  "sort": 21,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fxwbb5-966a5267.webp"
 }

@@ -21,6 +21,7 @@
   "website": "https://uuyc.163.com/",
   "store": "https://apps.microsoft.com/detail/xpfg34g49rcsft",
   "author": "网易",
+  "authorEn": "NetEase",
   "downloads": [
     {
       "platform": "Windows 安装包",
@@ -41,5 +42,6 @@
       "noteEn": "Also available for macOS / mobile"
     }
   ],
-  "sort": 75
+  "sort": 75,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fuu-remote-e2b5d0f6.webp"
 }

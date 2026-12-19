@@ -16,6 +16,7 @@
   ],
   "website": "https://www.wps.cn/product/wps2019/",
   "author": "金山办公",
+  "authorEn": "Kingsoft Office",
   "downloads": [
     {
       "platform": "Windows安装版",
@@ -27,5 +28,6 @@
     }
   ],
   "sort": 33,
-  "nameEn": "WPS Office 2019"
+  "nameEn": "WPS Office 2019",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwps2019ayxingz-2d2abf45.webp"
 }

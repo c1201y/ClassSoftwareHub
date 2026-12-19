@@ -44,5 +44,7 @@
     }
   ],
   "sort": 42,
-  "nameEn": "Microsoft Edge"
+  "nameEn": "Microsoft Edge",
+  "nameZh": "Microsoft Edge",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmicrosoft-edge-722794af.webp"
 }

@@ -28,5 +28,7 @@
   ],
   "sort": 50,
   "nameEn": "Bandizip 6.29",
-  "systemEn": "Windows 7 ~ 11"
+  "nameZh": "Bandizip 6.29",
+  "systemEn": "Windows 7 ~ 11",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fbandizip-6-29-fcfc6793.webp"
 }

@@ -7,7 +7,7 @@
   "taglineEn": "Modern mouse-wheel gesture system for Windows",
   "description": "StarPie 现代化 Windows 鼠标轮盘手势系统",
   "descriptionEn": "A modern mouse-wheel gesture system for Windows.",
-  "version": "v2.0.0",
+  "version": "v2.0.1",
   "size": "",
   "system": "Windows",
   "platforms": [
@@ -21,24 +21,24 @@
     {
       "platform": "Windows x64 轻量包",
       "note": "需系统已安装 .NET 8 Desktop Runtime x64",
-      "size": "12 MB",
-      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.0/StarPie-v2.0.0-Lightweight-win-x64.zip",
+      "size": "13 MB",
+      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.1/StarPie-v2.0.1-Lightweight-win-x64.zip",
       "platformEn": "Windows x64 light package",
       "noteEn": "Requires .NET 8 Desktop Runtime x64 on the system"
     },
     {
       "platform": "Windows x64 安装版",
       "note": "含 .NET 运行时，支持开始菜单与桌面快捷方式",
-      "size": "53.6 MB",
-      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.0/StarPie-v2.0.0-Setup-win-x64.exe",
+      "size": "54 MB",
+      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.1/StarPie-v2.0.1-Setup-win-x64.exe",
       "platformEn": "Windows x64 Installer",
       "noteEn": "Bundles the .NET runtime and supports Start menu / desktop shortcuts"
     },
     {
       "platform": "Windows x64 免安装完整包",
       "note": "含 .NET 运行时，解压即用",
-      "size": "76.4 MB",
-      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.0/StarPie-v2.0.0-Standalone-win-x64.zip",
+      "size": "77 MB",
+      "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.1/StarPie-v2.0.1-Standalone-win-x64.zip",
       "platformEn": "Windows x64 portable full package",
       "noteEn": "Bundles the .NET runtime, unzip and run"
     }
@@ -47,5 +47,6 @@
   "notice": "v2.0.0 起官方动作改为独立插件，需在「插件与扩展」中单独下载安装，不随主程序发行包附带；升级前请备份配置与插件数据。本次发行包未做代码签名，Windows 可能提示未知发布者，请从 GitHub Release 下载并核对 SHA256SUMS.txt。",
   "noticeEn": "Since v2.0.0, official actions are distributed as separate plugins that must be downloaded under Plugins & Extensions and are not bundled with the main installer. Back up your configuration and plugin data before upgrading. This build is not code-signed, so Windows may warn about an unknown publisher; download it from the GitHub release and verify SHA256SUMS.txt.",
   "nameEn": "StarPie",
-  "systemEn": "Windows"
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fstarpie-3e1bec5c.webp"
 }

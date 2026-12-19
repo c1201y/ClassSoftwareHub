@@ -14,6 +14,7 @@
   "systemEn": "Windows 7+",
   "website": "https://www.huorong.cn/",
   "author": "火绒",
+  "authorEn": "Huorong",
   "downloads": [
     {
       "platform": "Windows x64 安装版（官方直链）",
@@ -23,5 +24,6 @@
       "noteEn": "Fixed official download address that 301-redirects to the current latest build; choose this for 64-bit systems"
     }
   ],
-  "sort": 59
+  "sort": 59,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fhuorong-security-33158739.webp"
 }

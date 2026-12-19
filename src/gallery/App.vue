@@ -93,6 +93,11 @@
             <div v-if="Component" :key="route.fullPath" class="page-view active">
               <component :is="Component" />
             </div>
+            <div v-else-if="routeResourceError" key="route-error" class="gallery-route-error" role="alert">
+              <div class="gallery-route-error-title">页面资源加载失败</div>
+              <div class="gallery-route-error-desc">网络波动导致页面模块未能下载，请检查网络后重试。</div>
+              <button type="button" class="gallery-route-error-btn" @click="reloadPage">重新加载</button>
+            </div>
           </Transition>
         </router-view>
       </WinNavigationView>
@@ -279,6 +284,8 @@ const isHostedInUwpWebView = ref(
 );
 const canGoBack = ref(Boolean(router.options.history.state?.back));
 const isNavigationFrozen = ref(false);
+const routeResourceError = ref(false);
+const reloadPage = () => window.location.reload();
 let navigationReleaseSequence = 0;
 let navigationReleaseFrame: number | null = null;
 
@@ -310,6 +317,7 @@ const syncNavigationFreezeState = (frozen: boolean) => {
 };
 watch(isNavigationFrozen, syncNavigationFreezeState, { flush: 'post' });
 const removeNavigationBeforeEach = router.beforeEach((to, from) => {
+  routeResourceError.value = false;
   freezeNavigation();
   rememberScroll(from);
 });
@@ -318,12 +326,17 @@ const removeNavigationAfterEach = router.afterEach((to, from, failure) => {
     releaseNavigation();
     return;
   }
+  routeResourceError.value = false;
   const historyState = router.options.history.state;
   canGoBack.value = Boolean(historyState?.back);
   releaseNavigation();
   restoreScroll(to);
 });
-const removeNavigationErrorHandler = router.onError(() => releaseNavigation());
+const removeNavigationErrorHandler = router.onError((error) => {
+  console.error('Route navigation failed.', error);
+  routeResourceError.value = true;
+  releaseNavigation();
+});
 const visitKey = (r: { name?: unknown; params?: unknown }) => {
   const name = typeof r.name === 'string' ? r.name : '';
   const params = (r.params ?? {}) as Record<string, unknown>;
@@ -535,6 +548,43 @@ watch(materialSetting, (value) => postUwpSetting('material', value));
   @import '../styles/animations.css';
   /* 节日皮肤主题色（补丁样式，须排在 theme.css 之后） */
   @import '../styles/holiday.css';
+
+  /* 路由模块加载失败时的兜底面板（避免右侧空白） */
+  .gallery-route-error {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 32px;
+    box-sizing: border-box;
+    text-align: center;
+    color: var(--text-primary, inherit);
+  }
+
+  .gallery-route-error-title {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .gallery-route-error-desc {
+    font-size: 13px;
+    opacity: 0.72;
+  }
+
+  .gallery-route-error-btn {
+    margin-top: 4px;
+    padding: 8px 20px;
+    border-radius: 6px;
+    border: 1px solid var(--accent-border, #0f6cbd);
+    background: var(--accent-fill, #0f6cbd);
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+  }
 
   /* 页面切换期间的全屏“忙”遮罩，防止连点 */
   .gallery-navigation-freeze {

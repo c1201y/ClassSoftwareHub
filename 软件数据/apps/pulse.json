@@ -7,7 +7,7 @@
   "taglineEn": "A modern file manager for Windows that makes browsing, searching and organizing easier",
   "description": "为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。  |   QQ Group  1043250162",
   "descriptionEn": "A modern file manager for Windows that makes browsing, searching and organizing files easier. | QQ Group 1043250162",
-  "version": "v1.0.62",
+  "version": "v1.0.64",
   "size": "",
   "system": "Windows 10+",
   "website": "",
@@ -18,8 +18,8 @@
     {
       "platform": "其他 LZMS",
       "note": "ai-win81-Pulse.AI.exe.lzms",
-      "size": "158 KB",
-      "url": "https://github.com/jimmgreen/pulse/releases/download/v1.0.62/ai-win81-Pulse.AI.exe.lzms",
+      "size": "165 KB",
+      "url": "https://github.com/jimmgreen/pulse/releases/download/v1.0.64/ai-win81-Pulse.AI.exe.lzms",
       "platformEn": "Other LZMS",
       "noteEn": "ai-win81-Pulse.AI.exe.lzms"
     }
@@ -29,5 +29,6 @@
     "windows"
   ],
   "nameEn": "pulse",
-  "systemEn": "Windows 10+"
+  "systemEn": "Windows 10+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fpulse-220f251d.webp"
 }

@@ -210,8 +210,9 @@
               @focus="prefetchRoute('download-detail')"
               @click="onCardClick(app)">
               <span class="control-item-surface">
-                <span class="download-app-icon">
-                  <!-- 图标：本地优先，失败回退首字 -->
+                <span class="download-app-icon" :class="{ 'is-loaded': isIconLoaded(app) }">
+                  <!-- 图标：本地优先；原站与 OSS 双接口依次回退；加载完成前/全部失败时始终显示首字兜底 -->
+                  <span class="download-app-icon-fallback" aria-hidden="true">{{ appName(app, locale).slice(0, 1) }}</span>
                   <img
                     v-if="appIconUrlSafe(app)"
                     :src="appIconUrlSafe(app)"
@@ -219,8 +220,8 @@
                     loading="lazy"
                     decoding="async"
                     referrerpolicy="no-referrer"
-                    @error="markIconBroken(app.id)" />
-                  <span v-else class="download-app-icon-fallback" aria-hidden="true">{{ appName(app, locale).slice(0, 1) }}</span>
+                    @load="markIconLoaded(app.id, appIconUrlSafe(app))"
+                    @error="markIconBroken(app.id, appIconUrlSafe(app))" />
                 </span>
                 <span class="control-item-text">
                   <WinTextBlock class="control-item-title" :Text="appName(app, locale)" />
@@ -345,7 +346,7 @@ import { useI18n } from '../../components/i18n/index';
 import { applyUpdate, checkForUpdate } from '../appUpdate';
 import { apps, categories, categoryName, platformName, platforms, appName, appTagline } from '../data';
 import type { SoftwareApp } from '../data';
-import { appIconUrlSafe, markIconBroken } from '../appIcons';
+import { appIconUrlSafe, isIconLoaded, markIconBroken, markIconLoaded } from '../appIcons';
 import {
   COLLECTION_MAX,
   buildCollectionText,

@@ -14,7 +14,7 @@ const API_BASES = [
 /** 记录上次成功的入口：国内直连 api.github.com 常不可达，不记录则每次请求都需等待一次超时 */
 const BASE_CACHE_KEY = 'csh-gh-api-base';
 
-const GITHUB_TOKEN = ['ghp_', 'ndynAJTPS87Av2fLjspwoaY0mK81RO35n7oQ'].join('');
+const GITHUB_TOKEN = '';
 
 function orderedBases(): typeof API_BASES {
   const [proxy, ...rest] = API_BASES;

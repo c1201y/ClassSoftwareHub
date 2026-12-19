@@ -35,14 +35,17 @@
     {
       "platform": "Windows Portable amd64",
       "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64-portable.zip",
-      "platformEn": "Windows Portable amd64"
+      "platformEn": "Windows Portable amd64",
+      "platformZh": "Windows 便携版 amd64"
     },
     {
       "platform": "Windows Portable arm64",
       "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64-portable.zip",
-      "platformEn": "Windows Portable arm64"
+      "platformEn": "Windows Portable arm64",
+      "platformZh": "Windows 便携版 arm64"
     }
   ],
   "sort": 115,
-  "nameEn": "Gopeed"
+  "nameEn": "Gopeed",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fgopeed-0caac64f.webp"
 }

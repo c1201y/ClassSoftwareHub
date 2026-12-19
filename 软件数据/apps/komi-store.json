@@ -67,5 +67,6 @@
   "nameEn": "komi-store",
   "taglineEn": "🩵 A free, open-source app store for developers' releases…",
   "descriptionEn": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-  "systemEn": "Windows / macOS / Linux / Android"
+  "systemEn": "Windows / macOS / Linux / Android",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fkomi-store-26405185.webp"
 }

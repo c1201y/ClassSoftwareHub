@@ -22,10 +22,12 @@
     {
       "platform": "Download",
       "url": "https://apps.microsoft.com/detail/9wzdncrfjbmp?hl=zh-CN&gl=CN",
-      "platformEn": "Download"
+      "platformEn": "Download",
+      "platformZh": "下载"
     }
   ],
   "sort": 102,
   "nameEn": "Microsoft Store",
-  "systemEn": "Windows 10+"
+  "systemEn": "Windows 10+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2F9wzdncrfjbmp-814ac3a7.webp"
 }

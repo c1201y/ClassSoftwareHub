@@ -19,6 +19,7 @@
   "github": "https://github.com/adoptium/temurin17-binaries",
   "author": "adoptium",
   "license": "GPL-2.0（含 Classpath 例外）",
+  "licenseEn": "GPL-2.0 (with Classpath Exception)",
   "downloads": [
     {
       "platform": "Windows x64（MSI 安装版）",
@@ -39,5 +40,6 @@
   ],
   "sort": 81,
   "notice": "本站收录的是 JRE（运行环境），不含 JDK（开发工具包）。",
-  "noticeEn": "This entry provides the JRE (runtime), not the JDK (development kit)."
+  "noticeEn": "This entry provides the JRE (runtime), not the JDK (development kit).",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftemurin17-binaries-a5ec6bf8.webp"
 }

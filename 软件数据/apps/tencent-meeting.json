@@ -17,6 +17,7 @@
   ],
   "website": "https://meeting.tencent.com/",
   "author": "腾讯",
+  "authorEn": "Tencent",
   "downloads": [
     {
       "platform": "Windows 安装版",
@@ -28,5 +29,6 @@
       "noteEn": "See the official site for other versions (macOS / mobile, etc.)"
     }
   ],
-  "sort": 40
+  "sort": 40,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxrmoc3k-wvckdq-tencent-meeting.ico"
 }

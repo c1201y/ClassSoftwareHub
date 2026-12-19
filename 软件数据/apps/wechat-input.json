@@ -21,6 +21,7 @@
   "website": "https://z.weixin.qq.com/",
   "github": "",
   "author": "腾讯",
+  "authorEn": "Tencent",
   "downloads": [
     {
       "platform": "Windows",
@@ -30,5 +31,6 @@
       "noteEn": "This link is a direct link to version 2.1.4; for downloads please visit the official site"
     }
   ],
-  "sort": 37
+  "sort": 37,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwechat-input-b33355ae.webp"
 }
