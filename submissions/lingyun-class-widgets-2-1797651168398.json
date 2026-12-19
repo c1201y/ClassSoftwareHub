@@ -1,0 +1,32 @@
+{
+  "_提交时间": "2026-12-19T03:32:48.398Z",
+  "_原始ID冲突": false,
+  "id": "lingyun-class-widgets-2",
+  "name": "凌云班级组件 2",
+  "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F12%2Fmxtuuex8-4cwgit-csh-icon-f3ecd90576f24cfc97713028346c8972.png",
+  "category": "system",
+  "tagline": "众多功能集为一体，适合在大屏电脑使用的班级组件",
+  "description": "凌云班级组件 2（目前已迭代至 2.1） 不只是一个简单的桌面课程表，而是一套覆盖 课前展示 — 课中授课 — 课后班级管理 全流程的轻量级桌面套件：\n\n现代桌面课表与信息中心：毛玻璃/透明课表卡片、时间线与上课倒计时、调课调休管理、值日生、考勤、今日作业、名言与液态玻璃时钟。\nAI 课表快速填充：复制内置提示词，将课表照片或表格发给任意 AI，几十秒生成标准 JSON 一键导入整周课表（查看教程）。\n全屏课堂白板：自然书法笔锋、局部切断橡皮擦（擦哪里断哪里）、大面积巴掌擦、2D/3D 几何图形、图元锁定防误擦、聚光灯与遮光幕布。\nOffice / WPS 零侵入 PPT 助手：放映 PPT 时自动弹出悬浮翻页胶囊与画笔批注，退出后再打开自动提示恢复上次阅读页码（查看教程）。\n丰富课堂教具：多槽位动效随机抽签（支持保底/纯随机模式）、计时器、摄像头视频展台、课堂分贝仪声音监测、一键黑屏模式。\n班级积分与宠物成长：课堂评价加减分、积分商店兑换、光荣榜与班级电子宠物养成（查看教程）。\n大屏双通道协同（Windows + Android）：专为教室“Android 大屏 + Windows OPS 内嵌电脑”双系统一体机打造，安卓端可在所有系统与信号源最顶层接管悬浮窗、白板与 PPT 遥控（查看教程）。\n教室防误触与进程守护：支持独立密码锁定设置/积分/退出程序，配合独立守护服务与置顶特权，防止学生误关或误操作。",
+  "version": "v2.1.35",
+  "size": "53.4MB",
+  "system": "Windows",
+  "website": "https://www.yamikani.cn/",
+  "github": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets-2",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "note": "LingYun_Class_Widgets_2_x64_install_v2.1.35.exe",
+      "size": "53.4 MB",
+      "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets-2/releases/download/v2.1.35/LingYun_Class_Widgets_2_x64_install_v2.1.35.exe"
+    },
+    {
+      "platform": "Windows x86 安装版",
+      "note": "LingYun_Class_Widgets_2_x86_install_v2.1.35.exe",
+      "size": "51.8 MB",
+      "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets-2/releases/download/v2.1.35/LingYun_Class_Widgets_2_x86_install_v2.1.35.exe"
+    }
+  ],
+  "sort": 99,
+  "notice": "官网下载【https://www.yamikani.cn/download】",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBvSllCSUUycDFraWh2cmpx\nUmEwTGJFQXZlbXM3RjRvSXM1TFZHRzdtcldBCnVDWjBwNlBUeEZteXpvZEZwelJO\nYXZveStEUmdDdkRERTBOcThhN05XS1EKLS0tIEF1eDY4dytNYTY2QXFRdExNVjFP\nN1d3YUlueUFaemV2NXRKbUc5aHVtc0UKcNjEcYvSLWLTn3nB8cvGujQe82D2bSGB\nZ1ddkYbEfiFBGq+4aGLUf5Nl\n-----END AGE ENCRYPTED FILE-----"
+}
