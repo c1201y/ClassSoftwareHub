@@ -7,7 +7,7 @@
 //   · 跨域图片（原站图标 / 外部预览图 / 截图）—— 同样进入浏览器缓存，避免每次重新下载
 //   · /legal.json —— stale-while-revalidate；/offline.html —— 导航失败兜底
 // 不缓存：/version.json 与 /precache.json（必须实时）、/api/ 其它接口、以及非图片跨域请求。
-const VERSION = 'csh-sw-v6';
+const VERSION = 'csh-sw-v7';
 const SHELL = `${VERSION}-shell`;
 const ASSETS = `${VERSION}-assets`;
 const ICONS = `${VERSION}-icons`;
@@ -225,41 +225,46 @@ async function staleWhileRevalidate(request, cacheName, limit, allowOpaque = fal
   return new Response('', { status: 504, statusText: 'Gateway Timeout' });
 }
 
-function fetchWithTimeout(request, ms) {
+function fetchWithTimeout(request, ms, init = {}) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), ms);
-  return fetch(request, { signal: controller.signal }).finally(() => clearTimeout(timer));
+  return fetch(request, { ...init, signal: controller.signal }).finally(() => clearTimeout(timer));
 }
 
 async function networkFirstNavigation(event) {
   const cache = await caches.open(SHELL);
   try {
     // navigationPreload 已启用时直接用预发的请求，省一次等待
-    const preload = await event.preloadResponse;
-    let response = preload;
+    let response = null;
+    try {
+      response = await event.preloadResponse;
+    } catch {
+      response = null;
+    }
     if (!response) {
       try {
-        response = await fetchWithTimeout(event.request, NAV_TIMEOUT);
+        response = await fetchWithTimeout(event.request, NAV_TIMEOUT, { cache: 'no-store' });
       } catch {
-        response = await fetchWithTimeout(event.request, NAV_TIMEOUT);
+        response = await fetchWithTimeout(event.request, NAV_TIMEOUT, { cache: 'no-store' });
       }
     }
     if (response.ok) {
       await cache.put(new Request(SCOPE), response.clone());
     }
-    return response;
+    if (response) return response;
   } catch {
-    const hit = await cache.match(SCOPE);
-    if (hit) return hit;
-    const offline = await caches.open(OFFLINE);
-    const page = await offline.match(new URL('offline.html', SCOPE).href);
-    if (page) return page;
-    return new Response('offline', {
-      status: 503,
-      statusText: 'Offline',
-      headers: { 'content-type': 'text/plain; charset=utf-8' }
-    });
+    /* 网络失败时回退到离线外壳 */
   }
+  const hit = await cache.match(SCOPE);
+  if (hit) return hit;
+  const offline = await caches.open(OFFLINE);
+  const page = await offline.match(new URL('offline.html', SCOPE).href);
+  if (page) return page;
+  return new Response('offline', {
+    status: 503,
+    statusText: 'Offline',
+    headers: { 'content-type': 'text/plain; charset=utf-8' }
+  });
 }
 
 self.addEventListener('fetch', (event) => {

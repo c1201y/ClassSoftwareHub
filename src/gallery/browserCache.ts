@@ -7,12 +7,23 @@ export const browserCacheSupported =
   (window.location.protocol === 'https:' || window.location.hostname === 'localhost');
 
 let registering: Promise<void> | null = null;
+let reloadListenerBound = false;
+let reloadingForUpdate = false;
 
 async function register(): Promise<void> {
   if (!browserCacheSupported) return;
   if (registering) return registering;
   registering = (async () => {
     try {
+      if (!reloadListenerBound) {
+        reloadListenerBound = true;
+        const hadController = Boolean(navigator.serviceWorker.controller);
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (!hadController || reloadingForUpdate) return;
+          reloadingForUpdate = true;
+          window.location.reload();
+        });
+      }
       const reg = await navigator.serviceWorker.register('/sw.js', {
         scope: '/',
         updateViaCache: 'none'
