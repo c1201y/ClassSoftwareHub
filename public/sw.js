@@ -7,7 +7,7 @@
 //   · 跨域图片（原站图标 / 外部预览图 / 截图）—— 同样进入浏览器缓存，避免每次重新下载
 //   · /legal.json —— stale-while-revalidate；/offline.html —— 导航失败兜底
 // 不缓存：/version.json 与 /precache.json（必须实时）、/api/ 其它接口、以及非图片跨域请求。
-const VERSION = 'csh-sw-v5';
+const VERSION = 'csh-sw-v6';
 const SHELL = `${VERSION}-shell`;
 const ASSETS = `${VERSION}-assets`;
 const ICONS = `${VERSION}-icons`;

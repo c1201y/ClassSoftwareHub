@@ -687,8 +687,8 @@ defineExpose({ MediaPlayer: videoRef });
 <style>
 @font-face {
   font-family: 'WinUIOnWebIcons';
-  src: url('../assets/Fonts/SEGOEICONS.woff2') format('woff2'),
-       url('../assets/Fonts/SEGOEICONS.TTF') format('truetype');
+  src: url('../assets/Fonts/SEGOEICONS-ui.woff2') format('woff2'),
+       url('../assets/Fonts/SEGOEICONS-ui.TTF') format('truetype');
   font-display: block;
 }
 

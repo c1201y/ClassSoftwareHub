@@ -365,7 +365,7 @@ const footerMenuItems = computed<NavItem[]>(() => [
   { Tag: 'ai', Icon: '\uE99A', Content: t('nav.ai') },
   { Tag: 'tools', Icon: '\uEC7A', Content: t('nav.tools') },
   { Tag: 'submit', Icon: '\uE11C', Content: t('nav.submit') },
-  // 图标 E7BA(警告三角)：反馈中心。SEGOEICONS.TTF 是重映射过的子集，
+  // 图标 E7BA(警告三角)：反馈中心。SEGOEICONS-ui.TTF 是重映射过的子集，
   // 码点与标准 Segoe MDL2 不同，E7BA 实测对应警告三角（见 src/gallery/feedback.ts）
   { Tag: 'feedback', Icon: '\uE7BA', Content: t('nav.feedback') }
 ]);
@@ -835,8 +835,8 @@ watch(materialSetting, (value) => postUwpSetting('material', value));
 
   @font-face {
     font-family: 'WinUIOnWebIcons';
-    src: url('../assets/Fonts/SEGOEICONS.woff2') format('woff2'),
-       url('../assets/Fonts/SEGOEICONS.TTF') format('truetype');
+    src: url('../assets/Fonts/SEGOEICONS-ui.woff2') format('woff2'),
+       url('../assets/Fonts/SEGOEICONS-ui.TTF') format('truetype');
     font-display: block;
   }
 
