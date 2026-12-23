@@ -1663,9 +1663,11 @@ function applyPayload(data: Record<string, unknown>) {
     : [emptyDownload()];
 
   const key = text('category');
-  categoryIndex.value = categories.findIndex((item) => item.key === key);
-  form.category = key;
-  nextTick(() => { form.category = key; });
+  const categoryPos = categories.findIndex((item) => item.key === key);
+  categoryIndex.value = categoryPos;
+  // 旧草稿可能残留已移除或非法分类，不能原样回填，否则提交时后端会报“分类不合法”
+  form.category = categoryPos >= 0 ? key : '';
+  nextTick(() => { form.category = categoryPos >= 0 ? key : ''; });
 }
 
 /** 恢复上次没提交成功的内容 */
