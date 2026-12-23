@@ -1,0 +1,43 @@
+{
+  "_提交时间": "2026-12-23T10:01:53.979Z",
+  "_原始ID冲突": false,
+  "id": "mica",
+  "name": "Mica",
+  "icon": "https://github.com/limiaowu/Mica/raw/main/Mica/Assets/mica.png",
+  "category": "utility",
+  "tagline": "一个好用美观的 Markdown 工具",
+  "description": "一个好用美观的 Markdown 工具，基于 WinUI，拥有更好的性能和更广的支持，同时内置多个主题。",
+  "version": "v0.3.8",
+  "size": "",
+  "system": "Windows 10+",
+  "website": "",
+  "github": "https://github.com/limiaowu/Mica",
+  "downloads": [
+    {
+      "platform": "其他 x64 压缩包",
+      "note": "Mica-0.3.8-x64.zip",
+      "size": "104 MB",
+      "kind": "file",
+      "url": "https://github.com/limiaowu/Mica/releases/download/v0.3.8/Mica-0.3.8-x64.zip"
+    },
+    {
+      "platform": "Windows x64 安装版",
+      "note": "Mica-Setup-0.3.8-x64.exe",
+      "size": "80.7 MB",
+      "kind": "file",
+      "url": "https://github.com/limiaowu/Mica/releases/download/v0.3.8/Mica-Setup-0.3.8-x64.exe"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "34c055f5ee401611",
+  "_系统版本": {
+    "windows": [
+      "10",
+      "11"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBuV3VCOVFtVElVV3l6dDJ2\nK0sySzdpaktCYWFLM2tTTnFqV3dQa0w2aUQ0CnduQko3TnlMSS8wR08vUVFqTWI4\nck0xU3UycjRGTWJLd1hzT0U5VVVUYk0KLS0tIHRFY21IMEd2R2lzc1JhV3BjSDJh\nYkM4K2QveVNCUFAxZUNva2s3UDhQYTAKNC77QPUKx0ufokCTDEMxgowCyD8XiGds\nhUKGLssoc+ExCH8EYRbJ4NccSP4dUt1RxLegWYTyzgLy\n-----END AGE ENCRYPTED FILE-----"
+}
