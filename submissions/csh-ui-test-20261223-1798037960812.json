@@ -1,0 +1,32 @@
+{
+  "_提交时间": "2026-12-23T14:59:20.812Z",
+  "_原始ID冲突": false,
+  "id": "csh-ui-test-20261223",
+  "name": "UI测试条目",
+  "icon": "",
+  "category": "system",
+  "tagline": "实机浏览器 UI 自动化测试投稿，审核时请直接拒绝",
+  "description": "这是一条用于验证「分类不合法」修复的实机浏览器 UI 测试投稿：真实 Chrome 完成全部填写与提交。审核时请直接拒绝，无需联系。",
+  "version": "",
+  "size": "",
+  "system": "Windows（其他）",
+  "website": "",
+  "github": "",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "url": "https://example.com/csh-ui-test.exe"
+    }
+  ],
+  "sort": 0,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "c6b4b05569fdbf5b",
+  "_系统版本": {
+    "windows": [
+      "other"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA3c3ZoMm12b2VtWkhHUEJG\ndlBoVGZxaU9wYWQ5Z1RtZ3g1UFBDMUV5SDE4CkM4WGxZcERuYnVSaXIvSDFCalM3\nR0E1VDlRMXVXalk4eUE4dHZyVTlwSkEKLS0tIHNjRU1GWWRiSEFWZGRJcldJdWZi\nbnJuU3l6b1ZrYXJyZVNvSWxjdGZLb0kKOEh4Dw2hyDdz7kMA0pCxOxRS7y+2C3QA\nD5zg0fUqJASkWRpFpCdhMdOlJdwfneySxBBd\n-----END AGE ENCRYPTED FILE-----"
+}
