@@ -4,7 +4,9 @@
   "icon": "https://github.com/limiaowu/Mica/raw/main/Mica/Assets/mica.png",
   "category": "utility",
   "tagline": "一个好用美观的 Markdown 工具",
+  "taglineEn": "A useful and beautiful Markdown tool",
   "description": "一个好用美观的 Markdown 工具，基于 WinUI，拥有更好的性能和更广的支持，同时内置多个主题。",
+  "descriptionEn": "A useful and beautiful Markdown tool built on WinUI, with better performance and broader support, and multiple built-in themes.",
   "version": "v0.3.8",
   "size": "",
   "system": "Windows 10+",
@@ -13,6 +15,7 @@
   "downloads": [
     {
       "platform": "其他 x64 压缩包",
+      "platformEn": "Other x64 archive",
       "note": "Mica-0.3.8-x64.zip",
       "size": "104 MB",
       "kind": "file",
@@ -20,6 +23,7 @@
     },
     {
       "platform": "Windows x64 安装版",
+      "platformEn": "Windows x64 installer",
       "note": "Mica-Setup-0.3.8-x64.exe",
       "size": "80.7 MB",
       "kind": "file",
