@@ -614,6 +614,10 @@ const fallback = ref(false);
 const pending = ref<Record<string, unknown> | null>(null);
 /** 本机是否还留着上次没提交成功的内容 */
 const hasDraft = ref(false);
+// The draft left over from a failed submission in the last session is stored in localStorage; it must be recognized on load,
+// otherwise the "Restore last content" button only appears within the same session, and cross-session drafts become dead data
+hasDraft.value = readDraft() !== null;
+
 const copied = ref(false);
 
 /** 分类下拉：分类列表直接取自 软件数据/categories.json，加分类不用改这里 */
