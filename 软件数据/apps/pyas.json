@@ -5,19 +5,23 @@
   "category": "system",
   "tagline": "一款开源的强大杀毒软件，体积小，占用低",
   "taglineEn": "Powerful open-source antivirus that is small and lightweight",
+  "taglineTw": "一款開源的強大防毒軟體，體積小，佔用低",
   "description": "一款开源的强大杀毒软件，体积小，占用低（较激进，易误杀）",
   "descriptionEn": "A powerful open-source antivirus with a small footprint and low resource use (aggressive heuristics can cause false positives).",
+  "descriptionTw": "一款開源的強大防毒軟體，體積小，佔用低（較激進，易誤殺）",
   "version": "v3.7.5",
   "system": "Windows",
   "website": "https://pyas-security.com",
   "github": "https://github.com/87owo/PYAS",
   "notice": "因为软件方的非开源协议，本站不提供该软件的直接下载。",
   "noticeEn": "Because this software uses a non-open-source license, this site does not provide a direct download.",
+  "noticeTw": "因為軟體方的非開源協議，本站不提供該軟體的直接下載。",
   "downloads": [
     {
       "platform": "官方链接",
       "url": "https://github.com/87owo/PYAS",
-      "platformEn": "Official link"
+      "platformEn": "Official link",
+      "platformTw": "官方連結"
     }
   ],
   "sort": 92,

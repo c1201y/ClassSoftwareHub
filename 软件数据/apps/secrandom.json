@@ -5,10 +5,13 @@
   "category": "classroom",
   "tagline": "公平随机点名 / 抽签 / 分组，让抽取告别争议",
   "taglineEn": "Fair random roll call, drawing and grouping without arguments",
+  "taglineTw": "公平隨機點名 / 抽籤 / 分組，讓抽取告別爭議",
   "description": "SecRandom 是一款基于「动态权重」的公平随机抽取工具，专门面向课堂点名、抽签、分组等场景，由 SECTL 开发并开源（GPL-3.0）。它支持按名单范围、小组、性别、人数进行点名，提供「奖池」和「名单」两种抽签模式，还有悬浮窗「闪抽」让抽取几乎不打断课堂节奏；摄像头就绪的教室还可以开启可选的人脸抽取。名单与分组支持完整导入导出，每次抽取都有历史记录可复盘，结果可语音播报，并支持通过 IPC / URL 被脚本或外部工具调用。安全与数据方面提供密码、TOTP、USB 等多重验证，以及备份与恢复。v3.0.0 起新增插件系统与插件市场、Omni TTS 语音（可接 OpenAI、小米 MiMo 等，支持音色克隆）以及倒计时 / 秒表 / 时钟计时器；v3.1.5 起插件能力进一步扩展，并支持接入自部署集控；v3.2.0 进一步加入编排模式、随机数模式、简洁模式、全屏与浮窗通知渠道、独立计时器、数据位置可迁移，以及可被外部程序调用的集成 SDK。",
   "descriptionEn": "SecRandom is a fair random picker based on dynamic weights, designed for classroom roll call, drawing and grouping. Developed and open-sourced by SECTL (GPL-3.0), it supports picking by roster range, group, gender or count; provides pool and roster modes; and offers a floating quick-pick window that barely interrupts class. Classrooms with cameras can optionally use face-based picking. Rosters and groups can be imported and exported, every draw is logged, results can be spoken, and external scripts can call it via IPC or URL. Security features include password, TOTP and USB verification, plus backup and restore. v3.0.0 added a plugin system and marketplace, Omni TTS (OpenAI, Xiaomi MiMo and others, with voice cloning) and countdown/stopwatch/clock timers; v3.1.5 expands plugins and supports self-hosted control; v3.2.0 adds a choreography mode, random-number mode, a minimal mode, full-screen and floating notification channels, a standalone timer, relocatable data storage, and an integration SDK for external programs.",
+  "descriptionTw": "SecRandom 是一款基於「動態權重」的公平隨機抽取工具，專門面向課堂點名、抽籤、分組等場景，由 SECTL 開發並開源（GPL-3.0）。它支援按名單範圍、小組、性別、人數進行點名，提供「獎池」和「名單」兩種抽籤模式，還有懸浮窗「閃抽」讓抽取幾乎不打斷課堂節奏；攝像頭就緒的教室還可以開啟可選的人臉抽取。名單與分組支援完整匯入匯出，每次抽取都有歷史記錄可復盤，結果可語音播報，並支援通過 IPC / URL 被指令碼或外部工具呼叫。安全與資料方面提供密碼、TOTP、USB 等多重驗證，以及備份與恢復。v3.0.0 起新增外掛系統與外掛市場、Omni TTS 語音（可接 OpenAI、小米 MiMo 等，支援音色克隆）以及倒計時 / 秒錶 / 時鐘計時器；v3.1.5 起外掛能力進一步擴充套件，並支援接入自部署集控；v3.2.0 進一步加入編排模式、隨機數模式、簡潔模式、全屏與浮窗通知渠道、獨立計時器、資料位置可遷移，以及可被外部程式呼叫的整合 SDK。",
   "version": "v3.2.0",
   "size": "90 MB ~ 254 MB（视平台）",
+  "sizeTw": "90 MB ~ 254 MB（視平臺）",
   "system": "Windows 10/11（x86 / x64 / ARM64）、Linux、macOS、Android、iOS",
   "systemEn": "Windows 10/11 (x86 / x64 / ARM64), Linux, macOS, Android, iOS",
   "platforms": [
@@ -24,6 +27,7 @@
   "license": "GPL-3.0",
   "notice": "当前提供的是 v3.2.0 正式版（2026-11-22 发布，可直接用于日常教学等正式场景）。下载链接走 SECTL 官方 GitHub 加速通道（ghproxy.sectl.top），国内下载更快，文件与 GitHub 官方发布完全一致，可对照下方 SHA512 校验。",
   "noticeEn": "This is the v3.2.0 stable release (published 2026-11-22), suitable for everyday teaching. Downloads use SECTL's official GitHub acceleration endpoint (ghproxy.sectl.top) for faster access in China; files are identical to the official GitHub release and can be checked against the SHA512 below.",
+  "noticeTw": "當前提供的是 v3.2.0 正式版（2026-11-22 釋出，可直接用於日常教學等正式場景）。下載連結走 SECTL 官方 GitHub 加速通道（ghproxy.sectl.top），國內下載更快，檔案與 GitHub 官方釋出完全一致，可對照下方 SHA512 校驗。",
   "downloads": [
     {
       "platform": "Windows x64 安装版",
@@ -32,7 +36,9 @@
       "hash": "27E138B7879A209B938467CC70B10D0562080F0BED6A391A1D8B3A267F4E2EBE095A9B7AE470D15DB767E2EBF8F3106664DA5A2CB512BA76B208AFF3C1186A91",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-setup.exe",
       "platformEn": "Windows x64 Installer",
-      "noteEn": "Mainstream 64-bit systems — recommended"
+      "platformTw": "Windows x64 安裝版",
+      "noteEn": "Mainstream 64-bit systems — recommended",
+      "noteTw": "主流 64 位系統，推薦下載這個"
     },
     {
       "platform": "Windows x64 便携版（完整）",
@@ -41,7 +47,9 @@
       "hash": "EB057CDBA200EBEBB4B6D846075CE6C5A1157961142D439F17E6FAD69105AAC8218A1733BA17E7FC2267B26DF743988E92DE63DCBFD7589E975A257FABFE4106",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-portable-full.zip",
       "platformEn": "Windows x64 Portable (full)",
-      "noteEn": "No installation needed, unzip and run; bundles runtime, a bit larger"
+      "platformTw": "Windows x64 便攜版（完整）",
+      "noteEn": "No installation needed, unzip and run; bundles runtime, a bit larger",
+      "noteTw": "免安裝，解壓即用；自帶執行時，體積大一些"
     },
     {
       "platform": "Windows x64 便携版（轻量）",
@@ -50,7 +58,9 @@
       "hash": "2C983CFF6D64B6BD3534BFD6A539636DE6F883899058F307EC79D7D22EA74BC51199D6ACBA283B4E0492F92D831A3D841814C63C805D504F6D7987144667CF7E",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x64-portable-light.zip",
       "platformEn": "Windows x64 Portable (light)",
-      "noteEn": "No installation, small; requires .NET runtime on the system"
+      "platformTw": "Windows x64 便攜版（輕量）",
+      "noteEn": "No installation, small; requires .NET runtime on the system",
+      "noteTw": "免安裝，體積小；需系統已裝 .NET 執行時"
     },
     {
       "platform": "Windows x86 安装版",
@@ -59,7 +69,9 @@
       "hash": "F1EDAFF3467F01DF62DC03AF2FF2F89E828D7D46FE83F3F25658029AD4722CCDE6BC6D776C70BF4194DBD9E5889E0F69573FF81CE2814E4AF71E6B29BE051C15",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-x86-setup.exe",
       "platformEn": "Windows x86 Installer",
-      "noteEn": "For older 32-bit systems"
+      "platformTw": "Windows x86 安裝版",
+      "noteEn": "For older 32-bit systems",
+      "noteTw": "適用於老舊 32 位系統"
     },
     {
       "platform": "Windows ARM64 安装版",
@@ -68,7 +80,9 @@
       "hash": "31568A99147CAE4F622F3D2E305661EBC8AB3B8D114F8AE52FCAC9B0FFEA5FE9F006D96937DD0985A7C21E3C6207C42D6A33D448DA5007DD55DD6E032936995B",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-win-arm64-setup.exe",
       "platformEn": "Windows ARM64 Installer",
-      "noteEn": "For Windows on ARM devices"
+      "platformTw": "Windows ARM64 安裝版",
+      "noteEn": "For Windows on ARM devices",
+      "noteTw": "適用於 Windows on ARM 裝置"
     },
     {
       "platform": "Linux x64（.deb）",
@@ -77,7 +91,8 @@
       "hash": "36CDCE58047C0BBAE1A12DE544B603481014649BAFCF7FB1B791F1D2D91C64356E86D067EC62FDF8B44BCE75463200B24E9253650488538AA5C8CD70484AA192",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-linux-x64.deb",
       "platformEn": "Linux x64（.deb）",
-      "noteEn": "Debian / Ubuntu, etc.; double-click to install"
+      "noteEn": "Debian / Ubuntu, etc.; double-click to install",
+      "noteTw": "Debian / Ubuntu 等，雙擊安裝"
     },
     {
       "platform": "Linux ARM64（.deb）",
@@ -86,7 +101,8 @@
       "hash": "5642E30D05DE5BFDF45D17724AE67B6AF79C959B4E738205607337D8451B6791BEDBF60A3EE96E6F95C4FEE85398FF086457638825338B90FD31EDF0220CA31D",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-linux-arm64.deb",
       "platformEn": "Linux ARM64（.deb）",
-      "noteEn": "Debian / Ubuntu ARM devices"
+      "noteEn": "Debian / Ubuntu ARM devices",
+      "noteTw": "Debian / Ubuntu 等 ARM 裝置"
     },
     {
       "platform": "macOS（Apple 芯片）",
@@ -95,7 +111,9 @@
       "hash": "5F64A77362542CED5C10177868774563A46491143C920DF193AD0123227D56FDD6808DC63BC771389C5B4C227ECD57222DE8C9FEFD4580A742F5AA10003E3AF7",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-osx-arm64.app.zip",
       "platformEn": "macOS (Apple silicon)",
-      "noteEn": "M-series chips; extract and drag into Applications"
+      "platformTw": "macOS（Apple 晶片）",
+      "noteEn": "M-series chips; extract and drag into Applications",
+      "noteTw": "M 系列晶片；解壓後拖入「應用程式」"
     },
     {
       "platform": "macOS（Intel）",
@@ -104,7 +122,8 @@
       "hash": "A6683943DA76EDB9017ECE664D9988503ECCBC4280E5307FC8C699ADA655AD8B889EFE4DB1511FBDD063BA592708F126D487886DDFF219CC7930784F32D602DB",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-osx-x64.app.zip",
       "platformEn": "macOS（Intel）",
-      "noteEn": "Intel chips; extract and drag into Applications"
+      "noteEn": "Intel chips; extract and drag into Applications",
+      "noteTw": "Intel 晶片；解壓後拖入「應用程式」"
     },
     {
       "platform": "Android ARM64",
@@ -113,7 +132,8 @@
       "hash": "69F6AB65FA059D078A9AE1349FD81B84B438239C37407A7B824A03F1F56160C374B872C0C4F8CB250B373CD7A1E50D9A5430A89E2A230E76731FF00A73371D77",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-android-arm64.apk",
       "platformEn": "Android ARM64",
-      "noteEn": "Android phone / tablet (APK)"
+      "noteEn": "Android phone / tablet (APK)",
+      "noteTw": "安卓手機 / 平板（APK 安裝包）"
     },
     {
       "platform": "Android x64",
@@ -122,14 +142,17 @@
       "hash": "0756CA91D23E94F5FAEC2AEBF8BDC7ED21E67FE4B4E8431C023DA916A4CAC81CE9E3DEBA14FF5D07D3B51481154D949560983FD943D67B6D7F4724BD77E6FA9A",
       "url": "https://ghproxy.sectl.top/https://github.com/SECTL/SecRandom/releases/download/v3.2.0/SecRandom-v3.2.0-android-x64.apk",
       "platformEn": "Android x64",
-      "noteEn": "Android emulator / x86 devices (APK)"
+      "noteEn": "Android emulator / x86 devices (APK)",
+      "noteTw": "安卓模擬器 / x86 裝置（APK 安裝包）"
     },
     {
       "platform": "全部平台 / 更多版本",
       "note": "网页：GitHub Releases（含 iOS、便携轻量版等全部文件）",
       "url": "https://github.com/SECTL/SecRandom/releases/tag/v3.2.0",
       "platformEn": "All platforms / more versions",
-      "noteEn": "Web: GitHub Releases (includes iOS, portable lightweight builds and all files)"
+      "platformTw": "全部平臺 / 更多版本",
+      "noteEn": "Web: GitHub Releases (includes iOS, portable lightweight builds and all files)",
+      "noteTw": "網頁：GitHub Releases（含 iOS、便攜輕量版等全部檔案）"
     }
   ],
   "sort": 13,

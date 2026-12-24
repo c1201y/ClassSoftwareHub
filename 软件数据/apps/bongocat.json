@@ -5,8 +5,10 @@
   "category": "utility",
   "tagline": "🐱 跨平台互动桌宠，按键时小猫跟着一起敲",
   "taglineEn": "Cross-platform interactive desktop pet that types along with you",
+  "taglineTw": "🐱 跨平臺互動桌寵，按鍵時小貓跟著一起敲",
   "description": "BongoCat 是一款开源免费的跨平台互动桌面宠物：敲键盘、点鼠标时，屏幕上的小猫都会跟着一起动，可爱又轻量，给课堂电脑添一点趣味。",
   "descriptionEn": "BongoCat is a free, open-source interactive desktop pet: the cat on screen follows your keyboard and mouse, adding a bit of fun to classroom PCs while staying lightweight.",
+  "descriptionTw": "BongoCat 是一款開源免費的跨平臺互動桌面寵物：敲鍵盤、點滑鼠時，螢幕上的小貓都會跟著一起動，可愛又輕量，給課堂電腦添一點趣味。",
   "version": "v2.4.1",
   "system": "Windows / macOS",
   "platforms": [
@@ -24,6 +26,7 @@
       "size": "11 MB",
       "url": "https://github.com/ayangweb/BongoCat/releases/download/v2.4.1/BongoCat_2.4.1_x64.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "BongoCat_2.0.1_x64.exe"
     }
   ],

@@ -5,8 +5,10 @@
   "category": "utility",
   "tagline": "Keyboard & Mouse Stats for macOS/Windows",
   "taglineZh": "macOS / Windows 键盘与鼠标使用统计",
+  "taglineTw": "macOS / Windows 鍵盤與滑鼠使用統計",
   "description": "Keyboard & Mouse Stats for macOS/Windows",
   "descriptionZh": "统计 macOS 与 Windows 上的键盘、鼠标使用情况，界面简洁，可常驻后台记录输入数据。",
+  "descriptionTw": "統計 macOS 與 Windows 上的鍵盤、滑鼠使用情況，介面簡潔，可常駐後臺記錄輸入資料。",
   "version": "v1.58",
   "size": "",
   "system": "Windows / macOS",
@@ -34,6 +36,7 @@
       "size": "4.6 MB",
       "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats-Windows-1.58.zip",
       "platformEn": "Windows Archive",
+      "platformTw": "Windows 壓縮包",
       "noteEn": "KeyStats-Windows-1.54.zip"
     },
     {
@@ -42,6 +45,7 @@
       "size": "4.1 MB",
       "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats.dmg",
       "platformEn": "macOS (Disk image)",
+      "platformTw": "macOS（磁碟映像）",
       "noteEn": "KeyStats.dmg"
     },
     {
@@ -50,6 +54,7 @@
       "size": "3.7 MB",
       "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats.zip",
       "platformEn": "Other Archive",
+      "platformTw": "其他 壓縮包",
       "noteEn": "KeyStats.zip"
     }
   ],

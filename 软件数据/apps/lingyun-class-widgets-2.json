@@ -2,12 +2,15 @@
   "id": "lingyun-class-widgets-2",
   "name": "凌云班级组件 2",
   "nameEn": "Lingyun Class Widgets 2",
+  "nameTw": "凌雲班級元件 2",
   "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F12%2Fmxtuuex8-4cwgit-csh-icon-f3ecd90576f24cfc97713028346c8972.png",
   "category": "system",
   "tagline": "众多功能集为一体，适合在大屏电脑使用的班级组件",
   "taglineEn": "An all-in-one class widget suite designed for large-screen computers",
+  "taglineTw": "眾多功能集為一體，適合在大屏電腦使用的班級元件",
   "description": "凌云班级组件 2（目前已迭代至 2.1） 不只是一个简单的桌面课程表，而是一套覆盖 课前展示 — 课中授课 — 课后班级管理 全流程的轻量级桌面套件：\n\n现代桌面课表与信息中心：毛玻璃/透明课表卡片、时间线与上课倒计时、调课调休管理、值日生、考勤、今日作业、名言与液态玻璃时钟。\nAI 课表快速填充：复制内置提示词，将课表照片或表格发给任意 AI，几十秒生成标准 JSON 一键导入整周课表（查看教程）。\n全屏课堂白板：自然书法笔锋、局部切断橡皮擦（擦哪里断哪里）、大面积巴掌擦、2D/3D 几何图形、图元锁定防误擦、聚光灯与遮光幕布。\nOffice / WPS 零侵入 PPT 助手：放映 PPT 时自动弹出悬浮翻页胶囊与画笔批注，退出后再打开自动提示恢复上次阅读页码（查看教程）。\n丰富课堂教具：多槽位动效随机抽签（支持保底/纯随机模式）、计时器、摄像头视频展台、课堂分贝仪声音监测、一键黑屏模式。\n班级积分与宠物成长：课堂评价加减分、积分商店兑换、光荣榜与班级电子宠物养成（查看教程）。\n大屏双通道协同（Windows + Android）：专为教室“Android 大屏 + Windows OPS 内嵌电脑”双系统一体机打造，安卓端可在所有系统与信号源最顶层接管悬浮窗、白板与 PPT 遥控（查看教程）。\n教室防误触与进程守护：支持独立密码锁定设置/积分/退出程序，配合独立守护服务与置顶特权，防止学生误关或误操作。",
   "descriptionEn": "Lingyun Class Widgets 2 (currently at version 2.1) is more than a simple desktop timetable—it is a lightweight desktop suite covering the entire workflow of pre-class presentation, in-class teaching, and post-class management:\n\nModern desktop timetable and information center: frosted-glass/transparent timetable cards, timeline and class countdown, schedule adjustment and holiday management, duty roster, attendance, today's homework, quotes, and a liquid-glass clock.\nAI timetable quick fill: copy the built-in prompt, send a timetable photo or spreadsheet to any AI, and generate standard JSON in seconds to import a full week's timetable with one click (view tutorial).\nFull-screen classroom whiteboard: natural calligraphy brush strokes, partial-cut eraser (erases only where you touch), large palm eraser, 2D/3D geometric shapes, element locking to prevent accidental erasure, spotlight, and blackout curtain.\nNon-intrusive Office / WPS PPT assistant: automatically shows a floating page-turn capsule and pen annotations during PPT slideshows, and prompts to resume the last reading page when reopened after exiting (view tutorial).\nRich classroom teaching tools: multi-slot animated random draw (with guaranteed/pure random modes), timer, camera visualizer, classroom decibel sound monitor, and one-click black screen mode.\nClass points and pet growth: classroom evaluation points, points shop redemption, honor roll, and a class virtual pet (view tutorial).\nLarge-screen dual-channel collaboration (Windows + Android): built for classroom all-in-one machines with an \"Android large screen + embedded Windows OPS computer\" dual-system setup; the Android side can take over floating windows, the whiteboard, and PPT remote control on top of all systems and signal sources (view tutorial).\nClassroom accidental-touch prevention and process guard: supports a separate password to lock settings/points/exiting the program, combined with an independent guard service and topmost privileges to prevent students from accidentally closing or misoperating it.",
+  "descriptionTw": "凌雲班級元件 2（目前已迭代至 2.1） 不只是一個簡單的桌面課程表，而是一套覆蓋 課前展示 — 課中授課 — 課後班級管理 全流程的輕量級桌面套件：\n\n現代桌面課表與資訊中心：毛玻璃/透明課表卡片、時間線與上課倒計時、調課調休管理、值日生、考勤、今日作業、名言與液態玻璃時鐘。\nAI 課表快速填充：複製內建提示詞，將課表照片或表格發給任意 AI，幾十秒生成標準 JSON 一鍵匯入整週課表（檢視教程）。\n全屏課堂白板：自然書法筆鋒、區域性切斷橡皮擦（擦哪裡斷哪裡）、大面積巴掌擦、2D/3D 幾何圖形、圖元鎖定防誤擦、聚光燈與遮光幕布。\nOffice / WPS 零侵入 PPT 助手：放映 PPT 時自動彈出懸浮翻頁膠囊與畫筆批註，退出後再開啟自動提示恢復上次閱讀頁碼（檢視教程）。\n豐富課堂教具：多槽位動效隨機抽籤（支援保底/純隨機模式）、計時器、攝像頭影片展臺、課堂分貝儀聲音監測、一鍵黑屏模式。\n班級積分與寵物成長：課堂評價加減分、積分商店兌換、光榮榜與班級電子寵物養成（檢視教程）。\n大屏雙通道協同（Windows + Android）：專為教室“Android 大屏 + Windows OPS 內嵌電腦”雙系統一體機打造，安卓端可在所有系統與訊號源最頂層接管懸浮窗、白板與 PPT 遙控（檢視教程）。\n教室防誤觸與程序守護：支援獨立密碼鎖定設定/積分/退出程式，配合獨立守護服務與置頂特權，防止學生誤關或誤操作。",
   "version": "v2.1.35",
   "size": "53.4MB",
   "system": "Windows",
@@ -17,6 +20,7 @@
     {
       "platform": "Windows x64 安装版",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "note": "LingYun_Class_Widgets_2_x64_install_v2.1.35.exe",
       "size": "53.4 MB",
       "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets-2/releases/download/v2.1.35/LingYun_Class_Widgets_2_x64_install_v2.1.35.exe"
@@ -24,6 +28,7 @@
     {
       "platform": "Windows x86 安装版",
       "platformEn": "Windows x86 Installer",
+      "platformTw": "Windows x86 安裝版",
       "note": "LingYun_Class_Widgets_2_x86_install_v2.1.35.exe",
       "size": "51.8 MB",
       "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets-2/releases/download/v2.1.35/LingYun_Class_Widgets_2_x86_install_v2.1.35.exe"
@@ -32,6 +37,7 @@
   "sort": 99,
   "notice": "官网下载【https://www.yamikani.cn/download】",
   "noticeEn": "Official download [https://www.yamikani.cn/download]",
+  "noticeTw": "官網下載【https://www.yamikani.cn/download】",
   "platforms": [
     "windows"
   ],

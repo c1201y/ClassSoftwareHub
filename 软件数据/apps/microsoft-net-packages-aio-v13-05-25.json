@@ -5,8 +5,10 @@
   "category": "system",
   "tagline": "Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin镜像",
   "taglineEn": "Mirror of Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin",
+  "taglineTw": "Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin映象",
   "description": "Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin镜像",
   "descriptionEn": "Mirror of Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin.",
+  "descriptionTw": "Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin映象",
   "version": "v13.05.25",
   "size": "2.23GB",
   "system": "windows7-11",
@@ -24,7 +26,9 @@
       "size": "1000 MB",
       "url": "https://github.com/vgfbfbgbgf/Microsoft.Net.Packages.AIO.v13.05.25/releases/download/MicrosofL.Net.Packages.AJO.v13.05.25/Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin.7z.001",
       "platformEn": "Part 1 archive",
-      "noteEn": "Download all the archives below into one folder and extract the .001 archive"
+      "platformTw": "第1個壓縮包",
+      "noteEn": "Download all the archives below into one folder and extract the .001 archive",
+      "noteTw": "把以下所有壓縮包全部下載一個目錄，對.001壓縮包解壓即可"
     },
     {
       "platform": "第2个",
@@ -32,6 +36,7 @@
       "size": "1000 MB",
       "url": "https://github.com/vgfbfbgbgf/Microsoft.Net.Packages.AIO.v13.05.25/releases/download/MicrosofL.Net.Packages.AJO.v13.05.25/Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin.7z.002",
       "platformEn": "Part 2",
+      "platformTw": "第2個",
       "noteEn": "Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin.7z.002"
     },
     {
@@ -40,6 +45,7 @@
       "size": "291 MB",
       "url": "https://github.com/vgfbfbgbgf/Microsoft.Net.Packages.AIO.v13.05.25/releases/download/MicrosofL.Net.Packages.AJO.v13.05.25/Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin.7z.003",
       "platformEn": "Part 3",
+      "platformTw": "第3個",
       "noteEn": "Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin.7z.003"
     }
   ],

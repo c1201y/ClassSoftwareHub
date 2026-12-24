@@ -5,8 +5,10 @@
   "category": "system",
   "tagline": "Python",
   "taglineZh": "Python 语言",
+  "taglineTw": "Python 語言",
   "description": "伟大的python，无需多言",
   "descriptionEn": "The great Python — no introduction needed.",
+  "descriptionTw": "偉大的python，無需多言",
   "version": "",
   "size": "",
   "system": "Windows / macOS / Linux",
@@ -22,8 +24,10 @@
     {
       "platform": "无平台限制",
       "size": "视版本变化",
+      "sizeTw": "視版本變化",
       "url": "https://www.python.org/downloads/",
-      "platformEn": "No platform restriction"
+      "platformEn": "No platform restriction",
+      "platformTw": "無平臺限制"
     }
   ],
   "sort": 80,

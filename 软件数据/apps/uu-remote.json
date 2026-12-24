@@ -2,14 +2,18 @@
   "id": "uu-remote",
   "name": "UU 远程（网易）",
   "nameEn": "UU Remote (NetEase)",
+  "nameTw": "UU 遠端（網易）",
   "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBXLW6UXVgyMcBgDjRrbSmRx2YaFESoVn9cNxtclJttNF.5qlZCqvoOZ7fvZu9MWBCFvjbxgtBX0rAW22W5XVjlI-&format=source",
   "category": "network",
   "tagline": "网易免费远程控制软件，4K/144 帧、超低延迟",
   "taglineEn": "Free remote control from NetEase with 4K/144 fps and ultra-low latency",
+  "taglineTw": "網易免費遠端控制軟體，4K/144 幀、超低延遲",
   "description": "UU 远程是网易出品的免费远程控制软件，自研传输协议，主打低延迟高画质（支持 4K / 144 帧），可远程控制电脑、手机远控电脑、手机远控手机，也支持机身文件互传与手柄直连。和 ToDesk 类似，适合电教远程协助维护教室电脑。目前个人使用免费。",
   "descriptionEn": "UU Remote is NetEase's free remote control software with a proprietary transport protocol focused on low latency and high image quality (up to 4K/144 fps). It supports PC control, phone-to-PC and phone-to-phone control, file transfer and direct gamepad connection. Like ToDesk, it is useful for remotely maintaining classroom PCs. Personal use is currently free.",
+  "descriptionTw": "UU 遠端是網易出品的免費遠端控制軟體，自研傳輸協議，主打低延遲高畫質（支援 4K / 144 幀），可遠端控制電腦、手機遠控電腦、手機遠控手機，也支援機身檔案互傳與手柄直連。和 ToDesk 類似，適合電教遠端協助維護教室電腦。目前個人使用免費。",
   "version": "4.49.0.6162",
   "size": "约 40 MB",
+  "sizeTw": "約 40 MB",
   "system": "Windows / macOS / Android / iOS",
   "systemEn": "Windows / macOS / Android / iOS",
   "platforms": [
@@ -22,24 +26,31 @@
   "store": "https://apps.microsoft.com/detail/xpfg34g49rcsft",
   "author": "网易",
   "authorEn": "NetEase",
+  "authorTw": "網易",
   "downloads": [
     {
       "platform": "Windows 安装包",
       "note": "推荐；网易官方下载接口，点了直接下最新版安装包",
       "size": "约 40 MB",
+      "sizeTw": "約 40 MB",
       "kind": "file",
       "url": "https://api.nrd.nie.163.com/api/v1/release/dl/1?channel=gwqd",
       "platformEn": "Windows Installer",
-      "noteEn": "Recommended; official NetEase download endpoint that directly fetches the latest installer"
+      "platformTw": "Windows 安裝包",
+      "noteEn": "Recommended; official NetEase download endpoint that directly fetches the latest installer",
+      "noteTw": "推薦；網易官方下載介面，點了直接下最新版安裝包"
     },
     {
       "platform": "官网下载页",
       "note": "还有 macOS / 手机端下载",
       "size": "网页",
+      "sizeTw": "網頁",
       "kind": "page",
       "url": "https://uuyc.163.com/download/",
       "platformEn": "Official download page",
-      "noteEn": "Also available for macOS / mobile"
+      "platformTw": "官網下載頁",
+      "noteEn": "Also available for macOS / mobile",
+      "noteTw": "還有 macOS / 手機端下載"
     }
   ],
   "sort": 75,

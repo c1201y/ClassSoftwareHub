@@ -5,10 +5,14 @@
   "category": "office",
   "tagline": "微软官方浏览器（附企业版 MSI 离线包）",
   "taglineEn": "Microsoft's browser (enterprise MSI offline packages included)",
+  "taglineTw": "微軟官方瀏覽器（附企業版 MSI 離線包）",
   "description": "Microsoft Edge 是基于 Chromium 的现代化浏览器，与 Windows 系统深度集成，支持扩展、集锦、垂直标签页、朗读等功能，装完即用、无需额外配置。这里提供两种装法：企业版 MSI 离线安装包（x64 / x86），地址由微软官方固定维护、始终指向最新版，适合教室大屏批量部署或给没有网络的机器安装；机器能联网的话，也可以直接走 Microsoft Store 安装。",
   "descriptionEn": "Microsoft Edge is a modern Chromium-based browser deeply integrated with Windows, supporting extensions, Collections, vertical tabs and Read Aloud, ready out of the box. Two installation paths are provided: enterprise MSI offline installers (x64 / x86) maintained at fixed Microsoft URLs that always point to the latest version, suitable for batch deployment or offline PCs; or Microsoft Store on machines with internet access.",
+  "descriptionTw": "Microsoft Edge 是基於 Chromium 的現代化瀏覽器，與 Windows 系統深度整合，支援擴充套件、集錦、垂直標籤頁、朗讀等功能，裝完即用、無需額外配置。這裡提供兩種裝法：企業版 MSI 離線安裝包（x64 / x86），地址由微軟官方固定維護、始終指向最新版，適合教室大屏批次部署或給沒有網路的機器安裝；機器能聯網的話，也可以直接走 Microsoft Store 安裝。",
   "version": "跟随官网",
+  "versionTw": "跟隨官網",
   "size": "约 203 MB（x64 离线包）",
+  "sizeTw": "約 203 MB（x64 離線包）",
   "system": "Windows 7 ~ 11、macOS、Linux",
   "systemEn": "Windows 7 ~ 11, macOS, Linux",
   "platforms": [
@@ -23,24 +27,31 @@
       "platform": "Windows x64 离线安装包（MSI）",
       "note": "企业版离线包，适合教室大屏批量部署或没网的机器；微软官方固定地址，始终指向最新版",
       "size": "约 203 MB",
+      "sizeTw": "約 203 MB",
       "kind": "file",
       "url": "https://go.microsoft.com/fwlink/?linkid=2093437",
       "platformEn": "Windows x64 offline installer (MSI)",
-      "noteEn": "Enterprise offline package for bulk deployment on classroom displays or offline machines; a fixed Microsoft official address that always points to the latest build"
+      "platformTw": "Windows x64 離線安裝包（MSI）",
+      "noteEn": "Enterprise offline package for bulk deployment on classroom displays or offline machines; a fixed Microsoft official address that always points to the latest build",
+      "noteTw": "企業版離線包，適合教室大屏批次部署或沒網的機器；微軟官方固定地址，始終指向最新版"
     },
     {
       "platform": "Windows x86 离线安装包（MSI）",
       "note": "32 位系统 / 老机器用",
       "size": "约 180 MB",
+      "sizeTw": "約 180 MB",
       "kind": "file",
       "url": "https://go.microsoft.com/fwlink/?linkid=2093505",
       "platformEn": "Windows x86 offline installer (MSI)",
-      "noteEn": "For 32-bit systems / older machines"
+      "platformTw": "Windows x86 離線安裝包（MSI）",
+      "noteEn": "For 32-bit systems / older machines",
+      "noteTw": "32 位系統 / 老機器用"
     },
     {
       "platform": "通过 Microsoft Store 下载",
       "url": "https://apps.microsoft.com/detail/xpfftq037jwmhs?gl=CN&hl=zh-CN",
-      "platformEn": "Download via Microsoft Store"
+      "platformEn": "Download via Microsoft Store",
+      "platformTw": "通過 Microsoft Store 下載"
     }
   ],
   "sort": 42,

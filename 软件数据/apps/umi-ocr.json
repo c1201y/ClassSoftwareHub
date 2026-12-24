@@ -5,9 +5,11 @@
   "category": "utility",
   "tagline": "OCR software, free and offline.…",
   "taglineZh": "免费离线 OCR 文字识别",
+  "taglineTw": "免費離線 OCR 文字識別",
   "taglineEn": "Free offline OCR software",
   "description": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
   "descriptionZh": "开源、免费的离线 OCR 软件。支持截屏与批量导入图片、PDF 文档识别，可排除水印 / 页眉页脚，也能扫描或生成二维码，内置多国语言库。",
+  "descriptionTw": "開源、免費的離線 OCR 軟體。支援截圖與批次匯入圖片、PDF 文件識別，可排除水印 / 頁首頁尾，也能掃描或生成二維碼，內建多國語言庫。",
   "descriptionEn": "Free, open-source, offline OCR software. It supports screenshots and batch image import, PDF recognition, watermark/header/footer exclusion, and scanning or generating QR codes. Multilingual libraries are included.",
   "version": "v2.1.5",
   "system": "Windows / Linux",
@@ -33,6 +35,7 @@
       "size": "128 MB",
       "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v2.1.5/Umi-OCR_Paddle_v2.1.5.7z.exe",
       "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版",
       "noteEn": "Umi-OCR_Paddle_v2.1.5.7z.exe"
     },
     {
@@ -41,6 +44,7 @@
       "size": "98.6 MB",
       "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v2.1.5/Umi-OCR_Rapid_v2.1.5.7z.exe",
       "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版",
       "noteEn": "Umi-OCR_Rapid_v2.1.5.7z.exe"
     }
   ],

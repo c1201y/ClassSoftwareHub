@@ -5,8 +5,10 @@
   "category": "system",
   "tagline": "一款主要清理磁盘的工具",
   "taglineEn": "A disk cleanup utility",
+  "taglineTw": "一款主要清理磁碟的工具",
   "description": "该软件主要可以清理磁盘、旧驱动，系统瘦身（通过关闭休眠等实现），同时还可以清理失效的右键菜单项和此电脑中的第三方外壳图标。而且安全系数较高，清理时不易造成损坏。有安装版、便携版、离线安装版等。",
   "descriptionEn": "Light-C cleans disks and old drivers, slims down the system (for example by disabling hibernation), and removes broken context-menu entries and third-party shell icons in This PC. It is designed to be safe and unlikely to damage the system. Installer, portable and offline editions are available.",
+  "descriptionTw": "該軟體主要可以清理磁碟、舊驅動，系統瘦身（通過關閉休眠等實現），同時還可以清理失效的右鍵選單項和此電腦中的第三方外殼圖示。而且安全係數較高，清理時不易造成損壞。有安裝版、便攜版、離線安裝版等。",
   "version": "v2.19.5",
   "size": "20~25MB",
   "system": "Windows",
@@ -18,6 +20,7 @@
   "author": "Chunyu33",
   "license": "Source Available（非开源）",
   "licenseEn": "Source Available (not open source)",
+  "licenseTw": "Source Available（非開源）",
   "downloads": [
     {
       "platform": "Windows x64 安装版",
@@ -25,6 +28,7 @@
       "size": "5.8 MB",
       "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.5/LightC_2.19.5_x64-setup.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "LightC_2.16.11_x64-setup.exe"
     },
     {
@@ -33,6 +37,7 @@
       "size": "7.8 MB",
       "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.5/LightC_portable_x64_v2.19.5.zip",
       "platformEn": "Other x64 Portable",
+      "platformTw": "其他 x64 便攜版",
       "noteEn": "LightC_portable_x64_v2.16.11.zip"
     },
     {
@@ -41,7 +46,9 @@
       "size": "291 MB",
       "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.5/LightC_webview2_offline_x64_v2.19.5.exe",
       "platformEn": "Windows x64 offline installer",
-      "noteEn": "LightC_webview2_offline_x64_v2.16.11.exe (installable offline)"
+      "platformTw": "Windows x64 離線安裝版",
+      "noteEn": "LightC_webview2_offline_x64_v2.16.11.exe (installable offline)",
+      "noteTw": "LightC_webview2_offline_x64_v2.16.11.exe（可在離線時安裝）"
     }
   ],
   "sort": 67,

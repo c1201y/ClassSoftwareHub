@@ -1,14 +1,14 @@
 {
   "version": 1,
   "iconSync": {
-    "runId": "51607553300",
+    "runId": "51609322996",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "push",
-    "sha": "26df321",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51607553300",
-    "startedAt": "2026-12-24T14:45:18.163Z",
-    "finishedAt": "2026-12-24T14:45:20.042Z",
-    "durationMs": 1879,
+    "sha": "e00abe7",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51609322996",
+    "startedAt": "2026-12-24T14:55:55.865Z",
+    "finishedAt": "2026-12-24T14:55:57.747Z",
+    "durationMs": 1882,
     "ok": false,
     "scanned": 155,
     "changed": 0,
@@ -24,16 +24,16 @@
     ],
     "items": []
   },
-  "updatedAt": "2026-12-24T14:45:20.126Z",
+  "updatedAt": "2026-12-24T14:55:57.860Z",
   "translate": {
-    "runId": "51607553300",
+    "runId": "51609322996",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "push",
-    "sha": "26df321",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51607553300",
-    "startedAt": "2026-12-24T14:45:20.117Z",
-    "finishedAt": "2026-12-24T14:45:20.126Z",
-    "durationMs": 9,
+    "sha": "e00abe7",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51609322996",
+    "startedAt": "2026-12-24T14:55:57.800Z",
+    "finishedAt": "2026-12-24T14:55:57.860Z",
+    "durationMs": 60,
     "status": "ok",
     "ok": true,
     "reason": "全部软件双语言文字段已齐全，无需调用 API",
@@ -44,27 +44,2494 @@
       "requests": 0,
       "succeeded": 0,
       "failures": 0,
+      "truncations": 0,
       "retries": 0,
       "promptTokens": 0,
       "completionTokens": 0,
       "totalTokens": 0,
       "batches": 0,
+      "splitBatches": 0,
       "failedBatches": 0
     },
     "scannedApps": 155,
     "neededApps": 0,
     "neededFields": 0,
-    "updatedApps": 0,
+    "updatedApps": 155,
     "updatedFields": 0,
     "sameFields": 0,
     "skippedFields": 0,
     "failedFields": 0,
+    "twUpdatedApps": 155,
+    "twUpdatedFields": 883,
+    "twRemovedFields": 0,
     "pendingApps": 0,
     "pendingFields": 0,
     "pendingSample": [],
-    "items": [],
+    "items": [
+      {
+        "app": "360-jijiuxiang",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "360-safe-guard-speed",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.0.sizeTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "360-speed-browser",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "7-zip",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "9wzdncrfjbmp",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "asklink",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "azusa-player-mobile",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bandizip-6-29",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.0.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bbplayer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bili23-downloader",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "systemTw",
+          "sizeTw",
+          "downloads.3.platformTw",
+          "downloads.5.platformTw",
+          "downloads.8.platformTw",
+          "downloads.9.platformTw",
+          "downloads.10.platformTw",
+          "downloads.11.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bilibilidownloader",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw",
+          "downloads.4.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bongocat",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "centbrowser",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "cheeseschedule",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "chrome",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.0.sizeTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.1.sizeTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.2.sizeTw",
+          "downloads.3.platformTw",
+          "downloads.3.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "chromium-for-windows-7-rework",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "class-optimizer",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "class-tools",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classisland-17",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classisland-innosetup",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classisland",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.noteTw",
+          "downloads.3.noteTw",
+          "downloads.4.platformTw",
+          "downloads.4.noteTw",
+          "downloads.5.noteTw",
+          "downloads.8.platformTw",
+          "downloads.9.platformTw",
+          "downloads.10.platformTw",
+          "downloads.11.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classtools",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classtopland",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classwidgets2",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "contextmenumanager",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "countboard",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "countdowncontrol",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "crystaldiskinfo",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "dingtalk",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "directx-repair",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.3.platformTw",
+          "downloads.3.noteTw",
+          "downloads.3.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "diskgenius",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.1.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "dism-gui",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "versionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "download",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "dreamscene2",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "driver-ceo",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "systemTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.1.sizeTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.2.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "dsh-desktop",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "easiauto",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "easy-pdf",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "everything",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "fastgithub",
+        "status": "updated",
+        "updated": [
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "filetypesman",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "firefox",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.1.sizeTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.2.sizeTw",
+          "downloads.3.platformTw",
+          "downloads.3.noteTw",
+          "downloads.3.sizeTw",
+          "downloads.4.platformTw",
+          "downloads.4.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "fluentview",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "geek-uninstaller",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "geogebra",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "systemTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.2.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "gomplayer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "gopeed",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "heysafex",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "sizeTw",
+          "downloads.0.noteTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "hibit-uninstaller",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "hikayxingz",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "systemTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "honghesendsetup",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "honghetoupingjieshouduan",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "systemTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "huorong-security",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "icc-ce",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "idm",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "imageglass",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "sizeTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw",
+          "downloads.5.platformTw",
+          "downloads.6.platformTw",
+          "downloads.8.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "inkeys",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.noteTw",
+          "downloads.1.noteTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "iobitunlockerayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "keystats",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "klite",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.3.platformTw",
+          "downloads.4.platformTw",
+          "downloads.4.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "komi-store",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "light-c",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "licenseTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lingyun-class-widgets-2",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lingyun-class-widgets",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lively",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "localsend",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.2.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "locktime",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "luminalium",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lx-ikun-music-sources",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lx-music-desktop",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lx-music-mobile",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "maxhub-whiteboard",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "authorTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "memreduct",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "mica",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "microsoft-edge",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "versionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.0.sizeTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.1.sizeTw",
+          "downloads.2.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "microsoft-net-packages-aio-v13-05-25",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "msime-windows",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "mt",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "musicfree",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "mycomputermanager",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "nanazip",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "nexadesk-free-end",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "nexbox",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "notepad-plus-plus",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "officetoolplus",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "peazip",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "pixlens",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "potplayer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.0.noteTw",
+          "downloads.0.sizeTw",
+          "downloads.1.noteTw",
+          "downloads.1.sizeTw",
+          "downloads.2.noteTw",
+          "downloads.2.sizeTw",
+          "downloads.3.platformTw",
+          "downloads.3.noteTw",
+          "downloads.3.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "powertoys",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.2.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "ppt-touch-assist",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "pulse",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "pyas",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "python",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "qq-music",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "qq",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "rammap",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "rustdesk",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "screenbox",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seal",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "secrandom",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.3.platformTw",
+          "downloads.3.noteTw",
+          "downloads.4.platformTw",
+          "downloads.4.noteTw",
+          "downloads.5.noteTw",
+          "downloads.6.noteTw",
+          "downloads.7.platformTw",
+          "downloads.7.noteTw",
+          "downloads.8.noteTw",
+          "downloads.9.noteTw",
+          "downloads.10.noteTw",
+          "downloads.11.platformTw",
+          "downloads.11.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "secscore",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.noteTw",
+          "downloads.3.noteTw",
+          "downloads.4.noteTw",
+          "downloads.6.noteTw",
+          "downloads.7.platformTw",
+          "downloads.7.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seevvo-auto-login",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seewo-assistant",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seewo-custom-start",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seewoxzqayxibgz",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "shiguangschedule",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw",
+          "downloads.4.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "shiroha-quiz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "snipaste",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "spacesniffer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "sizeTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "starpie",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "sumatra-pdf",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw",
+          "downloads.4.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "supermium",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "sxsrfayxingz",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw",
+          "downloads.0.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "temurin17-binaries",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "tencent-meeting",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "timecontrol",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "todesk",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "authorTw",
+          "versionTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.0.sizeTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.1.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "toolsgcp",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "touchglide",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "translucenttbayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "tubatoolbox",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.3.platformTw",
+          "downloads.3.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "umi-ocr",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "usefulcontrol",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "uu-remote",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.0.sizeTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.1.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "vcredist-aio",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "vcredist",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "viewpdf",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "sizeTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "violet-toolbox",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "virus-detector",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "vlc",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw",
+          "downloads.2.platformTw",
+          "downloads.2.noteTw",
+          "downloads.2.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "watttoolkit",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wechat-input",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wechat",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wiliwili",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "win11-easysetup",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.noteTw",
+          "downloads.1.noteTw",
+          "downloads.2.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "windhawk",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "winlauncher",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "winmemorycleaner",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw",
+          "downloads.1.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "winrar",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wintips",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wisediskceaner-woij",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wps-edu-exam-edition",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wps",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wps2019ayxingz",
+        "status": "updated",
+        "updated": [
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wxxpayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wyyyyayxingz",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "systemTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xiwopinke",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xpddvc6xtqqkmm",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.platformTw",
+          "downloads.1.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xpfp7f8rl7mb1w",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xrkayxingz",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.sizeTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xwbb5",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xwgjayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "noticeTw",
+          "systemTw",
+          "authorTw",
+          "downloads.0.platformTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw",
+          "downloads.3.platformTw",
+          "downloads.4.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xwspztayxingz",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "authorTw",
+          "sizeTw",
+          "downloads.0.platformTw",
+          "downloads.0.noteTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "yjxzsayxingz",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw",
+          "systemTw",
+          "authorTw",
+          "downloads.0.platformTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "yunx",
+        "status": "updated",
+        "updated": [
+          "nameTw",
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      }
+    ],
     "dryRun": false,
     "history": [
+      {
+        "runId": "51609322996",
+        "workflow": "部署站点（GitHub Pages）",
+        "trigger": "push",
+        "sha": "e00abe7",
+        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51609322996",
+        "startedAt": "2026-12-24T14:55:57.800Z",
+        "finishedAt": "2026-12-24T14:55:57.860Z",
+        "durationMs": 60,
+        "status": "ok",
+        "ok": true,
+        "reason": "全部软件双语言文字段已齐全，无需调用 API",
+        "scannedApps": 155,
+        "neededApps": 0,
+        "neededFields": 0,
+        "updatedApps": 155,
+        "updatedFields": 0,
+        "failedFields": 0,
+        "skippedFields": 0,
+        "twUpdatedFields": 883,
+        "twRemovedFields": 0,
+        "pendingApps": 0,
+        "pendingFields": 0,
+        "apiRequests": 0,
+        "apiFailures": 0,
+        "apiRetries": 0,
+        "totalTokens": 0
+      },
       {
         "runId": "51607553300",
         "workflow": "部署站点（GitHub Pages）",
@@ -350,32 +2817,6 @@
         "apiFailures": 0,
         "apiRetries": 0,
         "totalTokens": 0
-      },
-      {
-        "runId": "51312846864",
-        "workflow": "部署站点（GitHub Pages）",
-        "trigger": "push",
-        "sha": "abc1e9d",
-        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51312846864",
-        "startedAt": "2026-12-23T10:45:53.170Z",
-        "finishedAt": "2026-12-23T10:45:54.133Z",
-        "durationMs": 963,
-        "status": "ok",
-        "ok": true,
-        "reason": "中英互译已自动完成",
-        "scannedApps": 155,
-        "neededApps": 1,
-        "neededFields": 4,
-        "updatedApps": 1,
-        "updatedFields": 4,
-        "failedFields": 0,
-        "skippedFields": 0,
-        "pendingApps": 0,
-        "pendingFields": 0,
-        "apiRequests": 1,
-        "apiFailures": 0,
-        "apiRetries": 0,
-        "totalTokens": 528
       }
     ]
   }

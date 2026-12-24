@@ -2,12 +2,15 @@
   "id": "qq-music",
   "name": "QQ音乐",
   "nameEn": "QQ Music",
+  "nameTw": "QQ音樂",
   "icon": "https://bee-reg-ab.imagency.cn/mr/6874/26/6ac4a93c2efeb.png",
   "category": "media",
   "tagline": "QQ音乐",
   "taglineEn": "QQ Music",
+  "taglineTw": "QQ音樂",
   "description": "QQ音乐是腾讯音乐娱乐集团旗下的音乐流媒体平台",
   "descriptionEn": "QQ Music is a music streaming platform from Tencent Music Entertainment Group.",
+  "descriptionTw": "QQ音樂是騰訊音樂娛樂集團旗下的音樂流媒體平臺",
   "version": "",
   "size": "≈110MB",
   "system": "Windows",
@@ -18,6 +21,7 @@
   "github": "",
   "author": "腾讯",
   "authorEn": "Tencent",
+  "authorTw": "騰訊",
   "downloads": [
     {
       "platform": "Windows",
@@ -25,7 +29,8 @@
       "size": "≈110MB",
       "url": "https://y.qq.com/download/download.html",
       "platformEn": "Windows",
-      "noteEn": "Only the Windows platform is provided here; see the official site for others"
+      "noteEn": "Only the Windows platform is provided here; see the official site for others",
+      "noteTw": "此處僅提供Windows平臺如需其他平臺還請移步官網"
     }
   ],
   "sort": 109,

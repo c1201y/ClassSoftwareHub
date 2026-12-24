@@ -2,14 +2,18 @@
   "id": "360-safe-guard-speed",
   "name": "360安全卫士极速版",
   "nameEn": "360 Safe Guard Speed Edition",
+  "nameTw": "360安全衛士極速版",
   "icon": "https://p5.ssl.qhimg.com/dm/72_72_100/t018465913d6e100407.png",
   "category": "system",
   "tagline": "永久免费、无弹窗广告的纯净版安全卫士",
   "taglineEn": "Permanently free security suite without pop-up ads",
+  "taglineTw": "永久免費、無彈窗廣告的純淨版安全衛士",
   "description": "360 安全卫士极速版主打「永久免费、无弹窗广告」，聚焦简单操作与纯净视觉体验，是 360 安全卫士的一次革新。保留了系统修复、垃圾清理、软件管家等核心功能，去掉了烦人的广告弹窗，教室里用着清爽不少。",
   "descriptionEn": "The Speed Edition of 360 Safe Guard focuses on a clean, ad-free experience while keeping core tools such as system repair, junk cleaning and a software manager. It removes nagging pop-up ads, making it a calmer choice for classroom PCs.",
+  "descriptionTw": "360 安全衛士極速版主打「永久免費、無彈窗廣告」，聚焦簡單操作與純淨視覺體驗，是 360 安全衛士的一次革新。保留了系統修復、垃圾清理、軟體管家等核心功能，去掉了煩人的廣告彈窗，教室裡用著清爽不少。",
   "version": "15.0.3.1058",
   "size": "约 93 MB",
+  "sizeTw": "約 93 MB",
   "system": "Windows 7 ~ 11",
   "platforms": [
     "windows"
@@ -21,16 +25,20 @@
       "platform": "Windows 安装版",
       "note": "官方「始终最新」安装包，点了在本页直接开始下载",
       "size": "约 93 MB",
+      "sizeTw": "約 93 MB",
       "kind": "file",
       "url": "https://dl.360scdn.com/setupbeta_jisu.exe",
       "platformEn": "Windows Installer",
-      "noteEn": "Official \"always latest\" installer; click to start downloading right on this page"
+      "platformTw": "Windows 安裝版",
+      "noteEn": "Official \"always latest\" installer; click to start downloading right on this page",
+      "noteTw": "官方「始終最新」安裝包，點了在本頁直接開始下載"
     },
     {
       "platform": "官网下载页",
       "kind": "page",
       "url": "https://weishi.360.cn/jisu/",
-      "platformEn": "Official download page"
+      "platformEn": "Official download page",
+      "platformTw": "官網下載頁"
     }
   ],
   "sort": 60,

@@ -16,7 +16,8 @@
       "size": "6.72 MB",
       "hash": "ce3267f5c4e7e42f847e00f4b20234da6150647203033cdde34a69593efc3152",
       "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
-      "platformEn": "Windows x64 Installer (exe)"
+      "platformEn": "Windows x64 Installer (exe)",
+      "platformTw": "Windows x64 安裝版 (exe)"
     }
   ],
   "sort": 99,
@@ -25,7 +26,9 @@
   ],
   "nameEn": "Notepad",
   "taglineEn": "A better Notepad than the built-in one",
+  "taglineTw": "比系統自帶更好用的記事本",
   "descriptionEn": "Notepad++ is a free source code editor and Notepad replacement supporting multiple programming languages. It runs on Microsoft Windows and is distributed under the GNU General Public License.\n\nBased on the powerful Scintilla editing component and written in C++ with pure Win32 API and STL, Notepad++ achieves higher execution speed and a smaller program size. By optimizing as many routines as possible without losing user friendliness, Notepad++ is also working to reduce global carbon dioxide emissions: using less CPU power lets PCs downclock and save energy, which is better for the environment.",
+  "descriptionTw": "Notepad++ 是一款免費的原始碼編輯器和記事本替代品，支援多種程式語言。\n它運行於微軟 Windows 環境中，其使用遵循 GNU 通用公共許可證。\n\n基於強大的編輯元件 Scintilla，Notepad++ 使用 C++ 編寫，並採用純 Win32 API 和 STL，從而確保更高的執行速度和更小的程式體積。通過在不失使用者友好性的前提下儘可能最佳化更多例程，Notepad++ 正努力減少全球二氧化碳排放。當使用更少的 CPU 功耗時，PC 可以降頻並降低功耗，從而帶來更環保的環境。",
   "systemEn": "Windows 7+",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fnotepad-plus-plus-9d15c7c4.webp"
 }

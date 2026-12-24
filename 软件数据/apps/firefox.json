@@ -2,14 +2,18 @@
   "id": "firefox",
   "name": "Firefox 火狐浏览器",
   "nameEn": "Firefox",
+  "nameTw": "Firefox 火狐瀏覽器",
   "icon": "https://store-images.s-microsoft.com/image/apps.7279.14473293538384797.bcb417dc-ffbe-444e-9589-e6a25f04ad52.156eed19-aa35-4e69-96a7-c11abd7f887d?h=134",
   "category": "office",
   "tagline": "注重隐私的开源浏览器（提供 MSI 安装包）",
   "taglineEn": "Privacy-focused open-source browser (MSI installer available)",
+  "taglineTw": "注重隱私的開源瀏覽器（提供 MSI 安裝包）",
   "description": "Firefox 由 Mozilla 打造，开源免费、注重用户隐私和数据安全，支持 Windows、macOS、Linux 全平台。这里提供 64 位 MSI 安装包，方便给教室电脑静默安装或批量部署。",
   "descriptionEn": "Firefox from Mozilla is free, open source and focused on privacy and data safety, with builds for Windows, macOS and Linux. This entry provides a 64-bit MSI package for silent or batch deployment on classroom PCs.",
+  "descriptionTw": "Firefox 由 Mozilla 打造，開源免費、注重使用者隱私和資料安全，支援 Windows、macOS、Linux 全平臺。這裡提供 64 位 MSI 安裝包，方便給教室電腦靜默安裝或批次部署。",
   "version": "162.0.1",
   "size": "约 78 MB ~ 89 MB",
+  "sizeTw": "約 78 MB ~ 89 MB",
   "system": "Windows 7 ~ 11、macOS、Linux",
   "systemEn": "Windows 7 ~ 11, macOS, Linux",
   "platforms": [
@@ -24,34 +28,44 @@
       "platform": "通过 Microsoft Store 下载",
       "kind": "store",
       "url": "https://apps.microsoft.com/detail/9nzvdkpmr9rd?hl=zh-Hans&gl=US",
-      "platformEn": "Download via Microsoft Store"
+      "platformEn": "Download via Microsoft Store",
+      "platformTw": "通過 Microsoft Store 下載"
     },
     {
       "platform": "Windows 64位 安装版",
       "note": "官方「始终最新」地址，点了在本页直接开始下载",
       "size": "约 89 MB",
+      "sizeTw": "約 89 MB",
       "kind": "file",
       "url": "https://download.mozilla.org/?product=firefox-latest&os=win64&lang=zh-CN",
       "platformEn": "Windows 64-bit Installer",
-      "noteEn": "Official \"always latest\" address; click to start downloading right on this page"
+      "platformTw": "Windows 64位 安裝版",
+      "noteEn": "Official \"always latest\" address; click to start downloading right on this page",
+      "noteTw": "官方「始終最新」地址，點了在本頁直接開始下載"
     },
     {
       "platform": "Windows 64位 MSI 安装包",
       "note": "适合批量静默部署；同样是官方最新地址",
       "size": "约 89 MB",
+      "sizeTw": "約 89 MB",
       "kind": "file",
       "url": "https://download.mozilla.org/?product=firefox-msi-latest-ssl&os=win64&lang=zh-CN",
       "platformEn": "Windows 64-bit MSI Installer",
-      "noteEn": "Suitable for silent bulk deployment; also an official latest address"
+      "platformTw": "Windows 64位 MSI 安裝包",
+      "noteEn": "Suitable for silent bulk deployment; also an official latest address",
+      "noteTw": "適合批次靜默部署；同樣是官方最新地址"
     },
     {
       "platform": "Windows 32位 安装版",
       "note": "32 位系统使用；同样是官方最新地址",
       "size": "约 78 MB",
+      "sizeTw": "約 78 MB",
       "kind": "file",
       "url": "https://download.mozilla.org/?product=firefox-latest&os=win&lang=zh-CN",
       "platformEn": "Windows 32-bit Installer",
-      "noteEn": "For 32-bit systems; also an official latest address"
+      "platformTw": "Windows 32位 安裝版",
+      "noteEn": "For 32-bit systems; also an official latest address",
+      "noteTw": "32 位系統使用；同樣是官方最新地址"
     },
     {
       "platform": "官网下载页",
@@ -59,7 +73,9 @@
       "kind": "page",
       "url": "https://www.firefox.com/zh-CN/download/all/desktop-release/",
       "platformEn": "Official download page",
-      "noteEn": "Also available for macOS / Linux and in multiple languages"
+      "platformTw": "官網下載頁",
+      "noteEn": "Also available for macOS / Linux and in multiple languages",
+      "noteTw": "還有 macOS / Linux 與各語言版本"
     }
   ],
   "sort": 43,

@@ -5,8 +5,10 @@
   "category": "system",
   "tagline": "秒搜全盘的极速文件搜索工具",
   "taglineEn": "Instant full-disk file search",
+  "taglineTw": "秒搜全盤的極速檔案搜尋工具",
   "description": "Everything 能在数秒内索引并搜索整块硬盘上的数百万个文件，占用资源极低、搜索速度极快，是电教委员翻找课件、安装包、素材的必备神器。永久免费，请认准官网下载。",
   "descriptionEn": "Everything indexes and searches millions of files across a whole drive in seconds with very low resource use. It is indispensable for finding lesson files, installers and media, and is free forever — download it from the official site.",
+  "descriptionTw": "Everything 能在數秒內索引並搜尋整塊硬碟上的數百萬個檔案，佔用資源極低、搜尋速度極快，是電教委員翻找課件、安裝包、素材的必備神器。永久免費，請認準官網下載。",
   "version": "1.4.1.1032",
   "size": "1.3 MB+",
   "system": "Windows 7 ~ 11",
@@ -22,7 +24,9 @@
       "size": "1.5 MB",
       "url": "https://www.voidtools.com/Everything-1.4.1.1032.x64.msi",
       "platformEn": "Windows 64-bit Installer",
-      "noteEn": "Installer recommended; adds context menu entries automatically"
+      "platformTw": "Windows 64位 安裝版",
+      "noteEn": "Installer recommended; adds context menu entries automatically",
+      "noteTw": "推薦安裝版，會自動新增右鍵選單"
     },
     {
       "platform": "Windows 64位 便携版",
@@ -30,7 +34,9 @@
       "size": "1.3 MB",
       "url": "https://www.voidtools.com/Everything-1.4.1.1032.x64.zip",
       "platformEn": "Windows 64-bit Portable",
-      "noteEn": "Portable, unzip and run, does not write to the registry"
+      "platformTw": "Windows 64位 便攜版",
+      "noteEn": "Portable, unzip and run, does not write to the registry",
+      "noteTw": "便攜版，解壓即用，不寫入登錄檔"
     }
   ],
   "sort": 57,

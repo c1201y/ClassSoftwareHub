@@ -5,8 +5,10 @@
   "category": "system",
   "tagline": "体积小巧的内存清理工具，老电脑救星",
   "taglineEn": "Tiny memory cleaner — a lifesaver for older PCs",
+  "taglineTw": "體積小巧的記憶體清理工具，老電腦救星",
   "description": "MemReduct 是一款体积极小、开源免费的内存清理工具，直接调用 Windows 原生内存管理接口，可一键释放工作集、系统缓存、待机内存等。启动快、占用低、常驻后台几乎无感，适合内存吃紧的教室电脑和老旧机器日常清一清。",
   "descriptionEn": "MemReduct is a very small, free, open-source memory cleaner that calls Windows' native memory management APIs to release working sets, system caches and standby memory in one click. It starts fast, uses little memory and runs quietly in the background, making it suitable for memory-constrained classroom PCs and older machines.",
+  "descriptionTw": "MemReduct 是一款體積極小、開源免費的記憶體清理工具，直接呼叫 Windows 原生記憶體管理介面，可一鍵釋放工作集、系統快取、待機記憶體等。啟動快、佔用低、常駐後臺幾乎無感，適合記憶體吃緊的教室電腦和老舊機器日常清一清。",
   "version": "3.5.2",
   "size": "373 KB",
   "system": "Windows 7 ~ 11（32/64 位）",
@@ -25,7 +27,9 @@
       "size": "373 KB",
       "url": "https://github.com/henrypp/memreduct/releases/download/v.3.5.2/memreduct-3.5.2-setup.exe",
       "platformEn": "Windows x64 Installer",
-      "noteEn": "Official installer; GitHub links can be unstable at times"
+      "platformTw": "Windows x64 安裝版",
+      "noteEn": "Official installer; GitHub links can be unstable at times",
+      "noteTw": "官方安裝包，Github連結有時連結不穩定"
     }
   ],
   "sort": 64,

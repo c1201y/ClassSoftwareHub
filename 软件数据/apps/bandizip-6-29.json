@@ -5,10 +5,13 @@
   "category": "system",
   "tagline": "Bandizip 最后一个无广告的官方免费版",
   "taglineEn": "The last ad-free free version of Bandizip",
+  "taglineTw": "Bandizip 最後一個無廣告的官方免費版",
   "description": "Bandizip 是一款界面美观、功能强大的压缩软件，支持多种压缩格式并内置图片预览，压缩和解压速度都很快。6.29 是最后一个官方无广告的免费版本，之后的版本开始加入广告，建议电教委员把这个版本收好，装了就一直用。",
   "descriptionEn": "Bandizip is a polished, capable archiver with broad format support, built-in image preview and fast compression and extraction. Version 6.29 is the last official free build without ads; later versions add advertising, so it is worth keeping this installer for classroom PCs.",
+  "descriptionTw": "Bandizip 是一款介面美觀、功能強大的壓縮軟體，支援多種壓縮格式並內建圖片預覽，壓縮和解壓速度都很快。6.29 是最後一個官方無廣告的免費版本，之後的版本開始加入廣告，建議電教委員把這個版本收好，裝了就一直用。",
   "version": "6.29",
   "size": "约 7 MB",
+  "sizeTw": "約 7 MB",
   "system": "Windows 7 ~ 11",
   "platforms": [
     "windows"
@@ -20,10 +23,13 @@
       "platform": "Windows 安装版",
       "note": "最后一个官方无广告版，强烈推荐收藏",
       "size": "约 7 MB",
+      "sizeTw": "約 7 MB",
       "kind": "file",
       "url": "https://it.bandisoft.com/bandizip/dl.php?old",
       "platformEn": "Windows Installer",
-      "noteEn": "The last official ad-free build — strongly recommended to keep"
+      "platformTw": "Windows 安裝版",
+      "noteEn": "The last official ad-free build — strongly recommended to keep",
+      "noteTw": "最後一個官方無廣告版，強烈推薦收藏"
     }
   ],
   "sort": 50,

@@ -5,8 +5,10 @@
   "category": "utility",
   "tagline": "为 DeepSeek Harness (DSH)…",
   "taglineEn": "Modern desktop shell for the DeepSeek Harness (DSH) plugin ecosystem",
+  "taglineTw": "為 DeepSeek Harness (DSH)…",
   "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
   "descriptionEn": "A modern desktop solution for the DeepSeek Harness (DSH) plugin ecosystem. Everything is a plugin — including the desktop itself.",
+  "descriptionTw": "為 DeepSeek Harness (DSH) 外掛生態打造的現代化桌面端解決方案。萬物皆「外掛」，桌面本身也是「外掛」。",
   "version": "v2.0.29-next",
   "size": "",
   "system": "Windows / macOS / Linux",
@@ -34,6 +36,7 @@
       "size": "512 MB",
       "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-linux-x64.tar.gz",
       "platformEn": "Linux x64 Archive",
+      "platformTw": "Linux x64 壓縮包",
       "noteEn": "DSH-NEXT-2.0.24-next-linux-x64.tar.gz"
     },
     {
@@ -42,6 +45,7 @@
       "size": "479 MB",
       "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-x64.dmg",
       "platformEn": "macOS (Disk image)",
+      "platformTw": "macOS（磁碟映像）",
       "noteEn": "DSH-NEXT-2.0.24-next-x64.dmg"
     },
     {
@@ -50,6 +54,7 @@
       "size": "360 MB",
       "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-x64-Setup.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "DSH-NEXT-2.0.24-next-x64-Setup.exe"
     },
     {

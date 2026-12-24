@@ -5,10 +5,13 @@
   "category": "classroom",
   "tagline": "把考试 / 高考倒计时做成桌面磁贴，一眼看到还剩几天",
   "taglineEn": "Desktop countdown tiles for exams and important dates",
+  "taglineTw": "把考試 / 高考倒計時做成桌面磁貼，一眼看到還剩幾天",
   "description": "CountBoard 是一个开源的桌面日程倒计时工具，把「高考还剩多少天」「下次月考还有几天」做成一块贴在桌面上的磁贴。磁贴提供亚克力与毛玻璃两种质感，既可以嵌进桌面（跟着桌面显示、不挡操作），也可以做成独立窗体并设置置顶；双击磁贴直接修改或删除日程，右键可以新建。提醒支持「每天固定时间」和「每隔一段时间」两种方式，计时还能选普通模式（24 小时内算一天）或紧迫模式（24 小时内算零天）。体积小、免安装依赖，放在教室电脑上很合适。",
   "descriptionEn": "CountBoard is an open-source desktop countdown tool that turns questions like “how many days until the exam” into a tile pinned to the desktop. Tiles offer acrylic and frosted-glass looks, can be embedded in the desktop or used as a separate always-on-top window, and can be edited or deleted with a double-click (right-click to add). Reminders can repeat daily at a fixed time or at intervals, and the countdown can use normal mode (a day counts within 24 hours) or urgent mode (within 24 hours counts as zero days). It is small, needs no runtime install, and suits classroom PCs.",
+  "descriptionTw": "CountBoard 是一個開源的桌面日程倒計時工具，把「高考還剩多少天」「下次月考還有幾天」做成一塊貼在桌面上的磁貼。磁貼提供亞克力與毛玻璃兩種質感，既可以嵌進桌面（跟著桌面顯示、不擋操作），也可以做成獨立窗體並設定置頂；雙擊磁貼直接修改或刪除日程，右鍵可以新建。提醒支援「每天固定時間」和「每隔一段時間」兩種方式，計時還能選普通模式（24 小時內算一天）或緊迫模式（24 小時內算零天）。體積小、免安裝依賴，放在教室電腦上很合適。",
   "version": "V1.3.0.2",
   "size": "约 18 MB",
+  "sizeTw": "約 18 MB",
   "system": "Windows（64 位）",
   "systemEn": "Windows (64-bit)",
   "platforms": [
@@ -23,6 +26,7 @@
       "size": "17.7 MB",
       "url": "https://github.com/Gaoyongxian666/CountBoard/releases/download/V1.3.0.2/CountBoard_1.3.0.2.exe",
       "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版",
       "noteEn": "CountBoard_1.3.0.2.exe"
     }
   ],

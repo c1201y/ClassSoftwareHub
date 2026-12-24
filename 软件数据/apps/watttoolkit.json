@@ -5,8 +5,10 @@
   "category": "network",
   "tagline": "开源跨平台工具箱（Steam / GitHub 加速等）",
   "taglineEn": "Open-source cross-platform toolbox (Steam/GitHub acceleration and more)",
+  "taglineTw": "開源跨平臺工具箱（Steam / GitHub 加速等）",
   "description": "Watt Toolkit（原名 Steam++）是一款开源免费的多功能工具箱，常用功能包括 Steam 社区与商店加速、GitHub 页面与下载加速、脚本扩展等，网络环境受限时访问这些站点会顺畅不少。安装后按需开启对应模块即可。",
   "descriptionEn": "Watt Toolkit (formerly Steam++) is a free, open-source multi-purpose toolbox. Common features include Steam community and store acceleration, GitHub page and download acceleration, and script extensions, making these sites much smoother on restricted networks. Enable the modules you need after installation.",
+  "descriptionTw": "Watt Toolkit（原名 Steam++）是一款開源免費的多功能工具箱，常用功能包括 Steam 社群與商店加速、GitHub 頁面與下載加速、指令碼擴充套件等，網路環境受限時訪問這些站點會順暢不少。安裝後按需開啟對應模組即可。",
   "version": "3.4.0",
   "size": "438.1 MB",
   "system": "Windows 10/11、Android、iOS、macOS、Linux",
@@ -26,7 +28,8 @@
     {
       "platform": "通过 Microsoft Store 下载",
       "url": "https://apps.microsoft.com/detail/9mtcfhs560ng?launch=true&hl=zh-CN&gl=CN",
-      "platformEn": "Download via Microsoft Store"
+      "platformEn": "Download via Microsoft Store",
+      "platformTw": "通過 Microsoft Store 下載"
     }
   ],
   "sort": 99,

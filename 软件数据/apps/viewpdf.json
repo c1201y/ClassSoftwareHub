@@ -5,10 +5,13 @@
   "category": "office",
   "tagline": "轻量的演示批注工具：图片、PDF、Word 都能讲能画",
   "taglineEn": "Lightweight presentation annotation tool for images, PDFs and Word",
+  "taglineTw": "輕量的演示批註工具：圖片、PDF、Word 都能講能畫",
   "description": "ViewPDF 是一个用来「边演示边批注」的小工具，讲课、开会上都用得上。它能直接打开图片和 PDF，也能借助 Office / WPS / LibreOffice 把 Word 文档转成 PDF 来讲；批注有移动、书写、橡皮擦三种模式，支持压感笔锋与曲线平滑，颜色和粗细都能自己调，写错了可以逐步撤销、重做（最多 50 步）。界面自带简体中文等九种语言，画布、画笔、文件关联、缓存、日志等设置可以导出成 JSON 备份，还支持把文件类型关联到它，双击文档直接打开。安装包只有几 MB，启动快、占用小，适合装在教室一体机上随时讲题。",
   "descriptionEn": "ViewPDF is a small tool for presenting and annotating at the same time, useful in lessons and meetings. It opens images and PDFs directly and can present Word documents as PDFs via Office, WPS or LibreOffice. Annotation has move, draw and eraser modes, pressure-sensitive strokes and curve smoothing, with adjustable color and width and step-by-step undo/redo (up to 50 steps). The UI includes nine languages including Simplified Chinese, and canvas, pen, file association, cache and log settings can be exported to JSON. It can also be associated with file types so documents open with a double-click. The installer is only a few MB and starts fast, making it suitable for classroom all-in-one PCs.",
+  "descriptionTw": "ViewPDF 是一個用來「邊演示邊批註」的小工具，講課、開會上都用得上。它能直接開啟圖片和 PDF，也能借助 Office / WPS / LibreOffice 把 Word 文件轉成 PDF 來講；批註有移動、書寫、橡皮擦三種模式，支援壓感筆鋒與曲線平滑，顏色和粗細都能自己調，寫錯了可以逐步撤銷、重做（最多 50 步）。介面自帶簡體中文等九種語言，畫布、畫筆、檔案關聯、快取、日誌等設定可以匯出成 JSON 備份，還支援把檔案型別關聯到它，雙擊文件直接開啟。安裝包只有幾 MB，啟動快、佔用小，適合裝在教室一體機上隨時講題。",
   "version": "v0.7.0",
   "size": "约 6 MB",
+  "sizeTw": "約 6 MB",
   "system": "Windows 10 及以上（需 WebView2）、Linux x86_64",
   "systemEn": "Windows 10 or later (WebView2 required), Linux x86_64",
   "platforms": [
@@ -42,6 +45,7 @@
       "size": "6.8 MB",
       "url": "https://github.com/SECTL/ViewPDF/releases/download/v0.7.0/viewpdf_0.7.0_x64-setup.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "viewpdf_0.2.5_x64-setup.exe"
     },
     {
@@ -50,6 +54,7 @@
       "size": "8.1 MB",
       "url": "https://github.com/SECTL/ViewPDF/releases/download/v0.7.0/viewpdf_0.7.0_x64_en-US.msi",
       "platformEn": "Windows x64 (MSI Installer)",
+      "platformTw": "Windows x64（MSI 安裝版）",
       "noteEn": "viewpdf_0.2.5_x64_en-US.msi"
     }
   ],

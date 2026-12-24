@@ -2,14 +2,18 @@
   "id": "tencent-meeting",
   "name": "腾讯会议",
   "nameEn": "Tencent Meeting",
+  "nameTw": "騰訊會議",
   "icon": "https://meeting.tencent.com/favicon.ico",
   "category": "office",
   "tagline": "腾讯出品的高清视频会议 / 网课工具",
   "taglineEn": "Tencent's HD video meetings and online classes",
+  "taglineTw": "騰訊出品的高畫質視訊會議 / 網課工具",
   "description": "腾讯会议是腾讯推出的高清流畅、便捷易用的云视频会议产品，支持屏幕共享、美颜、背景虚化、会议录制等功能，网课和远程开会都很常用。支持 Windows、macOS、手机端，也提供网页入会方式。",
   "descriptionEn": "Tencent Meeting is Tencent's smooth, easy-to-use cloud video meeting product, with screen sharing, beauty filters, background blur and recording. It is widely used for online classes and remote meetings, and is available for Windows, macOS and mobile, plus joining from a browser.",
+  "descriptionTw": "騰訊會議是騰訊推出的高畫質流暢、便捷易用的雲視訊會議產品，支援螢幕共享、美顏、背景虛化、會議錄製等功能，網課和遠端開會都很常用。支援 Windows、macOS、手機端，也提供網頁入會方式。",
   "version": "3.50.0.441",
   "size": "约 280 MB",
+  "sizeTw": "約 280 MB",
   "system": "Windows 7+",
   "systemEn": "Windows 7+",
   "platforms": [
@@ -18,6 +22,7 @@
   "website": "https://meeting.tencent.com/",
   "author": "腾讯",
   "authorEn": "Tencent",
+  "authorTw": "騰訊",
   "downloads": [
     {
       "platform": "Windows 安装版",
@@ -26,7 +31,9 @@
       "size": "294 MB",
       "note": "其他版本（macOS / 手机端等）见官网",
       "platformEn": "Windows Installer",
-      "noteEn": "See the official site for other versions (macOS / mobile, etc.)"
+      "platformTw": "Windows 安裝版",
+      "noteEn": "See the official site for other versions (macOS / mobile, etc.)",
+      "noteTw": "其他版本（macOS / 手機端等）見官網"
     }
   ],
   "sort": 40,

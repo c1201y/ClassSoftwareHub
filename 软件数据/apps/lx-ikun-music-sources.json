@@ -7,6 +7,7 @@
   "description": "LX_music & IKUN_music 音源收集\n 来自github https://github.com/Macrohard0001/lx-ikun-music-sources",
   "version": "V261004",
   "size": "具体以文件为准",
+  "sizeTw": "具體以檔案為準",
   "system": "",
   "website": "",
   "github": "https://github.com/Macrohard0001/lx-ikun-music-sources",
@@ -17,14 +18,20 @@
       "size": "9MB",
       "url": "oss://upload/2026/12/mxh422j6-p4fug8-V261204.zip",
       "platformEn": "File",
-      "noteEn": "This is the new v1204 build; please check the original author's repository. I (uploader MIRU) have not modified the files."
+      "platformTw": "檔案",
+      "noteEn": "This is the new v1204 build; please check the original author's repository. I (uploader MIRU) have not modified the files.",
+      "noteTw": "該版本為 v1204 新版請去原作者倉庫檢視 我(上傳者MIRU)並沒有對檔案進行改動"
     }
   ],
   "sort": 99,
   "notice": "该版本为 v1204 新版请自己去原作者仓库下载 我(上传者MIRU)并没有对文件进行改动",
   "nameEn": "LX / IKUN Music Sources",
+  "nameTw": "落雪/IKUN音樂源",
   "taglineEn": "Music source files for LX Music & IKUN Music",
+  "taglineTw": "LX_music & IKUN_music 音原始檔",
   "descriptionEn": "Music source collection for LX Music & IKUN Music, from GitHub: https://github.com/Macrohard0001/lx-ikun-music-sources",
+  "descriptionTw": "LX_music & IKUN_music 音源收集\n 來自github https://github.com/Macrohard0001/lx-ikun-music-sources",
   "noticeEn": "This is the new v1204 build. Please download from the original author's repository; I (uploader MIRU) have not modified any files.",
+  "noticeTw": "該版本為 v1204 新版請自己去原作者倉庫下載 我(上傳者MIRU)並沒有對檔案進行改動",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Flx-ikun-music-sources-5702b9d8.webp"
 }

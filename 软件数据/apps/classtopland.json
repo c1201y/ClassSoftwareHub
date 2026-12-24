@@ -5,8 +5,10 @@
   "category": "classroom",
   "tagline": "一个使用Qt6构建的跨平台桌面课程表与倒计时组件",
   "taglineEn": "Cross-platform Qt6 timetable and countdown widget",
+  "taglineTw": "一個使用Qt6構建的跨平臺桌面課程表與倒計時元件",
   "description": "一个轻量级的、简易使用的课表显示软件，占用低且轻巧，配置简单，适合在运行CI时占用骤增的白板使用。",
   "descriptionEn": "A lightweight, easy-to-use timetable display app with low resource use and simple configuration. It is a good fit for whiteboards where resource usage spikes when running ClassIsland.",
+  "descriptionTw": "一個輕量級的、簡易使用的課表顯示軟體，佔用低且輕巧，配置簡單，適合在執行CI時佔用驟增的白板使用。",
   "version": "17ac32f",
   "size": "41 MB",
   "system": "Windows",
@@ -23,7 +25,8 @@
       "size": "41.1 MB",
       "url": "https://github.com/Aero8m/ClassTopLand/releases/download/17ac32f/ClassTopLand-setup_build_17ac32f-amd64.exe",
       "kind": "file",
-      "platformEn": "Windows x64 Installer"
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版"
     }
   ],
   "sort": 8,

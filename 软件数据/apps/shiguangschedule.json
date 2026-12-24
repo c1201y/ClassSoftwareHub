@@ -2,12 +2,15 @@
   "id": "shiguangschedule",
   "name": "拾光课程表",
   "nameEn": "Shiguang Timetable",
+  "nameTw": "拾光課程表",
   "icon": "https://avatars.githubusercontent.com/u/332142885?v=4",
   "category": "classroom",
   "tagline": "一款开源、无广告、极简的课程表 APP，支持教务导入",
   "taglineEn": "Open-source, ad-free, minimal timetable app with academic-system import",
+  "taglineTw": "一款開源、無廣告、極簡的課程表 APP，支援教務匯入",
   "description": "一款开源、无广告、极简的课程表 APP，支持教务导入",
   "descriptionEn": "An open-source, ad-free, minimal timetable app that supports importing schedules from academic systems.",
+  "descriptionTw": "一款開源、無廣告、極簡的課程表 APP，支援教務匯入",
   "version": "v2.1.0",
   "size": "",
   "system": "Windows / macOS / Linux / Android",
@@ -45,6 +48,7 @@
       "size": "87.3 MB",
       "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-macos-arm64-release.dmg",
       "platformEn": "macOS (Apple silicon) (disk image)",
+      "platformTw": "macOS（Apple 晶片）（磁碟映像）",
       "noteEn": "shiguangschedule-v2.1.0-macos-arm64-release.dmg"
     },
     {
@@ -53,6 +57,7 @@
       "size": "78.4 MB",
       "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-windows-x64-release.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "shiguangschedule-v2.1.0-windows-x64-release.exe"
     },
     {
@@ -61,6 +66,7 @@
       "size": "77.7 MB",
       "url": "https://github.com/ShiGuangSchedule/shiguangschedule/releases/download/v2.1.0/shiguangschedule-v2.1.0-windows-x64-release.msi",
       "platformEn": "Windows x64 (MSI Installer)",
+      "platformTw": "Windows x64（MSI 安裝版）",
       "noteEn": "shiguangschedule-v2.1.0-windows-x64-release.msi"
     }
   ],

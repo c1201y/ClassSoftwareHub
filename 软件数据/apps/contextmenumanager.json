@@ -17,6 +17,7 @@
       "size": "15.4 MB",
       "url": "https://github.com/Jack251970/ContextMenuManager/releases/download/4.0.0.9/ContextMenuManager.exe",
       "platformEn": "Windows Portable",
+      "platformTw": "Windows 便攜版",
       "noteEn": "ContextMenuManager.exe"
     }
   ],
@@ -26,6 +27,8 @@
   ],
   "nameEn": "ContextMenuManager",
   "taglineEn": "🖱️ A Windows context menu manager",
+  "taglineTw": "🖱️ 一個管理 Windows 右鍵上下文選單的程式",
   "descriptionEn": "🖱️ A pure Windows context menu manager supporting Windows 7 ~ 11.",
+  "descriptionTw": "🖱️ 一個純粹的 Windows 右鍵選單管理器，支援 Windows 7 ~ 11",
   "systemEn": "Windows 7 ~ 11"
 }

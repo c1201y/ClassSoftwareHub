@@ -5,12 +5,15 @@
   "category": "system",
   "tagline": "本地离线免费 OCR 图片文字提取工具，支持表格识别导出 Excel，深色/浅色双主题，启动轻快",
   "taglineEn": "Offline OCR tool for extracting text from images and exporting tables to Excel",
+  "taglineTw": "本地離線免費 OCR 圖片文字提取工具，支援表格識別匯出 Excel，深色/淺色雙主題，啟動輕快",
   "description": "本地离线免费 OCR 图片文字提取工具，支持表格识别导出 Excel，深色/浅色双主题，启动轻快",
   "descriptionEn": "A free, offline OCR tool that extracts text from images and can recognize tables and export them to Excel. It offers dark and light themes and starts quickly.",
+  "descriptionTw": "本地離線免費 OCR 圖片文字提取工具，支援表格識別匯出 Excel，深色/淺色雙主題，啟動輕快",
   "version": "v1.2.0",
   "size": "85.8MB",
   "system": "Windows系统均可",
   "systemEn": "Windows",
+  "systemTw": "Windows系統均可",
   "website": "",
   "github": "https://github.com/G95467/PixLens",
   "author": "G95467",
@@ -21,6 +24,7 @@
       "size": "85.8 MB",
       "url": "https://github.com/G95467/PixLens/releases/download/v1.2.0/PixLens-v1.2.0.zip",
       "platformEn": "Other Archive",
+      "platformTw": "其他 壓縮包",
       "noteEn": "PixLens-v1.2.0.zip"
     }
   ],

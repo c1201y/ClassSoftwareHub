@@ -5,8 +5,10 @@
   "category": "utility",
   "tagline": "实用工具集合小工具 - 一款为大屏类电脑（如希沃）编写的实用工具，当然普通电脑也可以使用。",
   "taglineEn": "Utility collection for large-screen PCs such as Seewo panels",
+  "taglineTw": "實用工具集合小工具 - 一款為大屏類電腦（如希沃）編寫的實用工具，當然普通電腦也可以使用。",
   "description": "实用工具集合小工具 - 一款为大屏类电脑（如希沃）编写的实用工具，当然普通电脑也可以使用。\n\n本程序支持的功能有：\n\n 系统操作（睡眠，休眠，锁定，关闭屏幕，调节音量，强制重启，强制关机）\n 小工具系列（时钟锁屏屏保，公告栏，图片展示，一键关闭课件）\n 模拟界面系列（模拟希沃联想关机界面，模拟系统关机界面，模拟黑屏）",
   "descriptionEn": "A utility collection for large-screen PCs such as Seewo panels (ordinary PCs work too).\n\nFeatures:\n System actions (sleep, hibernate, lock, turn off screen, volume, force restart, force shutdown)\n Tools (clock screensaver, notice board, image display, one-click close of lesson apps)\n Simulated screens (Seewo/Lenovo shutdown screen, Windows shutdown screen, black screen)",
+  "descriptionTw": "實用工具集合小工具 - 一款為大屏類電腦（如希沃）編寫的實用工具，當然普通電腦也可以使用。\n\n本程式支援的功能有：\n\n 系統操作（睡眠，休眠，鎖定，關閉螢幕，調節音量，強制重啟，強制關機）\n 小工具系列（時鐘鎖屏屏保，公告欄，圖片展示，一鍵關閉課件）\n 模擬介面系列（模擬希沃聯想關機介面，模擬系統關機介面，模擬黑屏）",
   "version": "1.0.15.25022",
   "size": "",
   "system": "Windows",
@@ -24,6 +26,7 @@
       "size": "1.2 MB",
       "url": "https://github.com/cjhdevact/UsefulControl/releases/download/1.0.15.25022/UsefulControl-1.0.15.25022-Bin.7z",
       "platformEn": "x86 x64 Installer",
+      "platformTw": "x86 x64 安裝包",
       "noteEn": "UsefulControl-1.0.15.25022-Bin.7z"
     },
     {
@@ -32,6 +35,7 @@
       "size": "352 KB",
       "url": "https://github.com/cjhdevact/UsefulControl/releases/download/1.0.15.25022/UsefulControlAdmxs.exe",
       "platformEn": "Windows Vista+ Group Policy file",
+      "platformTw": "Windows Vista+ 組策略檔案",
       "noteEn": "UsefulControlAdmxs.exe"
     }
   ],

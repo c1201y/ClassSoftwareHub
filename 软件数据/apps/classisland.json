@@ -5,8 +5,10 @@
   "category": "classroom",
   "tagline": "教室大屏悬浮课表，带倒计时和上下课提醒",
   "taglineEn": "Floating classroom timetable with countdown and class reminders",
+  "taglineTw": "教室大屏懸浮課表，帶倒計時和上下課提醒",
   "description": "ClassIsland 是专为教室多媒体大屏和班级电脑设计的课表工具，以悬浮窗形式常驻在屏幕边缘，显示当前课程与倒计时，支持上下课提醒、自动切换课程，还能装插件扩展天气、值日表等自定义组件，是教室电脑上的常驻工具。",
   "descriptionEn": "ClassIsland is a timetable tool designed for classroom displays and class PCs. It stays at the screen edge as a floating window, shows the current lesson and a countdown, supports start/end reminders and automatic lesson switching, and can be extended with plugins for weather, duty rosters and other widgets.",
+  "descriptionTw": "ClassIsland 是專為教室多媒體大屏和班級電腦設計的課表工具，以懸浮窗形式常駐在螢幕邊緣，顯示當前課程與倒計時，支援上下課提醒、自動切換課程，還能裝外掛擴充套件天氣、值日表等自定義元件，是教室電腦上的常駐工具。",
   "version": "2.1.0.1",
   "size": "60 MB+",
   "system": "Windows 10/11（x86 / x64 / ARM64）、macOS、Linux",
@@ -27,7 +29,9 @@
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_selfContained_folder.zip",
       "platformEn": "Windows x64 selfContained",
       "platformZh": "Windows x64 含运行时",
-      "noteEn": "Mainstream 64-bit systems, includes runtime — recommended!"
+      "platformTw": "Windows x64 含執行時",
+      "noteEn": "Mainstream 64-bit systems, includes runtime — recommended!",
+      "noteTw": "主流 64 位系統，含執行時，推薦下載這個！"
     },
     {
       "platform": "Windows x86 selfContained",
@@ -36,7 +40,9 @@
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_selfContained_folder.zip",
       "platformEn": "Windows x86 selfContained",
       "platformZh": "Windows x86 含运行时",
-      "noteEn": "For older 32-bit systems, includes runtime"
+      "platformTw": "Windows x86 含執行時",
+      "noteEn": "For older 32-bit systems, includes runtime",
+      "noteTw": "適用於老舊 32 位系統，含執行時"
     },
     {
       "platform": "Windows x64 full_folder",
@@ -44,7 +50,8 @@
       "size": "64.8 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_full_folder.zip",
       "platformEn": "Windows x64 full_folder",
-      "noteEn": "64-bit Windows, without runtime"
+      "noteEn": "64-bit Windows, without runtime",
+      "noteTw": "64 位 Windows 系統，不含執行時"
     },
     {
       "platform": "Windows x86 full_folder",
@@ -52,7 +59,8 @@
       "size": "64 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_full_folder.zip",
       "platformEn": "Windows x86 full_folder",
-      "noteEn": "32-bit Windows, without runtime"
+      "noteEn": "32-bit Windows, without runtime",
+      "noteTw": "32 位 Windows 系統，不含執行時"
     },
     {
       "platform": "Windows ARM selfContained",
@@ -61,7 +69,9 @@
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_selfContained_folder.zip",
       "platformEn": "Windows ARM selfContained",
       "platformZh": "Windows ARM 含运行时",
-      "noteEn": "Windows on ARM, includes runtime"
+      "platformTw": "Windows ARM 含執行時",
+      "noteEn": "Windows on ARM, includes runtime",
+      "noteTw": "Windows on ARM，含執行時"
     },
     {
       "platform": "Windows ARM full_folder",
@@ -69,7 +79,8 @@
       "size": "63.5 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_full_folder.zip",
       "platformEn": "Windows ARM full_folder",
-      "noteEn": "Windows on ARM, without runtime"
+      "noteEn": "Windows on ARM, without runtime",
+      "noteTw": "Windows on ARM，不含執行時"
     },
     {
       "platform": "MacOS x64",
@@ -91,25 +102,29 @@
       "platform": "Linux x64 含运行时",
       "size": "88.5 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_x64_selfContained_folder.zip",
-      "platformEn": "Linux x64 with runtime"
+      "platformEn": "Linux x64 with runtime",
+      "platformTw": "Linux x64 含執行時"
     },
     {
       "platform": "Linux arm64 含运行时",
       "size": "86 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_arm64_selfContained_folder.zip",
-      "platformEn": "Linux arm64 with runtime"
+      "platformEn": "Linux arm64 with runtime",
+      "platformTw": "Linux arm64 含執行時"
     },
     {
       "platform": "Linux x64 便携版",
       "size": "64.9 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_x64_selfContained_deb.deb",
-      "platformEn": "Linux x64 Portable"
+      "platformEn": "Linux x64 Portable",
+      "platformTw": "Linux x64 便攜版"
     },
     {
       "platform": "Linux arm64 便携版",
       "size": "62 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_arm64_selfContained_deb.deb",
-      "platformEn": "Linux arm64 Portable"
+      "platformEn": "Linux arm64 Portable",
+      "platformTw": "Linux arm64 便攜版"
     }
   ],
   "sort": 0,

@@ -2,12 +2,15 @@
   "id": "peazip",
   "name": "PeaZip 解压缩工具",
   "nameEn": "PeaZip",
+  "nameTw": "PeaZip 解壓縮工具",
   "icon": "https://peazip.github.io/peazip_ico24.png",
   "category": "system",
   "tagline": "开源免费的多格式压缩/解压工具（200+ 格式，无广告）",
   "taglineEn": "Free open-source multi-format archiver (200+ formats, no ads)",
+  "taglineTw": "開源免費的多格式壓縮/解壓工具（200+ 格式，無廣告）",
   "description": "PeaZip 是一款开源免费的压缩/解压软件，支持 7z、zip、tar、gz、bz2、iso 等 200 多种格式的读取与常见格式的压缩，内置 AES-256 加密、分卷、文件校验、批量重命名等实用功能。界面简洁、无广告、无捆绑，可完全替代收费的压缩软件。安装版直接装即可，便携版解压即用。",
   "descriptionEn": "PeaZip is a free, open-source compression and extraction tool that reads more than 200 formats including 7z, zip, tar, gz, bz2 and iso, and compresses to common formats. It includes AES-256 encryption, split archives, file verification and batch renaming. The interface is clean, with no ads or bundles, making it a full replacement for paid archivers. Use the installer or the portable build.",
+  "descriptionTw": "PeaZip 是一款開源免費的壓縮/解壓軟體，支援 7z、zip、tar、gz、bz2、iso 等 200 多種格式的讀取與常見格式的壓縮，內建 AES-256 加密、分卷、檔案校驗、批次重新命名等實用功能。介面簡潔、無廣告、無捆綁，可完全替代收費的壓縮軟體。安裝版直接裝即可，便攜版解壓即用。",
   "version": "11.5.0",
   "size": "8 MB ~ 16 MB",
   "system": "Windows 7 ~ 11（32 / 64 位）",
@@ -26,7 +29,9 @@
       "size": "11 MB",
       "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WIN64.exe",
       "platformEn": "Installer (64-bit)",
-      "noteEn": "Recommended; choose this for regular 64-bit systems"
+      "platformTw": "安裝版（64 位）",
+      "noteEn": "Recommended; choose this for regular 64-bit systems",
+      "noteTw": "推薦；常規 64 位系統選這個"
     },
     {
       "platform": "安装版（32 位）",
@@ -34,7 +39,9 @@
       "size": "8.3 MB",
       "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WINDOWS.exe",
       "platformEn": "Installer (32-bit)",
-      "noteEn": "For older machines / 32-bit systems"
+      "platformTw": "安裝版（32 位）",
+      "noteEn": "For older machines / 32-bit systems",
+      "noteTw": "老機器 / 32 位系統用"
     },
     {
       "platform": "便携版（64 位）",
@@ -42,7 +49,9 @@
       "size": "16 MB",
       "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip_portable-11.5.0.WIN64.zip",
       "platformEn": "Portable (64-bit)",
-      "noteEn": "No installation needed, unzip and run"
+      "platformTw": "便攜版（64 位）",
+      "noteEn": "No installation needed, unzip and run",
+      "noteTw": "免安裝，解壓即用"
     }
   ],
   "sort": 49,

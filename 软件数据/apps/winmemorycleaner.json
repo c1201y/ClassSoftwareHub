@@ -2,12 +2,15 @@
   "id": "winmemorycleaner",
   "name": "Windows Memory Cleaner",
   "nameZh": "Windows 内存清理",
+  "nameTw": "Windows 記憶體清理",
   "icon": "https://cdn.jsdelivr.net/gh/IgorMundstein/WinMemoryCleaner@main/docs/assets/images/win-memory-cleaner.png",
   "category": "system",
   "tagline": "开源轻量的内存清理小工具，一键释放被占用的内存",
   "taglineEn": "Open-source lightweight memory cleaner with one-click release",
+  "taglineTw": "開源輕量的記憶體清理小工具，一鍵釋放被佔用的記憶體",
   "description": "Windows Memory Cleaner 是一款开源免费的内存清理工具，基于 Windows 原生 API 实现，可清理待机内存（Standby List）、工作集、系统缓存、已修改页面列表等，支持设置自动清理阈值、开机自启与全局快捷键。单个 exe、体积极小、无广告、不常驻后台服务，适合教室 / 办公电脑日常释放内存。",
   "descriptionEn": "Windows Memory Cleaner is a free, open-source memory cleaner built on native Windows APIs. It can clean standby memory, working sets, system caches and the modified page list, and supports automatic cleaning thresholds, startup with Windows and global hotkeys. It is a single tiny exe with no ads and no background service, suitable for daily memory release on classroom and office PCs.",
+  "descriptionTw": "Windows Memory Cleaner 是一款開源免費的記憶體清理工具，基於 Windows 原生 API 實現，可清理待機記憶體（Standby List）、工作集、系統快取、已修改頁面列表等，支援設定自動清理閾值、開機自啟與全域性快捷鍵。單個 exe、體積極小、無廣告、不常駐後臺服務，適合教室 / 辦公電腦日常釋放記憶體。",
   "version": "3.0.8",
   "size": "0.5 MB",
   "system": "Windows 7 ~ 11（32 / 64 位）",
@@ -26,7 +29,9 @@
       "size": "0.46 MB",
       "url": "https://github.com/IgorMundstein/WinMemoryCleaner/releases/download/3.0.8/WinMemoryCleaner.exe",
       "platformEn": "Single-file exe",
-      "noteEn": "Recommended; run after downloading (run as administrator recommended)"
+      "platformTw": "單檔案 exe",
+      "noteEn": "Recommended; run after downloading (run as administrator recommended)",
+      "noteTw": "推薦；下載後直接執行（建議右鍵管理員執行）"
     },
     {
       "platform": "压缩包",
@@ -34,7 +39,9 @@
       "size": "0.22 MB",
       "url": "https://github.com/IgorMundstein/WinMemoryCleaner/releases/download/3.0.8/WinMemoryCleaner.zip",
       "platformEn": "Archive",
-      "noteEn": "Includes the exe and checksum file"
+      "platformTw": "壓縮包",
+      "noteEn": "Includes the exe and checksum file",
+      "noteTw": "含 exe + 校驗檔案"
     }
   ],
   "sort": 65,

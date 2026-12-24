@@ -17,6 +17,7 @@
       "size": "2.1 MB",
       "url": "https://github.com/1357310795/MyComputerManager/releases/download/v1.03/MyComputerManager-x64.exe",
       "platformEn": "Windows x64 Portable",
+      "platformTw": "Windows x64 便攜版",
       "noteEn": "MyComputerManager-x64.exe"
     }
   ],
@@ -27,8 +28,11 @@
   ],
   "nameEn": "MyComputerManager",
   "taglineEn": "Manage the stubborn shortcuts in \"This PC\" (including the sidebar) and add your own",
+  "taglineTw": "管理“此電腦”裡刪不掉的流氓“快捷方式”（包括側邊欄），同時可自己新增這類“快捷方式”",
   "descriptionEn": "Manage the stubborn shortcuts in \"This PC\" (including the sidebar) and add your own such shortcuts.",
+  "descriptionTw": "管理“此電腦”裡刪不掉的流氓“快捷方式”（包括側邊欄），同時可自己新增這類“快捷方式”",
   "noticeEn": "Released in 2022 — Windows 7 and other old systems may not be supported. Please verify before use.",
+  "noticeTw": "軟體日期2022-可能不支援win7及其他舊版系統-請驗證後使用",
   "systemEn": "Windows",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F11%2Fmwu2oa54-ko1sam-csh-icon-8acba109d0cc49bbb8273764600fddad.png"
 }

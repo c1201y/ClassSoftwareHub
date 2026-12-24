@@ -2,16 +2,20 @@
   "id": "virus-detector",
   "name": "反银狐病毒浏览器插件VirusDetector",
   "nameEn": "VirusDetector",
+  "nameTw": "反銀狐病毒瀏覽器外掛VirusDetector",
   "icon": "https://cdn.jsdelivr.net/gh/Lolitide/VirusDetector@main/icons/icon128.png",
   "category": "system",
   "tagline": "检测网页是否含银狐木马的浏览器插件",
   "taglineEn": "Browser extension that detects Silver Fox trojan pages",
+  "taglineTw": "檢測網頁是否含銀狐木馬的瀏覽器外掛",
   "description": "由 B 站 UP 主「酪酪肽酪酪」制作的浏览器插件，用来检测当前网页是否被植入银狐木马病毒，并提示正确的官方网址，防止老师从假冒站点下载到木马安装包，向黑产网页宣战！",
   "descriptionEn": "A browser extension from a Bilibili creator that checks whether the current page has been implanted with the Silver Fox trojan and shows the correct official URL, preventing teachers from downloading trojan installers from fake sites — a declaration of war on malicious web pages.",
+  "descriptionTw": "由 B 站 UP 主「酪酪肽酪酪」製作的瀏覽器外掛，用來檢測當前網頁是否被植入銀狐木馬病毒，並提示正確的官方網址，防止老師從假冒站點下載到木馬安裝包，向黑產網頁宣戰！",
   "version": "2.5.2",
   "size": "0.1 MB",
   "system": "浏览器（Chrome/Edge 等）",
   "systemEn": "Browser (Chrome/Edge, etc.)",
+  "systemTw": "瀏覽器（Chrome/Edge 等）",
   "platforms": [
     "web"
   ],
@@ -25,21 +29,27 @@
       "note": "123云盘提取码：jlgt",
       "url": "https://1829353051.share.123pan.cn/123pan/wabZjv-TQyQv?pwd=jlgt#",
       "platformEn": "123 Cloud Drive",
-      "noteEn": "123 Cloud Drive access code: jlgt"
+      "platformTw": "123雲盤",
+      "noteEn": "123 Cloud Drive access code: jlgt",
+      "noteTw": "123雲盤提取碼：jlgt"
     },
     {
       "platform": "百度网盘",
       "note": "百度网盘提取码: idh7",
       "url": "https://pan.baidu.com/s/1bOHJkkYiZWWbAR8EXXmYBA?pwd=idh7",
       "platformEn": "Baidu Netdisk",
-      "noteEn": "Baidu Netdisk access code: idh7"
+      "platformTw": "百度網盤",
+      "noteEn": "Baidu Netdisk access code: idh7",
+      "noteTw": "百度網盤提取碼: idh7"
     },
     {
       "platform": "夸克网盘",
       "note": "夸克网盘提取码：6Vqn",
       "url": "https://pan.quark.cn/s/780c4d00d7c8",
       "platformEn": "Quark Drive",
-      "noteEn": "Quark Drive access code: 6Vqn"
+      "platformTw": "夸克網盤",
+      "noteEn": "Quark Drive access code: 6Vqn",
+      "noteTw": "夸克網盤提取碼：6Vqn"
     }
   ],
   "sort": 94,

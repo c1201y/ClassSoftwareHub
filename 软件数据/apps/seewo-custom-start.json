@@ -5,8 +5,10 @@
   "category": "classroom",
   "tagline": "用定制启动器点缀万物！",
   "taglineEn": "Decorate everything with a custom launcher!",
+  "taglineTw": "用定製啟動器點綴萬物！",
   "description": "用定制启动器点缀万物！",
   "descriptionEn": "Decorate everything with a custom launcher!",
+  "descriptionTw": "用定製啟動器點綴萬物！",
   "version": "V4.0",
   "system": "Windows",
   "platforms": [
@@ -21,6 +23,7 @@
       "size": "121 MB",
       "url": "https://github.com/SRInternet-Studio/Seewo-Custom_Start/releases/download/V4.0/SeewoStart-Installer.exe",
       "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版",
       "noteEn": "SeewoStart-Installer.exe"
     }
   ],

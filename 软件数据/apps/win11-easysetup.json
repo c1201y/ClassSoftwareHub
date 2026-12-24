@@ -18,7 +18,8 @@
       "kind": "netdisk",
       "url": "http://tw-1.qwq.fan:63508/s/18b916db6cf54c3082",
       "platformEn": "Windows10/11",
-      "noteEn": "Primary download drive — my personal NAS, updated in near real time"
+      "noteEn": "Primary download drive — my personal NAS, updated in near real time",
+      "noteTw": "主用下載網盤，屬於我私人nas，基本上時事更新"
     },
     {
       "platform": "Windows10/11",
@@ -27,7 +28,8 @@
       "kind": "netdisk",
       "url": "https://pan.cdn.ad/s/GDwCm",
       "platformEn": "Windows10/11",
-      "noteEn": "Backup download drive"
+      "noteEn": "Backup download drive",
+      "noteTw": "備用下載網盤"
     },
     {
       "platform": "Windows10/11",
@@ -36,7 +38,8 @@
       "kind": "netdisk",
       "url": "https://oyksoft.lanzouu.com/b009i45tzc",
       "platformEn": "Windows10/11",
-      "noteEn": "Backup drive 2"
+      "noteEn": "Backup drive 2",
+      "noteTw": "備用網盤2"
     }
   ],
   "sort": 99,
@@ -44,8 +47,11 @@
     "windows"
   ],
   "nameEn": "Win11 Easy Setup",
+  "nameTw": "Win11輕鬆設定",
   "taglineEn": "Exactly what the name says",
+  "taglineTw": "顧名思義",
   "descriptionEn": "1. Manage Windows settings such as updates and backups with one click\n2. Disable Windows Defender with one click\n3. Install Microsoft Store apps online\n4. Install some commonly used applications",
+  "descriptionTw": "1.支援Windows系統設定，可以一鍵關閉更新、備份等\n2.支援一鍵停用WD\n3.支援線上安裝微軟商店應用\n4.上線安裝部分常用應用",
   "systemEn": "Windows 10+",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxb57d5u-rgxkqp-1000001733.webp"
 }

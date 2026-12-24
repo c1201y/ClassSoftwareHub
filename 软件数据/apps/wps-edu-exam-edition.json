@@ -2,14 +2,18 @@
   "id": "wps-edu-exam-edition",
   "name": "WPS教育考试专用版",
   "nameEn": "WPS Office Education Exam Edition",
+  "nameTw": "WPS教育考試專用版",
   "icon": "https://img.remit.ee/i/UPqzPvVlOYxr",
   "category": "office",
   "tagline": "一、二级WPS科目使用的新版的教育考试专用版WPS Office软件",
   "taglineEn": "Education exam edition of WPS Office for the level 1/2 WPS exams",
+  "taglineTw": "一、二級WPS科目使用的新版的教育考試專用版WPS Office軟體",
   "description": "WPS不用过多介绍了吧",
   "descriptionEn": "No further introduction needed for WPS.",
+  "descriptionTw": "WPS不用過多介紹了吧",
   "version": "",
   "size": "约 150 MB（解压后）",
+  "sizeTw": "約 150 MB（解壓後）",
   "system": "Windows 7 / 10 / 11",
   "systemEn": "Windows 7 / 10 / 11",
   "platforms": [
@@ -19,12 +23,15 @@
   "github": "",
   "author": "金山办公",
   "authorEn": "Kingsoft Office",
+  "authorTw": "金山辦公",
   "downloads": [
     {
       "platform": "Windows 安装版",
       "size": "约 150 MB（未解压）",
+      "sizeTw": "約 150 MB（未解壓）",
       "url": "https://ncre.neea.edu.cn/res/Home/2012/1ab1f38f3a81af338dbb4f6495568f28.rar",
-      "platformEn": "Windows Installer"
+      "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版"
     }
   ],
   "sort": 32,

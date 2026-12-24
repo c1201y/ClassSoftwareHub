@@ -2,12 +2,15 @@
   "id": "tubatoolbox",
   "name": "图吧工具箱（WinUI3 版）",
   "nameEn": "Tuba Toolbox (WinUI 3)",
+  "nameTw": "圖吧工具箱（WinUI3 版）",
   "icon": "https://cdn.jsdelivr.net/gh/luolangaga/tubatools@master/StoreAssets/AppTileIcon_300x300.png",
   "category": "system",
   "tagline": "硬件检测 / 系统维护工具箱，经典「图吧工具箱」的 WinUI3 重制版",
   "taglineEn": "Hardware diagnostics and system maintenance toolbox, rebuilt with WinUI 3",
+  "taglineTw": "硬體檢測 / 系統維護工具箱，經典「圖吧工具箱」的 WinUI3 重製版",
   "description": "图吧工具箱 CE 是经典装机工具「图吧工具箱」的 WinUI3 现代化重制版，开源免费、界面清爽。内置 CPU-Z、GPU-Z、AIDA64、CrystalDiskInfo、CrystalDiskMark、MemTest、HWiNFO 等数十款常用硬件检测与系统维护工具，还可直接从社区工具库下载更多插件，适合装机验机、排查硬件故障。安装版自带完整工具集，便携版解压即用。",
   "descriptionEn": "Tuba Toolbox CE is a modern WinUI 3 remake of the classic PC-building toolbox, open source, free and clean. It bundles dozens of hardware and system tools such as CPU-Z, GPU-Z, AIDA64, CrystalDiskInfo, CrystalDiskMark, MemTest and HWiNFO, and can download more plugins from the community library. It is suitable for build validation and hardware troubleshooting. The installer includes the full tool set; the portable build runs after extraction.",
+  "descriptionTw": "圖吧工具箱 CE 是經典裝機工具「圖吧工具箱」的 WinUI3 現代化重製版，開源免費、介面清爽。內建 CPU-Z、GPU-Z、AIDA64、CrystalDiskInfo、CrystalDiskMark、MemTest、HWiNFO 等數十款常用硬體檢測與系統維護工具，還可直接從社群工具庫下載更多外掛，適合裝機驗機、排查硬體故障。安裝版自帶完整工具集，便攜版解壓即用。",
   "version": "1.9.3",
   "size": "226 MB ~ 418 MB",
   "system": "Windows 10/11（x64 / ARM64）",
@@ -21,6 +24,7 @@
   "license": "GPL-3.0",
   "notice": "该软件更新较频繁，建议用 Microsoft Store 版本（装完自动更新，不用手动找新版）；下面的 GitHub 直链是当前版本 1.6.1。",
   "noticeEn": "Updates frequently; the Microsoft Store version is recommended (automatic updates). The GitHub direct link below is version 1.6.1.",
+  "noticeTw": "該軟體更新較頻繁，建議用 Microsoft Store 版本（裝完自動更新，不用手動找新版）；下面的 GitHub 直鏈是當前版本 1.6.1。",
   "store": "https://apps.microsoft.com/detail/9p15095x7mgb",
   "downloads": [
     {
@@ -29,7 +33,9 @@
       "size": "284 MB",
       "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Setup_1.9.3_x64.exe",
       "platformEn": "Installer (x64)",
-      "noteEn": "Recommended; bundles the full toolset, ready after installation"
+      "platformTw": "安裝版（x64）",
+      "noteEn": "Recommended; bundles the full toolset, ready after installation",
+      "noteTw": "推薦；自帶完整工具集，安裝即用"
     },
     {
       "platform": "便携版（x64）",
@@ -37,7 +43,9 @@
       "size": "381 MB",
       "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Portable_1.9.3_x64.zip",
       "platformEn": "Portable (x64)",
-      "noteEn": "No installation needed, unzip and run"
+      "platformTw": "便攜版（x64）",
+      "noteEn": "No installation needed, unzip and run",
+      "noteTw": "免安裝，解壓即用"
     },
     {
       "platform": "精简版（x64）",
@@ -45,7 +53,9 @@
       "size": "203 MB",
       "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Lite_1.9.3_x64.zip",
       "platformEn": "Lite (x64)",
-      "noteEn": "Fewer built-in tools, smaller size"
+      "platformTw": "精簡版（x64）",
+      "noteEn": "Fewer built-in tools, smaller size",
+      "noteTw": "內建工具較少，體積更小"
     },
     {
       "platform": "安装版（ARM64）",
@@ -53,7 +63,9 @@
       "size": "276 MB",
       "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Setup_1.9.3_arm64.exe",
       "platformEn": "Installer (ARM64)",
-      "noteEn": "Choose this for ARM devices (Snapdragon laptops, etc.)"
+      "platformTw": "安裝版（ARM64）",
+      "noteEn": "Choose this for ARM devices (Snapdragon laptops, etc.)",
+      "noteTw": "ARM 裝置（驍龍本等）選這個"
     }
   ],
   "sort": 72,

@@ -2,12 +2,15 @@
   "id": "wechat-input",
   "name": "微信输入法",
   "nameEn": "WeChat Input Method",
+  "nameTw": "微信輸入法",
   "icon": "https://bee-reg-ab.imagency.cn/mr/6874/26/6ac0f41de66ab.png",
   "category": "utility",
   "tagline": "微信输入法",
   "taglineEn": "WeChat Input Method",
+  "taglineTw": "微信輸入法",
   "description": "微信输入法，简洁好用无广告，优点是比搜狗输入法更纯洁，缺点是要绑定微信才能发挥除打字外的其他附加功能 (如剪切板同步，传图等)\n主要针对机房，白板无物理键盘可能不适用",
   "descriptionEn": "WeChat Input Method is clean, easy to use and ad-free. It is cleaner than Sogou, but some extra features (clipboard sync, image transfer) require linking WeChat. Primarily for computer labs; whiteboards without a physical keyboard may not benefit.",
+  "descriptionTw": "微信輸入法，簡潔好用無廣告，優點是比搜狗輸入法更純潔，缺點是要繫結微信才能發揮除打字外的其他附加功能 (如剪下板同步，傳圖等)\n主要針對機房，白板無物理鍵盤可能不適用",
   "version": "",
   "size": "≈28MB",
   "system": "Windows/iOS/Android/macOS/HarmonyOS",
@@ -22,13 +25,15 @@
   "github": "",
   "author": "腾讯",
   "authorEn": "Tencent",
+  "authorTw": "騰訊",
   "downloads": [
     {
       "platform": "Windows",
       "note": "本链接为2.1.4版本直连，如需下载还请移步官网",
       "url": "https://download.z.weixin.qq.com/app/win/wetype_installer_official_p_66.exe",
       "platformEn": "Windows",
-      "noteEn": "This link is a direct link to version 2.1.4; for downloads please visit the official site"
+      "noteEn": "This link is a direct link to version 2.1.4; for downloads please visit the official site",
+      "noteTw": "本連結為2.1.4版本直連，如需下載還請移步官網"
     }
   ],
   "sort": 37,

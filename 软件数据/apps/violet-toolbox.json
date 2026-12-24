@@ -2,12 +2,15 @@
   "id": "violet-toolbox",
   "name": "紫罗兰工具箱",
   "nameEn": "Violet Toolbox",
+  "nameTw": "紫羅蘭工具箱",
   "icon": "https://avatars.githubusercontent.com/u/208893381?s=60&v=4",
   "category": "system",
   "tagline": "紫罗兰工具箱面向Android开发的多功能刷机工具",
   "taglineEn": "Multi-purpose Android flashing toolbox",
+  "taglineTw": "紫羅蘭工具箱面向Android開發的多功能刷機工具",
   "description": "紫罗兰工具箱，\n面向Android开发的\n多功能刷机工具",
   "descriptionEn": "Violet Toolbox is a multi-purpose Android flashing tool for Android development.",
+  "descriptionTw": "紫羅蘭工具箱，\n面向Android開發的\n多功能刷機工具",
   "version": "v3.7.0",
   "size": "34.9 MB",
   "system": "Windows",
@@ -21,7 +24,8 @@
     {
       "url": "https://developer4.lanrar.com/file/?BGJQbgs6UmMCCwoyCz5VOQA/VGxX71DmAKxRsFa3BJIC51uJDOEDsla3BfZQ4QKGBusG5F+uUOMEVVpvAXMEMgQqUGILLlJjAnIKOgs2VTgAP1QOV2FQNgA6UWRWOAQ3AjZbOwxiA25WNQVjUCICZQYvBj5fM1BmBDpabwFoBDIEMFA/C3BSdgIkCmELbVVkAGhUZ1cnUGMAN1F4VjoEMAItW20MNQNmVjcFalBgAjQGagYwXzBQMARiWmkBOAQ1BGdQNgtvUjQCbAptC21VNwBuVGFXbVBgAGFRb1ZoBD0CNFsiDDQDL1ZlBXVQcQJwBjkGcV9pUDYEPlpoAWwEMQQwUDULYlIxAnIKKAs2VTkAP1Q3VzVQYwAwUW5WOAQ3AjZbPgxlA2dWOQV1UGICbwYrBj5fMVBlBDpabgFvBDEENVA/C2ZSMwJyCikLL1UjAGdUYFc/UGsANlFlVjoEMgI0WzsMZgNxVnUFOlB0Aj4GbQY7XzNQfAQxWm0BagQrBDVQPgtlUigCYwptC3lVMAA2VGxXOA==",
       "platform": "Windows x64 安装版",
-      "platformEn": "Windows x64 Installer"
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版"
     }
   ],
   "sort": 90,

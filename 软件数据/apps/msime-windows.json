@@ -5,8 +5,10 @@
   "category": "utility",
   "tagline": "大学生的第二款输入法·水杉输入法",
   "taglineEn": "A second Chinese IME for students — Metasequoia IME",
+  "taglineTw": "大學生的第二款輸入法·水杉輸入法",
   "description": "水杉输入法（Metasequoia IME）是一款面向 Windows 10、Windows 11 的开源中文输入法，采用纯 TSF 方案。目前支持全拼、双拼、86 五笔和日语罗马音输入，也提供辅助码、云候选、AI 联想、语音输入、手写输入和快捷短语等功能。",
   "descriptionEn": "Metasequoia IME is an open-source Chinese input method for Windows 10 and 11 built on TSF. It supports full pinyin, double pinyin, 86 Wubi and Japanese romaji, plus auxiliary codes, cloud candidates, AI suggestions, voice input, handwriting input and quick phrases.",
+  "descriptionTw": "水杉輸入法（Metasequoia IME）是一款面向 Windows 10、Windows 11 的開源中文輸入法，採用純 TSF 方案。目前支援全拼、雙拼、86 五筆和日語羅馬音輸入，也提供輔助碼、雲候選、AI 聯想、語音輸入、手寫輸入和快捷短語等功能。",
   "version": "v0.15.0",
   "size": "",
   "system": "Windows",
@@ -26,6 +28,7 @@
       "size": "83 MB",
       "url": "https://github.com/metasequoiaime/msime-windows/releases/download/v0.15.0/MetasequoiaIME_Setup_v0.15.0.exe",
       "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版",
       "noteEn": "MetasequoiaIME_Setup_v0.10.1.exe"
     }
   ],

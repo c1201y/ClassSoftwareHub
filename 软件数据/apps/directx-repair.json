@@ -2,12 +2,15 @@
   "id": "directx-repair",
   "name": "DirectX 修复工具",
   "nameEn": "DirectX Repair",
+  "nameTw": "DirectX 修復工具",
   "icon": "https://res.callmysoft.com/wc/image/2025-07/f32eed17110e554b.png",
   "category": "system",
   "tagline": "一键检测修复 DirectX / C++ 运行库缺失",
   "taglineEn": "One-click detection and repair for DirectX and C++ runtimes",
+  "taglineTw": "一鍵檢測修復 DirectX / C++ 執行庫缺失",
   "description": "DirectX 修复工具（DirectX Repair）由国内作者 VBcom 开发，是解决「缺少 d3dx9_43.dll 等 dll 导致程序无法启动」「游戏提示缺少 DirectX 组件」等问题的常用工具。可一键检测并修复 DirectX 组件，同时支持 C++ 运行库的检测与安装。推荐下载「增强版」：体积比标准版小，且自带离线数据包，断网也能完成修复。压缩包解压后运行其中的 exe 即可，纯绿色免安装。",
   "descriptionEn": "DirectX Repair, by Chinese developer VBcom, fixes common startup failures caused by missing DLLs such as d3dx9_43.dll or missing DirectX components. It detects and repairs DirectX in one click and can also detect and install C++ runtimes. The Enhanced edition is recommended: it is smaller than the Standard edition and includes offline data, so repairs work without a network. Extract the archive and run the exe; no installation is needed.",
+  "descriptionTw": "DirectX 修復工具（DirectX Repair）由國內作者 VBcom 開發，是解決「缺少 d3dx9_43.dll 等 dll 導致程式無法啟動」「遊戲提示缺少 DirectX 元件」等問題的常用工具。可一鍵檢測並修復 DirectX 元件，同時支援 C++ 執行庫的檢測與安裝。推薦下載「增強版」：體積比標準版小，且自帶離線資料包，斷網也能完成修復。壓縮包解壓後執行其中的 exe 即可，純綠色免安裝。",
   "version": "4.4.0.36953",
   "size": "116 MB（7z）/ 198 MB（zip）",
   "system": "Windows XP ~ 11（32 / 64 位）",
@@ -23,7 +26,9 @@
       "size": "116 MB",
       "url": "https://zhangyue667.lanzouh.com/DirectXRepairEnhanced",
       "platformEn": "Enhanced (Lanzou Cloud)",
-      "noteEn": "Recommended; bundled offline data package, works without internet. Official release page: zysoftware.top/post/10.html"
+      "platformTw": "增強版（藍奏雲）",
+      "noteEn": "Recommended; bundled offline data package, works without internet. Official release page: zysoftware.top/post/10.html",
+      "noteTw": "推薦；自帶離線資料包，斷網也能修復。官方釋出頁：zysoftware.top/post/10.html"
     },
     {
       "platform": "标准版（蓝奏云）",
@@ -31,7 +36,9 @@
       "size": "30.7 MB",
       "url": "https://zhangyue667.lanzouh.com/DirectXRepair",
       "platformEn": "Standard (Lanzou Cloud)",
-      "noteEn": "Smaller download; the C++ component is downloaded online"
+      "platformTw": "標準版（藍奏雲）",
+      "noteEn": "Smaller download; the C++ component is downloaded online",
+      "noteTw": "體積更小；C++ 元件需聯網下載"
     },
     {
       "platform": "增强版（百度网盘）",
@@ -39,15 +46,20 @@
       "size": "198 MB",
       "url": "https://pan.baidu.com/s/1CcqrsALafsSf4OCGC2FlXA?pwd=rty6",
       "platformEn": "Enhanced (Baidu Netdisk)",
-      "noteEn": "Access code: rty6; use this when Lanzou Cloud is unreachable"
+      "platformTw": "增強版（百度網盤）",
+      "noteEn": "Access code: rty6; use this when Lanzou Cloud is unreachable",
+      "noteTw": "提取碼：rty6；藍奏雲打不開時用這個"
     },
     {
       "platform": "官方发布页",
       "note": "作者 VBcom 官网，可查最新版号与校验值（还有在线修复版等）",
       "size": "官网页面",
+      "sizeTw": "官網頁面",
       "url": "https://www.zysoftware.top/post/10.html",
       "platformEn": "Official release page",
-      "noteEn": "Author VBcom's official site: latest version and checksums (plus an online repair build)"
+      "platformTw": "官方釋出頁",
+      "noteEn": "Author VBcom's official site: latest version and checksums (plus an online repair build)",
+      "noteTw": "作者 VBcom 官網，可查最新版號與校驗值（還有線上修復版等）"
     }
   ],
   "sort": 52,

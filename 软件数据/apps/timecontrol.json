@@ -5,8 +5,10 @@
   "category": "classroom",
   "tagline": "时间小工具 - 一个支持高度自定义的时钟挂件",
   "taglineEn": "Highly customizable clock widget",
+  "taglineTw": "時間小工具 - 一個支援高度自定義的時鐘掛件",
   "description": "时间小工具 - 一个支持高度自定义的时钟挂件\n支持WinXP-Win11+",
   "descriptionEn": "A highly customizable clock widget. Supports Windows XP through Windows 11.",
+  "descriptionTw": "時間小工具 - 一個支援高度自定義的時鐘掛件\n支援WinXP-Win11+",
   "version": "1.1.29.26102",
   "size": "",
   "system": "Windows",
@@ -24,6 +26,7 @@
       "size": "6.7 KB",
       "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControl.adm",
       "platformEn": "Group Policy WinXP ADM",
+      "platformTw": "組策略 WinXP ADM",
       "noteEn": "TimeControl.adm"
     },
     {
@@ -32,6 +35,7 @@
       "size": "409 KB",
       "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlAdmxs.exe",
       "platformEn": "Group Policy (Windows Vista+)",
+      "platformTw": "組策略（Windows Vista+）",
       "noteEn": "TimeControlAdmxs.exe"
     },
     {
@@ -40,6 +44,7 @@
       "size": "155 KB",
       "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlv5-1.1.29.26102-ARM64-Bin.7z",
       "platformEn": "ARM64 Archive",
+      "platformTw": "ARM64 壓縮包",
       "noteEn": "TimeControlv5-1.1.29.26102-ARM64-Bin.7z"
     },
     {
@@ -48,6 +53,7 @@
       "size": "307 KB",
       "url": "https://github.com/cjhdevact/TimeControl/releases/download/1.1.29.26102/TimeControlv5-1.1.29.26102-Bin.7z",
       "platformEn": "x64 / x86 installer",
+      "platformTw": "x64 x86 安裝版本",
       "noteEn": "TimeControlv5-1.1.29.26102-Bin.7z"
     }
   ],

@@ -14,27 +14,32 @@
     {
       "platform": "Windows x64 安装版",
       "url": "oss://releases/2026/11/mwmcudv6-cwptkr-SumatraPDF-3.6.1-64-install.exe",
-      "platformEn": "Windows x64 Installer"
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版"
     },
     {
       "platform": "Windows x86 安装版",
       "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-install.exe",
-      "platformEn": "Windows x86 Installer"
+      "platformEn": "Windows x86 Installer",
+      "platformTw": "Windows x86 安裝版"
     },
     {
       "platform": "Windows Arm64 安装版",
       "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-arm64-install.exe",
-      "platformEn": "Windows Arm64 Installer"
+      "platformEn": "Windows Arm64 Installer",
+      "platformTw": "Windows Arm64 安裝版"
     },
     {
       "platform": "Windows x64 便携版",
       "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64.zip",
-      "platformEn": "Windows x64 Portable"
+      "platformEn": "Windows x64 Portable",
+      "platformTw": "Windows x64 便攜版"
     },
     {
       "platform": "Windows x86 便携版",
       "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1.zip",
-      "platformEn": "Windows x86 Portable"
+      "platformEn": "Windows x86 Portable",
+      "platformTw": "Windows x86 便攜版"
     }
   ],
   "sort": 25,
@@ -43,7 +48,9 @@
   ],
   "nameEn": "SumatraPDF",
   "taglineEn": "A tiny PDF viewer that starts fast and stays small.",
+  "taglineTw": "超小杯檢視器，啟動快，體積小。",
   "descriptionEn": "A lightweight PDF and image reader supporting multiple formats. Small, fast to start, ad-free, and suitable for low-spec devices.",
+  "descriptionTw": "輕量級 PDF 以及圖片閱讀器，支援多格式檢視，小巧輕便，啟動快，無廣告。適用於較低配置裝置。",
   "systemEn": "Windows 7+",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F11%2Fmwmcqhlw-l65cn6-1.ico"
 }

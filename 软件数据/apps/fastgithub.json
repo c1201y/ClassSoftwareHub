@@ -7,6 +7,7 @@
   "taglineEn": "GitHub acceleration utility",
   "description": "GitHub加速神器，解决GitHub打不开、用户头像无法加载、Releases无法上传下载、git-clone、git-pull、git-push失败等问题",
   "descriptionEn": "A GitHub acceleration tool for common failures: GitHub not opening, avatars not loading, releases failing to upload or download, and git clone/pull/push errors.",
+  "descriptionTw": "GitHub加速神器，解決GitHub打不開、使用者頭像無法載入、Releases無法上傳下載、git-clone、git-pull、git-push失敗等問題",
   "version": "v2.1.5",
   "size": "",
   "system": "Windows / macOS / Linux",
@@ -27,6 +28,7 @@
       "hash": "290a42e5ea8be8c8cc1851abff503f19f5568920256621278634bffbe2bd876b5da3a40648fbc56e5c9f23abe4b43face333c0125d08bda052b62d15a7890d47",
       "url": "oss://releases/2026/10/mv2ehxzf-u5aulp-FastGithub.UI.exe",
       "platformEn": "Windows x64 Archive",
+      "platformTw": "Windows x64 壓縮包",
       "noteEn": "fastgithub_win-x64.zip"
     }
   ],

@@ -2,14 +2,18 @@
   "id": "temurin17-binaries",
   "name": "Eclipse Temurin 17（Java 运行环境）",
   "nameEn": "Eclipse Temurin 17 (Java Runtime)",
+  "nameTw": "Eclipse Temurin 17（Java 執行環境）",
   "icon": "https://adoptium.net/images/adoptium-icon.png",
   "category": "system",
   "tagline": "免费开源的 Java 17 运行环境（OpenJDK 官方构建）",
   "taglineEn": "Free open-source Java 17 runtime (official OpenJDK build)",
+  "taglineTw": "免費開源的 Java 17 執行環境（OpenJDK 官方構建）",
   "description": "Eclipse Temurin（原 AdoptOpenJDK）是 Eclipse 基金会维护的免费 OpenJDK 构建，这里收录的是 Java 17（长期支持版）的 Windows x64 运行环境。需要 Java 17 才能跑起来的程序（部分 Minecraft 服务端、教学软件、开源小工具）装上它就能用。\n注意：这里只有 JRE（运行环境），不含 JDK（开发工具包）；要写 Java 代码请去 Adoptium 官网下 JDK。",
   "descriptionEn": "Eclipse Temurin (formerly AdoptOpenJDK) is a free OpenJDK build maintained by the Eclipse Foundation. This entry provides the Windows x64 Java 17 runtime (LTS). Programs that require Java 17 — some Minecraft servers, teaching apps and open-source utilities — will run after installing it. Note: this is the JRE (runtime), not the JDK; download the JDK from Adoptium if you write Java code.",
+  "descriptionTw": "Eclipse Temurin（原 AdoptOpenJDK）是 Eclipse 基金會維護的免費 OpenJDK 構建，這裡收錄的是 Java 17（長期支援版）的 Windows x64 執行環境。需要 Java 17 才能跑起來的程式（部分 Minecraft 服務端、教學軟體、開源小工具）裝上它就能用。\n注意：這裡只有 JRE（執行環境），不含 JDK（開發工具包）；要寫 Java 程式碼請去 Adoptium 官網下 JDK。",
   "version": "17.0.20.1+1",
   "size": "约 30 MB（x64 MSI 安装版）",
+  "sizeTw": "約 30 MB（x64 MSI 安裝版）",
   "system": "Windows 10 / 11（x64）",
   "systemEn": "Windows 10 / 11 (x64)",
   "platforms": [
@@ -27,6 +31,7 @@
       "size": "30.2 MB",
       "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.msi",
       "platformEn": "Windows x64 (MSI Installer)",
+      "platformTw": "Windows x64（MSI 安裝版）",
       "noteEn": "OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.msi"
     },
     {
@@ -35,11 +40,13 @@
       "size": "41.8 MB",
       "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.zip",
       "platformEn": "Windows x64 Archive",
+      "platformTw": "Windows x64 壓縮包",
       "noteEn": "OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.zip"
     }
   ],
   "sort": 81,
   "notice": "本站收录的是 JRE（运行环境），不含 JDK（开发工具包）。",
   "noticeEn": "This entry provides the JRE (runtime), not the JDK (development kit).",
+  "noticeTw": "本站收錄的是 JRE（執行環境），不含 JDK（開發工具包）。",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftemurin17-binaries-a5ec6bf8.webp"
 }

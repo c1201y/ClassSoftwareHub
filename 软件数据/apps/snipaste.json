@@ -5,8 +5,10 @@
   "category": "utility",
   "tagline": "截图 + 贴图神器，截完能钉在屏幕最上层",
   "taglineEn": "Screenshot and pin-to-screen tool — pin shots above all windows",
+  "taglineTw": "截圖 + 貼圖神器，截完能釘在螢幕最上層",
   "description": "一款轻量级截图与屏幕贴图工具，由国内独立开发者打造。最大特色是「贴图」——截完的图可以直接钉在屏幕最上层当参考，同时支持像素级精准截图、屏幕取色和丰富的标注工具（矩形、箭头、文字、马赛克等），备课、做课件时贴素材特别顺手。",
   "descriptionEn": "A lightweight screenshot and screen-pinning tool by a Chinese indie developer. Its standout feature is pinning: a captured image can be pinned on top of all windows as a reference. It also offers pixel-precise capture, color picking and rich annotations (rectangles, arrows, text, mosaic), making it very handy for lesson prep and slides.",
+  "descriptionTw": "一款輕量級截圖與螢幕貼圖工具，由國內獨立開發者打造。最大特色是「貼圖」——截完的圖可以直接釘在螢幕最上層當參考，同時支援畫素級精準截圖、螢幕取色和豐富的標註工具（矩形、箭頭、文字、馬賽克等），備課、做課件時貼素材特別順手。",
   "version": "2.11.3",
   "size": "41.3 MB",
   "system": "Windows 7 ~ 11、Linux、macOS",
@@ -22,14 +24,16 @@
     {
       "platform": "通过 Microsoft Store 下载",
       "url": "https://apps.microsoft.com/detail/9p1wxpkb68kx?hl=zh-CN&gl=CN",
-      "platformEn": "Download via Microsoft Store"
+      "platformEn": "Download via Microsoft Store",
+      "platformTw": "通過 Microsoft Store 下載"
     },
     {
       "platform": "Windows x86 ",
       "note": "适用于 32 位系统",
       "url": "https://download.snipaste.com/archives/Snipaste-2.11.3-x86.zip",
       "platformEn": "Windows x86",
-      "noteEn": "For 32-bit systems"
+      "noteEn": "For 32-bit systems",
+      "noteTw": "適用於 32 位系統"
     },
     {
       "platform": "Windows ARM ",

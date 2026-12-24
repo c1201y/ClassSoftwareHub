@@ -5,8 +5,10 @@
   "category": "system",
   "tagline": "仿 Win10/Win8 动态磁贴的独立开始菜单工具",
   "taglineEn": "Standalone Start menu with Windows 10/8 live tiles",
+  "taglineTw": "仿 Win10/Win8 動態磁貼的獨立開始選單工具",
   "description": "仿 Win10/Win8 动态磁贴的独立开始菜单工具",
   "descriptionEn": "A standalone Start menu tool that imitates Windows 10/8 live tiles.",
+  "descriptionTw": "仿 Win10/Win8 動態磁貼的獨立開始選單工具",
   "version": "v3.0.0",
   "size": "",
   "system": "Windows 7+",
@@ -21,6 +23,7 @@
       "kind": "file",
       "url": "oss://releases/2026/11/mweu916e-jr6p0b-WinLauncher.zip",
       "platformEn": "v3.0.0 archive (direct)",
+      "platformTw": "v3.0.0 壓縮包 直連",
       "noteEn": "WinLauncher.zip"
     },
     {
@@ -30,6 +33,7 @@
       "kind": "file",
       "url": "oss://releases/2026/11/mweu9f1a-j5kdgw-WinLauncher_Setup_3.0.0.exe",
       "platformEn": "v3.0.0 Windows installer (direct)",
+      "platformTw": "v3.0.0 Windows 安裝版 直連",
       "noteEn": "WinLauncher_Setup_3.0.0.exe"
     },
     {
@@ -38,6 +42,7 @@
       "kind": "file",
       "url": "oss://releases/2026/11/mweubmhk-sb9t41-WinLauncher_Setup.exe",
       "platformEn": "v2.0.0 Windows installer (direct)",
+      "platformTw": "v2.0.0 Windows 安裝版 直連",
       "noteEn": "WinLauncher_Setup_2.0.0.exe"
     },
     {
@@ -46,6 +51,7 @@
       "kind": "file",
       "url": "oss://releases/2026/11/mweufnhu-opetg4-WinLauncher_Setup(1).exe",
       "platformEn": "v1.0.0 Windows installer (direct)",
+      "platformTw": "v1.0.0 Windows 安裝版 直連",
       "noteEn": "WinLauncher_Setup_1.0.0.exe"
     },
     {

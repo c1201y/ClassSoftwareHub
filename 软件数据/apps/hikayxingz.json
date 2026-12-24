@@ -2,28 +2,34 @@
   "id": "hikayxingz",
   "name": "海康威视综合软件下载(运维)",
   "nameEn": "Hikvision Software Downloads (Ops)",
+  "nameTw": "海康威視綜合軟體下載(運維)",
   "icon": "",
   "category": "utility",
   "tagline": "海康运维工具的下载区",
   "taglineEn": "Download area for Hikvision maintenance tools",
+  "taglineTw": "海康運維工具的下載區",
   "description": "下载一些运维工具，便于维修时使用，正常不建议下",
   "descriptionEn": "Maintenance tools for repairs; not recommended for ordinary users.",
+  "descriptionTw": "下載一些運維工具，便於維修時使用，正常不建議下",
   "version": "",
   "size": "",
   "system": "Windows 7+ / Android 11+ / 其他 / 网页版",
   "systemEn": "Windows 7+ / Android 11+ / other / web",
+  "systemTw": "Windows 7+ / Android 11+ / 其他 / 網頁版",
   "website": "https://partners.hikvision.com",
   "downloads": [
     {
       "platform": "官方网站",
       "kind": "netdisk",
       "url": "https://partners.hikvision.com/tools",
-      "platformEn": "Official website"
+      "platformEn": "Official website",
+      "platformTw": "官方網站"
     }
   ],
   "sort": 99,
   "notice": "软件较多，请到官网下载，不提供直链",
   "noticeEn": "Many tools are available; use the official site. No direct links are provided.",
+  "noticeTw": "軟體較多，請到官網下載，不提供直鏈",
   "platforms": [
     "windows",
     "android",

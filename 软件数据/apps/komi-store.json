@@ -5,8 +5,10 @@
   "category": "system",
   "tagline": "🩵 A free, open-source app store for developers' releases…",
   "taglineZh": "免费开源的开发者发布应用商店（GitHub / Codeberg / Forgejo）",
+  "taglineTw": "免費開源的開發者釋出應用商店（GitHub / Codeberg / Forgejo）",
   "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
   "descriptionZh": "一个免费开源的开发者发布应用商店：在 GitHub、Codeberg 与 Forgejo 上浏览、发现并一键安装应用。原名 GitHub Store。",
+  "descriptionTw": "一個免費開源的開發者釋出應用商店：在 GitHub、Codeberg 與 Forgejo 上瀏覽、發現並一鍵安裝應用。原名 GitHub Store。",
   "version": "v1.9.4",
   "size": "",
   "system": "Windows / macOS / Linux / Android",
@@ -28,6 +30,7 @@
       "size": "187 MB",
       "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-windows-portable.zip",
       "platformEn": "Windows Portable",
+      "platformTw": "Windows 便攜版",
       "noteEn": "Komi-Store-1.9.2-windows-portable.zip"
     },
     {
@@ -36,6 +39,7 @@
       "size": "201 MB",
       "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-x64.dmg",
       "platformEn": "macOS (Intel) (Disk image)",
+      "platformTw": "macOS（Intel）（磁碟映像）",
       "noteEn": "Komi-Store-1.9.2-x64.dmg"
     },
     {
@@ -52,6 +56,7 @@
       "size": "187 MB",
       "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.exe",
       "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版",
       "noteEn": "Komi-Store-1.9.2.exe"
     },
     {

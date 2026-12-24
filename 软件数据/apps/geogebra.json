@@ -2,16 +2,20 @@
   "id": "geogebra",
   "name": "GeoGebra 经典（数学绘图）",
   "nameEn": "GeoGebra Classic (math graphing)",
+  "nameTw": "GeoGebra 經典（數學繪圖）",
   "icon": "https://store-images.microsoft.com/image/apps.27233.9007199266244643.adf01f4e-e4ac-49d7-88d3-d524d2674fdb.90d48d4d-3d93-4c91-9acd-b3931e8c3142",
   "category": "classroom",
   "tagline": "免费开源的数学绘图工具（函数、几何、统计、3D）",
   "taglineEn": "Free open-source math tool for functions, geometry, statistics and 3D",
+  "taglineTw": "免費開源的數學繪圖工具（函式、幾何、統計、3D）",
   "description": "GeoGebra 是面向数学教学的免费开源动态数学软件，把几何、代数、表格、图形、统计和微积分整合在一起。画函数图像、做几何演示、动态验证定理都很方便，还支持 3D 绘图与在线课件（GeoGebra 资源站有大量现成课件可直接用）。支持 Windows / macOS / Linux / 网页 / 手机端。",
   "descriptionEn": "GeoGebra is free, open-source dynamic mathematics software for teaching. It combines geometry, algebra, spreadsheets, graphing, statistics and calculus. Plot functions, demonstrate geometry and verify theorems dynamically, with 3D graphing and online materials (the GeoGebra site has many ready-made applets). Available for Windows, macOS, Linux, web and mobile.",
+  "descriptionTw": "GeoGebra 是面向數學教學的免費開源動態數學軟體，把幾何、代數、表格、圖形、統計和微積分整合在一起。畫函式影像、做幾何演示、動態驗證定理都很方便，還支援 3D 繪圖與線上課件（GeoGebra 資源站有大量現成課件可直接用）。支援 Windows / macOS / Linux / 網頁 / 手機端。",
   "version": "6.0.940.0",
   "size": "68 MB ~ 134 MB",
   "system": "Windows / macOS / Linux，另有网页版与手机版",
   "systemEn": "Windows / macOS / Linux, plus web and mobile",
+  "systemTw": "Windows / macOS / Linux，另有網頁版與手機版",
   "platforms": [
     "windows",
     "macos",
@@ -23,6 +27,7 @@
   "website": "https://www.geogebra.org/download?lang=zh-CN",
   "notice": "下面的两个安装包链接是 GeoGebra 官方的「始终最新版」地址，会自动指向当前最新版本，不会过期。",
   "noticeEn": "Both installers below point to GeoGebra's official “always latest” links, so they always fetch the current version and never expire.",
+  "noticeTw": "下面的兩個安裝包連結是 GeoGebra 官方的「始終最新版」地址，會自動指向當前最新版本，不會過期。",
   "store": "https://apps.microsoft.com/detail/9wzdncrfj48n",
   "author": "GeoGebra",
   "downloads": [
@@ -33,7 +38,9 @@
       "kind": "file",
       "url": "https://download.geogebra.org/package/win-autoupdate",
       "platformEn": "Classic 6 Auto-update",
-      "noteEn": "Recommended; official \"always latest\" installer that auto-updates after installation"
+      "platformTw": "Classic 6 自動更新版",
+      "noteEn": "Recommended; official \"always latest\" installer that auto-updates after installation",
+      "noteTw": "推薦；官方「始終最新」安裝包，裝了以後能自動更新"
     },
     {
       "platform": "Classic 5 安装版",
@@ -42,16 +49,21 @@
       "kind": "file",
       "url": "https://download.geogebra.org/package/win",
       "platformEn": "Classic 5 Installer",
-      "noteEn": "Legacy interface compatible with older courseware; also an official latest address"
+      "platformTw": "Classic 5 安裝版",
+      "noteEn": "Legacy interface compatible with older courseware; also an official latest address",
+      "noteTw": "舊版介面，相容老課件；同樣是官方最新地址"
     },
     {
       "platform": "官网下载页",
       "note": "可选 Classic 套件、几何、3D 等不同应用",
       "size": "网页",
+      "sizeTw": "網頁",
       "kind": "page",
       "url": "https://www.geogebra.org/download?lang=zh-CN",
       "platformEn": "Official download page",
-      "noteEn": "Choose Classic suite, Geometry, 3D and other apps"
+      "platformTw": "官網下載頁",
+      "noteEn": "Choose Classic suite, Geometry, 3D and other apps",
+      "noteTw": "可選 Classic 套件、幾何、3D 等不同應用"
     }
   ],
   "sort": 86,

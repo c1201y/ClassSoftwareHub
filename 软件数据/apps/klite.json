@@ -5,8 +5,10 @@
   "category": "media",
   "tagline": "视频播放缺少HEVC支持的可以试试",
   "taglineEn": "Try it if videos fail to play due to missing HEVC support",
+  "taglineTw": "影片播放缺少HEVC支援的可以試試",
   "description": "扩展系统或播放器的解码能力。Windows 系统本身支持的音视频格式有限，安装 K-Lite 后，你的播放器（包括系统自带的）就能播放几乎所有主流及不常见的格式，如 MKV、MP4、AVI、FLV、HEVC (H.265) 等",
   "descriptionEn": "Extends the codec support of Windows and media players. Windows only supports a limited set of audio/video formats; after installing K-Lite, your player (including the built-in one) can play almost all common and uncommon formats such as MKV, MP4, AVI, FLV and HEVC (H.265).",
+  "descriptionTw": "擴充套件系統或播放器的解碼能力。Windows 系統本身支援的音影片格式有限，安裝 K-Lite 後，你的播放器（包括系統自帶的）就能播放幾乎所有主流及不常見的格式，如 MKV、MP4、AVI、FLV、HEVC (H.265) 等",
   "version": "20.2.0",
   "size": "",
   "system": "Windows",
@@ -24,7 +26,9 @@
       "size": "38 MB",
       "kind": "file",
       "platformEn": "Official Server 1 Standard",
-      "noteEn": "The standard edition is usually enough"
+      "platformTw": "官方\tServer 1 標準版",
+      "noteEn": "The standard edition is usually enough",
+      "noteTw": "通常使用標準版即可"
     },
     {
       "platform": "官方\tServer 2 标准版",
@@ -33,7 +37,9 @@
       "size": "38 MB",
       "kind": "file",
       "platformEn": "Official Server 2 Standard",
-      "noteEn": "The standard edition is usually enough"
+      "platformTw": "官方\tServer 2 標準版",
+      "noteEn": "The standard edition is usually enough",
+      "noteTw": "通常使用標準版即可"
     },
     {
       "platform": "官方完整版",
@@ -47,7 +53,8 @@
       "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Mega.exe",
       "size": "64 MB",
       "kind": "file",
-      "platformEn": "Official Suite edition"
+      "platformEn": "Official Suite edition",
+      "platformTw": "官方組合版"
     },
     {
       "platform": "官方基础版",
@@ -56,7 +63,9 @@
       "size": "22 MB",
       "kind": "file",
       "platformEn": "Official Basic edition",
-      "noteEn": "The most minimal build: includes the basic decoders for mainstream formats but no media player — for users who already have a player and only need codec support."
+      "platformTw": "官方基礎版",
+      "noteEn": "The most minimal build: includes the basic decoders for mainstream formats but no media player — for users who already have a player and only need codec support.",
+      "noteTw": "最精簡的版本，包含播放主流格式所需的基本解碼器，但不附帶媒體播放器，適合已有播放器、只需解碼支援的使用者。"
     }
   ],
   "sort": 114,

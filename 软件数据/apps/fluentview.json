@@ -5,8 +5,10 @@
   "category": "media",
   "tagline": "基于 PyQt5 + PyQt-Fluent-Widgets 的现代风格照片查看器。且能在Win7系统运行",
   "taglineEn": "Modern photo viewer built with PyQt5 + PyQt-Fluent-Widgets, runs on Windows 7",
+  "taglineTw": "基於 PyQt5 + PyQt-Fluent-Widgets 的現代風格照片檢視器。且能在Win7系統執行",
   "description": "基于 PyQt5 + PyQt-Fluent-Widgets 的现代风格照片查看器。且能在Win7系统运行",
   "descriptionEn": "A modern photo viewer built with PyQt5 + PyQt-Fluent-Widgets that also runs on Windows 7.",
+  "descriptionTw": "基於 PyQt5 + PyQt-Fluent-Widgets 的現代風格照片檢視器。且能在Win7系統執行",
   "version": "1.6.3",
   "size": "154MB",
   "system": "Windows",
@@ -23,6 +25,7 @@
       "size": "154 MB",
       "url": "https://github.com/minecraft-os/FluentView/releases/download/1.6.3-Fix/FluentView-v1.6.3-x64.exe",
       "platformEn": "WindowsPortable",
+      "platformTw": "Windows便攜版",
       "noteEn": "FluentView-v1.6.3-x64.exe"
     },
     {
@@ -31,6 +34,7 @@
       "size": "206 MB",
       "url": "https://github.com/minecraft-os/FluentView/releases/download/1.6.3-Fix/FluentView_Setup.exe",
       "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版",
       "noteEn": "FluentView_Setup.exe"
     }
   ],

@@ -5,12 +5,15 @@
   "category": "classroom",
   "tagline": "触控屏 PPT 授课小助手",
   "taglineEn": "PPT teaching assistant for touchscreens",
+  "taglineTw": "觸控屏 PPT 授課小助手",
   "description": "专为触控屏教学场景设计的 PPT 辅助工具，弥补了原生 PowerPoint 在触控交互上的不足，翻页、批注等操作更适合手指和触控笔，简单、轻量、上手即用，配合教室触摸大屏上课很顺手。",
   "descriptionEn": "A PPT helper designed for touchscreen teaching that fills gaps in PowerPoint's touch interaction. Page turning and annotation are optimized for fingers and pens, and it is simple, lightweight and ready to use with classroom touch displays.",
+  "descriptionTw": "專為觸控屏教學場景設計的 PPT 輔助工具，彌補了原生 PowerPoint 在觸控互動上的不足，翻頁、批註等操作更適合手指和觸控筆，簡單、輕量、上手即用，配合教室觸控大屏上課很順手。",
   "version": "1.2.0",
   "size": "46.5 MB",
   "system": "Windows 10/11（需触控屏）",
   "systemEn": "Windows 10/11 (touchscreen required)",
+  "systemTw": "Windows 10/11（需觸控屏）",
   "platforms": [
     "windows"
   ],
@@ -24,7 +27,9 @@
       "size": "46.5 MB",
       "url": "https://github.com/RinLit-233-shiroko/PowerPoint-Touch-Assist/releases/download/Release1.2/v1.2.PowerPoint_Touch_Assist.zip",
       "platformEn": "Windows Installer",
-      "noteEn": "Requires a touchscreen or touch-enabled classroom display"
+      "platformTw": "Windows 安裝版",
+      "noteEn": "Requires a touchscreen or touch-enabled classroom display",
+      "noteTw": "需要觸控屏或帶觸控的教室大屏"
     }
   ],
   "sort": 18,

@@ -5,8 +5,10 @@
   "category": "classroom",
   "tagline": "时钟锁屏 - 一个具有深/浅色主题，云母/亚克力背景，Fluent UI…",
   "taglineEn": "Clock screensaver with light/dark themes, mica/acrylic backgrounds and Fluent UI",
+  "taglineTw": "時鐘鎖屏 - 一個具有深/淺色主題，雲母/亞克力背景，Fluent UI…",
   "description": "时钟锁屏 - 一个具有深/浅色主题，云母/亚克力背景，Fluent UI 2界面的时钟锁屏（屏保），可以作为屏保使用，也可以自习时在教学白板上使用。",
   "descriptionEn": "A clock screensaver with light/dark themes, mica/acrylic backgrounds and a Fluent UI 2 interface. Use it as a screensaver or on a teaching whiteboard during self-study.",
+  "descriptionTw": "時鐘鎖屏 - 一個具有深/淺色主題，雲母/亞克力背景，Fluent UI 2介面的時鐘鎖屏（屏保），可以作為屏保使用，也可以自習時在教學白板上使用。",
   "version": "2.0.2.25013",
   "system": "Windows 7+",
   "systemEn": "Windows 7+",
@@ -23,6 +25,7 @@
       "size": "2.9 MB",
       "url": "https://github.com/cjhdevact/LockTime/releases/download/2.0.2.25013/LockTime-2.0.2.24013-Bin.7z",
       "platformEn": "Program files",
+      "platformTw": "程式檔案",
       "noteEn": "LockTime-2.0.2.24013-Bin.7z"
     }
   ],

@@ -5,10 +5,13 @@
   "category": "system",
   "tagline": "微软官方效率工具合集（窗口置顶、取色器、批量重命名…）",
   "taglineEn": "Microsoft's official productivity toolkit (always-on-top, color picker, batch rename and more)",
+  "taglineTw": "微軟官方效率工具合集（視窗置頂、取色器、批次重新命名…）",
   "description": "PowerToys 是微软官方出品的 Windows 效率工具合集，免费开源。常用功能：Always On Top 窗口置顶、Color Picker 屏幕取色、PowerRename 批量重命名、FancyZones 窗口布局、Text Extractor 屏幕取字（OCR）、Awake 防止息屏、快捷键指南等。对电教委员来说，讲课时圈重点、整理素材、批量改文件名都非常省事。",
   "descriptionEn": "PowerToys is Microsoft's free, open-source collection of Windows productivity tools. Common tools include Always On Top, Color Picker, PowerRename, FancyZones, Text Extractor (OCR), Awake and the shortcut guide. For classroom technicians it makes highlighting during lessons, organizing assets and batch-renaming files much easier.",
+  "descriptionTw": "PowerToys 是微軟官方出品的 Windows 效率工具合集，免費開源。常用功能：Always On Top 視窗置頂、Color Picker 螢幕取色、PowerRename 批次重新命名、FancyZones 窗口布局、Text Extractor 螢幕取字（OCR）、Awake 防止息屏、快捷鍵指南等。對電教委員來說，講課時圈重點、整理素材、批次改檔名都非常省事。",
   "version": "0.102.3290",
   "size": "约 280 MB",
+  "sizeTw": "約 280 MB",
   "system": "Windows 10/11（x64 / ARM64）",
   "systemEn": "Windows 10/11 (x64 / ARM64)",
   "platforms": [
@@ -20,6 +23,7 @@
   "license": "MIT",
   "notice": "PowerToys 更新非常频繁（基本每月一版），所以这里不写死安装包版本。推荐直接用 Microsoft Store 安装（自动更新），或到官网 / GitHub 下载最新版。",
   "noticeEn": "PowerToys updates very frequently (roughly monthly), so no fixed package version is listed here. Install it from Microsoft Store for automatic updates, or download the latest build from the official site or GitHub.",
+  "noticeTw": "PowerToys 更新非常頻繁（基本每月一版），所以這裡不寫死安裝包版本。推薦直接用 Microsoft Store 安裝（自動更新），或到官網 / GitHub 下載最新版。",
   "store": "https://apps.microsoft.com/detail/xp89dcgq3k6vld",
   "downloads": [
     {
@@ -28,7 +32,9 @@
       "size": "290 MB",
       "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
       "platformEn": "Windows x64 Installer (current user)",
-      "noteEn": "Per-user installation, no admin rights required; works with classroom shared accounts"
+      "platformTw": "Windows x64 安裝版（當前使用者）",
+      "noteEn": "Per-user installation, no admin rights required; works with classroom shared accounts",
+      "noteTw": "單使用者安裝，不需要管理員許可權，教室公共賬號也能裝"
     },
     {
       "platform": "Windows x64 安装版（全机器）",
@@ -36,15 +42,20 @@
       "size": "290 MB",
       "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe",
       "platformEn": "Windows x64 Installer (all users)",
-      "noteEn": "Per-machine installation requiring admin rights; the address is updated automatically by the health-check process after a new release"
+      "platformTw": "Windows x64 安裝版（全機器）",
+      "noteEn": "Per-machine installation requiring admin rights; the address is updated automatically by the health-check process after a new release",
+      "noteTw": "per-machine 安裝，需要管理員許可權；新版釋出後地址由體檢流程自動更新"
     },
     {
       "platform": "微软官方介绍 / 下载",
       "note": "官方文档页，含各功能说明与下载入口",
       "size": "网页",
+      "sizeTw": "網頁",
       "url": "https://learn.microsoft.com/zh-cn/windows/powertoys/install",
       "platformEn": "Microsoft official intro / download",
-      "noteEn": "Official documentation page with feature docs and download entries"
+      "platformTw": "微軟官方介紹 / 下載",
+      "noteEn": "Official documentation page with feature docs and download entries",
+      "noteTw": "官方文件頁，含各功能說明與下載入口"
     }
   ],
   "sort": 76,

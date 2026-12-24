@@ -5,10 +5,13 @@
   "category": "classroom",
   "tagline": "桌面课表小组件：课表、值日表、课程倒计时与息屏时钟",
   "taglineEn": "Desktop timetable widgets: schedule, duty roster, lesson countdown and screensaver clock",
+  "taglineTw": "桌面課表小元件：課表、值日表、課程倒計時與息屏時鐘",
   "description": "凌云班级组件把课表、时间和倒计时做成桌面小组件，常驻显示当前时间与日期、值日表、今日与明日课程、当前课程以及考试倒计时，还提供适合自习、专注时使用的「息屏显示」模式，屏幕上只留一个简洁的时钟。它支持多班管理与集中控制，大部分设置项都能云同步；课表和时间线编辑很方便，遇到节假日调课也能单独处理，并支持 CSES 通用课程表格式，多个课表文件可以快速导入导出、随时切换。上下课与预备铃提醒、自动跟随系统深浅色模式、自动更新也都齐全，是 Class Widgets 之外的另一套班级课表方案。",
   "descriptionEn": "LingYun Class Widgets turns the timetable, clock and countdowns into desktop widgets. It shows the current time and date, duty roster, today's and tomorrow's lessons, the current lesson and exam countdown, and offers an always-on-display mode with just a clean clock for self-study. It supports multiple classes and centralized control, with most settings synced to the cloud. Timetable and timeline editing is easy, holiday schedule changes are handled separately, and CSES timetable files can be imported, exported and switched quickly. Class start/end and preparation bells, automatic light/dark following and auto-update are included — another classroom timetable option besides Class Widgets.",
+  "descriptionTw": "凌雲班級元件把課表、時間和倒計時做成桌面小元件，常駐顯示當前時間與日期、值日表、今日與明日課程、當前課程以及考試倒計時，還提供適合自習、專注時使用的「息屏顯示」模式，螢幕上只留一個簡潔的時鐘。它支援多班管理與集中控制，大部分設定項都能雲同步；課表和時間線編輯很方便，遇到節假日調課也能單獨處理，並支援 CSES 通用課程表格式，多個課表檔案可以快速匯入匯出、隨時切換。上下課與預備鈴提醒、自動跟隨系統深淺色模式、自動更新也都齊全，是 Class Widgets 之外的另一套班級課表方案。",
   "version": "v1.6.18",
   "size": "约 76 MB",
+  "sizeTw": "約 76 MB",
   "system": "Windows（64 位）",
   "systemEn": "Windows (64-bit)",
   "platforms": [
@@ -25,6 +28,7 @@
       "size": "76.4 MB",
       "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets/releases/download/v1.6.18/LingYun_Class_Widgets_v1.6.18_Install_x64.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "LingYun_Class_Widgets_v1.6.18_Install_x64.exe"
     },
     {
@@ -33,6 +37,7 @@
       "size": "65.0 MB",
       "url": "https://github.com/Yamikani-Flipped/LingYun-Class-Widgets/releases/download/v1.6.18/LingYun_Class_Widgets_v1.6.18_x64.zip",
       "platformEn": "Other x64 Archive",
+      "platformTw": "其他 x64 壓縮包",
       "noteEn": "LingYun_Class_Widgets_v1.6.18_x64.zip"
     }
   ],

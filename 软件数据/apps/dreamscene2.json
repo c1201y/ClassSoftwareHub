@@ -5,10 +5,13 @@
   "category": "media",
   "tagline": "把视频或网页设成 Windows 动态壁纸的小工具",
   "taglineEn": "Set a video or web page as your Windows desktop wallpaper",
+  "taglineTw": "把影片或網頁設成 Windows 動態桌布的小工具",
   "description": "DreamScene2 可以把视频、网页地址或本地网页文件设成 Windows 的动态桌面，让壁纸动起来。支持设置开机后自动播放、指定在哪个显示器上播放、全屏应用运行时自动暂停（免得抢性能），也能用命令行播放指定文件。体积很小，前提是系统已安装 .NET Framework 4.7.2（下载项里附了在线安装程序）。",
   "descriptionEn": "DreamScene2 turns a video, URL or local HTML file into an animated Windows desktop. It can start playback at boot, target a specific monitor, pause when a fullscreen app is running (to avoid stealing performance) and play a specified file from the command line. It is tiny, but requires .NET Framework 4.7.2 (an online installer is included).",
+  "descriptionTw": "DreamScene2 可以把影片、網頁地址或本地網頁檔案設成 Windows 的動態桌面，讓桌布動起來。支援設定開機後自動播放、指定在哪個顯示器上播放、全屏應用執行時自動暫停（免得搶效能），也能用命令列播放指定檔案。體積很小，前提是系統已安裝 .NET Framework 4.7.2（下載項裡附了線上安裝程式）。",
   "version": "v1.7",
   "size": "约 255 KB（不含 .NET 运行时）",
+  "sizeTw": "約 255 KB（不含 .NET 執行時）",
   "system": "Windows 10 / 11（需 .NET Framework 4.7.2）",
   "systemEn": "Windows 10 / 11 (.NET Framework 4.7.2 required)",
   "platforms": [
@@ -25,6 +28,7 @@
       "size": "255 KB",
       "url": "https://github.com/he55/DreamScene2/releases/download/v1.7/net472.zip",
       "platformEn": "Windows x64 Portable",
+      "platformTw": "Windows x64 便攜版",
       "noteEn": "Requires .NET Framework 4.7.2"
     },
     {
@@ -33,7 +37,9 @@
       "size": "1.33MB",
       "url": "https://download.visualstudio.microsoft.com/download/pr/1f5af042-d0e4-4002-9c59-9ba66bcf15f6/124d2afe5c8f67dfa910da5f9e3db9c1/ndp472-kb4054531-web.exe",
       "platformEn": "Prerequisite runtime",
-      "noteEn": "Prerequisite runtime"
+      "platformTw": "前置執行時",
+      "noteEn": "Prerequisite runtime",
+      "noteTw": "前置執行時"
     }
   ],
   "sort": 104,

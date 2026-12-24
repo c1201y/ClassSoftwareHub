@@ -5,10 +5,13 @@
   "category": "media",
   "tagline": "开源动态壁纸软件，Wallpaper Engine 的免费替代品",
   "taglineEn": "Open-source live wallpaper app — a free alternative to Wallpaper Engine",
+  "taglineTw": "開源動態桌布軟體，Wallpaper Engine 的免費替代品",
   "description": "Lively Wallpaper 是一款开源免费的动态壁纸软件，可以把视频、GIF、网页甚至程序当成桌面壁纸，玩法与 Wallpaper Engine 类似，但完全免费、没有广告。内置壁纸库可以直接挑，也支持导入自己下载的视频或网页；多显示器可以各设一张，还能设置全屏应用运行时自动暂停，免得占用课件或游戏的性能。适合想让教室电脑桌面不那么单调的人。",
   "descriptionEn": "Lively Wallpaper is a free, open-source live wallpaper app that can use videos, GIFs, web pages or even programs as your desktop wallpaper. It works like Wallpaper Engine but is completely free with no ads. A built-in library is included, and you can import your own videos or pages. Different monitors can show different wallpapers, and it can pause while a fullscreen app is running so it does not steal performance from lessons or games.",
+  "descriptionTw": "Lively Wallpaper 是一款開源免費的動態桌布軟體，可以把影片、GIF、網頁甚至程式當成桌面桌布，玩法與 Wallpaper Engine 類似，但完全免費、沒有廣告。內建桌布庫可以直接挑，也支援匯入自己下載的影片或網頁；多顯示器可以各設一張，還能設定全屏應用執行時自動暫停，免得佔用課件或遊戲的效能。適合想讓教室電腦桌面不那麼單調的人。",
   "version": "v2.2.1.0",
   "size": "约 210 MB",
+  "sizeTw": "約 210 MB",
   "system": "Windows 10 / 11（x64）",
   "systemEn": "Windows 10 / 11 (x64)",
   "platforms": [
@@ -26,6 +29,7 @@
       "size": "9.4 MB",
       "url": "https://github.com/rocksdanister/lively/releases/download/v2.2.1.0/lively_command_utility.zip",
       "platformEn": "Other Archive",
+      "platformTw": "其他 壓縮包",
       "noteEn": "lively_command_utility.zip"
     },
     {
@@ -34,6 +38,7 @@
       "size": "156 MB",
       "url": "https://github.com/rocksdanister/lively/releases/download/v2.2.1.0/lively_player_cefsharp.zip",
       "platformEn": "Other Archive",
+      "platformTw": "其他 壓縮包",
       "noteEn": "lively_player_cefsharp.zip"
     },
     {
@@ -42,6 +47,7 @@
       "size": "208 MB",
       "url": "https://github.com/rocksdanister/lively/releases/download/v2.2.1.0/lively_setup_x86_full_v2210.exe",
       "platformEn": "Windows x86 Installer",
+      "platformTw": "Windows x86 安裝版",
       "noteEn": "lively_setup_x86_full_v2210.exe"
     },
     {
@@ -50,6 +56,7 @@
       "size": "4.1 KB",
       "url": "https://github.com/rocksdanister/lively/releases/download/v2.2.1.0/lively_utility_screensaver.zip",
       "platformEn": "Other Archive",
+      "platformTw": "其他 壓縮包",
       "noteEn": "lively_utility_screensaver.zip"
     }
   ],

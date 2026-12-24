@@ -5,11 +5,14 @@
   "category": "system",
   "tagline": "面向 Windows 的端点防护。实时拦截病毒、木马与勒索软件，清晰呈现处置过程，必要时一键隔离。",
   "taglineEn": "Windows endpoint protection that blocks threats in real time, shows what was handled and isolates them in one click",
+  "taglineTw": "面向 Windows 的端點防護。即時攔截病毒、木馬與勒索軟體，清晰呈現處置過程，必要時一鍵隔離。",
   "description": "HeySafe-X干净防护少打扰，面向 Windows 的端点防护。实时拦截病毒、木马与勒索软件，清晰呈现处置过程，必要时一键隔离。",
   "descriptionEn": "HeySafe-X offers clean, low-noise endpoint protection for Windows. It blocks viruses, trojans and ransomware in real time, clearly shows what was handled, and can isolate threats in one click.",
+  "descriptionTw": "HeySafe-X乾淨防護少打擾，面向 Windows 的端點防護。即時攔截病毒、木馬與勒索軟體，清晰呈現處置過程，必要時一鍵隔離。",
   "version": "0.3.1",
   "size": "12.42，这是离线完整安装包，在线只有7",
   "sizeEn": "12.42 MB (offline full installer; the online installer is 7.25 MB)",
+  "sizeTw": "12.42，這是離線完整安裝包，線上只有7",
   "system": "Win10/win11 64位",
   "systemEn": "Windows 10 / 11 (64-bit)",
   "platforms": [
@@ -19,6 +22,7 @@
   "author": "Heysafe",
   "notice": "基本上一天一更,我这有从测试版到现在的所有版本",
   "noticeEn": "Updated almost daily; all builds from the first beta to the current version are available here.",
+  "noticeTw": "基本上一天一更,我這有從測試版到現在的所有版本",
   "downloads": [
     {
       "platform": "Windows10/11",
@@ -26,7 +30,8 @@
       "size": "12.42",
       "url": "https://heysafex.com",
       "platformEn": "Windows10/11",
-      "noteEn": "Offline full installer (use when you cannot connect to the internet)"
+      "noteEn": "Offline full installer (use when you cannot connect to the internet)",
+      "noteTw": "離線完整安裝包（無法連網時請使用）"
     },
     {
       "platform": "Windows10/11",
@@ -34,7 +39,8 @@
       "size": "7.25",
       "url": "https://heysafex.com",
       "platformEn": "Windows10/11",
-      "noteEn": "Online installer (fetches the full components online)"
+      "noteEn": "Online installer (fetches the full components online)",
+      "noteTw": "線上安裝器（會聯網獲取完整元件)"
     }
   ],
   "sort": 93,

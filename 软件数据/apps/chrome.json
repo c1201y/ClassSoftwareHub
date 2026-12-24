@@ -5,10 +5,13 @@
   "category": "office",
   "tagline": "谷歌 Chrome 离线安装包下载",
   "taglineEn": "Offline installer for Google Chrome",
+  "taglineTw": "谷歌 Chrome 離線安裝包下載",
   "description": "Google Chrome 官方浏览器的离线安装包下载入口。网络环境不好、或者要给一批电脑装机时，用离线包比在线安装省事得多。Chrome 兼容性好、扩展丰富，是教室电脑上的常用浏览器。",
   "descriptionEn": "Official offline installer for Google Chrome. An offline package is much easier when the network is poor or when setting up a batch of PCs. Chrome has excellent compatibility and a rich extension ecosystem, making it a common choice for classroom computers.",
+  "descriptionTw": "Google Chrome 官方瀏覽器的離線安裝包下載入口。網路環境不好、或者要給一批電腦裝機時，用離線包比線上安裝省事得多。Chrome 相容性好、擴充套件豐富，是教室電腦上的常用瀏覽器。",
   "version": "159.0.8154.113",
   "size": "约 12 MB ~ 159 MB",
+  "sizeTw": "約 12 MB ~ 159 MB",
   "system": "Windows 10+",
   "platforms": [
     "windows"
@@ -20,28 +23,37 @@
       "platform": "Windows 64位 离线安装包",
       "note": "推荐；官方「始终最新」离线包，装机不用联网等",
       "size": "约 159 MB",
+      "sizeTw": "約 159 MB",
       "kind": "file",
       "url": "https://dl.google.com/chrome/install/standalonesetup64.exe",
       "platformEn": "Windows 64-bit offline installer",
-      "noteEn": "Recommended; official \"always latest\" offline package, no internet needed during installation"
+      "platformTw": "Windows 64位 離線安裝包",
+      "noteEn": "Recommended; official \"always latest\" offline package, no internet needed during installation",
+      "noteTw": "推薦；官方「始終最新」離線包，裝機不用聯網等"
     },
     {
       "platform": "Windows 64位 在线安装包",
       "note": "体积小、下载快，安装时需要联网",
       "size": "约 12 MB",
+      "sizeTw": "約 12 MB",
       "kind": "file",
       "url": "https://dl.google.com/chrome/install/latest/chrome_installer.exe",
       "platformEn": "Windows 64-bit online installer",
-      "noteEn": "Small download and fast; internet required during installation"
+      "platformTw": "Windows 64位 線上安裝包",
+      "noteEn": "Small download and fast; internet required during installation",
+      "noteTw": "體積小、下載快，安裝時需要聯網"
     },
     {
       "platform": "Windows 64位 企业版 MSI",
       "note": "适合批量静默部署（msiexec /i），同样是官方始终最新地址",
       "size": "约 160 MB",
+      "sizeTw": "約 160 MB",
       "kind": "file",
       "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
       "platformEn": "Windows 64-bit Enterprise MSI",
-      "noteEn": "Suitable for silent bulk deployment (msiexec /i); also an official always-latest address"
+      "platformTw": "Windows 64位 企業版 MSI",
+      "noteEn": "Suitable for silent bulk deployment (msiexec /i); also an official always-latest address",
+      "noteTw": "適合批次靜默部署（msiexec /i），同樣是官方始終最新地址"
     },
     {
       "platform": "官网下载页",
@@ -49,7 +61,9 @@
       "kind": "page",
       "url": "https://www.google.cn/chrome/",
       "platformEn": "Official download page",
-      "noteEn": "If you open it in Edge, the genuine build is the one showing Edge's retention ad!"
+      "platformTw": "官網下載頁",
+      "noteEn": "If you open it in Edge, the genuine build is the one showing Edge's retention ad!",
+      "noteTw": "如果使用 edge 瀏覽器開啟，收到 edge 瀏覽器挽留小廣告的就是正版！"
     }
   ],
   "sort": 41,

@@ -5,12 +5,16 @@
   "category": "network",
   "tagline": "开源免费的 B 站视频下载工具，多线程加速、支持弹幕与音视频分离",
   "taglineEn": "Open-source Bilibili downloader with multithreaded acceleration, danmaku and separate audio/video",
+  "taglineTw": "開源免費的 B 站影片下載工具，多執行緒加速、支援彈幕與音影片分離",
   "description": "Bili23-Downloader 是一个开源、免费、跨平台的 B 站（哔哩哔哩）视频下载工具。支持多线程加速下载，可以把视频和音频分开保存，也能一并获取弹幕、封面等元数据；文件名与保存目录可以按自己的规则自定义和分类，方便把网课、公开课、教学视频归档到本地离线播放。Windows、macOS、Linux 都有对应版本（Windows 另有一个兼容 Win7 的安装包），界面简洁，贴入链接即可开始下载。",
   "descriptionEn": "Bili23-Downloader is a free, open-source, cross-platform downloader for Bilibili videos. It supports multithreaded acceleration, can save video and audio separately, and can also fetch danmaku, covers and other metadata. File names and folders are customizable, which helps archive online courses and teaching videos for offline playback. Builds are available for Windows, macOS and Linux (including a Windows 7-compatible installer); paste a link and start downloading.",
+  "descriptionTw": "Bili23-Downloader 是一個開源、免費、跨平臺的 B 站（嗶哩嗶哩）影片下載工具。支援多執行緒加速下載，可以把影片和音訊分開儲存，也能一併獲取彈幕、封面等後設資料；檔名與儲存目錄可以按自己的規則自定義和分類，方便把網課、公開課、教學影片歸檔到本地離線播放。Windows、macOS、Linux 都有對應版本（Windows 另有一個相容 Win7 的安裝包），介面簡潔，貼入連結即可開始下載。",
   "version": "v2.22.1",
   "size": "约 32 MB",
+  "sizeTw": "約 32 MB",
   "system": "Windows 7 ~ 11（x64）、macOS（Intel / Apple 芯片）、Linux（x64 / ARM64）",
   "systemEn": "Windows 7 ~ 11 (x64), macOS (Intel / Apple silicon), Linux (x64 / ARM64)",
+  "systemTw": "Windows 7 ~ 11（x64）、macOS（Intel / Apple 晶片）、Linux（x64 / ARM64）",
   "platforms": [
     "windows",
     "macos",
@@ -22,6 +26,7 @@
   "license": "GPL-3.0",
   "notice": "本工具为合法开源软件，仅供个人学习、研究使用。切勿用于任何商业用途或公开传播。切勿利用该工具进行批量抓取、传播盗版视频或任何违反B站用户协议的行为。用户需自行承担因不当使用所产生的一切法律风险。",
   "noticeEn": "This is lawful open-source software for personal study and research only. Do not use it commercially or redistribute content publicly. Do not use it for bulk scraping, piracy or any behavior that violates Bilibili's terms. Users are responsible for any legal risk caused by misuse.",
+  "noticeTw": "本工具為合法開源軟體，僅供個人學習、研究使用。切勿用於任何商業用途或公開傳播。切勿利用該工具進行批次抓取、傳播盜版影片或任何違反B站使用者協議的行為。使用者需自行承擔因不當使用所產生的一切法律風險。",
   "downloads": [
     {
       "platform": "Linux ARM64（AppImage）",
@@ -53,6 +58,7 @@
       "size": "65 MB",
       "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_amd64_portable.tar.gz",
       "platformEn": "Linux x64 Portable",
+      "platformTw": "Linux x64 便攜版",
       "noteEn": "Bili23-Downloader_2.15.0_linux_amd64_portable.tar.gz"
     },
     {
@@ -69,6 +75,7 @@
       "size": "60 MB",
       "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_arm64_portable.tar.gz",
       "platformEn": "Linux ARM64 Portable",
+      "platformTw": "Linux ARM64 便攜版",
       "noteEn": "Bili23-Downloader_2.15.0_linux_arm64_portable.tar.gz"
     },
     {
@@ -93,6 +100,7 @@
       "size": "59 MB",
       "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_macos_aarch64.dmg",
       "platformEn": "macOS (Apple silicon) (disk image)",
+      "platformTw": "macOS（Apple 晶片）（磁碟映像）",
       "noteEn": "Bili23-Downloader_2.15.0_macos_aarch64.dmg"
     },
     {
@@ -101,6 +109,7 @@
       "size": "60 MB",
       "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_macos_x86_64.dmg",
       "platformEn": "macOS (Intel) (Disk image)",
+      "platformTw": "macOS（Intel）（磁碟映像）",
       "noteEn": "Bili23-Downloader_2.15.0_macos_x86_64.dmg"
     },
     {
@@ -109,6 +118,7 @@
       "size": "31 MB",
       "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "Bili23-Downloader_2.15.0_windows_x64.exe"
     },
     {
@@ -117,6 +127,7 @@
       "size": "32 MB",
       "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64_for_win7.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "Bili23-Downloader_2.15.0_windows_x64_for_win7.exe"
     }
   ],

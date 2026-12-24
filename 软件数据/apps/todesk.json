@@ -2,14 +2,19 @@
   "id": "todesk",
   "name": "ToDesk 远程控制",
   "nameEn": "ToDesk Remote Control",
+  "nameTw": "ToDesk 遠端控制",
   "icon": "https://tse2-mm.cn.bing.net/th/id/OIP-C.4mfqF40daBM46zyM6mMOAQAAAA?w=135&h=150&c=7&r=0&o=7&pid=1.7&rm=3",
   "category": "network",
   "tagline": "国产远程控制软件，远程帮老师/同学修电脑",
   "taglineEn": "Chinese remote control software for helping teachers and classmates fix PCs",
+  "taglineTw": "國產遠端控制軟體，遠端幫老師/同學修電腦",
   "description": "ToDesk 是国内常用的远程控制软件，个人版免费，连接稳定、延迟低，支持文件传输、远程打印、手机远控电脑等。电教委员可以装一个：坐在自己位置上就能远程帮老师关投影、装软件、排查教室电脑问题，不用来回跑教室。",
   "descriptionEn": "ToDesk is a popular remote control tool in China. The personal edition is free, connections are stable with low latency, and it supports file transfer, remote printing and phone-to-PC control. Classroom technicians can use it to turn off projectors, install software and troubleshoot classroom PCs from their own desk.",
+  "descriptionTw": "ToDesk 是國內常用的遠端控制軟體，個人版免費，連線穩定、延遲低，支援檔案傳輸、遠端列印、手機遠控電腦等。電教委員可以裝一個：坐在自己位置上就能遠端幫老師關投影、裝軟體、排查教室電腦問題，不用來回跑教室。",
   "version": "5.x（以安装时官网版本为准）",
+  "versionTw": "5.x（以安裝時官網版本為準）",
   "size": "约 30 MB",
+  "sizeTw": "約 30 MB",
   "system": "Windows / macOS / Linux / Android / iOS",
   "systemEn": "Windows / macOS / Linux / Android / iOS",
   "platforms": [
@@ -22,24 +27,32 @@
   "website": "https://www.todesk.com/",
   "notice": "这里给的是 ToDesk 官网「始终最新」的在线安装器直链（安装时会联网取最新版）。如果要离线安装包，请走下面的官网下载页按版本下载。",
   "noticeEn": "This is ToDesk's official “always latest” online installer (it fetches the latest version during installation). For offline installers, use the official download page below and pick a version.",
+  "noticeTw": "這裡給的是 ToDesk 官網「始終最新」的線上安裝器直鏈（安裝時會聯網取最新版）。如果要離線安裝包，請走下面的官網下載頁按版本下載。",
   "author": "青岛飞扬",
   "authorEn": "Qingdao Feiyang",
+  "authorTw": "青島飛揚",
   "downloads": [
     {
       "platform": "Windows 在线安装器",
       "note": "推荐；官方直链，始终指向最新版",
       "size": "约 30 MB",
+      "sizeTw": "約 30 MB",
       "url": "https://dl.todesk.com/official/ToDesk_Installer.exe",
       "platformEn": "Windows online installer",
-      "noteEn": "Recommended; official direct link, always points to the latest build"
+      "platformTw": "Windows 線上安裝器",
+      "noteEn": "Recommended; official direct link, always points to the latest build",
+      "noteTw": "推薦；官方直鏈，始終指向最新版"
     },
     {
       "platform": "官网下载页",
       "note": "需要离线安装包或其它系统版本时来这里",
       "size": "网页",
+      "sizeTw": "網頁",
       "url": "https://www.todesk.com/download.html",
       "platformEn": "Official download page",
-      "noteEn": "Use this for offline installers or versions for other systems"
+      "platformTw": "官網下載頁",
+      "noteEn": "Use this for offline installers or versions for other systems",
+      "noteTw": "需要離線安裝包或其它系統版本時來這裡"
     }
   ],
   "sort": 73,

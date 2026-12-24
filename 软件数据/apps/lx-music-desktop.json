@@ -6,8 +6,10 @@
   "category": "media",
   "tagline": "一个免费&开源的音乐查找工具",
   "taglineEn": "Free and open-source music search tool",
+  "taglineTw": "一個免費&開源的音樂查詢工具",
   "description": "一个免费&开源的音乐查找工具，免费且无广告，基于 Electron",
   "descriptionEn": "A free, open-source, ad-free music search tool built with Electron.",
+  "descriptionTw": "一個免費&開源的音樂查詢工具，免費且無廣告，基於 Electron",
   "version": "v2.12.7",
   "size": "100MB+",
   "system": "Windows / macOS / Linux",
@@ -28,6 +30,7 @@
       "size": "130 MB",
       "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7-arm64.dmg",
       "platformEn": "macOS (Apple silicon) (disk image)",
+      "platformTw": "macOS（Apple 晶片）（磁碟映像）",
       "noteEn": "lx-music-desktop-2.12.6-arm64.dmg"
     },
     {
@@ -36,6 +39,7 @@
       "size": "114 MB",
       "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-arm64-Setup.exe",
       "platformEn": "Windows ARM64 Installer",
+      "platformTw": "Windows ARM64 安裝版",
       "noteEn": "lx-music-desktop-v2.12.6-arm64-Setup.exe"
     },
     {
@@ -44,6 +48,7 @@
       "size": "82 MB",
       "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win7_x64-Setup.exe",
       "platformEn": "Windows7 x64 Installer",
+      "platformTw": "Windows7 x64 安裝版",
       "noteEn": "lx-music-desktop-v2.12.6-win7_x64-Setup.exe"
     },
     {
@@ -52,6 +57,7 @@
       "size": "119 MB",
       "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-x64-Setup.exe",
       "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
       "noteEn": "lx-music-desktop-v2.12.6-x64-Setup.exe"
     },
     {

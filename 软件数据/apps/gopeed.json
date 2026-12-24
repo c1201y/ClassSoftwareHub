@@ -5,8 +5,10 @@
   "category": "network",
   "tagline": "高速开源下载器，支持 HTTP / BT / 磁力 / ed2k",
   "taglineEn": "Fast open-source downloader supporting HTTP, BT, magnet and ed2k",
+  "taglineTw": "高速開源下載器，支援 HTTP / BT / 磁力 / ed2k",
   "description": "Gopeed 是一款开源免费的高速下载器，采用 Golang + Flutter 构建，支持 HTTP(S)、BitTorrent、磁力链、ed2k 等多种协议，跨平台、界面简洁、无广告无捆绑。",
   "descriptionEn": "Gopeed is a free, open-source, high-speed downloader built with Golang + Flutter. It supports HTTP(S), BitTorrent, magnet links, ed2k and more, is cross-platform, and has a clean ad-free, bundle-free interface.",
+  "descriptionTw": "Gopeed 是一款開源免費的高速下載器，採用 Golang + Flutter 構建，支援 HTTP(S)、BitTorrent、磁力鏈、ed2k 等多種協議，跨平臺、介面簡潔、無廣告無捆綁。",
   "version": "v2.0.0",
   "system": "Windows / macOS / Linux / Android / iOS",
   "systemEn": "Windows / macOS / Linux / Android / iOS",
@@ -36,13 +38,15 @@
       "platform": "Windows Portable amd64",
       "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64-portable.zip",
       "platformEn": "Windows Portable amd64",
-      "platformZh": "Windows 便携版 amd64"
+      "platformZh": "Windows 便携版 amd64",
+      "platformTw": "Windows 便攜版 amd64"
     },
     {
       "platform": "Windows Portable arm64",
       "url": "https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64-portable.zip",
       "platformEn": "Windows Portable arm64",
-      "platformZh": "Windows 便携版 arm64"
+      "platformZh": "Windows 便携版 arm64",
+      "platformTw": "Windows 便攜版 arm64"
     }
   ],
   "sort": 115,

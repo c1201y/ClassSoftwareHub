@@ -5,8 +5,10 @@
   "category": "media",
   "tagline": "Fluent Design 开源播放器，基于 LibVLC 全格式硬解",
   "taglineEn": "Fluent Design open-source player with LibVLC hardware decoding",
+  "taglineTw": "Fluent Design 開源播放器，基於 LibVLC 全格式硬解",
   "description": "一款专为 Windows 10/11 设计的开源媒体播放器，界面采用微软 Fluent Design 设计语言，底层基于 LibVLC，解码能力强，支持 4K / HDR / AV1 等格式硬解，观感和 Win11 系统界面统一，放视频很舒服。",
   "descriptionEn": "An open-source media player designed for Windows 10/11 with a Fluent Design interface and LibVLC underneath. It has strong decoding support including 4K, HDR and AV1 hardware decoding, and blends in with the Windows 11 interface.",
+  "descriptionTw": "一款專為 Windows 10/11 設計的開源媒體播放器，介面採用微軟 Fluent Design 設計語言，底層基於 LibVLC，解碼能力強，支援 4K / HDR / AV1 等格式硬解，觀感和 Win11 系統介面統一，放影片很舒服。",
   "version": "v0.25.1",
   "size": "222.5 MB",
   "system": "Windows 10/11",
@@ -21,7 +23,8 @@
     {
       "platform": "通过 Microsoft Store 下载",
       "url": "https://apps.microsoft.com/detail/9ntsnmsvcb5l?hl=zh-CN&gl=CN",
-      "platformEn": "Download via Microsoft Store"
+      "platformEn": "Download via Microsoft Store",
+      "platformTw": "通過 Microsoft Store 下載"
     }
   ],
   "sort": 112,
