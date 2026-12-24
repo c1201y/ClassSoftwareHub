@@ -1,0 +1,37 @@
+{
+  "_提交时间": "2026-12-24T11:04:50.319Z",
+  "_原始ID冲突": false,
+  "id": "matrix-s3-netdisk-multi",
+  "name": "组合矩阵测试",
+  "icon": "",
+  "category": "system",
+  "tagline": "组合矩阵测试条目",
+  "description": "组合矩阵自动化测试条目，审核请直接拒绝。",
+  "version": "",
+  "size": "",
+  "system": "Windows 10 / Android（其他）",
+  "website": "",
+  "github": "",
+  "downloads": [
+    {
+      "platform": "百度网盘",
+      "kind": "netdisk",
+      "url": "https://pan.baidu.com/s/matrix-test-1234"
+    }
+  ],
+  "sort": 0,
+  "platforms": [
+    "windows",
+    "android"
+  ],
+  "_提交指纹": "dd1b02b6fb0bcba9",
+  "_系统版本": {
+    "android": [
+      "other"
+    ],
+    "windows": [
+      "10"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBaNlVad3NNUXd6L0tBL0Rp\nelNOK2RkTWZIRUYxakNCbk5oOFRibkh5VG0wCmdQRHJlRjBrTm5KQkxkT0pMUUlw\nU25xMmJIbXZwRUhaMnFYeVE4MkRod3MKLS0tIGVQc2VPa05GejlsVUViazVUaFQ3\nMEZaNWhoUEFZaGdjN2c0MlFuT1A4WDQK7uwspGcqhQnGetRsG/DDVsOYphe0Eami\nKkOcqI71ZsAi/tu/iXcxmQONVENl0vsPvw==\n-----END AGE ENCRYPTED FILE-----"
+}
