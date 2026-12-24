@@ -1,6 +1,11 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { SUBMIT_TIMEOUT_MS, orderedEndpoints, rememberEndpoint } from '../gallery/submitEndpoints';
+import { useI18n } from './i18n/index';
+import { toTraditional } from '../gallery/zhTw';
+
+const { locale } = useI18n();
+const zt = (text: string) => (locale === 'zh-TW' ? toTraditional(text) : text);
 
 const props = defineProps<{
   open: boolean;
@@ -70,13 +75,13 @@ function startTick() {
   const update = () => {
     const left = Math.max(0, expiresAt.value - Date.now());
     if (left <= 0) {
-      timerText.value = '签名已过期';
+      timerText.value = zt('签名已过期');
       stopTick();
       return;
     }
     const minutes = Math.floor(left / 60000);
     const seconds = Math.floor((left % 60000) / 1000);
-    timerText.value = `剩余 ${minutes}:${String(seconds).padStart(2, '0')}`;
+    timerText.value = zt(`剩余 ${minutes}:${String(seconds).padStart(2, '0')}`);
     tickTimer = window.setTimeout(update, 1000);
   };
   update();
@@ -115,14 +120,14 @@ async function launch() {
   error.value = '';
   frameSrc.value = '';
   stopTick();
-  timerText.value = '正在申请签名…';
+  timerText.value = zt('正在申请签名…');
   const token = await requestToken();
   if (!props.open) return;
   loading.value = false;
   if (!token) {
     frameLoading.value = false;
     timerText.value = '';
-    error.value = '签名获取失败，请关闭后重试。';
+    error.value = zt('签名获取失败，请关闭后重试。');
     return;
   }
   expiresAt.value = token.grantExpiresAt ?? Date.now() + 15 * 60 * 1000;
@@ -138,14 +143,14 @@ function close() {
 function openExternal() {
   const win = window.open('about:blank', '_blank');
   if (!win) {
-    error.value = '浏览器拦截了新标签页，请允许弹窗后重试。';
+    error.value = zt('浏览器拦截了新标签页，请允许弹窗后重试。');
     return;
   }
   try { win.opener = null; } catch {}
   void requestToken().then((token) => {
     if (!token) {
       try { win.close(); } catch {}
-      error.value = '暂时无法获取内嵌签名，请稍后重试。';
+      error.value = zt('暂时无法获取内嵌签名，请稍后重试。');
       return;
     }
     win.location.href = token.url;
@@ -199,7 +204,7 @@ onBeforeUnmount(() => {
 <template>
   <Teleport to="body">
     <div v-if="open" class="csh-gh-embed-mask" :class="{ 'is-dark': isDark }" style="backdrop-filter: blur(12px) saturate(125%); -webkit-backdrop-filter: blur(12px) saturate(125%)" @click.self="close">
-      <section class="csh-gh-embed-card" role="dialog" aria-modal="true" aria-label="GitHub 页面">
+      <section class="csh-gh-embed-card" role="dialog" aria-modal="true" :aria-label="zt('GitHub 页面')">
         <header class="csh-gh-embed-head">
           <div class="csh-gh-embed-title">
             <span class="csh-gh-embed-mark" aria-hidden="true">
@@ -208,18 +213,18 @@ onBeforeUnmount(() => {
               </svg>
             </span>
             <div class="csh-gh-embed-labels">
-              <strong>{{ appName ? `GitHub · ${appName}` : 'GitHub 页面' }}</strong>
+              <strong>{{ appName ? `GitHub · ${appName}` : zt('GitHub 页面') }}</strong>
               <span>{{ repoLabel }}</span>
             </div>
           </div>
           <div class="csh-gh-embed-actions">
-            <span class="csh-gh-embed-readonly">只读</span>
+            <span class="csh-gh-embed-readonly">{{ zt('只读') }}</span>
             <span class="csh-gh-embed-timer">{{ timerText }}</span>
-            <button type="button" class="csh-gh-embed-btn" :disabled="loading" @click="openExternal">新标签页</button>
+            <button type="button" class="csh-gh-embed-btn" :disabled="loading" @click="openExternal">{{ zt('新标签页') }}</button>
             <!-- 加速站挂了时的逃生口：不走签名、直接开 github.com 原地址。
                  与上面的"新标签页"不同——那颗仍经自建加速站换取签名。 -->
-            <button type="button" class="csh-gh-embed-btn" @click="openOriginal">跳转至原链接</button>
-            <button ref="closeBtn" type="button" class="csh-gh-embed-close" aria-label="关闭" @click="close">×</button>
+            <button type="button" class="csh-gh-embed-btn" @click="openOriginal">{{ zt('跳转至原链接') }}</button>
+            <button ref="closeBtn" type="button" class="csh-gh-embed-close" :aria-label="zt('关闭')" @click="close">×</button>
           </div>
         </header>
         <div class="csh-gh-embed-body">
@@ -228,7 +233,7 @@ onBeforeUnmount(() => {
             v-if="frameSrc"
             class="csh-gh-embed-frame"
             :src="frameSrc"
-            title="GitHub 页面"
+            :title="zt('GitHub 页面')"
             sandbox="allow-scripts allow-same-origin"
             referrerpolicy="no-referrer"
             loading="eager"
@@ -236,11 +241,11 @@ onBeforeUnmount(() => {
           />
           <div v-else class="csh-gh-embed-state">
             <span v-if="loading" class="csh-gh-embed-spinner" aria-hidden="true" />
-            <p>{{ error || '正在向本站申请内嵌签名…' }}</p>
+            <p>{{ error || zt('正在向本站申请内嵌签名…') }}</p>
           </div>
         </div>
         <footer class="csh-gh-embed-foot">
-          经自建加速站加载 · 一次性签名 15 分钟 · 只读
+          {{ zt('经自建加速站加载 · 一次性签名 15 分钟 · 只读') }}
         </footer>
       </section>
     </div>

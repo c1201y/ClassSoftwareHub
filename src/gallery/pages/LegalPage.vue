@@ -47,6 +47,7 @@ import WinTextBlock from '../../components/WinTextBlock.vue';
 import WinSelectorBar from '../../components/WinSelectorBar.vue';
 import WinScrollViewer from '../../components/WinScrollViewer.vue';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 // 三份法律文档的中英全文在根目录「法律文本.ts」中维护（同 鸣谢文本.ts 的做法）
 import legalDocs from '../../../法律文本';
 
@@ -62,21 +63,33 @@ const docIndexByInitialKey = (() => {
 const selectedIndex = ref(docIndexByInitialKey);
 
 const currentDoc = computed(() => legalDocs[selectedIndex.value]);
-/** 当前语言下的文档内容（中文站显示中文、英文站显示英文） */
+const zt = (text: string) => (locale === 'zh-TW' ? toTraditional(text) : text);
+const zhDocOf = (doc: { title: string; intro: string; sections: { heading: string; items: string[] }[] }) =>
+  locale === 'zh-TW'
+    ? {
+        title: toTraditional(doc.title),
+        intro: toTraditional(doc.intro),
+        sections: doc.sections.map((section) => ({
+          heading: toTraditional(section.heading),
+          items: section.items.map(toTraditional)
+        }))
+      }
+    : doc;
+/** 当前语言下的文档内容（中文站显示中文/繁中、英文站显示英文） */
 const langDoc = computed(() =>
-  locale === 'zh-CN' ? currentDoc.value.zh : currentDoc.value.en
+  locale === 'en-US' ? currentDoc.value.en : zhDocOf(currentDoc.value.zh)
 );
 
 const versionLine = computed(() =>
-  locale === 'zh-CN'
-    ? `版本 ${currentDoc.value.version}　·　生效日期 ${currentDoc.value.effective}`
-    : `Version ${currentDoc.value.version} · Effective ${currentDoc.value.effective}`
+  locale === 'en-US'
+    ? `Version ${currentDoc.value.version} · Effective ${currentDoc.value.effective}`
+    : zt(`版本 ${currentDoc.value.version}　·　生效日期 ${currentDoc.value.effective}`)
 );
 
 /** 标签条：文字随语言切换，Tag 用文档 key 稳定标识 */
 const tabItems = computed(() =>
   legalDocs.map((doc) => ({
-    Text: locale === 'zh-CN' ? doc.zh.title : doc.en.title,
+    Text: locale === 'en-US' ? doc.en.title : zt(doc.zh.title),
     Tag: doc.key
   }))
 );

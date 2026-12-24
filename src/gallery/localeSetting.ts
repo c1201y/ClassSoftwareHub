@@ -1,4 +1,4 @@
-export type LocaleChoice = 'system' | 'zh-CN' | 'en-US';
+export type LocaleChoice = 'system' | 'zh-CN' | 'zh-TW' | 'en-US';
 
 const LOCALE_KEY = 'csh-locale';
 
@@ -6,7 +6,7 @@ const LOCALE_KEY = 'csh-locale';
 export const readLocaleChoice = (): LocaleChoice => {
   try {
     const stored = localStorage.getItem(LOCALE_KEY);
-    return stored === 'zh-CN' || stored === 'en-US' ? stored : 'system';
+    return stored === 'zh-CN' || stored === 'zh-TW' || stored === 'en-US' ? stored : 'system';
   } catch {
     return 'system';
   }

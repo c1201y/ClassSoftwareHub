@@ -94,9 +94,9 @@
               <component :is="Component" />
             </div>
             <div v-else-if="routeResourceError" key="route-error" class="gallery-route-error" role="alert">
-              <div class="gallery-route-error-title">页面资源加载失败</div>
-              <div class="gallery-route-error-desc">网络波动导致页面模块未能下载，请检查网络后重试。</div>
-              <button type="button" class="gallery-route-error-btn" @click="reloadPage">重新加载</button>
+              <div class="gallery-route-error-title">{{ zt('页面资源加载失败') }}</div>
+              <div class="gallery-route-error-desc">{{ zt('网络波动导致页面模块未能下载，请检查网络后重试。') }}</div>
+              <button type="button" class="gallery-route-error-btn" @click="reloadPage">{{ zt('重新加载') }}</button>
             </div>
           </Transition>
         </router-view>
@@ -139,6 +139,7 @@ import { rememberScroll, restoreScroll } from './scrollMemory';
 import appIcon from '../assets/AppIcon.ico';
 import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from '../components/i18n/index';
+import { toTraditional } from './zhTw';
 import { apps, categories, categoryName, dataLoadIssues, appName } from './data';
 import {
   DefaultNavigationTransitionInfo,
@@ -148,6 +149,7 @@ import {
 } from '../utils/navigationTransitionInfo';
 
 const { t, locale } = useI18n();
+const zt = (text: string) => (locale === 'zh-TW' ? toTraditional(text) : text);
 const showDataIssueBanner = ref(true);
 const readStoredSetting = (key: string, fallback: string, allowedValues: string[]) => {
   try {

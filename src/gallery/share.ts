@@ -1,6 +1,7 @@
 
 import qrcode from 'qrcode-generator';
 import type { Locale } from '../components/i18n/index';
+import { toTraditional } from './zhTw';
 
 /** 主域名：分享链接一律用它（镜像域名靠 canonical 归并，不作为分享目标） */
 export const SHARE_ORIGIN = 'https://classsoftwarehub.cn';
@@ -36,7 +37,7 @@ export function buildShareText(target: ShareTarget, locale: Locale = 'zh-CN'): s
     .filter(Boolean);
   if (facts.length) lines.push(facts.join(' · '));
 
-  lines.push(`${locale === 'en-US' ? 'Download: ' : '下载：'}${buildShareUrl(target.id)}`);
+  lines.push(`${locale === 'en-US' ? 'Download: ' : (locale === 'zh-TW' ? toTraditional('下载：') : '下载：')}${buildShareUrl(target.id)}`);
   return lines.join('\n');
 }
 export function buildQrSvg(text: string): string {

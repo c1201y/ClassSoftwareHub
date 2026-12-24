@@ -112,8 +112,8 @@
             @click="openAiNav">
             <span class="home-jump-icon" aria-hidden="true">&#xE99A;</span>
             <span class="home-jump-text">
-              <span class="home-jump-title">{{ locale === 'en-US' ? (aiNav.homeTitleEn ?? aiNav.homeTitle) : aiNav.homeTitle }}</span>
-              <span class="home-jump-desc">{{ locale === 'en-US' ? (aiNav.homeDescEn ?? aiNav.homeDesc) : aiNav.homeDesc }}</span>
+              <span class="home-jump-title">{{ locale === 'en-US' ? (aiNav.homeTitleEn ?? aiNav.homeTitle) : zt(aiNav.homeTitle) }}</span>
+              <span class="home-jump-desc">{{ locale === 'en-US' ? (aiNav.homeDescEn ?? aiNav.homeDesc) : zt(aiNav.homeDesc) }}</span>
             </span>
             <span class="home-jump-arrow" aria-hidden="true">&#xE76C;</span>
           </button>
@@ -148,7 +148,7 @@
         <div v-if="!shareView" class="filter-row">
           <WinSelectorBar
             class="filter-bar token-filter-bar"
-            :class="{ 'is-cjk-locale': locale === 'zh-CN' }"
+            :class="{ 'is-cjk-locale': locale === 'zh-CN' || locale === 'zh-TW' }"
             HorizontalAlignment="Center"
             :Items="filterItems"
             :SelectedItem="selectedItem"
@@ -343,6 +343,7 @@ import WinButton from '../../components/WinButton.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
 import WinToggleButton from '../../components/WinToggleButton.vue';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 import { applyUpdate, checkForUpdate } from '../appUpdate';
 import { apps, categories, categoryName, platformName, platforms, appName, appTagline } from '../data';
 import type { SoftwareApp } from '../data';
@@ -528,7 +529,7 @@ const pickShareText = computed(() => {
       return found ? appName(found, locale) : '';
     })
     .filter(Boolean);
-  return buildCollectionText(names, pickShareUrl.value);
+  return buildCollectionText(names, pickShareUrl.value, locale);
 });
 const pickQrSvg = computed(() => (pickShareUrl.value ? buildQrSvg(pickShareUrl.value) : ''));
 
@@ -700,19 +701,20 @@ onMounted(() => {
     })
     .catch(() => {});
 });
+const zt = (text: string) => (locale === 'zh-TW' ? toTraditional(text) : text);
 const desktopPromo = {
-  ...(locale === 'zh-CN'
+  ...(locale === 'en-US'
     ? {
-        title: '体验桌面应用版',
-        desc: '原生 WinUI 界面 · 内置工具 · 托盘常驻 · 自动更新，不用打开浏览器',
-        enter: '前往下载',
-        allVersions: '下载页'
-      }
-    : {
         title: 'Try the desktop app',
         desc: 'Native WinUI shell · built-in tools · tray · auto updates',
         enter: 'Get it',
         allVersions: 'Downloads'
+      }
+    : {
+        title: zt('体验桌面应用版'),
+        desc: zt('原生 WinUI 界面 · 内置工具 · 托盘常驻 · 自动更新，不用打开浏览器'),
+        enter: zt('前往下载'),
+        allVersions: zt('下载页')
       })
 };
 const openDesktopPage = () => {
@@ -721,14 +723,14 @@ const openDesktopPage = () => {
 
 /** 首页「内置工具」入口卡片：文案直接写在这里（工具相关文案不进 文字设置.ts） */
 const toolsCard =
-  locale === 'zh-CN'
+  locale === 'en-US'
     ? {
-        title: '内置工具',
-        desc: '图片取色 · 抽号 · 计时器 · 时钟…… 不用下载，打开就能用'
-      }
-    : {
         title: 'Built-in tools',
         desc: 'Color picker · draw · timer · clock … nothing to install'
+      }
+    : {
+        title: zt('内置工具'),
+        desc: zt('图片取色 · 抽号 · 计时器 · 时钟…… 不用下载，打开就能用')
       };
 
 const openTools = () => {

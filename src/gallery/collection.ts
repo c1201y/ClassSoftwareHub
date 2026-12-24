@@ -1,4 +1,7 @@
 
+import type { Locale } from '../components/i18n/index';
+import { toTraditional } from './zhTw';
+
 /** 一条组合最多几个软件（URL 长度与实用性的折中） */
 export const COLLECTION_MAX = 30;
 
@@ -34,11 +37,12 @@ export function buildCollectionUrl(ids: string[], origin = window.location.origi
 }
 
 /** 分享文案（粘到群里能看懂） */
-export function buildCollectionText(names: string[], url: string): string {
-  const head = `【软件组合】共 ${names.length} 个`;
+export function buildCollectionText(names: string[], url: string, locale: Locale = 'zh-CN'): string {
+  const tw = (text: string) => (locale === 'zh-TW' ? toTraditional(text) : text);
+  const head = tw(`【软件组合】共 ${names.length} 个`);
   const list = names.slice(0, 8).map((n, i) => `${i + 1}. ${n}`).join('\n');
-  const more = names.length > 8 ? `\n…还有 ${names.length - 8} 个` : '';
-  return `${head}\n${list}${more}\n打开：${url}`;
+  const more = names.length > 8 ? tw(`\n…还有 ${names.length - 8} 个`) : '';
+  return `${head}\n${list}${more}\n${tw('打开：')}${url}`;
 }
 
 /* ── 本地暂存 ─────────────────────────────────────────────────────── */

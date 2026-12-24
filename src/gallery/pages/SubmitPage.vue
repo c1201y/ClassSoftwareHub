@@ -535,6 +535,7 @@ import WinInfoBar from '../../components/WinInfoBar.vue';
 import WinCheckBox from '../../components/WinCheckBox.vue';
 import WinFlyout from '../../components/WinFlyout.vue';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 import { apps, categories, platformName, platformVersionName, platforms } from '../data';
 import type { SoftwarePlatform, SoftwarePlatformVersion } from '../data';
 import { GithubImportError, importFromGithub, repoToId, toTagline } from '../githubImport';
@@ -558,6 +559,7 @@ const DRAFT_KEY = 'csh-submit-draft';
 const REPO_NEW_FILE_URL = 'https://github.com/c1201y/ClassSoftwareHub/new/main/submissions';
 
 const { t, locale } = useI18n();
+const zt = (text: string) => (locale === 'zh-TW' ? toTraditional(text) : text);
 const DOWNLOAD_KINDS = ['', 'file', 'page', 'netdisk', 'store'] as const;
 
 interface DownloadDraft {
@@ -668,11 +670,11 @@ function formatPlatformRequirement(platform: (typeof platforms)[number], selecte
   const hasOther = selectedKeys.includes('other');
 
   if (!picked.length) {
-    return hasOther ? `${platform.name}（其他）` : t('submit.system-version-needed', { platform: platform.name });
+    return hasOther ? zt(`${platform.name}（其他）`) : t('submit.system-version-needed', { platform: platform.name });
   }
 
   if (!platform.versionRange) {
-    return `${platform.name}（${picked.map((version) => version.name).join(' / ')}${hasOther ? ' / 其他' : ''}）`;
+    return zt(`${platform.name}（${picked.map((version) => version.name).join(' / ')}${hasOther ? ' / 其他' : ''}）`);
   }
 
   const start = ordered.indexOf(picked[0]);
@@ -680,7 +682,7 @@ function formatPlatformRequirement(platform: (typeof platforms)[number], selecte
     start + picked.length === ordered.length &&
     picked.every((version, index) => ordered[start + index] === version);
   const expression = isRange ? `${picked[0].name}+` : picked.map((version) => version.name).join(' / ');
-  return `${platform.name} ${expression}${hasOther ? ' / 其他' : ''}`;
+  return zt(`${platform.name} ${expression}${hasOther ? ' / 其他' : ''}`);
 }
 function formatPlatformRequirementDisplay(
   platform: (typeof platforms)[number],

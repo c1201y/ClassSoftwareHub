@@ -41,6 +41,7 @@
               <WinRadioButtons :SelectedIndex="languageIndex" @SelectionChanged="onLanguageSelectionChanged">
                 <WinRadioButton :Content="$t('text.language-system')" />
                 <WinRadioButton :Content="$t('text.language-zh')" />
+                <WinRadioButton :Content="$t('text.language-tw')" />
                 <WinRadioButton :Content="$t('text.language-en')" />
               </WinRadioButtons>
             </WinExpander>
@@ -237,6 +238,7 @@ import WinScrollViewer from '../../components/WinScrollViewer.vue';
 import VisitorCounter from '../VisitorCounter.vue';
 import appManifest from '../../manifest.json';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 import credits from '../../../鸣谢文本';
 // 法律三件套：内容与标题均在根目录「法律文本.ts」中维护
 import legalDocs from '../../../法律文本';
@@ -256,7 +258,9 @@ const connectionText = computed(() => {
   return t('text.connection-unknown');
 });
 
-const pick = (zh: string, en?: string) => (locale === 'en-US' && en ? en : zh);
+const pick = (zh: string, en?: string) =>
+  locale === 'en-US' && en ? en : locale === 'zh-TW' ? toTraditional(zh) : zh;
+const zt = (text: string) => (locale === 'zh-TW' ? toTraditional(text) : text);
 
 const creditGroups = computed(() =>
   credits.groupOrder
@@ -337,7 +341,7 @@ const onMaterialSelectionChanged = ({ SelectedIndex }: { SelectedIndex: number }
   materialSetting.value = materialOptions[SelectedIndex];
 };
 
-const languageOptions: LocaleChoice[] = ['system', 'zh-CN', 'en-US'];
+const languageOptions: LocaleChoice[] = ['system', 'zh-CN', 'zh-TW', 'en-US'];
 const languageChoice = ref<LocaleChoice>(readLocaleChoice());
 const languageIndex = computed(() => Math.max(0, languageOptions.indexOf(languageChoice.value)));
 const onLanguageSelectionChanged = ({ SelectedIndex }: { SelectedIndex: number }) => {
@@ -369,7 +373,7 @@ const router = useRouter();
 const legalDocLinks = computed(() =>
   legalDocs.map((doc) => ({
     key: doc.key,
-    label: locale === 'zh-CN' ? doc.zh.title : doc.en.title
+    label: locale === 'en-US' ? doc.en.title : zt(doc.zh.title)
   }))
 );
 const openLegal = (key: string) => {
@@ -391,9 +395,9 @@ const uptimeText = computed(() => {
     if (hours > 0) return `${hours}h ${minutes}m ${seconds}s`;
     return `${minutes}m ${seconds}s`;
   }
-  if (days > 0) return `${days} 天 ${hours} 小时 ${minutes} 分 ${seconds} 秒`;
-  if (hours > 0) return `${hours} 小时 ${minutes} 分 ${seconds} 秒`;
-  return `${minutes} 分 ${seconds} 秒`;
+  if (days > 0) return zt(`${days} 天 ${hours} 小时 ${minutes} 分 ${seconds} 秒`);
+  if (hours > 0) return zt(`${hours} 小时 ${minutes} 分 ${seconds} 秒`);
+  return zt(`${minutes} 分 ${seconds} 秒`);
 });
 
 onMounted(() => {

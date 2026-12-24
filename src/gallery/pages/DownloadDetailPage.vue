@@ -170,7 +170,7 @@
             <span class="detail-info-label">{{ t('detail.github') }}</span>
             <WinHyperlinkButton
               class="detail-info-link detail-github-embed"
-              :title="locale === 'en-US' ? 'Open this GitHub page inside the site' : '在本站内嵌打开该 GitHub 页面'"
+              :title="githubEmbedTitle"
               @Click="openGithubEmbed">{{ app.github }}<span class="detail-github-hint"> · {{ t('embed.accelerator-hint') }}</span></WinHyperlinkButton>
           </div>
           <!-- 开发者与开源协议：都是选填字段，投稿时由提交者自己填（见 SubmitPage.vue）。
@@ -328,6 +328,7 @@ import WinButton from '../../components/WinButton.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
 import GithubEmbedModal from '../../components/GithubEmbedModal.vue';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 import {
   findAppById,
   categoryName,
@@ -364,6 +365,12 @@ import '../styles/download-detail-page.css';
 import { buildShareText, buildShareUrl, buildQrSvg, isShareableUrl } from '../share';
 
 const { t, locale } = useI18n();
+
+const githubEmbedTitle = computed(() => {
+  if (locale === 'en-US') return 'Open this GitHub page inside the site';
+  const zh = '在本站内嵌打开该 GitHub 页面';
+  return locale === 'zh-TW' ? toTraditional(zh) : zh;
+});
 const route = useRoute();
 const githubEmbedOpen = ref(false);
 

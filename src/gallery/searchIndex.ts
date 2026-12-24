@@ -3,6 +3,7 @@ import type { Locale } from '../components/i18n/index';
 import { TOOLS } from './tools';
 import aiNav from '../../AI导航文本';
 import { reorderByHits } from './searchRank';
+import { toTraditional } from './zhTw';
 
 /** 结果类别 */
 export type GlobalHitKind = 'app' | 'tool' | 'ai' | 'page';
@@ -194,9 +195,29 @@ const SYNONYMS: Record<string, string[]> = {
   投屏: ['投影', '无线投屏', 'mirroring', 'screen share']
 };
 
+/** 繁中（台湾）版的同义词表：键与值都转成繁體，惰性构建 */
+let synonymsTw: Record<string, string[]> | null = null;
+const twSynonyms = (): Record<string, string[]> => {
+  if (!synonymsTw) {
+    synonymsTw = {};
+    for (const [key, values] of Object.entries(SYNONYMS)) {
+      synonymsTw[toTraditional(key)] = values.map((value) => toTraditional(value));
+    }
+  }
+  return synonymsTw;
+};
+
 /** 把 token 连同它的同义词一起展开成「命中组」：组内任一命中即算该 token 命中 */
-const expandTokens = (tokens: string[]): string[][] =>
-  tokens.map((token) => [token, ...(SYNONYMS[token] ?? [])]);
+const expandTokens = (tokens: string[], locale: Locale = 'zh-CN'): string[][] => {
+  const table = locale === 'zh-TW' ? twSynonyms() : SYNONYMS;
+  return tokens.map((token) => [token, ...(table[token] ?? [])]);
+};
+
+/** 分词 + 同义词展开；繁中站把查询也转成繁體，与索引文本同一字形 */
+const groupsOf = (query: string, locale: Locale): string[][] =>
+  expandTokens(tokenize(locale === 'zh-TW' ? toTraditional(query) : query), locale);
+const twText = (text: string, locale: Locale): string =>
+  locale === 'zh-TW' ? toTraditional(text) : text;
 
 /** 一句话简介太长时截断（卡片只显示一行，避免白白拼一个长字符串） */
 const clip = (value: string, max = 90) => {
@@ -206,7 +227,7 @@ const clip = (value: string, max = 90) => {
 
 /** ① 软件：名称命中的排前面，简介/介绍命中排后面；组内按相关度打分排序 */
 export const searchApps = (query: string, locale: Locale = 'zh-CN', limit = 5): GlobalHit[] => {
-  const groups = expandTokens(tokenize(query));
+  const groups = groupsOf(query, locale);
   if (!groups.length) return [];
   const nameHits: { hit: GlobalHit; score: number }[] = [];
   const introHits: { hit: GlobalHit; score: number }[] = [];
@@ -222,8 +243,8 @@ export const searchApps = (query: string, locale: Locale = 'zh-CN', limit = 5): 
   });
 
   for (const app of apps) {
-    const intro = `${app.tagline ?? ''} ${app.taglineEn ?? ''} ${app.description ?? ''} ${app.descriptionEn ?? ''}`;
-    const nameScore = scoreMatch(`${app.name} ${app.nameEn ?? ''}`, groups);
+    const intro = twText(`${app.tagline ?? ''} ${app.taglineEn ?? ''} ${app.description ?? ''} ${app.descriptionEn ?? ''}`, locale);
+    const nameScore = scoreMatch(twText(`${app.name} ${app.nameEn ?? ''}`, locale), groups);
     if (nameScore > 0) {
       nameHits.push({ hit: makeHit(app, 'name'), score: nameScore });
     } else if (introMatches(intro, groups)) {
@@ -242,9 +263,10 @@ export const searchApps = (query: string, locale: Locale = 'zh-CN', limit = 5): 
 export const searchTools = (
   query: string,
   t: (key: string) => string,
-  limit = 5
+  limit = 5,
+  locale: Locale = 'zh-CN'
 ): GlobalHit[] => {
-  const groups = expandTokens(tokenize(query));
+  const groups = groupsOf(query, locale);
   if (!groups.length) return [];
   const nameHits: { hit: GlobalHit; score: number }[] = [];
   const otherHits: { hit: GlobalHit; score: number }[] = [];
@@ -277,7 +299,7 @@ export const searchTools = (
 
 /** ③ AI 导航：站点名 / 说明 / 域名（名称命中优先，组内按相关度排序） */
 export const searchAiSites = (query: string, locale: Locale = 'zh-CN', limit = 5): GlobalHit[] => {
-  const groups = expandTokens(tokenize(query));
+  const groups = groupsOf(query, locale);
   if (!groups.length) return [];
   const nameHits: { hit: GlobalHit; score: number }[] = [];
   const otherHits: { hit: GlobalHit; score: number }[] = [];
@@ -288,9 +310,9 @@ export const searchAiSites = (query: string, locale: Locale = 'zh-CN', limit = 5
     } catch {
       host = site.url;
     }
-    const name = locale === 'en-US' ? (site.nameEn ?? site.name) : site.name;
-    const desc = locale === 'en-US' ? (site.descEn ?? site.desc) : site.desc;
-    const haystack = `${site.name} ${site.nameEn ?? ''} ${site.desc} ${site.descEn ?? ''} ${host}`;
+    const name = locale === 'en-US' ? (site.nameEn ?? site.name) : locale === 'zh-TW' ? toTraditional(site.name) : site.name;
+    const desc = locale === 'en-US' ? (site.descEn ?? site.desc) : locale === 'zh-TW' ? toTraditional(site.desc) : site.desc;
+    const haystack = twText(`${site.name} ${site.nameEn ?? ''} ${site.desc} ${site.descEn ?? ''} ${host}`, locale);
     const hit: GlobalHit = {
       kind: 'ai',
       key: site.url,
@@ -315,13 +337,14 @@ export const searchAiSites = (query: string, locale: Locale = 'zh-CN', limit = 5
 export const searchPages = (
   query: string,
   t: (key: string) => string,
-  limit = 5
+  limit = 5,
+  locale: Locale = 'zh-CN'
 ): GlobalHit[] => {
-  const groups = expandTokens(tokenize(query));
+  const groups = groupsOf(query, locale);
   const hits: GlobalHit[] = [];
   for (const page of SEARCH_PAGES) {
     const title = t(page.titleKey);
-    if (groups.length && scoreMatch(`${title} ${t(page.descKey)} ${page.keywords}`, groups) === 0) continue;    hits.push({
+    if (groups.length && scoreMatch(`${title} ${t(page.descKey)} ${twText(page.keywords, locale)}`, groups) === 0) continue;    hits.push({
       kind: 'page',
       key: page.key,
       title,
@@ -341,14 +364,14 @@ export const searchGlobal = (
   limitPerKind = 5
 ): GlobalGroup[] => {
   if (!tokenize(query).length) {
-    const pages = searchPages('', t, SEARCH_PAGES.length);
+    const pages = searchPages('', t, SEARCH_PAGES.length, locale);
     return pages.length ? [{ kind: 'page', hits: pages }] : [];
   }
   const groups: GlobalGroup[] = [
     { kind: 'app', hits: searchApps(query, locale, limitPerKind) },
-    { kind: 'tool', hits: searchTools(query, t, limitPerKind) },
+    { kind: 'tool', hits: searchTools(query, t, limitPerKind, locale) },
     { kind: 'ai', hits: searchAiSites(query, locale, limitPerKind) },
-    { kind: 'page', hits: searchPages(query, t, limitPerKind) }
+    { kind: 'page', hits: searchPages(query, t, limitPerKind, locale) }
   ];
   return groups.filter((group) => group.hits.length > 0);
 };

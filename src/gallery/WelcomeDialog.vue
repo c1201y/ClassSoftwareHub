@@ -61,7 +61,7 @@
           FontSize="12"
           Padding="0"
           @Click="openLegal(doc.key)">
-          {{ locale === 'zh-CN' ? `《${doc.zh.title}》` : doc.en.title }}
+          {{ locale === 'en-US' ? doc.en.title : `《${locale === 'zh-TW' ? toTraditional(doc.zh.title) : doc.zh.title}》` }}
         </WinHyperlinkButton>
       </div>
     </div>
@@ -80,6 +80,7 @@ import WinHyperlinkButton from '../components/WinHyperlinkButton.vue';
 import GithubEmbedModal from '../components/GithubEmbedModal.vue';
 import { ref } from 'vue';
 import { useI18n } from '../components/i18n/index';
+import { toTraditional } from './zhTw';
 import sticker from '../assets/welcome-sticker.gif';
 // 法律三件套：内容与标题都在根目录「法律文本.ts」，改文案去那个文件
 import legalDocs from '../../法律文本';

@@ -1,5 +1,6 @@
 
 import type { Locale } from '../components/i18n/index';
+import { toTraditional } from './zhTw';
 
 const STORAGE_KEY = 'csh-search-history';
 
@@ -90,7 +91,7 @@ const SUGGESTED_EN = [
 
 /** 按语言返回去重后的推荐词（同一组里重复项也一并去掉） */
 export const suggestedTerms = (locale: Locale = 'zh-CN'): string[] => {
-  const source = locale === 'en-US' ? SUGGESTED_EN : SUGGESTED_ZH;
+  const source = locale === 'en-US' ? SUGGESTED_EN : locale === 'zh-TW' ? SUGGESTED_ZH.map(toTraditional) : SUGGESTED_ZH;
   const seen = new Set<string>();
   const out: string[] = [];
   for (const term of source) {

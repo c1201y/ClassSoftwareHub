@@ -118,6 +118,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import ToolShell from './ToolShell.vue';
 import { useCopy } from './useCopy';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 import WinButton from '../../components/WinButton.vue';
 import WinCheckBox from '../../components/WinCheckBox.vue';
 import WinComboBox from '../../components/WinComboBox.vue';
@@ -130,7 +131,7 @@ interface Word {
 }
 
 const LIST_KEY = 'tool.dictation.list';
-const { t } = useI18n();
+const { t, locale } = useI18n();
 const { toast, flash } = useCopy();
 
 const synth: SpeechSynthesis | undefined = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
@@ -331,7 +332,8 @@ const stop = () => {
 };
 
 const fillSample = () => {
-  listText.value = ['apple 苹果', 'banana 香蕉', 'orange 橙子', 'pencil 铅笔', 'schoolbag 书包', 'library 图书馆'].join('\n');
+  const sample = ['apple 苹果', 'banana 香蕉', 'orange 橙子', 'pencil 铅笔', 'schoolbag 书包', 'library 图书馆'];
+  listText.value = (locale === 'zh-TW' ? sample.map(toTraditional) : sample).join('\n');
 };
 
 onMounted(() => {

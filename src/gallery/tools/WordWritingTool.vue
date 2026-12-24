@@ -225,8 +225,9 @@ import WinTextBox from '../../components/WinTextBox.vue';
 import WinToggleButton from '../../components/WinToggleButton.vue';
 import WinComboBox from '../../components/WinComboBox.vue';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 
-const { t } = useI18n();
+const { t, locale } = useI18n();
 
 const STORAGE_KEY = 'word-writing.v1';
 
@@ -244,10 +245,11 @@ const PENS = [
   { id: 'green', nameKey: 'word-writing.pen-green', color: '#107C10' }
 ];
 
-const SAMPLE_TEXT = [
+const SAMPLE_LINES = [
   '苹果 apple', '香蕉 banana', '橙子 orange', '葡萄 grape',
   '西瓜 watermelon', '草莓 strawberry', '菠萝 pineapple', '芒果 mango'
-].join('\n');
+];
+const SAMPLE_TEXT = (locale === 'zh-TW' ? SAMPLE_LINES.map(toTraditional) : SAMPLE_LINES).join('\n');
 
 interface WordItem {
   /** 稳定 key：用下标 + 汉语，避免 Vue 复用错行 */

@@ -2,6 +2,7 @@ import categoriesRaw from '../../../软件数据/categories.json?raw';
 import platformsRaw from '../../../软件数据/platforms.json?raw';
 import type { Locale } from '../../components/i18n/index';
 import { gt } from '../localize';
+import { toTraditional } from '../zhTw';
 import { DOWNLOAD_TEXT_EN } from '../downloadI18n';
 
 export interface DownloadCategory {
@@ -331,23 +332,27 @@ export const platforms: SoftwarePlatform[] = parsePlatforms();
 export const findAppById = (id: string): SoftwareApp | undefined =>
   apps.find((app) => app.id === id);
 
+/** 繁中（台湾）界面下把简体中文数据转为繁體 */
+const zhText = (text: string, locale: Locale): string =>
+  locale === 'zh-TW' ? toTraditional(text) : text;
+
 /** 分类 key → 分类显示名（英文界面优先用 nameEn） */
 export const categoryName = (key: string, locale: Locale = 'zh-CN'): string => {
   const category = categories.find((item) => item.key === key);
   if (!category) return key;
-  return locale === 'en-US' ? (category.nameEn ?? category.name) : category.name;
+  return locale === 'en-US' ? (category.nameEn ?? category.name) : zhText(category.name, locale);
 };
 
 /** 系统显示名（英文界面优先用 nameEn） */
 export const platformName = (platform: SoftwarePlatform, locale: Locale = 'zh-CN'): string =>
-  locale === 'en-US' ? (platform.nameEn ?? platform.name) : platform.name;
+  locale === 'en-US' ? (platform.nameEn ?? platform.name) : zhText(platform.name, locale);
 
 /** 系统版本显示名（英文界面优先用 nameEn） */
 export const platformVersionName = (version: SoftwarePlatformVersion, locale: Locale = 'zh-CN'): string =>
-  locale === 'en-US' ? (version.nameEn ?? version.name) : version.name;
+  locale === 'en-US' ? (version.nameEn ?? version.name) : zhText(version.name, locale);
 
 const localized = (base: string | undefined, zh: string | undefined, en: string | undefined, locale: Locale): string =>
-  locale === 'en-US' ? (en || base || '') : (zh || base || '');
+  locale === 'en-US' ? (en || base || '') : zhText(zh || base || '', locale);
 
 /** 软件显示名（英文界面优先 nameEn，中文界面优先 nameZh） */
 export const appName = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
@@ -395,22 +400,22 @@ const translateVersion = (version: string): string => {
 export const appVersion = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (app.versionEn || (app.version ? translateVersion(app.version) : ''))
-    : (app.versionZh || app.version || '');
+    : zhText(app.versionZh || app.version || '', locale);
 
 export const appSize = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (app.sizeEn || (app.size ? translateDownloadText(app.size, '') : ''))
-    : (app.sizeZh || app.size || '');
+    : zhText(app.sizeZh || app.size || '', locale);
 
 export const appAuthor = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (app.authorEn || (app.author ? (AUTHOR_EN[app.author] ?? app.author) : ''))
-    : (app.authorZh || app.author || '');
+    : zhText(app.authorZh || app.author || '', locale);
 
 export const appLicense = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (app.licenseEn || (app.license ? (LICENSE_EN[app.license] ?? app.license) : ''))
-    : (app.licenseZh || app.license || '');
+    : zhText(app.licenseZh || app.license || '', locale);
 
 export const appNotice = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   localized(app.notice, app.noticeZh, app.noticeEn, locale);
@@ -613,14 +618,14 @@ const translateDownloadText = (text: string, fallback: string): string => {
 export const downloadPlatformName = (download: DownloadItem, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (download.platformEn || translateDownloadText(download.platform, 'Download'))
-    : (download.platformZh || download.platform);
+    : zhText(download.platformZh || download.platform, locale);
 
 export const downloadNote = (download: DownloadItem, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (download.noteEn || (download.note ? translateDownloadText(download.note, '') : ''))
-    : (download.noteZh || download.note || '');
+    : zhText(download.noteZh || download.note || '', locale);
 
 export const downloadSize = (download: DownloadItem, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (download.size ? translateDownloadText(download.size, '') : '')
-    : (download.sizeZh || download.size || '');
+    : zhText(download.sizeZh || download.size || '', locale);

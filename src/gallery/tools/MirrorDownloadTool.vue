@@ -41,13 +41,15 @@
 import ToolShell from './ToolShell.vue';
 import WinInfoBar from '../../components/WinInfoBar.vue';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 import mirror from './系统镜像网站';
 import type { MirrorSite } from './系统镜像网站';
 
 const { locale } = useI18n();
 
 /** 中文原文 / 英文译文：英文界面优先取英文，缺译文回退中文 */
-const pick = (zh: string, en?: string) => (locale === 'en-US' && en ? en : zh);
+const pick = (zh: string, en?: string) =>
+  locale === 'en-US' && en ? en : locale === 'zh-TW' ? toTraditional(zh) : zh;
 
 /** 显示域名（去掉 https:// 和路径） */
 const hostOf = (url: string) => {

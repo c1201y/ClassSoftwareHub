@@ -62,6 +62,7 @@ import WinGrid from '../../components/WinGrid.vue';
 import WinScrollViewer from '../../components/WinScrollViewer.vue';
 import WinTextBlock from '../../components/WinTextBlock.vue';
 import { useI18n } from '../../components/i18n/index';
+import { toTraditional } from '../zhTw';
 import { AI_SITE_ICONS } from '../aiSiteIcons';
 // 站点清单 + 页面文字：根目录「AI导航文本.ts」（新增/删除站点在该文件中维护）
 import aiNav from '../../../AI导航文本';
@@ -70,7 +71,8 @@ import type { AiNavSite } from '../../../AI导航文本';
 const { locale } = useI18n();
 
 /** 中文原文 / 英文译文：英文界面优先取英文，缺译文回退中文 */
-const pick = (zh: string, en?: string) => (locale === 'en-US' && en ? en : zh);
+const pick = (zh: string, en?: string) =>
+  locale === 'en-US' && en ? en : locale === 'zh-TW' ? toTraditional(zh) : zh;
 
 /** 显示域名（去掉 https:// 和路径） */
 const hostOf = (url: string) => {
