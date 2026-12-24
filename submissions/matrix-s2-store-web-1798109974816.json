@@ -1,0 +1,28 @@
+{
+  "_提交时间": "2026-12-24T10:59:34.816Z",
+  "_原始ID冲突": false,
+  "id": "matrix-s2-store-web",
+  "name": "组合矩阵测试",
+  "icon": "",
+  "category": "office",
+  "tagline": "组合矩阵测试条目",
+  "description": "组合矩阵自动化测试条目，审核请直接拒绝。",
+  "version": "",
+  "size": "",
+  "system": "网页版",
+  "website": "",
+  "github": "",
+  "downloads": [
+    {
+      "platform": "浏览器",
+      "kind": "store",
+      "url": "https://apps.microsoft.com/detail/9WZDNCRFJBBB"
+    }
+  ],
+  "sort": 0,
+  "platforms": [
+    "web"
+  ],
+  "_提交指纹": "dd1b02b6fb0bcba9",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBaNDE4RThkdlErSWtkS3dC\nSmVtS2lWSk5RajVzV0tFM2xNR3AxTUd6MkE0CmgwMU1RUUN0WDlHU2l6L1g0bGxu\nQXhUOFdnajIwVFlTZFo5MWVYQno3aFkKLS0tIFgyRHQ5K0ZiV2FrUktHZ0xyNGZn\nYjJEelFJRUhqQWhyMktmcnhERExqZDAKKMhnBHpMXhVWciyiW5fnxcGsC3t8MiCf\ntg8GCG2H7toIVuBY2I58Up79XlEBGJif1Q==\n-----END AGE ENCRYPTED FILE-----"
+}
