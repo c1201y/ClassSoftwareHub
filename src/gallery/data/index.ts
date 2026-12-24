@@ -37,14 +37,20 @@ export interface DownloadItem {
   platformEn?: string;
   /** 中文平台名（数据原文是英文时用；省略时回退 platform） */
   platformZh?: string;
+  /** 繁中（台湾）平台名（自动翻译工作流生成；省略时回退简体字段的运行期转换） */
+  platformTw?: string;
   note?: string;
   /** 英文补充说明（省略时回退 note） */
   noteEn?: string;
   /** 中文补充说明（数据原文是英文时用；省略时回退 note） */
   noteZh?: string;
+  /** 繁中（台湾）补充说明（省略时回退简体字段的运行期转换） */
+  noteTw?: string;
   size?: string;
   /** 中文体积文案（数据原文是英文时用；省略时回退 size） */
   sizeZh?: string;
+  /** 繁中（台湾）体积文案（省略时回退简体字段的运行期转换） */
+  sizeTw?: string;
   hash?: string;
   kind?: 'file' | 'store' | 'netdisk' | 'page';
   url?: string;
@@ -57,6 +63,8 @@ export interface SoftwareApp {
   nameEn?: string;
   /** 中文显示名（数据原文是英文时用；省略时回退 name） */
   nameZh?: string;
+  /** 繁中（台湾）显示名（自动翻译工作流生成；省略时回退简体字段的运行期转换） */
+  nameTw?: string;
   icon?: string;
   /** 第二套图标接口：OSS 镜像地址（/api/icon?k=…）；旧客户端只读 icon */
   iconMirror?: string;
@@ -64,18 +72,23 @@ export interface SoftwareApp {
   tagline?: string;
   taglineEn?: string;
   taglineZh?: string;
+  taglineTw?: string;
   description?: string;
   descriptionEn?: string;
   descriptionZh?: string;
+  descriptionTw?: string;
   version?: string;
   versionEn?: string;
   versionZh?: string;
+  versionTw?: string;
   size?: string;
   sizeEn?: string;
   sizeZh?: string;
+  sizeTw?: string;
   system?: string;
   systemEn?: string;
   systemZh?: string;
+  systemTw?: string;
   /** 支持运行的系统（platforms.json 里的 key），只用于筛选；展示仍用 system 原文 */
   platforms?: string[];
   website?: string;
@@ -83,13 +96,16 @@ export interface SoftwareApp {
   author?: string;
   authorEn?: string;
   authorZh?: string;
+  authorTw?: string;
   license?: string;
   licenseEn?: string;
   licenseZh?: string;
+  licenseTw?: string;
   /** 更新提示（可选）：更新频繁 / 链接易失效的软件，在详情页下载区上方显示一条提示 */
   notice?: string;
   noticeEn?: string;
   noticeZh?: string;
+  noticeTw?: string;
   /** 应用商店链接（可选）：如 Microsoft Store 网页地址，详情页会给一个"商店下载"入口 */
   store?: string;
   /** 应用预览图地址，按投稿时的顺序展示 */
@@ -157,36 +173,45 @@ const PICK = [
   'name',
   'nameEn',
   'nameZh',
+  'nameTw',
   'icon',
   'iconMirror',
   'category',
   'tagline',
   'taglineEn',
   'taglineZh',
+  'taglineTw',
   'description',
   'descriptionEn',
   'descriptionZh',
+  'descriptionTw',
   'version',
   'versionEn',
   'versionZh',
+  'versionTw',
   'size',
   'sizeEn',
   'sizeZh',
+  'sizeTw',
   'system',
   'systemEn',
   'systemZh',
+  'systemTw',
   'platforms',
   'website',
   'github',
   'author',
   'authorEn',
   'authorZh',
+  'authorTw',
   'license',
   'licenseEn',
   'licenseZh',
+  'licenseTw',
   'notice',
   'noticeEn',
   'noticeZh',
+  'noticeTw',
   'store',
   'previews',
   'downloads',
@@ -336,6 +361,10 @@ export const findAppById = (id: string): SoftwareApp | undefined =>
 const zhText = (text: string, locale: Locale): string =>
   locale === 'zh-TW' ? toTraditional(text) : text;
 
+/** 繁中显示：优先用工作流生成的 *Tw 字段，缺失时回退到简体字段的运行期 OpenCC 转换 */
+const twText = (tw: string | undefined, zhSource: string, locale: Locale): string =>
+  locale === 'zh-TW' ? (tw || toTraditional(zhSource)) : zhSource;
+
 /** 分类 key → 分类显示名（英文界面优先用 nameEn） */
 export const categoryName = (key: string, locale: Locale = 'zh-CN'): string => {
   const category = categories.find((item) => item.key === key);
@@ -351,21 +380,27 @@ export const platformName = (platform: SoftwarePlatform, locale: Locale = 'zh-CN
 export const platformVersionName = (version: SoftwarePlatformVersion, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US' ? (version.nameEn ?? version.name) : zhText(version.name, locale);
 
-const localized = (base: string | undefined, zh: string | undefined, en: string | undefined, locale: Locale): string =>
-  locale === 'en-US' ? (en || base || '') : zhText(zh || base || '', locale);
+const localized = (
+  base: string | undefined,
+  zh: string | undefined,
+  en: string | undefined,
+  tw: string | undefined,
+  locale: Locale
+): string =>
+  locale === 'en-US' ? (en || base || '') : twText(tw, zh || base || '', locale);
 
-/** 软件显示名（英文界面优先 nameEn，中文界面优先 nameZh） */
+/** 软件显示名（英文界面优先 nameEn，中文界面优先 nameZh，繁中优先 nameTw） */
 export const appName = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
-  localized(app.name, app.nameZh, app.nameEn, locale);
+  localized(app.name, app.nameZh, app.nameEn, app.nameTw, locale);
 
 export const appTagline = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
-  localized(app.tagline, app.taglineZh, app.taglineEn, locale);
+  localized(app.tagline, app.taglineZh, app.taglineEn, app.taglineTw, locale);
 
 export const appDescription = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
-  localized(app.description, app.descriptionZh, app.descriptionEn, locale);
+  localized(app.description, app.descriptionZh, app.descriptionEn, app.descriptionTw, locale);
 
 export const appSystem = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
-  localized(app.system, app.systemZh, app.systemEn, locale);
+  localized(app.system, app.systemZh, app.systemEn, app.systemTw, locale);
 
 const AUTHOR_EN: Record<string, string> = {
   '希沃（视源股份）': 'Seewo (CVTE)',
@@ -400,25 +435,25 @@ const translateVersion = (version: string): string => {
 export const appVersion = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (app.versionEn || (app.version ? translateVersion(app.version) : ''))
-    : zhText(app.versionZh || app.version || '', locale);
+    : twText(app.versionTw, app.versionZh || app.version || '', locale);
 
 export const appSize = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (app.sizeEn || (app.size ? translateDownloadText(app.size, '') : ''))
-    : zhText(app.sizeZh || app.size || '', locale);
+    : twText(app.sizeTw, app.sizeZh || app.size || '', locale);
 
 export const appAuthor = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (app.authorEn || (app.author ? (AUTHOR_EN[app.author] ?? app.author) : ''))
-    : zhText(app.authorZh || app.author || '', locale);
+    : twText(app.authorTw, app.authorZh || app.author || '', locale);
 
 export const appLicense = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (app.licenseEn || (app.license ? (LICENSE_EN[app.license] ?? app.license) : ''))
-    : zhText(app.licenseZh || app.license || '', locale);
+    : twText(app.licenseTw, app.licenseZh || app.license || '', locale);
 
 export const appNotice = (app: SoftwareApp, locale: Locale = 'zh-CN'): string =>
-  localized(app.notice, app.noticeZh, app.noticeEn, locale);
+  localized(app.notice, app.noticeZh, app.noticeEn, app.noticeTw, locale);
 
 /** 下载项里的常见中文标签：整句优先，其次按词替换，仍有中文则回退为通用文案 */
 const DOWNLOAD_EXACT: Record<string, string> = {
@@ -618,14 +653,14 @@ const translateDownloadText = (text: string, fallback: string): string => {
 export const downloadPlatformName = (download: DownloadItem, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (download.platformEn || translateDownloadText(download.platform, 'Download'))
-    : zhText(download.platformZh || download.platform, locale);
+    : twText(download.platformTw, download.platformZh || download.platform, locale);
 
 export const downloadNote = (download: DownloadItem, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (download.noteEn || (download.note ? translateDownloadText(download.note, '') : ''))
-    : zhText(download.noteZh || download.note || '', locale);
+    : twText(download.noteTw, download.noteZh || download.note || '', locale);
 
 export const downloadSize = (download: DownloadItem, locale: Locale = 'zh-CN'): string =>
   locale === 'en-US'
     ? (download.size ? translateDownloadText(download.size, '') : '')
-    : zhText(download.sizeZh || download.size || '', locale);
+    : twText(download.sizeTw, download.sizeZh || download.size || '', locale);

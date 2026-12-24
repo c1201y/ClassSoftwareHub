@@ -6,6 +6,11 @@
  *   · 中文原文缺 En 字段 → 翻成英文写入 *En
  *   · 英文原文缺 Zh 字段 → 翻成中文写入 *Zh
  *   · 已有的人工翻译绝不覆盖；源文本身无需翻译（品牌名 / 版本号 / 文件名等）跳过不写
+ *   · 繁中（台湾）派生字段 *Tw：用与站点相同的 OpenCC s2twp 转换器
+ *     （scripts/lib/zhTw.mjs）把中文显示字段转成繁體并写入 nameTw / taglineTw / …，
+ *     前端繁中界面优先读 *Tw、缺失时再回退运行期转换；简体字段变了会自动重算，过期/冗余的 *Tw 会被清理
+ *   · 批处理健壮性：失败批次自动拆半重试、模型漏返或校验未通过的字段单独补译一轮、
+ *     429 遵守 Retry-After、输出被截断（finish_reason=length）立即拆批
  *
  * API Key 只从环境变量 `DEEPSEEK_API_KEY` 读取（GitHub Actions Secret），
  * 不写入源码、JSON、状态文件或日志。没有 Key、限流、超时、返回非 JSON / 字段校验失败时
@@ -18,6 +23,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
 import { fileURLToPath } from 'node:url'
+import { toTraditional } from './lib/zhTw.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const APPS_DIR = path.join(ROOT, '软件数据', 'apps')
@@ -175,9 +181,10 @@ function tasksForApp(app) {
 }
 
 function anchorsFor(targetField) {
-  const m = /^(.*?)(En|Zh)$/.exec(targetField)
+  const m = /^(.*?)(En|Zh|Tw)$/.exec(targetField)
   if (!m) return [targetField]
   const base = m[1]
+  if (m[2] === 'Tw') return [base + 'Zh', base + 'En', base]
   return [base + (m[2] === 'En' ? 'Zh' : 'En'), base]
 }
 
@@ -197,6 +204,80 @@ function setAppField(app, fieldPath, targetField, value) {
   for (const k of Object.keys(app)) delete app[k]
   Object.assign(app, updated)
   return true
+}
+
+// ── 繁中（台湾）派生字段 (*Tw) ─────────────────────────────────────
+// 中文显示字段 = <base>Zh（数据原文是英文时的中文覆盖）|| <base>；
+// 转成繁體（s2twp：台湾正体 + 台湾用词）后与原文不同才写 *Tw（纯英文/数字/品牌名不写，避免噪音）。
+const TW_TOP_BASES = ['name', 'tagline', 'description', 'notice', 'system', 'author', 'license', 'version', 'size']
+const TW_DL_BASES = ['platform', 'note', 'size']
+
+function twDesiredFor(source) {
+  const src = str(source)
+  if (!src.trim() || !hasCJK(src)) return ''
+  const tw = toTraditional(src)
+  return tw !== src ? tw : ''
+}
+
+function replaceKeys(obj, next) {
+  const copy = { ...next }
+  for (const k of Object.keys(obj)) delete obj[k]
+  Object.assign(obj, copy)
+}
+
+function setOrderedTop(app, key, value) {
+  replaceKeys(app, setOrdered(app, key, value, anchorsFor(key)))
+}
+
+function deleteTopField(app, key) {
+  const next = {}
+  for (const k of Object.keys(app)) if (k !== key) next[k] = app[k]
+  replaceKeys(app, next)
+}
+
+/** 增量同步单个软件的 *Tw 字段；返回本次实际改动的字段路径（清理操作带 '-' 前缀） */
+function syncTwForApp(app) {
+  const changed = []
+  for (const base of TW_TOP_BASES) {
+    const src = str(app[base + 'Zh']) || str(app[base])
+    const desired = twDesiredFor(src)
+    const key = base + 'Tw'
+    const existing = str(app[key])
+    if (desired) {
+      if (existing !== desired) {
+        setOrderedTop(app, key, desired)
+        changed.push(key)
+      }
+    } else if (existing) {
+      deleteTopField(app, key)
+      changed.push(`-${key}`)
+    }
+  }
+  const downloads = Array.isArray(app.downloads) ? app.downloads : []
+  for (let i = 0; i < downloads.length; i++) {
+    let dl = downloads[i]
+    if (!dl || typeof dl !== 'object') continue
+    for (const base of TW_DL_BASES) {
+      const src = str(dl[base + 'Zh']) || str(dl[base])
+      const desired = twDesiredFor(src)
+      const key = base + 'Tw'
+      const existing = str(dl[key])
+      if (desired) {
+        if (existing !== desired) {
+          downloads[i] = setOrdered(dl, key, desired, anchorsFor(key))
+          dl = downloads[i]
+          changed.push(`downloads.${i}.${key}`)
+        }
+      } else if (existing) {
+        const next = {}
+        for (const k of Object.keys(dl)) if (k !== key) next[k] = dl[k]
+        downloads[i] = next
+        dl = downloads[i]
+        changed.push(`-downloads.${i}.${key}`)
+      }
+    }
+  }
+  return changed
 }
 
 function serializeLike(raw, app) {
@@ -287,14 +368,24 @@ async function callModel(target, payload, stats) {
         const detail = (json && json.error && (json.error.message || json.error.type)) || text.slice(0, 240)
         const err = new Error(`HTTP ${res.status}: ${String(detail || '').replace(/\s+/g, ' ').trim()}`)
         err.retryable = res.status === 429 || res.status >= 500
+        const retryAfter = Number(res.headers.get('retry-after'))
+        if (res.status === 429 && Number.isFinite(retryAfter) && retryAfter > 0) {
+          err.retryAfterMs = Math.min(60000, retryAfter * 1000)
+        }
         throw err
       }
       if (!json) throw Object.assign(new Error('API 返回非 JSON 响应'), { retryable: true })
-      const content = json.choices && json.choices[0] && json.choices[0].message && json.choices[0].message.content
+      const choice = json.choices && json.choices[0]
+      const content = choice && choice.message && choice.message.content
+      const finishReason = choice && choice.finish_reason
       const usage = json.usage || {}
       stats.api.promptTokens += Number(usage.prompt_tokens) || 0
       stats.api.completionTokens += Number(usage.completion_tokens) || 0
       stats.api.totalTokens += Number(usage.total_tokens) || 0
+      // 输出被截断：重试同一批次大概率仍会截断，直接交给上层拆半重试
+      if (finishReason === 'length') {
+        throw Object.assign(new Error('模型输出被截断（finish_reason=length）'), { retryable: false, truncated: true })
+      }
       const parsed = parseModelJson(content)
       if (!parsed || typeof parsed !== 'object' || !parsed.translations || typeof parsed.translations !== 'object') {
         throw Object.assign(new Error('模型输出缺少 translations 对象'), { retryable: true })
@@ -306,10 +397,12 @@ async function callModel(target, payload, stats) {
       const retryable = e && e.retryable !== false
       const isLast = attempt >= MAX_ATTEMPTS
       if (!retryable || isLast) break
-      await sleep(1500 * attempt)
+      const baseMs = e && e.retryAfterMs ? e.retryAfterMs : 1500 * attempt
+      await sleep(Math.min(60000, baseMs) + Math.floor(Math.random() * 400))
     }
   }
-  stats.api.failures++
+  if (lastErr && lastErr.truncated) stats.api.truncations++
+  else stats.api.failures++
   throw lastErr || new Error('API 调用失败')
 }
 
@@ -362,7 +455,7 @@ async function main() {
   const t0 = Date.now()
   const ctx = runContext()
   const stats = {
-    api: { requests: 0, succeeded: 0, failures: 0, retries: 0, promptTokens: 0, completionTokens: 0, totalTokens: 0 },
+    api: { requests: 0, succeeded: 0, failures: 0, truncations: 0, retries: 0, promptTokens: 0, completionTokens: 0, totalTokens: 0 },
     scannedApps: 0,
     neededApps: 0,
     neededFields: 0,
@@ -372,7 +465,10 @@ async function main() {
     failedFields: 0,
     skippedFields: 0,
     batches: 0,
+    splitBatches: 0,
     failedBatches: 0,
+    twUpdatedFields: 0,
+    twRemovedFields: 0,
   }
 
   if (!fs.existsSync(APPS_DIR)) {
@@ -411,7 +507,6 @@ async function main() {
   }
 
   const batches = planBatches(tasksByApp)
-  stats.batches = batches.length
 
   line(`auto-translate: apps=${stats.scannedApps} neededApps=${stats.neededApps} neededFields=${stats.neededFields} batches=${batches.length} model=${MODEL} key=${API_KEY ? 'configured' : 'missing'}`)
 
@@ -436,8 +531,63 @@ async function main() {
       r.errors.push('DEEPSEEK_API_KEY 未配置')
     }
   } else if (!DRY) {
-    for (let bi = 0; bi < batches.length; bi++) {
-      const batch = batches[bi]
+    // 主轮里模型漏返 / 校验未通过的字段，攒起来单独补译一轮
+    const repairByApp = new Map()
+    const queueRepair = (appId, task, reason) => {
+      if (!repairByApp.has(appId)) repairByApp.set(appId, [])
+      repairByApp.get(appId).push({ ...task, appId, repairReason: reason })
+    }
+
+    const applyItem = (t, translations, onMissing) => {
+      const entry = apps.get(t.appId)
+      if (!entry) return
+      const r = touchResult(t.appId)
+      const rawVal = translations[t.appId] && translations[t.appId][t.fieldPath]
+      if (rawVal === undefined) {
+        onMissing('模型未返回该字段')
+        return
+      }
+      const check = validateTranslation(t.target, t.source, rawVal)
+      if (!check.ok) {
+        onMissing(check.reason)
+        return
+      }
+      // 模型判断源文无需翻译（品牌名等）时也把原值写入目标字段：
+      // 既标记“这项已处理”，避免每天重复调用 API，也和现有 nameEn=name 的数据约定一致。
+      const ok = setAppField(entry.app, t.fieldPath, t.targetField, check.value)
+      if (ok) {
+        if (check.same) {
+          r.nochange.push(t.targetField)
+          stats.sameFields++
+        }
+        r.updated.push(t.targetField)
+        stats.updatedFields++
+      } else {
+        r.skipped.push(t.targetField)
+        stats.skippedFields++
+      }
+    }
+
+    const splitBatch = (batch) => {
+      const items = batch.items
+      if (items.length <= 1) return null
+      const appIds = [...new Set(items.map((x) => x.appId))]
+      if (appIds.length > 1) {
+        const half = Math.ceil(appIds.length / 2)
+        const leftIds = new Set(appIds.slice(0, half))
+        return [
+          { target: batch.target, items: items.filter((x) => leftIds.has(x.appId)) },
+          { target: batch.target, items: items.filter((x) => !leftIds.has(x.appId)) }
+        ]
+      }
+      const half = Math.ceil(items.length / 2)
+      return [
+        { target: batch.target, items: items.slice(0, half) },
+        { target: batch.target, items: items.slice(half) }
+      ]
+    }
+
+    const runBatch = async (batch, depth = 0) => {
       const payload = {}
       for (const t of batch.items) {
         if (!payload[t.appId]) payload[t.appId] = {}
@@ -446,46 +596,23 @@ async function main() {
       const batchApps = Object.keys(payload)
       try {
         const translations = await callModel(batch.target, payload, stats)
+        stats.batches++
         const seen = new Set()
         for (const t of batch.items) {
           const sourceKey = `${t.appId}|${t.fieldPath}`
           if (seen.has(sourceKey)) continue
           seen.add(sourceKey)
-          const r = touchResult(t.appId)
-          const rawVal = translations[t.appId] && translations[t.appId][t.fieldPath]
-          if (rawVal === undefined) {
-            // 兼容模型把字段名写成 "downloads.0.platform" 以外的形式（如 downloads 数组）：按缺失处理
-            r.skipped.push(t.targetField)
-            stats.skippedFields++
-            r.errors.push(`${t.targetField}: 模型未返回该字段`)
-            continue
-          }
-          const check = validateTranslation(t.target, t.source, rawVal)
-          if (!check.ok) {
-            r.skipped.push(t.targetField)
-            stats.skippedFields++
-            r.errors.push(`${t.targetField}: ${check.reason}`)
-            continue
-          }
-          // 模型判断源文无需翻译（品牌名等）时也把原值写入目标字段：
-          // 既标记“这项已处理”，避免每天重复调用 API，也和现有 nameEn=name 的数据约定一致。
-          const entry = apps.get(t.appId)
-          if (!entry) continue
-          const ok = setAppField(entry.app, t.fieldPath, t.targetField, check.value)
-          if (ok) {
-            if (check.same) {
-              r.nochange.push(t.targetField)
-              stats.sameFields++
-            }
-            r.updated.push(t.targetField)
-            stats.updatedFields++
-          } else {
-            r.skipped.push(t.targetField)
-            stats.skippedFields++
-          }
+          applyItem(t, translations, (reason) => queueRepair(t.appId, t, reason))
         }
-        line(`[batch ${bi + 1}/${batches.length}] target=${batch.target} apps=${batchApps.length} fields=${batch.items.length} ok`)
+        line(`[batch ${stats.batches}] target=${batch.target} apps=${batchApps.length} fields=${batch.items.length} ok${depth ? ` (split×${depth})` : ''}`)
       } catch (e) {
+        const halves = splitBatch(batch)
+        if (halves) {
+          stats.splitBatches++
+          warn(`互译批次失败，拆成两批重试（target=${batch.target} apps=${batchApps.join(',')}）：${sanitizeError(e)}`)
+          for (const half of halves) await runBatch(half, depth + 1)
+          return
+        }
         stats.failedBatches++
         const msg = sanitizeError(e)
         warn(`互译批次失败（target=${batch.target} apps=${batchApps.join(',')}）：${msg}`)
@@ -499,13 +626,78 @@ async function main() {
         }
       }
     }
+
+    for (const batch of batches) {
+      await runBatch(batch)
+    }
+
+    // 补译一轮：漏返 / 校验失败的字段单独再请求一次，仍失败的记为跳过并留错误信息
+    if (repairByApp.size) {
+      const repairBatches = planBatches(repairByApp)
+      const repairCount = [...repairByApp.values()].reduce((n, arr) => n + arr.length, 0)
+      line(`auto-translate: 补译 ${repairByApp.size} 个软件 / ${repairCount} 字段（${repairBatches.length} 批）`)
+      repairByApp.clear()
+      for (const rb of repairBatches) {
+        const payload = {}
+        for (const t of rb.items) {
+          if (!payload[t.appId]) payload[t.appId] = {}
+          payload[t.appId][t.fieldPath] = t.source
+        }
+        const batchApps = Object.keys(payload)
+        try {
+          const translations = await callModel(rb.target, payload, stats)
+          stats.batches++
+          const seen = new Set()
+          for (const t of rb.items) {
+            const key = `${t.appId}|${t.fieldPath}`
+            if (seen.has(key)) continue
+            seen.add(key)
+            applyItem(t, translations, (reason) => {
+              const r = touchResult(t.appId)
+              r.skipped.push(t.targetField)
+              stats.skippedFields++
+              r.errors.push(`${t.targetField}: ${reason}`)
+            })
+          }
+        } catch (e) {
+          const msg = sanitizeError(e)
+          for (const appId of batchApps) {
+            const r = touchResult(appId)
+            r.errors.push(msg)
+            for (const t of rb.items.filter((x) => x.appId === appId)) {
+              r.failed.push(t.targetField)
+              stats.failedFields++
+            }
+          }
+        }
+      }
+    }
   }
 
-  // 回写数据文件（只有实际新增了字段的软件才写）
+  // ── 繁中派生字段（*Tw）：每次运行都对全部已加载软件增量同步 ──
+  // DRY 模式只在内存里统计改动，不写文件。
+  const twChangedIds = new Set()
+  for (const [appId, entry] of apps) {
+    const changed = syncTwForApp(entry.app)
+    if (!changed.length) continue
+    twChangedIds.add(appId)
+    const r = touchResult(appId)
+    for (const f of changed) {
+      if (f.startsWith('-')) {
+        stats.twRemovedFields++
+        r.updated.push(f.slice(1))
+      } else {
+        stats.twUpdatedFields++
+        r.updated.push(f)
+      }
+    }
+  }
+
+  // 回写数据文件（只有实际新增/更新了字段的软件才写）
   const updatedAppIds = new Set()
   if (!DRY) {
     for (const [appId, r] of resultByApp) {
-      if (r.updated.length) updatedAppIds.add(appId)
+      if (r.updated.length || twChangedIds.has(appId)) updatedAppIds.add(appId)
     }
     for (const appId of updatedAppIds) {
       const entry = apps.get(appId)
@@ -540,7 +732,7 @@ async function main() {
   if (missingKeySkipped) {
     status = 'skipped'
     reason = '未配置 DEEPSEEK_API_KEY，已回退跳过，配置后下次巡检自动补全'
-  } else if (stats.failedFields > 0 || stats.skippedFields > 0 || stats.failedBatches > 0 || stats.api.failures > 0) {
+  } else if (stats.failedFields > 0 || stats.skippedFields > 0 || stats.failedBatches > 0) {
     status = stats.updatedFields > 0 || stats.sameFields > 0 ? 'partial' : (stats.neededFields > 0 ? 'failed' : 'ok')
     reason = stats.updatedFields > 0 ? '部分字段调用或校验失败，已回退保留原字段' : 'API 调用或校验失败，已回退未修改数据'
   } else if (stats.neededFields === 0) {
@@ -576,6 +768,7 @@ async function main() {
       configured: !!API_KEY,
       ...stats.api,
       batches: stats.batches,
+      splitBatches: stats.splitBatches,
       failedBatches: stats.failedBatches,
     },
     scannedApps: stats.scannedApps,
@@ -586,6 +779,9 @@ async function main() {
     sameFields: stats.sameFields,
     skippedFields: stats.skippedFields,
     failedFields: stats.failedFields,
+    twUpdatedApps: twChangedIds.size,
+    twUpdatedFields: stats.twUpdatedFields,
+    twRemovedFields: stats.twRemovedFields,
     pendingApps,
     pendingFields,
     pendingSample,
@@ -614,6 +810,8 @@ async function main() {
     updatedFields: run.updatedFields,
     failedFields: run.failedFields,
     skippedFields: run.skippedFields,
+    twUpdatedFields: run.twUpdatedFields,
+    twRemovedFields: run.twRemovedFields,
     pendingApps: run.pendingApps,
     pendingFields: run.pendingFields,
     apiRequests: run.api.requests,
@@ -629,13 +827,13 @@ async function main() {
     }
   }
 
-  line(`auto-translate: status=${status} updatedApps=${stats.updatedApps} updatedFields=${stats.updatedFields} same=${stats.sameFields} skipped=${stats.skippedFields} failed=${stats.failedFields} apiRequests=${stats.api.requests} apiFailures=${stats.api.failures} pendingApps=${pendingApps} pendingFields=${pendingFields}${DRY ? ' (dry-run)' : ''}`)
+  line(`auto-translate: status=${status} updatedApps=${stats.updatedApps} updatedFields=${stats.updatedFields} twUpdatedApps=${twChangedIds.size} twUpdatedFields=${stats.twUpdatedFields} twRemovedFields=${stats.twRemovedFields} same=${stats.sameFields} skipped=${stats.skippedFields} failed=${stats.failedFields} apiRequests=${stats.api.requests} apiFailures=${stats.api.failures} splitBatches=${stats.splitBatches} pendingApps=${pendingApps} pendingFields=${pendingFields}${DRY ? ' (dry-run)' : ''}`)
   if (DRY) {
     for (const b of batches) {
       line(`[plan] target=${b.target} apps=${new Set(b.items.map((x) => x.appId)).size} fields=${b.items.length}: ${[...new Set(b.items.map((x) => x.appId))].join(', ')}`)
     }
   }
-  summary(`### 自动中英互译（DeepSeek）\n\n- 状态：${status}${run.reason ? `（${run.reason}）` : ''}\n- 模型：\`${MODEL}\` · Key：${API_KEY ? '已配置' : '未配置'}\n- 扫描软件：${stats.scannedApps} · 需翻译：${stats.neededApps} 个软件 / ${stats.neededFields} 字段\n- 已写入：${stats.updatedApps} 个软件 / ${stats.updatedFields} 字段 · 无需变更：${stats.sameFields} · 跳过：${stats.skippedFields} · 失败：${stats.failedFields}\n- API 请求：${stats.api.requests} 次（成功 ${stats.api.succeeded}，失败 ${stats.api.failures}，重试 ${stats.api.retries}，tokens ${stats.api.totalTokens}）\n- 剩余待补全：${pendingApps} 个软件 / ${pendingFields} 字段\n\n| 软件 | 结果 | 更新字段 | 备注 |\n| --- | --- | --- | --- |\n${(items.length ? items : [{ app: '-', status: '无需变更', updated: [], error: '' }]).slice(0, 60).map((it) => `| ${it.app} | ${it.status} | ${(it.updated || []).join(', ') || '-'} | ${String(it.error || '').replace(/\|/g, '/').slice(0, 120) || '-'} |`).join('\n')}`)
+  summary(`### 自动中英互译（DeepSeek）\n\n- 状态：${status}${run.reason ? `（${run.reason}）` : ''}\n- 模型：\`${MODEL}\` · Key：${API_KEY ? '已配置' : '未配置'}\n- 扫描软件：${stats.scannedApps} · 需翻译：${stats.neededApps} 个软件 / ${stats.neededFields} 字段\n- 已写入：${stats.updatedApps} 个软件 / ${stats.updatedFields} 字段 · 无需变更：${stats.sameFields} · 跳过：${stats.skippedFields} · 失败：${stats.failedFields}\n- 繁中派生字段（*Tw，OpenCC s2twp）：${twChangedIds.size} 个软件 · 更新 ${stats.twUpdatedFields} 字段 · 清理 ${stats.twRemovedFields} 字段\n- API 请求：${stats.api.requests} 次（成功 ${stats.api.succeeded}，失败 ${stats.api.failures}，截断 ${stats.api.truncations}，重试 ${stats.api.retries}，拆批 ${stats.splitBatches}，tokens ${stats.api.totalTokens}）\n- 剩余待补全：${pendingApps} 个软件 / ${pendingFields} 字段\n\n| 软件 | 结果 | 更新字段 | 备注 |\n| --- | --- | --- | --- |\n${(items.length ? items : [{ app: '-', status: '无需变更', updated: [], error: '' }]).slice(0, 60).map((it) => `| ${it.app} | ${it.status} | ${(it.updated || []).join(', ') || '-'} | ${String(it.error || '').replace(/\|/g, '/').slice(0, 120) || '-'} |`).join('\n')}`)
 }
 
 main().catch((e) => {
@@ -657,7 +855,7 @@ main().catch((e) => {
           reason: sanitizeError(e),
           apiBase: API_BASE,
           model: MODEL,
-          api: { configured: !!API_KEY, requests: 0, succeeded: 0, failures: 1, retries: 0, promptTokens: 0, completionTokens: 0, totalTokens: 0, batches: 0, failedBatches: 0 },
+          api: { configured: !!API_KEY, requests: 0, succeeded: 0, failures: 1, truncations: 0, retries: 0, promptTokens: 0, completionTokens: 0, totalTokens: 0, batches: 0, splitBatches: 0, failedBatches: 0 },
           items: [],
           history: Array.isArray(t.history) ? t.history : [],
         },

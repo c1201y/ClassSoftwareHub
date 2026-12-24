@@ -1,7 +1,9 @@
-// 生成 src/gallery/zhTw.ts：
-//   简体 → 繁體（OpenCC s2twp：台湾正体 + 台湾用词），按语料裁剪真实 OpenCC 词典，
+// 生成两个同源转换器：
+//   · src/gallery/zhTw.ts      —— 站点运行期用（Vite / TypeScript）
+//   · scripts/lib/zhTw.mjs     —— Node 脚本用（scripts/auto-translate.mjs 生成 *Tw 派生字段）
+// 内容：简体 → 繁體（OpenCC s2twp：台湾正体 + 台湾用词），按全站语料裁剪真实 OpenCC 词典，
 //   并复刻 opencc-js 的「分段 + 两阶段 Trie 最长匹配」算法，保证与 opencc-js 输出逐字一致。
-// 用法：npm i opencc-js && node gen-zh-tw.mjs <repoDir>
+// 用法：在含 opencc-js 的目录执行 node gen-zh-tw.mjs <repoDir>（需先 npm i opencc-js）
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
@@ -189,18 +191,17 @@ if (bad > 0) process.exit(1);
 
 // ---- 4) 输出自包含 TS ----
 const dictConst = (name, d) => `const ${name} = ${JSON.stringify(d)};`;
-const out = `// 简体 → 繁體（台湾正体 + 台湾用词，OpenCC s2twp）转换器。
-// 词典按全站语料裁剪，算法与 opencc-js 一致（分段 + 两阶段 Trie 最长匹配）。
-// 由 scripts/gen-zh-tw.mjs 离线生成（需要 npm i opencc-js），请勿手工修改。
-${dictConst('D_COMPAT', D_COMPAT)}
-${dictConst('D_ST_PHRASES', D_ST_PHRASES_PRUNED_SEG)}
-${dictConst('D_ST_GEN', D_ST_GEN_PRUNED)}
-${dictConst('D_ST_CHARS', D_ST_CHARS_FULL)}
-${dictConst('D_TW_PHRASES', D_TW_PHRASES_PRUNED)}
-${dictConst('D_TW_VAR_PHRASES', D_TW_VAR_PHRASES_PRUNED)}
-${dictConst('D_TW_VARIANTS', D_TW_VARIANTS_FULL)}
+const dictsBlock = [
+  dictConst('D_COMPAT', D_COMPAT),
+  dictConst('D_ST_PHRASES', D_ST_PHRASES_PRUNED_SEG),
+  dictConst('D_ST_GEN', D_ST_GEN_PRUNED),
+  dictConst('D_ST_CHARS', D_ST_CHARS_FULL),
+  dictConst('D_TW_PHRASES', D_TW_PHRASES_PRUNED),
+  dictConst('D_TW_VAR_PHRASES', D_TW_VAR_PHRASES_PRUNED),
+  dictConst('D_TW_VARIANTS', D_TW_VARIANTS_FULL),
+].join('\n');
 
-class DictTrie {
+const tsTrie = `class DictTrie {
   private map = new Map<number, DictTrie>();
   private val?: string;
   addWord(word: string, value: string): void {
@@ -280,5 +281,102 @@ export function toTraditional(input: string): string {
   return seg.segment(norm.convert(s)).map((x) => b.convert(a.convert(x))).join('');
 }
 `;
-fs.writeFileSync(path.join(repo, 'src/gallery/zhTw.ts'), out, 'utf8');
-console.log('written src/gallery/zhTw.ts bytes:', Buffer.byteLength(out));
+
+const jsTrie = `class DictTrie {
+  constructor() { this.map = new Map(); this.val = undefined; }
+  addWord(word, value) {
+    let node = this;
+    for (const ch of word) {
+      const cp = ch.codePointAt(0);
+      let next = node.map.get(cp);
+      if (!next) { next = new DictTrie(); node.map.set(cp, next); }
+      node = next;
+    }
+    node.val = value;
+  }
+  load(dict) {
+    for (const line of dict.split('|')) {
+      const i = line.indexOf(' ');
+      if (i > 0) this.addWord(line.slice(0, i), line.slice(i + 1));
+    }
+  }
+  loadGroup(dicts) {
+    for (let i = dicts.length - 1; i >= 0; i--) this.load(dicts[i]);
+  }
+  match(s, i) {
+    let node = this;
+    let k = 0, v = '';
+    for (let j = i; j < s.length;) {
+      const cp = s.codePointAt(j);
+      j += cp > 0xffff ? 2 : 1;
+      node = node.map.get(cp);
+      if (!node) break;
+      if (node.val !== undefined) { k = j; v = node.val; }
+    }
+    return k > 0 ? { end: k, value: v } : null;
+  }
+  convert(s) {
+    let out = '';
+    for (let i = 0; i < s.length;) {
+      const m = this.match(s, i);
+      if (m) { out += m.value; i = m.end; }
+      else { const cp = s.codePointAt(i); const l = cp > 0xffff ? 2 : 1; out += s.slice(i, i + l); i += l; }
+    }
+    return out;
+  }
+  segment(s) {
+    const segs = [];
+    let orig = -1;
+    for (let i = 0; i < s.length;) {
+      const m = this.match(s, i);
+      if (m) {
+        if (orig >= 0) { segs.push(s.slice(orig, i)); orig = -1; }
+        segs.push(s.slice(i, m.end)); i = m.end;
+      } else {
+        if (orig < 0) orig = i;
+        const cp = s.codePointAt(i); i += cp > 0xffff ? 2 : 1;
+      }
+    }
+    if (orig >= 0) segs.push(s.slice(orig));
+    return segs;
+  }
+}
+
+let built = null;
+function build() {
+  if (built) return built;
+  const norm = new DictTrie(); norm.loadGroup([D_COMPAT]);
+  const seg = new DictTrie(); seg.loadGroup([D_ST_PHRASES, D_ST_GEN]);
+  const a = new DictTrie(); a.loadGroup([D_ST_PHRASES, D_ST_GEN, D_ST_CHARS]);
+  const b = new DictTrie(); b.loadGroup([D_TW_PHRASES, D_TW_VAR_PHRASES, D_TW_VARIANTS]);
+  built = { norm, seg, a, b };
+  return built;
+}
+
+/** 把简体中文串转成繁體（台湾用词，OpenCC s2twp 语义）；非中文字符原样保留。 */
+export function toTraditional(input) {
+  const s = String(input ?? '');
+  if (!s) return s;
+  const { norm, seg, a, b } = build();
+  return seg.segment(norm.convert(s)).map((x) => b.convert(a.convert(x))).join('');
+}
+`;
+
+const tsOut = `// 简体 → 繁體（台湾正体 + 台湾用词，OpenCC s2twp）转换器。
+// 词典按全站语料裁剪，算法与 opencc-js 一致（分段 + 两阶段 Trie 最长匹配）。
+// 由 scripts/gen-zh-tw.mjs 离线生成（需要 npm i opencc-js），请勿手工修改。
+${dictsBlock}
+
+${tsTrie}`;
+const jsOut = `// 简体 → 繁體（台湾正体 + 台湾用词，OpenCC s2twp）转换器（Node 脚本版，供 scripts/auto-translate.mjs 使用）。
+// 与 src/gallery/zhTw.ts 由 scripts/gen-zh-tw.mjs 同源生成，请勿手工修改。
+${dictsBlock}
+
+${jsTrie}`;
+
+const tsPath = path.join(repo, 'src/gallery/zhTw.ts');
+const jsPath = path.join(repo, 'scripts/lib/zhTw.mjs');
+fs.mkdirSync(path.dirname(jsPath), { recursive: true });
+fs.writeFileSync(tsPath, tsOut, 'utf8');
+fs.writeFileSync(jsPath, jsOut, 'utf8');
+console.log('written', tsPath, Buffer.byteLength(tsOut), 'bytes;', jsPath, Buffer.byteLength(jsOut), 'bytes');
