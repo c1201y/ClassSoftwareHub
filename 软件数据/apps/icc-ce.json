@@ -9,7 +9,7 @@
   "description": "面向课堂教学评价的辅助工具，涵盖课堂表现评分、小组竞赛积分、随机抽选与计时器，便于即时反馈、组织课堂互动与维护纪律。支持名单导入与数据汇总，适合配合大屏使用；与希沃、班级优化大师等工具定位相近，按学校已有体系择一部署即可，避免多套积分数据并存。",
   "descriptionEn": "ICC-CE is a classroom evaluation assistant covering performance scoring, group competitions, random picking and timers. It helps teachers give instant feedback, raise participation and make discipline management easier.",
   "descriptionTw": "面向課堂教學評價的輔助工具，涵蓋課堂表現評分、小組競賽積分、隨機抽選與計時器，便於即時反饋、組織課堂互動與維護紀律。支援名單匯入與資料彙總，適合配合大屏使用；與希沃、班級最佳化大師等工具定位相近，按學校已有體系擇一部署即可，避免多套積分資料並存。",
-  "version": "1.8.1.3",
+  "version": "1.8.1.4",
   "size": "62 MB+",
   "system": "Windows 10/11（x64）",
   "systemEn": "Windows 10/11 (x64)",
@@ -24,27 +24,27 @@
     {
       "platform": "InkCanvasForClass.CE.1.8.0.4-x64.Setup.exe",
       "size": "35 MB",
-      "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.3/InkCanvasForClass.CE.1.8.1.3-x64.Setup.exe",
+      "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.4/InkCanvasForClass.CE.1.8.1.4-x64.Setup.exe",
       "platformEn": "InkCanvasForClass.CE.1.8.0.4-x64.Setup.exe",
       "platformZh": "InkCanvasForClass.CE.1.8.0.4-x64.Setup.exe"
     },
     {
       "platform": "InkCanvasForClass.CE.1.8.0.4-x64.zip",
       "size": "34 MB",
-      "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.3/InkCanvasForClass.CE.1.8.1.3-x64.zip",
+      "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.4/InkCanvasForClass.CE.1.8.1.4-x64.zip",
       "platformEn": "InkCanvasForClass.CE.1.8.0.4-x64.zip"
     },
     {
       "platform": "InkCanvasForClass.CE.1.8.0.4.Setup.exe",
       "size": "36 MB",
-      "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.3/InkCanvasForClass.CE.1.8.1.3.Setup.exe",
+      "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.4/InkCanvasForClass.CE.1.8.1.4.Setup.exe",
       "platformEn": "InkCanvasForClass.CE.1.8.0.4.Setup.exe",
       "platformZh": "InkCanvasForClass.CE.1.8.0.4.Setup.exe"
     },
     {
       "platform": "InkCanvasForClass.CE.1.8.0.4.zip",
       "size": "35 MB",
-      "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.3/InkCanvasForClass.CE.1.8.1.3.zip",
+      "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.4/InkCanvasForClass.CE.1.8.1.4.zip",
       "platformEn": "InkCanvasForClass.CE.1.8.0.4.zip"
     }
   ],

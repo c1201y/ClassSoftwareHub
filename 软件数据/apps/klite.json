@@ -9,7 +9,7 @@
   "description": "补齐系统与播放器缺失的音视频解码器，安装后即可打开 MKV、AVI、FLV、HEVC 等常见及少见格式，适合播放来源复杂的课件视频。提供多种配置档位，可按电脑性能选择轻量或完整组件；安装过程中注意取消不需要的附加组件，旧电脑建议选择基础档位以减少后台占用。",
   "descriptionEn": "Extends the codec support of Windows and media players. Windows only supports a limited set of audio/video formats; after installing K-Lite, your player (including the built-in one) can play almost all common and uncommon formats such as MKV, MP4, AVI, FLV and HEVC (H.265).",
   "descriptionTw": "補齊系統與播放器缺失的音影片解碼器，安裝後即可開啟 MKV、AVI、FLV、HEVC 等常見及少見格式，適合播放來源復雜的課件影片。提供多種配置檔位，可按電腦效能選擇輕量或完整元件；安裝過程中注意取消不需要的附加元件，舊電腦建議選擇基礎檔位以減少後臺佔用。",
-  "version": "20.2.0",
+  "version": "20.3.0",
   "size": "",
   "system": "Windows",
   "platforms": [
@@ -22,8 +22,8 @@
     {
       "platform": "官方\tServer 1 标准版",
       "note": "通常使用标准版即可",
-      "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
-      "size": "38 MB",
+      "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2030_Standard.exe",
+      "size": "39 MB",
       "kind": "file",
       "platformEn": "Official Server 1 Standard",
       "platformTw": "官方\tServer 1 標準版",
@@ -33,8 +33,8 @@
     {
       "platform": "官方\tServer 2 标准版",
       "note": "通常使用标准版即可",
-      "url": "https://files3.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
-      "size": "38 MB",
+      "url": "https://files3.codecguide.com/K-Lite_Codec_Pack_2030_Standard.exe",
+      "size": "39 MB",
       "kind": "file",
       "platformEn": "Official Server 2 Standard",
       "platformTw": "官方\tServer 2 標準版",
@@ -43,15 +43,15 @@
     },
     {
       "platform": "官方完整版",
-      "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Full.exe",
-      "size": "53 MB",
+      "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2030_Full.exe",
+      "size": "55 MB",
       "kind": "file",
       "platformEn": "OfficialFull"
     },
     {
       "platform": "官方组合版",
-      "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Mega.exe",
-      "size": "64 MB",
+      "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2030_Mega.exe",
+      "size": "65 MB",
       "kind": "file",
       "platformEn": "Official Suite edition",
       "platformTw": "官方組合版"
@@ -59,7 +59,7 @@
     {
       "platform": "官方基础版",
       "note": "最精简的版本，包含播放主流格式所需的基本解码器，但不附带媒体播放器，适合已有播放器、只需解码支持的用户。",
-      "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Basic.exe",
+      "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2030_Basic.exe",
       "size": "22 MB",
       "kind": "file",
       "platformEn": "Official Basic edition",

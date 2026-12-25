@@ -5,7 +5,7 @@
   "category": "network",
   "tagline": "免费开源远程控制，支持高帧率",
   "description": "免费开源远程控制软件，最高支持 4K 120Hz 画面，支持局域网直连、内网穿透与自建中转服务器，也可通过浏览器输入地址连接。适合对画质与自建服务有要求的远程维护场景；内网穿透与中转服务需要基础网络配置条件，浏览器连接时需在服务端开启对应选项。",
-  "version": "0.1.52",
+  "version": "0.1.54",
   "size": "100",
   "system": "Windows 10+",
   "website": "https://nexadesk-bq9.pages.dev/",

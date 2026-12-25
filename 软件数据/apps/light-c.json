@@ -9,7 +9,7 @@
   "description": "清理磁盘垃圾、旧驱动、失效右键菜单与「此电脑」中的多余外壳图标，并可通过关闭休眠、精简系统组件等方式为系统瘦身。提供安装版、便携版与离线安装版，适合机房批量维护；清理项以勾选方式呈现，执行前建议逐项确认，避免关闭后续需要用到的系统功能。",
   "descriptionEn": "Light-C cleans disks and old drivers, slims down the system (for example by disabling hibernation), and removes broken context-menu entries and third-party shell icons in This PC. It is designed to be safe and unlikely to damage the system. Installer, portable and offline editions are available.",
   "descriptionTw": "清理磁碟垃圾、舊驅動、失效右鍵選單與「此電腦」中的多餘外殼圖示，並可通過關閉休眠、精簡系統元件等方式為系統瘦身。提供安裝版、便攜版與離線安裝版，適合機房批次維護；清理項以勾選方式呈現，執行前建議逐項確認，避免關閉後續需要用到的系統功能。",
-  "version": "v2.19.5",
+  "version": "v2.20.2",
   "size": "20~25MB",
   "system": "Windows",
   "platforms": [
@@ -25,8 +25,8 @@
     {
       "platform": "Windows x64 安装版",
       "note": "LightC_2.16.11_x64-setup.exe",
-      "size": "5.8 MB",
-      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.5/LightC_2.19.5_x64-setup.exe",
+      "size": "5.9 MB",
+      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.2/LightC_2.20.2_x64-setup.exe",
       "platformEn": "Windows x64 Installer",
       "platformTw": "Windows x64 安裝版",
       "noteEn": "LightC_2.16.11_x64-setup.exe"
@@ -34,8 +34,8 @@
     {
       "platform": "其他 x64 便携版",
       "note": "LightC_portable_x64_v2.16.11.zip",
-      "size": "7.8 MB",
-      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.5/LightC_portable_x64_v2.19.5.zip",
+      "size": "7.9 MB",
+      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.2/LightC_portable_x64_v2.20.2.zip",
       "platformEn": "Other x64 Portable",
       "platformTw": "其他 x64 便攜版",
       "noteEn": "LightC_portable_x64_v2.16.11.zip"
@@ -44,7 +44,7 @@
       "platform": "Windows x64 离线安装版",
       "note": "LightC_webview2_offline_x64_v2.16.11.exe（可在离线时安装）",
       "size": "291 MB",
-      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.5/LightC_webview2_offline_x64_v2.19.5.exe",
+      "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.2/LightC_webview2_offline_x64_v2.20.2.exe",
       "platformEn": "Windows x64 offline installer",
       "platformTw": "Windows x64 離線安裝版",
       "noteEn": "LightC_webview2_offline_x64_v2.16.11.exe (installable offline)",

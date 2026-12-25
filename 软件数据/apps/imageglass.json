@@ -9,7 +9,7 @@
   "description": "开源免费的看图软件，支持 WEBP、SVG、HEIC、AVIF、RAW 等 90 余种图片格式，附带旋转、裁剪、取色、缩放与幻灯片浏览，适合查看各类课件图片与设计素材。支持深色界面、触控操作与扩展插件，启动快、占用低，免费版功能已足够日常使用；可作为系统看图程序的高级替代，右键菜单可按需集成，支持将图片设为壁纸与批量转换格式。",
   "descriptionEn": "ImageGlass is a free, open-source image viewer supporting more than 90 formats out of the box: JPEG, PNG, GIF and BMP, plus WEBP, SVG, HEIC (iPhone photos), AVIF, JXL and camera RAW, so almost any odd image format collected on classroom PCs can be viewed. It includes rotate, flip, crop, zoom, color picking and lossless compression, slideshow playback and EXIF details, and uses smart caching and Turbo mode for fast navigation. Windows can be borderless or full screen, and touch devices support gesture zoom. Note: the free Classic edition is GPLv3 and already capable; a paid Pro edition also exists.",
   "descriptionTw": "開源免費的看圖軟體，支援 WEBP、SVG、HEIC、AVIF、RAW 等 90 餘種圖片格式，附帶旋轉、裁剪、取色、縮放與幻燈片瀏覽，適合檢視各類課件圖片與設計素材。支援深色介面、觸控操作與擴充套件外掛，啟動快、佔用低，免費版功能已足夠日常使用；可作為系統看圖程式的高階替代，右鍵選單可按需整合，支援將圖片設為桌布與批次轉換格式。",
-  "version": "10.0.6.906",
+  "version": "10.1.0.1221",
   "size": "约 34 MB（Windows x64 安装版）",
   "sizeTw": "約 34 MB（Windows x64 安裝版）",
   "system": "Windows 10/11（x64 / ARM64）、macOS 14+（Apple 芯片）、Linux（X11 x64）",
@@ -28,24 +28,24 @@
     {
       "platform": "Linux x64（AppImage）",
       "note": "ImageGlass_10.0.6.906_linux-x64.AppImage",
-      "size": "38.3 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_linux-x64.AppImage",
+      "size": "41 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_linux-x64.AppImage",
       "platformEn": "Linux x64（AppImage）",
       "noteEn": "ImageGlass_10.0.6.906_linux-x64.AppImage"
     },
     {
       "platform": "Linux x64 FLATPAK",
       "note": "ImageGlass_10.0.6.906_linux-x64.flatpak",
-      "size": "30.2 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_linux-x64.flatpak",
+      "size": "32 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_linux-x64.flatpak",
       "platformEn": "Linux x64 FLATPAK",
       "noteEn": "ImageGlass_10.0.6.906_linux-x64.flatpak"
     },
     {
       "platform": "Linux x64 压缩包",
       "note": "ImageGlass_10.0.6.906_linux-x64.tar.gz",
-      "size": "40.7 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_linux-x64.tar.gz",
+      "size": "43 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_linux-x64.tar.gz",
       "platformEn": "Linux x64 Archive",
       "platformTw": "Linux x64 壓縮包",
       "noteEn": "ImageGlass_10.0.6.906_linux-x64.tar.gz"
@@ -53,8 +53,8 @@
     {
       "platform": "macOS（Apple 芯片）（磁盘映像）",
       "note": "ImageGlass_10.0.6.906_mac-arm64.dmg",
-      "size": "41.2 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_mac-arm64.dmg",
+      "size": "45 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_mac-arm64.dmg",
       "platformEn": "macOS (Apple silicon) (disk image)",
       "platformTw": "macOS（Apple 晶片）（磁碟映像）",
       "noteEn": "ImageGlass_10.0.6.906_mac-arm64.dmg"
@@ -62,16 +62,16 @@
     {
       "platform": "Windows ARM64 MSIX",
       "note": "ImageGlass_10.0.6.906_win-arm64.msix",
-      "size": "42.1 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-arm64.msix",
+      "size": "44 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.msix",
       "platformEn": "Windows ARM64 MSIX",
       "noteEn": "ImageGlass_10.0.6.906_win-arm64.msix"
     },
     {
       "platform": "Windows ARM64 压缩包",
       "note": "ImageGlass_10.0.6.906_win-arm64.zip",
-      "size": "39.6 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-arm64.zip",
+      "size": "42 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.zip",
       "platformEn": "Windows ARM64 Archive",
       "platformTw": "Windows ARM64 壓縮包",
       "noteEn": "ImageGlass_10.0.6.906_win-arm64.zip"
@@ -79,8 +79,8 @@
     {
       "platform": "Windows x64（MSI 安装版）",
       "note": "ImageGlass_10.0.6.906_win-x64.msi",
-      "size": "33.8 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msi",
+      "size": "36 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.msi",
       "platformEn": "Windows x64 (MSI Installer)",
       "platformTw": "Windows x64（MSI 安裝版）",
       "noteEn": "ImageGlass_10.0.6.906_win-x64.msi"
@@ -88,16 +88,16 @@
     {
       "platform": "Windows x64 MSIX",
       "note": "ImageGlass_10.0.6.906_win-x64.msix",
-      "size": "44.3 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msix",
+      "size": "47 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.msix",
       "platformEn": "Windows x64 MSIX",
       "noteEn": "ImageGlass_10.0.6.906_win-x64.msix"
     },
     {
       "platform": "Windows x64 压缩包",
       "note": "ImageGlass_10.0.6.906_win-x64.zip",
-      "size": "41.9 MB",
-      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.zip",
+      "size": "44 MB",
+      "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.zip",
       "platformEn": "Windows x64 Archive",
       "platformTw": "Windows x64 壓縮包",
       "noteEn": "ImageGlass_10.0.6.906_win-x64.zip"
