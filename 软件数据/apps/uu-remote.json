@@ -10,7 +10,7 @@
   "taglineTw": "免費遠端控制，主打高畫質低延遲",
   "description": "网易出品的免费远程控制软件，自研传输协议，支持 4K 144 帧画面、文件互传、多端远控与远程开机等能力，个人使用免费，适合远程协助维护教室电脑。提供设备列表、访问密码与一键求助，连接引导清晰；高帧率与高分辨率依赖两端网络条件，弱网下会自动降质以保证流畅。无人值守场景需提前开启对应权限，并定期检查账号安全与设备授权列表。",
   "descriptionEn": "UU Remote is NetEase's free remote control software with a proprietary transport protocol focused on low latency and high image quality (up to 4K/144 fps). It supports PC control, phone-to-PC and phone-to-phone control, file transfer and direct gamepad connection. Like ToDesk, it is useful for remotely maintaining classroom PCs. Personal use is currently free.",
-  "descriptionTw": "網易出品的免費遠端控制軟體，自研傳輸協議，支援 4K 144 幀、檔案互傳與多端遠控，個人使用免費，適合遠端協助維護教室電腦。",
+  "descriptionTw": "網易出品的免費遠端控制軟體，自研傳輸協議，支援 4K 144 幀畫面、檔案互傳、多端遠控與遠端開機等能力，個人使用免費，適合遠端協助維護教室電腦。提供裝置列表、訪問密碼與一鍵求助，連線引導清晰；高幀率與高解析度依賴兩端網路條件，弱網下會自動降質以保證流暢。無人值守場景需提前開啟對應許可權，並定期檢查賬號安全與裝置授權列表。",
   "version": "4.49.0.6162",
   "size": "约 40 MB",
   "sizeTw": "約 40 MB",

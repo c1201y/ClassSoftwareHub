@@ -10,7 +10,7 @@
   "taglineTw": "鴻合裝置無線投屏接收端",
   "description": "鸿合无线投屏方案的接收端，安装在教学大屏一侧，配合发送端接收手机、平板与笔记本的投屏画面，支持反向控制与多人协作展示。部署时需与发送端保持版本匹配并接入同一网络，适合固定安装在大屏主机上长期使用；投屏延迟受无线环境干扰，建议优先使用 5GHz 频段。",
   "descriptionEn": "The receiver component of HiteVision's screen-sharing software, a cross-platform wireless casting solution for education, meetings and collaborative presentations. Phones, tablets and laptops can cast to an Android display (all-in-one panel), with reverse control, file sharing and multi-user collaboration.",
-  "descriptionTw": "鴻合無線投屏方案的接收端，安裝在教學大屏一側，配合傳送端接收手機、平板與筆記本的投屏畫面，支援反向控制與多人協作。",
+  "descriptionTw": "鴻合無線投屏方案的接收端，安裝在教學大屏一側，配合傳送端接收手機、平板與筆記本的投屏畫面，支援反向控制與多人協作展示。部署時需與傳送端保持版本匹配並接入同一網路，適合固定安裝在大屏主機上長期使用；投屏延遲受無線環境干擾，建議優先使用 5GHz 頻段。",
   "version": "",
   "size": "",
   "system": "Windows10.1709 X64专业版 以上；",

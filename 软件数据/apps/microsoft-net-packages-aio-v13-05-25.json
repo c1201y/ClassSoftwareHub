@@ -8,7 +8,7 @@
   "taglineTw": ".NET 執行庫離線整合包映象",
   "description": "整合 Microsoft .NET 各版本运行库的离线安装包镜像，便于在无网络或批量装机场景下一次补全依赖，避免逐个下载。适合处理教学软件提示缺少 .NET Framework 或 .NET Runtime 的报错；安装前可核对系统版本，旧系统不支持过新的运行库，按提示重启后再打开程序。",
   "descriptionEn": "Mirror of Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin.",
-  "descriptionTw": "整合 Microsoft .NET 各版本執行庫的離線安裝包映象，便於在無網路或批次裝機場景下一次補全依賴，避免逐個下載。",
+  "descriptionTw": "整合 Microsoft .NET 各版本執行庫的離線安裝包映象，便於在無網路或批次裝機場景下一次補全依賴，避免逐個下載。適合處理教學軟體提示缺少 .NET Framework 或 .NET Runtime 的報錯；安裝前可核對系統版本，舊系統不支援過新的執行庫，按提示重啟後再開啟程式。",
   "version": "v13.05.25",
   "size": "2.23GB",
   "system": "windows7-11",

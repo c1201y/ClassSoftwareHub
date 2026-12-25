@@ -8,7 +8,7 @@
   "taglineTw": "基於 7-Zip 的 WinUI 3 解壓軟體",
   "description": "开源免费的压缩解压软件，由 7-Zip 源码分支开发，采用 WinUI 3 界面以适配现代 Windows，兼容 7z、ZIP、RAR、TAR 等常见格式，支持上下文菜单扩展、多标签浏览与暗色模式。适合希望在原生风格界面下完成日常打包解压的教室电脑；界面表现依赖系统版本，旧系统部署前需确认兼容性。提供分卷、加密与压缩包校验等常用能力，可设置双击直接打开压缩包。",
   "descriptionEn": "NanaZip is an open-source file archiver for the modern Windows experience, forked from the source code of the well-known open-source file archiver 7-Zip.",
-  "descriptionTw": "開源免費的壓縮解壓軟體，由 7-Zip 原始碼分支開發，採用 WinUI 3 介面以適配現代 Windows，相容常見壓縮格式，支援上下文選單擴充套件。",
+  "descriptionTw": "開源免費的壓縮解壓軟體，由 7-Zip 原始碼分支開發，採用 WinUI 3 介面以適配現代 Windows，相容 7z、ZIP、RAR、TAR 等常見格式，支援上下文選單擴充套件、多標籤瀏覽與暗色模式。適合希望在原生風格介面下完成日常打包解壓的教室電腦；介面表現依賴系統版本，舊系統部署前需確認相容性。提供分卷、加密與壓縮包校驗等常用能力，可設定雙擊直接開啟壓縮包。",
   "version": "7.0.1882.0",
   "size": "约 20 MB",
   "sizeTw": "約 20 MB",

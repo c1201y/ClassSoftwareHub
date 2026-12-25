@@ -8,7 +8,7 @@
   "taglineTw": "隨按鍵互動的桌面寵物",
   "description": "开源免费的跨平台桌面宠物，敲击键盘或点击鼠标时，屏幕上的小猫同步做出动作，可更换形象并调节大小与透明度。体积极小、不干扰正常操作，适合放在教室电脑桌面上增加一点趣味；支持暂停与隐藏，退出后不留后台进程，也不记录输入内容。",
   "descriptionEn": "BongoCat is a free, open-source interactive desktop pet: the cat on screen follows your keyboard and mouse, adding a bit of fun to classroom PCs while staying lightweight.",
-  "descriptionTw": "開源免費的跨平臺桌面寵物，敲擊鍵盤或點選滑鼠時，螢幕上的小貓同步做出動作；體積極小、不幹擾操作，可為教室電腦增加一點趣味。",
+  "descriptionTw": "開源免費的跨平臺桌面寵物，敲擊鍵盤或點選滑鼠時，螢幕上的小貓同步做出動作，可更換形象並調節大小與透明度。體積極小、不幹擾正常操作，適合放在教室電腦桌面上增加一點趣味；支援暫停與隱藏，退出後不留後臺程序，也不記錄輸入內容。",
   "version": "v2.4.1",
   "system": "Windows / macOS",
   "platforms": [

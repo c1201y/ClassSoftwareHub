@@ -28,7 +28,7 @@
   "taglineEn": "A better Notepad than the built-in one",
   "taglineTw": "輕量原始碼與文本編輯器",
   "descriptionEn": "Notepad++ is a free source code editor and Notepad replacement supporting multiple programming languages. It runs on Microsoft Windows and is distributed under the GNU General Public License.\n\nBased on the powerful Scintilla editing component and written in C++ with pure Win32 API and STL, Notepad++ achieves higher execution speed and a smaller program size. By optimizing as many routines as possible without losing user friendliness, Notepad++ is also working to reduce global carbon dioxide emissions: using less CPU power lets PCs downclock and save energy, which is better for the environment.",
-  "descriptionTw": "免費開源的原始碼編輯器與記事本替代品，支援多種程式語言語法高亮、批次查詢替換與文本處理，啟動快、體積小，適合替代系統自帶記事本。",
+  "descriptionTw": "免費開源的原始碼編輯器與記事本替代品，支援多種程式語言語法高亮、程式碼摺疊、批次查詢替換與正則表示式處理，啟動快、體積小，適合替代系統自帶記事本。可同時開啟多個標籤頁，支援宏錄製、外掛擴充套件、編碼轉換與行尾符切換，用於檢視日誌、編輯配置檔案與整理課件文本；處理超大檔案時效能取決於記憶體容量，誤關閉的標籤可通過會話恢復重新開啟。",
   "systemEn": "Windows 7+",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fnotepad-plus-plus-9d15c7c4.webp"
 }

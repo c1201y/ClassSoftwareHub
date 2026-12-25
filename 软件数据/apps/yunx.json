@@ -10,7 +10,7 @@
   "taglineTw": "安卓網盤分享連結解析下載",
   "description": "开源 Android 网盘解析下载应用，识别夸克、UC、迅雷、百度、139、123、115、蓝奏云等分享链接，自动匹配提取码，支持分片并发与断点续传。适合在移动端保存大体积学习资料；解析依赖对应网盘接口，服务变动时可能需要更新应用版本，下载内容请遵守平台规范。",
   "descriptionEn": "Paste a share link and download at high speed — an open-source Android app that parses and downloads cloud-drive shares.\n\nIt recognizes Quark / UC / Thunder / Baidu / 139 / 123 / 115 / Guangya / Lanzou / Lanzou Premium links, matches extraction codes automatically, and uses Range-based parallel chunks with resumable downloads.",
-  "descriptionTw": "開源 Android 網盤解析下載應用，識別夸克、UC、迅雷、百度、139、123、115、藍奏雲等分享連結，自動匹配提取碼，支援分片併發與斷點續傳。",
+  "descriptionTw": "開源 Android 網盤解析下載應用，識別夸克、UC、迅雷、百度、139、123、115、藍奏雲等分享連結，自動匹配提取碼，支援分片併發與斷點續傳。適合在移動端儲存大體積學習資料；解析依賴對應網盤介面，服務變動時可能需要更新應用版本，下載內容請遵守平臺規範。",
   "version": "v1.3.1",
   "system": "Android",
   "github": "https://github.com/CYQawa/YunX",

@@ -8,7 +8,7 @@
   "taglineTw": "截圖與螢幕貼圖工具",
   "description": "轻量截图与屏幕贴图工具，截完的图可钉在屏幕最上层作参考，支持精准截图、窗口识别、屏幕取色及矩形、箭头、文字、马赛克等标注，适合备课与做课件。贴图可缩放、透明、穿透鼠标并随窗口置顶，便于对照资料讲解；支持自定义快捷键、历史记录与多显示器截图，免费版功能已覆盖日常使用。贴图仅保存在内存中，按快捷键即可快速清除，不会在桌面留下临时文件。",
   "descriptionEn": "A lightweight screenshot and screen-pinning tool by a Chinese indie developer. Its standout feature is pinning: a captured image can be pinned on top of all windows as a reference. It also offers pixel-precise capture, color picking and rich annotations (rectangles, arrows, text, mosaic), making it very handy for lesson prep and slides.",
-  "descriptionTw": "輕量截圖與螢幕貼圖工具，截完的圖可釘在螢幕最上層作參考，支援精準截圖、螢幕取色及矩形、箭頭、文字、馬賽克等標註，適合備課與做課件。",
+  "descriptionTw": "輕量截圖與螢幕貼圖工具，截完的圖可釘在螢幕最上層作參考，支援精準截圖、視窗識別、螢幕取色及矩形、箭頭、文字、馬賽克等標註，適合備課與做課件。貼圖可縮放、透明、穿透滑鼠並隨視窗置頂，便於對照資料講解；支援自定義快捷鍵、歷史記錄與多顯示器截圖，免費版功能已覆蓋日常使用。貼圖僅儲存在記憶體中，按快捷鍵即可快速清除，不會在桌面留下臨時檔案。",
   "version": "2.11.3",
   "size": "41.3 MB",
   "system": "Windows 7 ~ 11、Linux、macOS",

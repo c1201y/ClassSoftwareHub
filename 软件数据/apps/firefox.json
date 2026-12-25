@@ -10,7 +10,7 @@
   "taglineTw": "注重隱私的開源瀏覽器，提供 MSI 安裝包",
   "description": "由 Mozilla 开发的开源免费浏览器，注重隐私与数据安全，提供跟踪保护、容器标签等能力，支持 Windows、macOS 与 Linux。此处提供 64 位 MSI 安装包，便于静默安装与批量部署，适合需要统一分发浏览器的机房环境；扩展生态与 Chrome 存在差异，迁移前可确认常用扩展是否有对应版本。",
   "descriptionEn": "Firefox from Mozilla is free, open source and focused on privacy and data safety, with builds for Windows, macOS and Linux. This entry provides a 64-bit MSI package for silent or batch deployment on classroom PCs.",
-  "descriptionTw": "由 Mozilla 開發的開源免費瀏覽器，注重隱私與資料安全，支援 Windows、macOS 與 Linux；提供 64 位 MSI 安裝包，便於靜默安裝與批次部署。",
+  "descriptionTw": "由 Mozilla 開發的開源免費瀏覽器，注重隱私與資料安全，提供跟蹤保護、容器標籤等能力，支援 Windows、macOS 與 Linux。此處提供 64 位 MSI 安裝包，便於靜默安裝與批次部署，適合需要統一分發瀏覽器的機房環境；擴充套件生態與 Chrome 存在差異，遷移前可確認常用擴充套件是否有對應版本。",
   "version": "162.0.1",
   "size": "约 78 MB ~ 89 MB",
   "sizeTw": "約 78 MB ~ 89 MB",

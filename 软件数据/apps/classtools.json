@@ -8,7 +8,7 @@
   "taglineTw": "班級電腦桌面看板，含倒計時與作業",
   "description": "以动态壁纸形式把班级电脑桌面变成信息看板，常驻显示时钟、高考倒计时、天气、课程表、作业布置与值日生安排，内容可通过配置文件修改。设置后即时生效，适合希望不额外占用窗口区域的班级电脑；开源免费，配置过程需要基本的文本编辑能力，不适合频繁临时改课的场景。",
   "descriptionEn": "ClassTools turns the class PC desktop into an information board with a dynamic wallpaper that shows the clock, exam countdown, live weather, timetable, homework and a separate homework board, class slogans and duty roster. The settings UI is simple and changes apply immediately. It is built with Electron + Vue 3, open source under GPLv3, and also offers a web version for trial.",
-  "descriptionTw": "以動態桌布形式把班級電腦桌面變成資訊看板，常駐顯示時鐘、高考倒計時、天氣、課程表、作業佈置與值日生安排；設定後即時生效，開源免費。",
+  "descriptionTw": "以動態桌布形式把班級電腦桌面變成資訊看板，常駐顯示時鐘、高考倒計時、天氣、課程表、作業佈置與值日生安排，內容可通過配置檔案修改。設定後即時生效，適合希望不額外佔用視窗區域的班級電腦；開源免費，配置過程需要基本的文本編輯能力，不適合頻繁臨時改課的場景。",
   "version": "v3.1.0",
   "size": "约 64 MB",
   "sizeTw": "約 64 MB",

@@ -28,6 +28,6 @@
   "taglineEn": "Manage which program opens a file extension",
   "taglineTw": "管理檔案字尾的開啟方式",
   "descriptionEn": "Pick a file extension such as .unitypack; when Windows asks which program to use, options like Unity 2022.3.22f1 or Unity 2022.3.62f1 may appear. This tool removes unwanted open-with entries. If you already set a permanent default, deleting the extras mostly just keeps the next prompt clean. Removing the current handler may make the file unopenable; this is done by editing the registry (not tested — do not try it).",
-  "descriptionTw": "檢視並管理系統中同一檔案字尾的關聯開啟方式，可移除多餘條目，讓開啟方式列表保持整潔，適合整理教室電腦上堆積的關聯程式。",
+  "descriptionTw": "檢視並管理系統中同一檔案字尾的關聯開啟方式，可移除多餘條目、調整預設程式與描述，讓開啟方式列表保持整潔。適合整理教室電腦上堆積的關聯程式，支援搜尋與批次操作；修改前建議匯出當前關聯列表以便恢復，操作僅影響開啟方式，不會改動檔案本身。",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxfm795u-4pccmy-csh-icon-cad844cc50574d83bf0daa11ce260805.png"
 }

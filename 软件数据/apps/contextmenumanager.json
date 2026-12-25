@@ -29,6 +29,6 @@
   "taglineEn": "🖱️ A Windows context menu manager",
   "taglineTw": "Windows 右鍵選單管理工具",
   "descriptionEn": "🖱️ A pure Windows context menu manager supporting Windows 7 ~ 11.",
-  "descriptionTw": "純粹的 Windows 右鍵選單管理工具，支援檢視、停用與清理檔案和資料夾的右鍵選單項，相容 Windows 7 至 11，便於整理冗餘的第三方選單。",
+  "descriptionTw": "純粹的 Windows 右鍵選單管理工具，支援檢視、停用與清理檔案和資料夾的右鍵選單項，也可恢復已隱藏的系統條目，相容 Windows 7 至 11。適合整理裝機後堆積的第三方選單，讓右鍵列表保持整潔；修改前可先匯出備份，便於誤操作後還原，不改變軟體本身的功能。",
   "systemEn": "Windows 7 ~ 11"
 }

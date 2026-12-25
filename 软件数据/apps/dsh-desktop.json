@@ -8,7 +8,7 @@
   "taglineTw": "DeepSeek Harness 外掛桌面端",
   "description": "面向 DeepSeek Harness 插件生态的桌面运行环境，以插件形式组织各项能力，桌面界面本身也由插件承载，便于按需扩展功能。适合关注插件化工作流的玩家与开发者；具体可用能力取决于已安装的插件，需要联网获取模型服务，插件来源与权限应在启用前核对。",
   "descriptionEn": "A modern desktop solution for the DeepSeek Harness (DSH) plugin ecosystem. Everything is a plugin — including the desktop itself.",
-  "descriptionTw": "面向 DeepSeek Harness 外掛生態的桌面執行環境，以外掛形式組織各項能力，桌面介面本身也由外掛承載，便於按需擴充套件功能。",
+  "descriptionTw": "面向 DeepSeek Harness 外掛生態的桌面執行環境，以外掛形式組織各項能力，桌面介面本身也由外掛承載，便於按需擴充套件功能。適合關注外掛化工作流的玩家與開發者；具體可用能力取決於已安裝的外掛，需要聯網獲取模型服務，外掛來源與許可權應在啟用前核對。",
   "version": "v2.0.29-next",
   "size": "",
   "system": "Windows / macOS / Linux",

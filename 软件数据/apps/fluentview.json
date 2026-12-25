@@ -8,7 +8,7 @@
   "taglineTw": "現代風格照片檢視器，相容 Win7",
   "description": "采用 Fluent 风格界面的现代照片查看器，支持常见图片格式的浏览、旋转、缩放与幻灯片播放，对老系统做了适配，可在 Windows 7 上运行。适合替换系统自带的旧版看图程序，用于查看课件配图与截图；界面与 Windows 11 风格一致，占用轻、启动快。",
   "descriptionEn": "A modern photo viewer built with PyQt5 + PyQt-Fluent-Widgets that also runs on Windows 7.",
-  "descriptionTw": "採用 Fluent 風格介面的現代照片檢視器，支援常見圖片瀏覽與基礎操作，對老系統做了適配，可在 Windows 7 上執行。",
+  "descriptionTw": "採用 Fluent 風格介面的現代照片檢視器，支援常見圖片格式的瀏覽、旋轉、縮放與幻燈片播放，對老系統做了適配，可在 Windows 7 上執行。適合替換系統自帶的舊版看圖程式，用於檢視課件配圖與截圖；介面與 Windows 11 風格一致，佔用輕、啟動快。",
   "version": "1.6.3",
   "size": "154MB",
   "system": "Windows",

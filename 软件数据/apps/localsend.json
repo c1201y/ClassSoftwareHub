@@ -8,7 +8,7 @@
   "taglineTw": "區域網跨平臺檔案互傳",
   "description": "在同一局域网内加密直传文件与消息，无需互联网连接或第三方服务器，覆盖 Windows、macOS、Linux、Android 与 iOS，支持单文件、整个文件夹与文本快速发送，接收后可一键打开或保存到指定目录。适合在教室快速分发课件、收集作业与投屏图片，传输速度取决于局域网质量；两端需接入同一网络并允许局域网发现，断开网络时不会中断已建立的连接。",
   "descriptionEn": "LocalSend is a cross-platform app that uses a REST API and HTTPS encryption for secure device-to-device communication. Unlike messaging apps that rely on external servers, LocalSend needs no internet connection or third-party server, making local transfers fast and reliable.",
-  "descriptionTw": "在同一區域網內加密直傳檔案與訊息，無需網際網路連線或第三方伺服器，覆蓋桌面與移動端，適合在教室快速分發課件與收集作業。",
+  "descriptionTw": "在同一區域網內加密直傳檔案與訊息，無需網際網路連線或第三方伺服器，覆蓋 Windows、macOS、Linux、Android 與 iOS，支援單檔案、整個資料夾與文本快速傳送，接收後可一鍵開啟或儲存到指定目錄。適合在教室快速分發課件、收集作業與投屏圖片，傳輸速度取決於區域網質量；兩端需接入同一網路並允許區域網發現，斷開網路時不會中斷已建立的連線。",
   "version": "v1.19.1",
   "size": "",
   "system": "Windows / macOS / Linux / Android",

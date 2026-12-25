@@ -8,7 +8,7 @@
   "taglineTw": "基於 WinUI 的 Markdown 編輯工具",
   "description": "基于 WinUI 的 Markdown 编辑工具，提供写作与实时预览，内置多套主题，性能与格式支持较好，界面贴合现代 Windows 风格。适合编写教案、说明文档与笔记，可导出常用格式；界面与系统版本相关，建议在 Windows 10/11 上使用，预览效果随主题切换同步变化。",
   "descriptionEn": "A useful and beautiful Markdown tool built on WinUI, with better performance and broader support, and multiple built-in themes.",
-  "descriptionTw": "基於 WinUI 的 Markdown 編輯工具，提供寫作與即時預覽，內建多套主題，效能與格式支援較好，介面貼合現代 Windows 風格。",
+  "descriptionTw": "基於 WinUI 的 Markdown 編輯工具，提供寫作與即時預覽，內建多套主題，效能與格式支援較好，介面貼合現代 Windows 風格。適合編寫教案、說明文件與筆記，可匯出常用格式；介面與系統版本相關，建議在 Windows 10/11 上使用，預覽效果隨主題切換同步變化。",
   "version": "v0.3.8",
   "size": "",
   "system": "Windows 10+",

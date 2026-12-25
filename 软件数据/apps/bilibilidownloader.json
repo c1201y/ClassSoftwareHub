@@ -8,7 +8,7 @@
   "taglineTw": "B 站影片、直播與歌單批次下載",
   "description": "支持视频、番剧、直播、音频、歌单、收藏夹、UP 主与课程等内容的解析下载，提供直播录制与批量处理，界面采用 Fluent 风格。适合批量保存教学资料和长期归档课程合集，可按需要选择仅下载音频或保留弹幕；批量任务较多时建议控制并发数，避免触发平台限流导致任务失败。",
   "descriptionEn": "A desktop downloader for Bilibili built with PySide6 and qfluentwidgets, featuring a Fluent/WinUI-style interface. It can parse and download videos, bangumi, live streams, audio, playlists, favorites, UP profiles, collections and courses, and supports live recording and batch parsing.",
-  "descriptionTw": "支援影片、番劇、直播、音訊、歌單、收藏夾、UP 主與課程等內容的解析下載，提供直播錄製與批次處理，介面採用 Fluent 風格，適合批次儲存教學資料。",
+  "descriptionTw": "支援影片、番劇、直播、音訊、歌單、收藏夾、UP 主與課程等內容的解析下載，提供直播錄製與批次處理，介面採用 Fluent 風格。適合批次儲存教學資料和長期歸檔課程合集，可按需要選擇僅下載音訊或保留彈幕；批次任務較多時建議控制併發數，避免觸發平臺限流導致任務失敗。",
   "version": "v2.3.0",
   "system": "Windows / macOS / Linux",
   "website": "https://colever-beep.github.io/BilibiliDownloader/",

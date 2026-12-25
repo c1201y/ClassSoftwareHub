@@ -8,7 +8,7 @@
   "taglineTw": "面向 Win7/8.x 的新版 Chromium 瀏覽器",
   "description": "针对旧版 Windows 做兼容适配，让 Win7/8.x 也能运行较新的 Chromium 内核，改善老机器打开现代网页时的兼容性问题。适合仍在使用旧系统的教室电脑过渡使用；受限于系统本身，部分新特性与安全更新无法与新版 Windows 上的浏览器完全同步，建议配合离线安装包部署。",
   "descriptionEn": "A Chromium-based browser specially optimized for older Windows versions such as Windows 7 and 8.x, so aging classroom PCs can still run a relatively recent Chromium core.",
-  "descriptionTw": "針對舊版 Windows 做相容適配，讓 Win7/8.x 也能執行較新的 Chromium 核心，改善老機器的網頁相容性。",
+  "descriptionTw": "針對舊版 Windows 做相容適配，讓 Win7/8.x 也能執行較新的 Chromium 核心，改善老機器開啟現代網頁時的相容性問題。適合仍在使用舊系統的教室電腦過渡使用；受限於系統本身，部分新特性與安全更新無法與新版 Windows 上的瀏覽器完全同步，建議配合離線安裝包部署。",
   "version": "160.0.8166.0",
   "size": "",
   "system": "Windows",

@@ -8,7 +8,7 @@
   "taglineTw": "Fluent 風格開源播放器",
   "description": "面向 Windows 10/11 的开源播放器，基于 LibVLC，支持 4K、HDR、AV1 等格式硬解，界面与系统风格统一，提供媒体库、播放列表与字幕支持。适合作为系统自带播放器的替代，用于播放课件视频与本地影音文件；硬解效果取决于显卡驱动，老机器可切换为软解。",
   "descriptionEn": "An open-source media player designed for Windows 10/11 with a Fluent Design interface and LibVLC underneath. It has strong decoding support including 4K, HDR and AV1 hardware decoding, and blends in with the Windows 11 interface.",
-  "descriptionTw": "面向 Windows 10/11，基於 LibVLC，支援 4K、HDR、AV1 等格式硬解，介面與系統風格統一。",
+  "descriptionTw": "面向 Windows 10/11 的開源播放器，基於 LibVLC，支援 4K、HDR、AV1 等格式硬解，介面與系統風格統一，提供媒體庫、播放列表與字幕支援。適合作為系統自帶播放器的替代，用於播放課件影片與本地影音檔案；硬解效果取決於顯示卡驅動，老機器可切換為軟解。",
   "version": "v0.25.1",
   "size": "222.5 MB",
   "system": "Windows 10/11",

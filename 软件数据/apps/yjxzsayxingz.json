@@ -10,7 +10,7 @@
   "taglineTw": "海康易教學助手",
   "description": "海康威视推出的教学软件，具备白板与 PPT 授课功能，任意页面可调出画笔，放映 PPT 时自动适配翻页按键，多数功能无需登录。配合海康教学一体机使用可调用硬件触控与按键能力；普通电脑也可安装基础白板功能，课件与批注可保存后继续编辑。",
   "descriptionEn": "A Seewo Whiteboard-like app that includes built-in PPT controls and pen tools. The pen can be invoked on any page, PPT page-turn keys are adapted automatically in fullscreen, and it includes a whiteboard. Most features work without signing in.",
-  "descriptionTw": "海康威視推出的教學軟體，具備白板與 PPT 授課功能，任意頁面可調出畫筆，放映 PPT 時自動適配翻頁按鍵，多數功能無需登入。",
+  "descriptionTw": "海康威視推出的教學軟體，具備白板與 PPT 授課功能，任意頁面可調出畫筆，放映 PPT 時自動適配翻頁按鍵，多數功能無需登入。配合海康教學一體機使用可呼叫硬體觸控與按鍵能力；普通電腦也可安裝基礎白板功能，課件與批註可儲存後繼續編輯。",
   "version": "1.26.4",
   "size": "353.7MB",
   "system": "Windows系统(一般建议Windows10)",

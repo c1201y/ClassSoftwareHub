@@ -10,7 +10,7 @@
   "taglineTw": "嗶哩嗶哩官方 PC 客戶端",
   "description": "哔哩哔哩官方 PC 客户端，相比网页端更充分利用大屏空间，番剧、直播、动态、收藏与离线缓存功能齐全，适合在教室大屏播放教学视频与公开课程。支持弹幕开关与画质调节，登录后可同步手机端进度；离线缓存文件仅限客户端内播放，注意定期清理占用空间。",
   "descriptionEn": "The official Bilibili PC client makes better use of large displays than the web version for a more immersive experience. It includes bangumi, live streams and feeds, and is suitable for playing teaching videos and quality courses on classroom displays.",
-  "descriptionTw": "嗶哩嗶哩官方 PC 客戶端，相比網頁端更充分利用大屏空間，番劇、直播與動態功能齊全，適合在教室大屏播放教學影片。",
+  "descriptionTw": "嗶哩嗶哩官方 PC 客戶端，相比網頁端更充分利用大屏空間，番劇、直播、動態、收藏與離線快取功能齊全，適合在教室大屏播放教學影片與公開課程。支援彈幕開關與畫質調節，登入後可同步手機端進度；離線快取檔案僅限客戶端內播放，注意定期清理佔用空間。",
   "version": "1.18.0",
   "size": "198 MB",
   "system": "Windows 7+",

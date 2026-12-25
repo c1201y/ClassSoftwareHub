@@ -8,7 +8,7 @@
   "taglineTw": "第三方 B 站客戶端",
   "description": "第三方 B 站客户端，覆盖 PC、PSVita、PS4、Xbox 与 Nintendo Switch 等平台，用于浏览和播放 B 站视频内容，界面贴合各平台操作习惯。适合在大屏或游戏主机上观看视频；需联网并遵守平台账号与内容规范，部分互动功能以客户端实际支持为准。",
   "descriptionEn": "A third-party Bilibili client that currently runs on all major PC platforms, PS Vita, PS4, Xbox and Nintendo Switch.",
-  "descriptionTw": "第三方 B 站客戶端，覆蓋 PC、PSVita、PS4、Xbox 與 Nintendo Switch 等平臺，用於瀏覽和播放 B 站影片內容。",
+  "descriptionTw": "第三方 B 站客戶端，覆蓋 PC、PSVita、PS4、Xbox 與 Nintendo Switch 等平臺，用於瀏覽和播放 B 站影片內容，介面貼合各平臺操作習慣。適合在大屏或遊戲主機上觀看影片；需聯網並遵守平臺賬號與內容規範，部分互動功能以客戶端實際支援為準。",
   "version": "v1.6.0",
   "system": "Windows / macOS / Linux",
   "systemEn": "Windows / macOS / Linux",

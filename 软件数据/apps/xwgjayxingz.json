@@ -8,7 +8,7 @@
   "taglineEn": "Seewo Manager",
   "description": "配合学校集控体系管理希沃教学设备，用于把一体机加入校内统一管理，便于集中下发设置、远程协助与资产维护。需由学校管理员提供接入信息并完成注册，个人电脑无法单独启用集控功能；适合已部署希沃集控平台的学校，设备上线后按策略自动同步配置。",
   "descriptionEn": "Required for joining a school's centralized management system.",
-  "descriptionTw": "配合學校集控體系管理希沃教學裝置，用於把一體機加入校內統一管理，便於集中下發設定與維護，需由學校管理員提供接入資訊。",
+  "descriptionTw": "配合學校集控體系管理希沃教學裝置，用於把一體機加入校內統一管理，便於集中下發設定、遠端協助與資產維護。需由學校管理員提供接入資訊並完成註冊，個人電腦無法單獨啟用集控功能；適合已部署希沃集控平臺的學校，裝置上線後按策略自動同步配置。",
   "size": "121MB(Windows)",
   "system": "Windows7及以上，通信UOS，银河麒麟",
   "systemEn": "Windows 7 and later, UOS, Kylin",

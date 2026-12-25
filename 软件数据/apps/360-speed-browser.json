@@ -10,7 +10,7 @@
   "taglineTw": "Chromium 核心瀏覽器，相容 Chrome 擴充套件",
   "description": "基于 Chromium 内核的浏览器，启动快、网页兼容性好，扩展可兼容 Chrome 生态，提供 32 位与 64 位版本以适配不同配置的教室电脑。内置常用快捷操作与广告过滤入口，适合在旧机器或需要保留特定扩展环境的机房中作为日常上网工具使用，减少因内核过旧带来的网页显示异常。",
   "descriptionEn": "360 Speed Browser is built on Chromium, starts quickly and supports Chrome extensions, making it suitable for everyday browsing on classroom displays. Both 64-bit and 32-bit builds are provided; pick the one that matches the PC.",
-  "descriptionTw": "基於 Chromium 核心，啟動快、擴充套件相容 Chrome，提供 32 位與 64 位版本，適配不同配置的教室電腦。",
+  "descriptionTw": "基於 Chromium 核心的瀏覽器，啟動快、網頁相容性好，擴充套件可相容 Chrome 生態，提供 32 位與 64 位版本以適配不同配置的教室電腦。內建常用快捷操作與廣告過濾入口，適合在舊機器或需要保留特定擴充套件環境的機房中作為日常上網工具使用，減少因核心過舊帶來的網頁顯示異常。",
   "version": "23.1.1253.64",
   "size": "144 MB",
   "system": "Windows XP +",

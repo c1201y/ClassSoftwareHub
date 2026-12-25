@@ -8,7 +8,7 @@
   "taglineTw": "開源網路加速與工具箱",
   "description": "开源免费的多功能工具箱，提供 Steam 社区与商店、GitHub 页面与下载加速及脚本扩展，网络环境受限时按需开启对应模块即可。还包含 hosts 清理、游戏账号绑定等常用小工具；加速功能通过本机网络配置实现，关闭后注意恢复，避免影响其他站点的访问。",
   "descriptionEn": "Watt Toolkit (formerly Steam++) is a free, open-source multi-purpose toolbox. Common features include Steam community and store acceleration, GitHub page and download acceleration, and script extensions, making these sites much smoother on restricted networks. Enable the modules you need after installation.",
-  "descriptionTw": "開源免費的多功能工具箱，提供 Steam 社群與商店、GitHub 頁面與下載加速及指令碼擴充套件，網路環境受限時按需開啟對應模組即可。",
+  "descriptionTw": "開源免費的多功能工具箱，提供 Steam 社群與商店、GitHub 頁面與下載加速及指令碼擴充套件，網路環境受限時按需開啟對應模組即可。還包含 hosts 清理、遊戲賬號繫結等常用小工具；加速功能通過本機網路配置實現，關閉後注意恢復，避免影響其他站點的訪問。",
   "version": "3.4.0",
   "size": "438.1 MB",
   "system": "Windows 10/11、Android、iOS、macOS、Linux",

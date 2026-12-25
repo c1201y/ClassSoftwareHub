@@ -8,7 +8,7 @@
   "taglineTw": "Android 音影片下載器",
   "description": "基于 Jetpack Compose 开发的 Android 音视频下载器，支持解析并下载网络音视频内容，界面简洁，适合在移动端保存学习资料。依赖对应站点规则与解析服务，网络环境变化可能影响可用性；下载内容请遵守平台规范，任务中断后可从已下载进度继续。",
   "descriptionEn": "A simple Android video and audio downloader built with Jetpack Compose.",
-  "descriptionTw": "基於 Jetpack Compose 開發的 Android 音影片下載器，支援解析並下載網路音影片內容，介面簡潔，適合在移動端儲存學習資料。",
+  "descriptionTw": "基於 Jetpack Compose 開發的 Android 音影片下載器，支援解析並下載網路音影片內容，介面簡潔，適合在移動端儲存學習資料。依賴對應站點規則與解析服務，網路環境變化可能影響可用性；下載內容請遵守平臺規範，任務中斷後可從已下載進度繼續。",
   "version": "v1.13.1",
   "system": "Android",
   "github": "https://github.com/JunkFood02/Seal",

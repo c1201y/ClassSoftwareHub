@@ -8,7 +8,7 @@
   "taglineTw": "ClassIsland 1.7 系列，相容舊外掛",
   "description": "ClassIsland 1.7 系列，教室大屏课表与信息展示工具，常驻显示当前课程、上下课提醒与自定义组件。1.7 版兼容旧版插件，解压后运行主程序即可使用，不需额外安装；不能与 2.x 同时运行，部署前需确认插件与系统版本，适合已有旧插件配置的教室沿用。",
   "descriptionEn": "ClassIsland is a timetable and information display tool for classroom displays and class PCs. It can sit in a screen corner and show the current lesson, start/end reminders, weather and custom widgets. This entry provides the 1.7 series (last build 1.7.106.2) for PCs that need older plugin compatibility or still run 1.7. Note: 1.7 has no exe installer — extract the archive and run ClassIsland.exe. Uninstall 2.x first; the two major versions cannot coexist.",
-  "descriptionTw": "教室大屏課表與資訊展示工具，常駐顯示當前課程、上下課提醒與自定義元件。1.7 版相容舊外掛，解壓後執行主程式即可，不能與 2.x 共存。",
+  "descriptionTw": "ClassIsland 1.7 系列，教室大屏課表與資訊展示工具，常駐顯示當前課程、上下課提醒與自定義元件。1.7 版相容舊版外掛，解壓後執行主程式即可使用，不需額外安裝；不能與 2.x 同時執行，部署前需確認外掛與系統版本，適合已有舊外掛配置的教室沿用。",
   "version": "1.7.0.1",
   "size": "22 MB ~ 44 MB",
   "system": "Windows 7+",

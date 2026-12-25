@@ -8,7 +8,7 @@
   "taglineTw": "Chrome 瀏覽器官方離線安裝包",
   "description": "提供 Chrome 官方离线安装程序，适合无网络环境或需要给一批电脑集中装机时部署，安装后联网即可自行更新。浏览器兼容性好、扩展生态完善，内置翻译、密码管理、标签页搜索与阅读列表等常用能力，是教室电脑的常用选择；离线包为官方安装器，不含第三方捆绑，对系统版本有最低要求。首次登录账号后可同步书签与扩展，多人共用电脑时建议按需退出账号。",
   "descriptionEn": "Official offline installer for Google Chrome. An offline package is much easier when the network is poor or when setting up a batch of PCs. Chrome has excellent compatibility and a rich extension ecosystem, making it a common choice for classroom computers.",
-  "descriptionTw": "提供 Chrome 官方離線安裝程式，適合無網路環境或需要給一批電腦集中裝機時部署；瀏覽器相容性好、擴充套件生態完善，是教室電腦的常用選擇。",
+  "descriptionTw": "提供 Chrome 官方離線安裝程式，適合無網路環境或需要給一批電腦集中裝機時部署，安裝後聯網即可自行更新。瀏覽器相容性好、擴充套件生態完善，內建翻譯、密碼管理、標籤頁搜尋與閱讀列表等常用能力，是教室電腦的常用選擇；離線包為官方安裝器，不含第三方捆綁，對系統版本有最低要求。首次登入賬號後可同步書籤與擴充套件，多人共用電腦時建議按需退出賬號。",
   "version": "159.0.8154.113",
   "size": "约 12 MB ~ 159 MB",
   "sizeTw": "約 12 MB ~ 159 MB",

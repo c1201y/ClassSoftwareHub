@@ -9,7 +9,7 @@
   "taglineTw": "微信 Windows 版官方安裝包",
   "description": "微信 Windows 版官方安装包，支持消息收发、文件与文件夹传输、聊天记录备份与手机端同步，便于接收课件、班级通知与家长文件，无需频繁查看手机。支持群聊、语音与视频通话，文件可直接拖拽到聊天窗口发送，接收的文件按会话分类保存在本机；聊天记录备份建议在固定网络环境下定期执行，更换电脑时可通过备份迁移记录，退出登录后本机聊天记录不会自动清除。",
   "descriptionEn": "The official WeChat installer for Windows. Installing it on a classroom PC makes it easy to receive lesson files, notices and documents from teachers and parents, with screenshots, file transfer and chat backup. Class group messages no longer require reaching for a phone.",
-  "descriptionTw": "微信 Windows 版官方安裝包，支援訊息收發、檔案傳輸與聊天記錄備份，便於接收課件、班級通知與家長檔案，無需頻繁檢視手機。",
+  "descriptionTw": "微信 Windows 版官方安裝包，支援訊息收發、檔案與資料夾傳輸、聊天記錄備份與手機端同步，便於接收課件、班級通知與家長檔案，無需頻繁檢視手機。支援群聊、語音與影片通話，檔案可直接拖拽到聊天視窗傳送，接收的檔案按會話分類儲存在本機；聊天記錄備份建議在固定網路環境下定期執行，更換電腦時可通過備份遷移記錄，退出登入後本機聊天記錄不會自動清除。",
   "version": "4.2.1.56",
   "size": "约 245 MB",
   "sizeTw": "約 245 MB",

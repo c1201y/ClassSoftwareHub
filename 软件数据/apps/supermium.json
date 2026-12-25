@@ -8,7 +8,7 @@
   "taglineTw": "面向 Win7/8.1 的新版 Chromium 瀏覽器",
   "description": "基于 Chromium 内核的浏览器，专门针对 Windows 7、8.1 等旧系统做兼容适配，让老机器也能运行较新的内核，改善现代网页的访问兼容性。适合无法升级系统的教室电脑过渡使用；受系统限制，部分新安全特性无法启用，建议仅用于访问可信站点并配合安全软件。",
   "descriptionEn": "Supermium is a Chromium-based browser specially optimized for older Windows versions such as 7 and 8.1, so aging classroom PCs can run a relatively recent Chromium core. Try it if a machine cannot install current Chrome or Edge.",
-  "descriptionTw": "基於 Chromium 核心的瀏覽器，專門針對 Windows 7、8.1 等舊系統做相容適配，讓老機器也能執行較新的核心，改善現代網頁的訪問相容性。",
+  "descriptionTw": "基於 Chromium 核心的瀏覽器，專門針對 Windows 7、8.1 等舊系統做相容適配，讓老機器也能執行較新的核心，改善現代網頁的訪問相容性。適合無法升級系統的教室電腦過渡使用；受系統限制，部分新安全特性無法啟用，建議僅用於訪問可信站點並配合安全軟體。",
   "version": "v150-r2",
   "size": "110 MB+",
   "system": "Windows 7+",

@@ -8,7 +8,7 @@
   "taglineTw": "課堂公平隨機點名與抽籤",
   "description": "基于动态权重实现公平抽取，面向课堂点名、抽签与分组场景，支持名单导入导出、悬浮窗闪抽、语音播报与历史复盘，兼顾公平性与课堂节奏。可设置抽中后自动降低权重，避免同一人反复被抽到；名单在本机维护，适合长期固定班级使用，也可按小组模式抽取。",
   "descriptionEn": "SecRandom is a fair random picker based on dynamic weights, designed for classroom roll call, drawing and grouping. Developed and open-sourced by SECTL (GPL-3.0), it supports picking by roster range, group, gender or count; provides pool and roster modes; and offers a floating quick-pick window that barely interrupts class. Classrooms with cameras can optionally use face-based picking. Rosters and groups can be imported and exported, every draw is logged, results can be spoken, and external scripts can call it via IPC or URL. Security features include password, TOTP and USB verification, plus backup and restore. v3.0.0 added a plugin system and marketplace, Omni TTS (OpenAI, Xiaomi MiMo and others, with voice cloning) and countdown/stopwatch/clock timers; v3.1.5 expands plugins and supports self-hosted control; v3.2.0 adds a choreography mode, random-number mode, a minimal mode, full-screen and floating notification channels, a standalone timer, relocatable data storage, and an integration SDK for external programs.",
-  "descriptionTw": "基於動態權重實現公平抽取，面向課堂點名、抽籤與分組場景，支援名單匯入匯出、懸浮窗閃抽、語音播報與歷史復盤，兼顧公平性與課堂節奏。",
+  "descriptionTw": "基於動態權重實現公平抽取，面向課堂點名、抽籤與分組場景，支援名單匯入匯出、懸浮窗閃抽、語音播報與歷史復盤，兼顧公平性與課堂節奏。可設定抽中後自動降低權重，避免同一人反覆被抽到；名單在本機維護，適合長期固定班級使用，也可按小組模式抽取。",
   "version": "v3.2.0",
   "size": "90 MB ~ 254 MB（视平台）",
   "sizeTw": "90 MB ~ 254 MB（視平臺）",

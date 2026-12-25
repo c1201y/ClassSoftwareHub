@@ -30,7 +30,7 @@
   "taglineEn": "Music source files for LX Music & IKUN Music",
   "taglineTw": "LX Music 與 IKUN Music 音源集合",
   "descriptionEn": "Music source collection for LX Music & IKUN Music, from GitHub: https://github.com/Macrohard0001/lx-ikun-music-sources",
-  "descriptionTw": "收集適用於 LX Music 與 IKUN Music 的音源配置，匯入軟體後可擴充套件可檢索與播放的曲庫，需按對應客戶端的格式載入。",
+  "descriptionTw": "收集適用於 LX Music 與 IKUN Music 的音源配置，匯入軟體後可擴充套件可檢索與播放的曲庫，需按對應客戶端的格式載入。音源由第三方維護，可用性隨上游服務變化，建議定期更新配置；匯入前留意來源可靠性，避免使用來路不明的訂閱地址。",
   "noticeEn": "This is the new v1204 build. Please download from the original author's repository; I (uploader MIRU) have not modified any files.",
   "noticeTw": "該版本為 v1204 新版請自己去原作者倉庫下載 我(上傳者MIRU)並沒有對檔案進行改動",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Flx-ikun-music-sources-5702b9d8.webp"

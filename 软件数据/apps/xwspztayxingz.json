@@ -10,7 +10,7 @@
   "taglineTw": "希沃影片展臺",
   "description": "配合实物展台或高拍仪使用，将课本、试卷、作业与实验过程实时投到大屏，支持缩放、旋转、批注与拍照留存，可与希沃白板联动展示。适合讲评试卷与展示学生作品；需连接兼容的展台硬件，部分功能依赖设备驱动，拍照文件可保存到本地归档。",
   "descriptionEn": "Seewo Visualizer works with a document camera (visualizer) to show textbooks, test papers, homework and experiments live on the classroom display. It supports zoom, rotation, annotation and snapshots, and integrates with Seewo Whiteboard so annotations land directly in the whiteboard notes.",
-  "descriptionTw": "配合實物展臺或高拍儀使用，將課本、試卷、作業與實驗過程即時投到大屏，支援縮放、旋轉、批註與拍照留存，可與希沃白板聯動展示。",
+  "descriptionTw": "配合實物展臺或高拍儀使用，將課本、試卷、作業與實驗過程即時投到大屏，支援縮放、旋轉、批註與拍照留存，可與希沃白板聯動展示。適合講評試卷與展示學生作品；需連線相容的展臺硬體，部分功能依賴裝置驅動，拍照檔案可儲存到本地歸檔。",
   "version": "2.1.0.4419",
   "size": "约 143 MB",
   "sizeTw": "約 143 MB",

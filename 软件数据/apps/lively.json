@@ -8,7 +8,7 @@
   "taglineTw": "開源動態桌布，支援影片與網頁",
   "description": "开源免费的动态壁纸软件，可将视频、GIF、网页甚至程序设为桌面背景，支持多显示器分别设置、开机自动播放与全屏应用运行时自动暂停，内置壁纸库可直接选用。适合在教室大屏展示动态课程信息或宣传页；高帧率视频会增加显卡占用，旧电脑建议选择轻量素材。支持按电源状态暂停播放，也可将本地网页作为壁纸实现实时信息展示。",
   "descriptionEn": "Lively Wallpaper is a free, open-source live wallpaper app that can use videos, GIFs, web pages or even programs as your desktop wallpaper. It works like Wallpaper Engine but is completely free with no ads. A built-in library is included, and you can import your own videos or pages. Different monitors can show different wallpapers, and it can pause while a fullscreen app is running so it does not steal performance from lessons or games.",
-  "descriptionTw": "開源免費的動態桌布軟體，可將影片、GIF、網頁甚至程式設為桌面背景，支援多顯示器分別設定及全屏應用執行時自動暫停，內建桌布庫可直接選用。",
+  "descriptionTw": "開源免費的動態桌布軟體，可將影片、GIF、網頁甚至程式設為桌面背景，支援多顯示器分別設定、開機自動播放與全屏應用執行時自動暫停，內建桌布庫可直接選用。適合在教室大屏展示動態課程資訊或宣傳頁；高幀率影片會增加顯示卡佔用，舊電腦建議選擇輕量素材。支援按電源狀態暫停播放，也可將本地網頁作為桌布實現即時資訊展示。",
   "version": "v2.2.1.0",
   "size": "约 210 MB",
   "sizeTw": "約 210 MB",

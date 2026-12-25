@@ -8,7 +8,7 @@
   "taglineTw": "工作列透明與毛玻璃效果",
   "description": "将 Windows 任务栏改为透明、毛玻璃或纯色，可按窗口状态自动切换，常驻托盘、资源占用极低，仅支持 Windows 10/11，提供便携版与商店版。适合让教室大屏视觉更统一；开启透明效果需系统启用透明度选项，全屏放映时可按设置自动恢复为纯色。",
   "descriptionEn": "TranslucentTB can make the Windows taskbar fully transparent, acrylic or a solid color, and switch automatically based on state — for example transparent on the desktop and opaque when a window is maximized. It lives in the system tray, uses very little memory and can start with Windows. Note: Windows 10/11 only; the portable build needs no install, while the Store build requires Microsoft Store.",
-  "descriptionTw": "將 Windows 工作列改為透明、毛玻璃或純色，可按視窗狀態自動切換；常駐托盤、資源佔用極低，僅支援 Windows 10/11，提供便攜版與商店版。",
+  "descriptionTw": "將 Windows 工作列改為透明、毛玻璃或純色，可按視窗狀態自動切換，常駐托盤、資源佔用極低，僅支援 Windows 10/11，提供便攜版與商店版。適合讓教室大屏視覺更統一；開啟透明效果需系統啟用透明度選項，全屏放映時可按設定自動恢復為純色。",
   "version": "2026.4",
   "size": "约 2 MB（x64 便携版）",
   "sizeTw": "約 2 MB（x64 便攜版）",

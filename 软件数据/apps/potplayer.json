@@ -9,7 +9,7 @@
   "taglineTw": "全能影片播放器，字幕與倍速齊全",
   "description": "解码能力强、资源占用低的视频播放器，支持字幕与音轨切换、保音调倍速、逐帧播放、截屏录屏、画面滤镜以及 3D/VR 等播放方式，适合课件视频与英语听力材料。可自定义快捷键与皮肤，支持播放列表、续播记忆、AB 段落重复与视频画面旋转；安装时建议取消不需要的附加组件，外挂字幕需与视频文件名匹配以自动加载。循环播放与倍速调节适合课堂听力训练与片段反复讲解。",
   "descriptionEn": "PotPlayer from Kakao (formerly Daum) is a free video player with excellent decoding and low resource use. It handles almost every common format and includes subtitles, audio track switching, speed control with pitch preservation, frame-by-frame playback, screenshots and recording, and 3D/VR. It is a great fit for lesson videos, English listening and films, and is the main player on many classroom PCs.",
-  "descriptionTw": "解碼能力強、資源佔用低，支援字幕與音軌切換、保音調倍速、逐幀播放、截圖錄屏以及 3D/VR 等播放方式，適合課件影片與英語聽力材料。",
+  "descriptionTw": "解碼能力強、資源佔用低的影片播放器，支援字幕與音軌切換、保音調倍速、逐幀播放、截圖錄屏、畫面濾鏡以及 3D/VR 等播放方式，適合課件影片與英語聽力材料。可自定義快捷鍵與皮膚，支援播放列表、續播記憶、AB 段落重複與影片畫面旋轉；安裝時建議取消不需要的附加元件，外掛字幕需與影片檔名匹配以自動載入。迴圈播放與倍速調節適合課堂聽力訓練與片段反覆講解。",
   "version": "26.10.21.0",
   "size": "约 30 MB",
   "sizeTw": "約 30 MB",

@@ -8,7 +8,7 @@
   "taglineTw": "水杉輸入法，開源中文輸入法",
   "description": "面向 Windows 10/11 的开源中文输入法，采用纯 TSF 方案，支持全拼、双拼、86 五笔与日语罗马音，并提供辅助码、云候选、语音与手写输入。词库与方案可自定义，无广告弹窗，适合希望按个人输入习惯调整的机房电脑；云候选需联网，离线时基础输入不受影响。",
   "descriptionEn": "Metasequoia IME is an open-source Chinese input method for Windows 10 and 11 built on TSF. It supports full pinyin, double pinyin, 86 Wubi and Japanese romaji, plus auxiliary codes, cloud candidates, AI suggestions, voice input, handwriting input and quick phrases.",
-  "descriptionTw": "面向 Windows 10/11 的開源中文輸入法，採用純 TSF 方案，支援全拼、雙拼、86 五筆與日語羅馬音，並提供輔助碼、雲候選、語音與手寫輸入。",
+  "descriptionTw": "面向 Windows 10/11 的開源中文輸入法，採用純 TSF 方案，支援全拼、雙拼、86 五筆與日語羅馬音，並提供輔助碼、雲候選、語音與手寫輸入。詞庫與方案可自定義，無廣告彈窗，適合希望按個人輸入習慣調整的機房電腦；雲候選需聯網，離線時基礎輸入不受影響。",
   "version": "v0.15.0",
   "size": "",
   "system": "Windows",

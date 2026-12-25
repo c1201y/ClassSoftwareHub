@@ -8,7 +8,7 @@
   "taglineTw": "硬碟健康狀態與參數檢視",
   "description": "读取机械硬盘与固态硬盘的健康状态、温度、通电时间及 S.M.A.R.T. 详细参数，按等级提示磁盘老化或异常，帮助提前判断故障风险。适合日常巡检教室电脑硬盘状况，可设置开机自启与高温提醒；便携版解压即用，不写注册表，发现警告等级时建议及时备份重要课件。",
   "descriptionEn": "Displays the health status and detailed information of hard drives and SSDs.",
-  "descriptionTw": "讀取機械硬碟與固態硬碟的健康狀態、溫度及詳細參數，幫助判斷磁碟老化與異常，適合日常巡檢教室電腦硬碟狀況。",
+  "descriptionTw": "讀取機械硬碟與固態硬碟的健康狀態、溫度、通電時間及 S.M.A.R.T. 詳細參數，按等級提示磁碟老化或異常，幫助提前判斷故障風險。適合日常巡檢教室電腦硬碟狀況，可設定開機自啟與高溫提醒；便攜版解壓即用，不寫登錄檔，發現警告等級時建議及時備份重要課件。",
   "system": "Windows 10+",
   "platforms": [
     "windows"
