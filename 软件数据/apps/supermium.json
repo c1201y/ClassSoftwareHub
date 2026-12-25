@@ -6,7 +6,7 @@
   "tagline": "面向 Win7/8.1 的新版 Chromium 浏览器",
   "taglineEn": "A modern Chromium build for older Windows versions",
   "taglineTw": "面向 Win7/8.1 的新版 Chromium 瀏覽器",
-  "description": "针对旧版 Windows 适配较新的 Chromium 内核，用于老机器浏览现代网页。",
+  "description": "基于 Chromium 内核的浏览器，专门针对 Windows 7、8.1 等旧系统做兼容适配，让老机器也能运行较新的内核，改善现代网页的访问兼容性。",
   "descriptionEn": "Supermium is a Chromium-based browser specially optimized for older Windows versions such as 7 and 8.1, so aging classroom PCs can run a relatively recent Chromium core. Try it if a machine cannot install current Chrome or Edge.",
   "descriptionTw": "針對舊版 Windows 適配較新的 Chromium 核心，用於老機器瀏覽現代網頁。",
   "version": "v150-r2",

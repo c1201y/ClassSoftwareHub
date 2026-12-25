@@ -8,7 +8,7 @@
   "tagline": "办公协作平台，含消息、会议与考勤",
   "taglineEn": "Alibaba's workplace platform for chat, meetings and attendance",
   "taglineTw": "辦公協作平臺，含訊息、會議與考勤",
-  "description": "集成即时通讯、视频会议、考勤打卡、审批与文档协作，覆盖桌面和移动端，适合学校日常办公。",
+  "description": "集即时通讯、视频会议、考勤打卡、审批流程与文档协作于一体，覆盖 Windows、macOS 与手机端，适合学校日常办公与远程沟通。",
   "descriptionEn": "DingTalk is Alibaba's enterprise collaboration platform combining instant messaging, video meetings, attendance, approval workflows and document collaboration. It runs on Windows, macOS and mobile, and is widely used by schools and companies for daily work and remote meetings.",
   "descriptionTw": "整合即時通訊、視訊會議、考勤打卡、審批與文件協作，覆蓋桌面和移動端，適合學校日常辦公。",
   "version": "9.0.1",

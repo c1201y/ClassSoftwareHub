@@ -7,7 +7,7 @@
   "tagline": "免费开源的音乐聚合播放器",
   "taglineEn": "Free and open-source music search tool",
   "taglineTw": "免費開源的音樂聚合播放器",
-  "description": "无广告，需导入自定义音源后使用，适合在桌面端集中检索与收听。",
+  "description": "免费开源且无广告的桌面音乐聚合工具，需导入自定义音源后使用，适合集中检索与收听多个来源的曲目，不依赖单一平台。",
   "descriptionEn": "A free, open-source, ad-free music search tool built with Electron.",
   "descriptionTw": "無廣告，需匯入自定義音源後使用，適合在桌面端集中檢索與收聽。",
   "version": "v2.12.7",

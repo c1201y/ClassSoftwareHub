@@ -8,7 +8,7 @@
   "tagline": "可高度自定义的倒计时小工具",
   "taglineEn": "Lightweight, highly customizable countdown timer",
   "taglineTw": "可高度自定義的倒計時小工具",
-  "description": "支持自定义显示格式、文字与主题，可设置窗口置顶，兼容 Windows 8 及以上版本。",
+  "description": "占用小、可高度自定义的倒计时工具，支持自定义显示格式与文字、深浅色主题及窗口置顶，并提供集中配置能力，兼容 Windows 8 及以上版本。",
   "descriptionEn": "A lightweight, highly customizable countdown timer.\n\nFeatures:\n Countdown (core)\n Light and dark modes\n Multiple themes (customizable)\n Custom countdown format and text\n Group Policy configuration\n Saves your settings\n UIAccess-level topmost window (requires Windows 8 or later)",
   "descriptionTw": "支援自定義顯示格式、文字與主題，可設定視窗置頂，相容 Windows 8 及以上版本。",
   "version": "1.0.4.26081",

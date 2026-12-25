@@ -8,7 +8,7 @@
   "tagline": "注重隐私的开源浏览器，提供 MSI 安装包",
   "taglineEn": "Privacy-focused open-source browser (MSI installer available)",
   "taglineTw": "注重隱私的開源瀏覽器，提供 MSI 安裝包",
-  "description": "开源免费，支持多平台，提供 64 位 MSI 安装包，便于教室电脑静默安装与批量部署。",
+  "description": "由 Mozilla 开发的开源免费浏览器，注重隐私与数据安全，支持 Windows、macOS 与 Linux；提供 64 位 MSI 安装包，便于静默安装与批量部署。",
   "descriptionEn": "Firefox from Mozilla is free, open source and focused on privacy and data safety, with builds for Windows, macOS and Linux. This entry provides a 64-bit MSI package for silent or batch deployment on classroom PCs.",
   "descriptionTw": "開源免費，支援多平臺，提供 64 位 MSI 安裝包，便於教室電腦靜默安裝與批次部署。",
   "version": "162.0.1",

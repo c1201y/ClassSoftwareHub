@@ -8,7 +8,7 @@
   "tagline": "Chromium 内核浏览器，内置鼠标手势",
   "taglineEn": "A browser focused on speed, simplicity and safety",
   "taglineTw": "Chromium 核心瀏覽器，內建滑鼠手勢",
-  "description": "基于 Chromium 内核优化，提供鼠标手势等便捷操作，注重浏览速度与简约界面。",
+  "description": "基于 Chromium 内核优化，提供鼠标手势等便捷操作，注重浏览速度与简约界面，兼顾常用扩展兼容，适合教室大屏日常上网使用。",
   "descriptionEn": "CentBrowser is a browser focused on speed, simplicity and safety, optimized from the latest Chromium open-source core. It offers mouse gestures and a clean browsing experience.",
   "descriptionTw": "基於 Chromium 核心最佳化，提供滑鼠手勢等便捷操作，注重瀏覽速度與簡約介面。",
   "version": "5.3.1184.79",

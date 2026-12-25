@@ -6,7 +6,7 @@
   "tagline": "教室大屏悬浮课表，含倒计时与提醒",
   "taglineEn": "Floating classroom timetable with countdown and class reminders",
   "taglineTw": "教室大屏懸浮課表，含倒計時與提醒",
-  "description": "以悬浮窗常驻屏幕边缘，显示当前课程与倒计时，支持上下课提醒、自动切课及插件扩展天气、值日表等组件。",
+  "description": "专为教室多媒体大屏与班级电脑设计的课表工具，以悬浮窗常驻屏幕边缘，显示当前课程与倒计时，支持上下课提醒、自动切课，并可通过插件扩展天气、值日表等组件。",
   "descriptionEn": "ClassIsland is a timetable tool designed for classroom displays and class PCs. It stays at the screen edge as a floating window, shows the current lesson and a countdown, supports start/end reminders and automatic lesson switching, and can be extended with plugins for weather, duty rosters and other widgets.",
   "descriptionTw": "以懸浮窗常駐螢幕邊緣，顯示當前課程與倒計時，支援上下課提醒、自動切課及外掛擴充套件天氣、值日表等元件。",
   "version": "2.1.0.1",

@@ -8,7 +8,7 @@
   "tagline": "Android 多功能刷机工具",
   "taglineEn": "Multi-purpose Android flashing toolbox",
   "taglineTw": "Android 多功能刷機工具",
-  "description": "面向安卓设备调试与刷机场景的工具集合。",
+  "description": "面向 Android 设备开发与维护的多功能刷机工具，提供刷机、解锁与相关调试入口，适合具备安卓设备操作经验的人员使用。",
   "descriptionEn": "Violet Toolbox is a multi-purpose Android flashing tool for Android development.",
   "descriptionTw": "面向安卓裝置除錯與刷機場景的工具集合。",
   "version": "v3.7.0",

@@ -6,7 +6,7 @@
   "tagline": ".NET 运行库离线整合包镜像",
   "taglineEn": "Mirror of Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin",
   "taglineTw": ".NET 執行庫離線整合包映象",
-  "description": "整合 Microsoft .NET 各版本运行库，便于在离线或批量装机时一次补全。",
+  "description": "整合 Microsoft .NET 各版本运行库的离线安装包镜像，便于在无网络或批量装机场景下一次补全依赖，避免逐个下载。",
   "descriptionEn": "Mirror of Microsoft.Net.Packages.AIO.v13.05.25.RePack.by.xetrin.",
   "descriptionTw": "整合 Microsoft .NET 各版本執行庫，便於在離線或批次裝機時一次補全。",
   "version": "v13.05.25",

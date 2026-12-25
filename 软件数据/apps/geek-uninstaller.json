@@ -6,7 +6,7 @@
   "tagline": "单文件免安装的深度卸载工具",
   "taglineEn": "Single-file, portable deep uninstaller that cleans leftovers",
   "taglineTw": "單檔案免安裝的深度解除安裝工具",
-  "description": "卸载后自动扫描残留文件与注册表项，支持强制卸载顽固软件，绿色版解压即用。",
+  "description": "单文件绿色版卸载工具，免安装。卸载时先调用软件自带卸载程序，再自动扫描残留文件、文件夹与注册表项，并可强制删除顽固软件。",
   "descriptionEn": "Geek Uninstaller is a well-regarded Windows uninstaller supplied as a single portable file. It runs the app's own uninstaller, then scans for and removes leftover files, folders and registry entries. Stubborn programs that refuse to uninstall can be force-removed — ideal for a classroom PC cleanup.",
   "descriptionTw": "解除安裝後自動掃描殘留檔案與登錄檔項，支援強制解除安裝頑固軟體，綠色版解壓即用。",
   "version": "1.6.1.201",

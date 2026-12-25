@@ -6,7 +6,7 @@
   "tagline": "GitHub 访问与下载加速",
   "taglineEn": "GitHub acceleration utility",
   "taglineTw": "GitHub 訪問與下載加速",
-  "description": "改善 GitHub 页面、头像、Releases 下载及 git 操作的连接问题。",
+  "description": "针对 GitHub 页面打不开、头像加载失败、Releases 上传下载缓慢以及 git 操作失败等问题提供网络加速，改善访问稳定性。",
   "descriptionEn": "A GitHub acceleration tool for common failures: GitHub not opening, avatars not loading, releases failing to upload or download, and git clone/pull/push errors.",
   "descriptionTw": "改善 GitHub 頁面、頭像、Releases 下載及 git 操作的連線問題。",
   "version": "v2.1.5",

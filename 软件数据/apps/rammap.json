@@ -8,7 +8,7 @@
   "tagline": "微软官方内存占用分析工具",
   "taglineEn": "Microsoft's official memory analysis tool — see what is using your RAM",
   "taglineTw": "微軟官方記憶體佔用分析工具",
-  "description": "展示物理内存构成、文件缓存与驱动占用，支持清空待机列表等缓存，用于排查内存占满问题；解压即用。",
+  "description": "微软 Sysinternals 出品的内存分析工具，展示物理内存构成、文件缓存与驱动锁定内存，支持清空待机列表等缓存，用于排查内存占满问题；解压即用。",
   "descriptionEn": "RAMMap from Microsoft Sysinternals analyzes system memory in detail: per-process usage, file cache (standby/modified), driver-locked memory, paged and nonpaged pools, and more. It can manually clear the standby list, system working set and modified page list. Use it to diagnose full memory, oversized disk cache, or shutdown and sleep issues. It is portable and runs after extraction.",
   "descriptionTw": "展示實體記憶體構成、檔案快取與驅動佔用，支援清空待機列表等快取，用於排查記憶體佔滿問題；解壓即用。",
   "version": "1.64",

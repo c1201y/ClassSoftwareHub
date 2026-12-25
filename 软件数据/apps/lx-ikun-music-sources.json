@@ -4,7 +4,7 @@
   "icon": "https://avatars.githubusercontent.com/u/216808867?v=4",
   "category": "system",
   "tagline": "LX Music 与 IKUN Music 音源集合",
-  "description": "收集适用于 LX Music 与 IKUN Music 的音源配置，导入后可扩展可播放的曲库。",
+  "description": "收集适用于 LX Music 与 IKUN Music 的音源配置，导入软件后可扩展可检索与播放的曲库，需按对应客户端的格式加载。",
   "version": "V261004",
   "size": "具体以文件为准",
   "sizeTw": "具體以檔案為準",

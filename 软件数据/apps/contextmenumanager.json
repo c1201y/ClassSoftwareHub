@@ -4,7 +4,7 @@
   "icon": "",
   "category": "system",
   "tagline": "Windows 右键菜单管理工具",
-  "description": "管理文件与文件夹的右键菜单项，支持清理多余条目，兼容 Windows 7 至 11。",
+  "description": "纯粹的 Windows 右键菜单管理工具，支持查看、禁用与清理文件和文件夹的右键菜单项，兼容 Windows 7 至 11，便于整理冗余的第三方菜单。",
   "version": "4.0.0.9",
   "size": "15.4 MB",
   "system": "Windows 7 ~ 11",

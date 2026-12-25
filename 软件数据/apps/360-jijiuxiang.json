@@ -8,7 +8,7 @@
   "tagline": "顽固木马与中毒系统的应急查杀",
   "taglineEn": "Rescue tool that removes stubborn trojans and viruses",
   "taglineTw": "頑固木馬與中毒系統的應急查殺",
-  "description": "针对顽固木马、病毒与杀毒软件无法启动的情况，提供深度扫描与清除，用于系统应急救援。",
+  "description": "针对顽固木马、病毒与杀毒软件被破坏导致无法运行的情况，提供深度扫描与清除能力，用于中毒后的系统应急救援；适合在常规防护失效时作为补充手段使用。",
   "descriptionEn": "360 System Rescue Kit deeply scans for and removes stubborn trojans and viruses. It is effective against persistent malware families that disable antivirus software, and can often bring an infected classroom PC back to a working state.",
   "descriptionTw": "針對頑固木馬、病毒與防毒軟體無法啟動的情況，提供深度掃描與清除，用於系統應急救援。",
   "version": "5.1.64.1289",

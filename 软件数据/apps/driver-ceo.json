@@ -8,7 +8,7 @@
   "tagline": "在线与离线双模式驱动安装",
   "taglineEn": "Free, unthrottled driver installer with online and offline editions",
   "taglineTw": "線上與離線雙模式驅動安裝",
-  "description": "自动匹配硬件驱动，提供含离线网卡驱动的万能网卡版，适合重装系统后无网络时先补齐网卡驱动。",
+  "description": "支持在线与离线双模式的硬件驱动安装，自动匹配台式机与笔记本设备；万能网卡版自带离线驱动包，重装系统后无网络时也能先补齐网卡驱动。",
   "descriptionEn": "Driver CEO from System CEO installs hardware drivers in online or offline mode. It matches drivers for desktops, laptops and Mac Boot Camp, solving missing network or graphics drivers after a clean install. The Universal Network edition includes offline drivers, so you can get the network adapter working before downloading the rest — a lifesaver after reinstalling Windows.",
   "descriptionTw": "自動匹配硬體驅動，提供含離線網絡卡驅動的萬能網絡卡版，適合重灌系統後無網路時先補齊網絡卡驅動。",
   "version": "2.20.0.8",

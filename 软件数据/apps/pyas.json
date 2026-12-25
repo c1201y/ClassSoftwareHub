@@ -6,7 +6,7 @@
   "tagline": "开源轻量杀毒软件",
   "taglineEn": "Powerful open-source antivirus that is small and lightweight",
   "taglineTw": "開源輕量防毒軟體",
-  "description": "体积小、占用低，查杀策略较激进，使用时注意误报可能。",
+  "description": "开源免费的杀毒软件，体积小、资源占用低，适合作为轻量防护补充；查杀策略较激进，部署前需注意误报可能。",
   "descriptionEn": "A powerful open-source antivirus with a small footprint and low resource use (aggressive heuristics can cause false positives).",
   "descriptionTw": "體積小、佔用低，查殺策略較激進，使用時注意誤報可能。",
   "version": "v3.7.5",

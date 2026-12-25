@@ -4,7 +4,7 @@
   "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F11%2Fmwu2oa54-ko1sam-csh-icon-8acba109d0cc49bbb8273764600fddad.png",
   "category": "system",
   "tagline": "管理「此电脑」中的快捷方式条目",
-  "description": "清理「此电脑」及侧边栏中无法删除的快捷方式，也可按需添加自定义入口。",
+  "description": "清理「此电脑」及侧边栏中无法直接删除的快捷方式条目，也可按需添加自定义入口，便于整理资源管理器中的冗余项目。",
   "version": "v1.03",
   "size": "2.1MB",
   "system": "Windows",

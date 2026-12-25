@@ -6,7 +6,7 @@
   "tagline": "Android 音视频下载器",
   "taglineEn": "A simple Android video/audio downloader built with Jetpack Compose",
   "taglineTw": "Android 音影片下載器",
-  "description": "在安卓设备上解析并下载网络音视频内容，界面简洁。",
+  "description": "基于 Jetpack Compose 开发的 Android 音视频下载器，支持解析并下载网络音视频内容，界面简洁，适合在移动端保存学习资料。",
   "descriptionEn": "A simple Android video and audio downloader built with Jetpack Compose.",
   "descriptionTw": "在安卓裝置上解析並下載網路音影片內容，介面簡潔。",
   "version": "v1.13.1",

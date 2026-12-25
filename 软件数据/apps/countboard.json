@@ -6,7 +6,7 @@
   "tagline": "桌面考试倒计时磁贴",
   "taglineEn": "Desktop countdown tiles for exams and important dates",
   "taglineTw": "桌面考試倒計時磁貼",
-  "description": "将高考、月考等日程做成桌面磁贴，支持毛玻璃外观、置顶与定时提醒，双击即可修改日程。",
+  "description": "把高考、月考等日程做成贴在桌面的倒计时磁贴，提供亚克力与毛玻璃两种外观，支持置顶、定时提醒，双击磁贴即可修改或删除日程。",
   "descriptionEn": "CountBoard is an open-source desktop countdown tool that turns questions like “how many days until the exam” into a tile pinned to the desktop. Tiles offer acrylic and frosted-glass looks, can be embedded in the desktop or used as a separate always-on-top window, and can be edited or deleted with a double-click (right-click to add). Reminders can repeat daily at a fixed time or at intervals, and the countdown can use normal mode (a day counts within 24 hours) or urgent mode (within 24 hours counts as zero days). It is small, needs no runtime install, and suits classroom PCs.",
   "descriptionTw": "將高考、月考等日程做成桌面磁貼，支援毛玻璃外觀、置頂與定時提醒，雙擊即可修改日程。",
   "version": "V1.3.0.2",

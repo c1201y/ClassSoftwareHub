@@ -4,7 +4,7 @@
   "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxb57d5u-rgxkqp-1000001733.webp",
   "category": "system",
   "tagline": "Windows 系统一键设置工具",
-  "description": "提供关闭系统更新与备份、管理 Defender、在线安装商店应用等常用设置项。",
+  "description": "面向 Windows 的一键设置工具，提供关闭系统更新与备份、管理 Defender、在线安装微软商店应用及常用软件等功能，便于快速调整系统选项。",
   "version": "1.14正式版",
   "size": "0.3",
   "system": "Windows 10+",

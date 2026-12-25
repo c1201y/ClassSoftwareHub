@@ -8,7 +8,7 @@
   "tagline": "开源极简课程表，支持教务导入",
   "taglineEn": "Open-source, ad-free, minimal timetable app with academic-system import",
   "taglineTw": "開源極簡課程表，支援教務匯入",
-  "description": "无广告，支持从教务系统导入课表，界面简洁，适合学生与班级日常查看课表。",
+  "description": "开源、无广告的极简课程表应用，支持从教务系统导入课表，界面清爽，适合学生与班级日常查看课程安排，可作为桌面课表工具的移动端补充。",
   "descriptionEn": "An open-source, ad-free, minimal timetable app that supports importing schedules from academic systems.",
   "descriptionTw": "無廣告，支援從教務系統匯入課表，介面簡潔，適合學生與班級日常檢視課表。",
   "version": "v2.1.0",

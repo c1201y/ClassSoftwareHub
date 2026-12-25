@@ -6,7 +6,7 @@
   "tagline": "触控屏 PPT 授课辅助",
   "taglineEn": "PPT teaching assistant for touchscreens",
   "taglineTw": "觸控屏 PPT 授課輔助",
-  "description": "针对触控交互优化翻页与批注操作，弥补原生 PowerPoint 在触摸大屏上的不足，轻量即用。",
+  "description": "专为触控屏教学设计的 PPT 辅助工具，针对手指与触控笔优化翻页和批注操作，弥补原生 PowerPoint 触控交互不足，轻量易上手。",
   "descriptionEn": "A PPT helper designed for touchscreen teaching that fills gaps in PowerPoint's touch interaction. Page turning and annotation are optimized for fingers and pens, and it is simple, lightweight and ready to use with classroom touch displays.",
   "descriptionTw": "針對觸控互動最佳化翻頁與批註操作，彌補原生 PowerPoint 在觸控大屏上的不足，輕量即用。",
   "version": "1.2.0",

@@ -6,7 +6,7 @@
   "tagline": "基于 WinUI 的 Markdown 编辑工具",
   "taglineEn": "A useful and beautiful Markdown tool",
   "taglineTw": "基於 WinUI 的 Markdown 編輯工具",
-  "description": "提供 Markdown 写作与预览，内置多套主题，界面贴合现代 Windows 风格。",
+  "description": "基于 WinUI 的 Markdown 编辑工具，提供写作与实时预览，内置多套主题，性能与格式支持较好，界面贴合现代 Windows 风格。",
   "descriptionEn": "A useful and beautiful Markdown tool built on WinUI, with better performance and broader support, and multiple built-in themes.",
   "descriptionTw": "提供 Markdown 寫作與預覽，內建多套主題，介面貼合現代 Windows 風格。",
   "version": "v0.3.8",

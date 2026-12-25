@@ -6,7 +6,7 @@
   "tagline": "小巧的内存清理工具",
   "taglineEn": "Tiny memory cleaner — a lifesaver for older PCs",
   "taglineTw": "小巧的記憶體清理工具",
-  "description": "调用系统原生接口一键释放工作集与系统缓存，常驻后台占用极低，适合内存吃紧的旧电脑。",
+  "description": "调用 Windows 原生内存管理接口，一键释放工作集、系统缓存与待机内存；启动快、常驻后台占用极低，适合内存吃紧的旧电脑日常清理。",
   "descriptionEn": "MemReduct is a very small, free, open-source memory cleaner that calls Windows' native memory management APIs to release working sets, system caches and standby memory in one click. It starts fast, uses little memory and runs quietly in the background, making it suitable for memory-constrained classroom PCs and older machines.",
   "descriptionTw": "呼叫系統原生介面一鍵釋放工作集與系統快取，常駐後臺佔用極低，適合記憶體吃緊的舊電腦。",
   "version": "3.5.2",

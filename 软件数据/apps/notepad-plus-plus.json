@@ -4,7 +4,7 @@
   "icon": "https://avatars.githubusercontent.com/u/12589084?s=60&v=4",
   "category": "system",
   "tagline": "轻量源代码与文本编辑器",
-  "description": "支持多编程语言语法高亮与批量文本处理，启动快、体积小，可替代系统记事本。",
+  "description": "免费开源的源代码编辑器与记事本替代品，支持多种编程语言语法高亮、批量查找替换与文本处理，启动快、体积小，适合替代系统自带记事本。",
   "version": "8.9.9.1",
   "size": "6.72 MB",
   "system": "Windows 7+",

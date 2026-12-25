@@ -6,7 +6,7 @@
   "tagline": "DeepSeek Harness 插件桌面端",
   "taglineEn": "Modern desktop shell for the DeepSeek Harness (DSH) plugin ecosystem",
   "taglineTw": "DeepSeek Harness 外掛桌面端",
-  "description": "面向 DeepSeek Harness 插件生态的桌面运行环境，以插件形式组织功能。",
+  "description": "面向 DeepSeek Harness 插件生态的桌面运行环境，以插件形式组织各项能力，桌面界面本身也由插件承载，便于按需扩展功能。",
   "descriptionEn": "A modern desktop solution for the DeepSeek Harness (DSH) plugin ecosystem. Everything is a plugin — including the desktop itself.",
   "descriptionTw": "面向 DeepSeek Harness 外掛生態的桌面執行環境，以外掛形式組織功能。",
   "version": "v2.0.29-next",

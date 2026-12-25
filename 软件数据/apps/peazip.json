@@ -8,7 +8,7 @@
   "tagline": "开源多格式压缩解压工具",
   "taglineEn": "Free open-source multi-format archiver (200+ formats, no ads)",
   "taglineTw": "開源多格式壓縮解壓工具",
-  "description": "支持 200 余种格式读取，内置 AES-256 加密、分卷与文件校验，无广告无捆绑，提供安装版与便携版。",
+  "description": "开源免费的压缩解压工具，支持 7z、zip、tar、iso 等 200 余种格式读取，内置 AES-256 加密、分卷、文件校验与批量重命名，提供安装版与便携版。",
   "descriptionEn": "PeaZip is a free, open-source compression and extraction tool that reads more than 200 formats including 7z, zip, tar, gz, bz2 and iso, and compresses to common formats. It includes AES-256 encryption, split archives, file verification and batch renaming. The interface is clean, with no ads or bundles, making it a full replacement for paid archivers. Use the installer or the portable build.",
   "descriptionTw": "支援 200 餘種格式讀取，內建 AES-256 加密、分卷與檔案校驗，無廣告無捆綁，提供安裝版與便攜版。",
   "version": "11.5.0",

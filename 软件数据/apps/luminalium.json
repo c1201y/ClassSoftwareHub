@@ -6,7 +6,7 @@
   "tagline": "开源演示批注助手",
   "taglineEn": "Open-source presentation annotation assistant (Luminalium) — an open-source alternative to Seewo Classroom Assistant",
   "taglineTw": "開源演示批註助手",
-  "description": "面向课件放映的手写批注工具，笔宽、颜色与透明度可调，支持切换画笔渲染方式并自定义界面，可替代希沃课堂助手。",
+  "description": "面向课件放映的开源手写批注助手，笔宽、颜色与透明度均可调，支持切换画笔渲染方式并自定义界面，适合作为希沃课堂助手的替代方案。",
   "descriptionEn": "Luminalium is an open-source presentation and annotation assistant positioned as an alternative to Seewo Classroom Assistant. It includes rich pen features with adjustable width, color and opacity, supports switching between COM and built-in rendering pens, and allows customizing the interface and interactions — a good fit for teachers who want more freedom.",
   "descriptionTw": "面向課件放映的手寫批註工具，筆寬、顏色與透明度可調，支援切換畫筆渲染方式並自定義介面，可替代希沃課堂助手。",
   "version": "1.4.1.0 Momokan",
