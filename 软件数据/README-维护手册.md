@@ -311,7 +311,7 @@ curl -X POST -H "X-Purge-Token: $T" -H 'Content-Type: application/json' \
 | `orphanMinutes` | 1 ~ 10080（分钟） | 传了没提交的文件，多久后允许回收（默认 15） |
 | `staleRecordHours` | 1 ~ 8760（小时） | 「签了名一直没真传」的失效登记，多久后允许清理（默认 24） |
 | `maxPending` | 0 ~ 100 | 同一设备同时在审的投稿上限（默认 3，0 = 关闸） |
-| `maxPerDay` | 0 ~ 1000 | 同一设备 24h 内的投稿上限（默认 6，0 = 关闸） |
+| `maxPerDay` | 0 ~ 1000 | 同一设备 24h 内的投稿上限（默认 8，0 = 关闸；提交失败不计入） |
 | `requireSource` | `true` / `false` | 投稿是否必须至少带一个站内下载项（默认 `true`） |
 
 `GET /api/dl-mode` 会把当前值连同来源（`runtime` = DO 里改过的 / `env` = 环境变量）一起回显，
