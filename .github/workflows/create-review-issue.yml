@@ -14,6 +14,7 @@ on:
 jobs:
   create-issue:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     # 反馈草稿要在开完 Issue 后删掉：删文件也是一次 push，与「审核合并」那条管道
     # （review-submission.yml）可能同时发生，两边都靠 rebase 重试兜底。
     concurrency:

@@ -367,7 +367,11 @@ async function callModel(target, payload, stats) {
       if (!res.ok) {
         const detail = (json && json.error && (json.error.message || json.error.type)) || text.slice(0, 240)
         const err = new Error(`HTTP ${res.status}: ${String(detail || '').replace(/\s+/g, ' ').trim()}`)
+        err.status = res.status
         err.retryable = res.status === 429 || res.status >= 500
+        // 4xx（429 除外）重试也会失败：不拆批；401/402/403/404 属于服务级配置/余额故障，直接中止整轮
+        err.noSplit = res.status >= 400 && res.status < 500 && res.status !== 429
+        err.fatal = res.status === 401 || res.status === 402 || res.status === 403 || res.status === 404
         const retryAfter = Number(res.headers.get('retry-after'))
         if (res.status === 429 && Number.isFinite(retryAfter) && retryAfter > 0) {
           err.retryAfterMs = Math.min(60000, retryAfter * 1000)
@@ -518,6 +522,8 @@ async function main() {
     return resultByApp.get(appId)
   }
 
+  // 服务级致命错误（401/402/403/404，如 DeepSeek 余额不足/Key 失效）：立即中止所有后续请求，不再拆批重试
+  let fatalErr = null
   let missingKeySkipped = false
   if (stats.neededFields > 0 && !API_KEY) {
     missingKeySkipped = true
@@ -568,6 +574,17 @@ async function main() {
       }
     }
 
+    const failTasks = (tasks, appIds, msg) => {
+      for (const appId of appIds) {
+        const r = touchResult(appId)
+        r.errors.push(msg)
+        for (const t of tasks.filter((x) => x.appId === appId)) {
+          r.failed.push(t.targetField)
+          stats.failedFields++
+        }
+      }
+    }
+
     const splitBatch = (batch) => {
       const items = batch.items
       if (items.length <= 1) return null
@@ -606,6 +623,21 @@ async function main() {
         }
         line(`[batch ${stats.batches}] target=${batch.target} apps=${batchApps.length} fields=${batch.items.length} ok${depth ? ` (split×${depth})` : ''}`)
       } catch (e) {
+        if (e && e.fatal) {
+          if (!fatalErr) fatalErr = e
+          stats.failedBatches++
+          const msg = sanitizeError(e)
+          warn(`互译服务级错误，中止后续请求（target=${batch.target}）：${msg}`)
+          failTasks(batch.items, batchApps, msg)
+          return
+        }
+        if (e && e.noSplit) {
+          stats.failedBatches++
+          const msg = sanitizeError(e)
+          warn(`互译批次失败（不可重试，不拆批）（target=${batch.target} apps=${batchApps.join(',')}）：${msg}`)
+          failTasks(batch.items, batchApps, msg)
+          return
+        }
         const halves = splitBatch(batch)
         if (halves) {
           stats.splitBatches++
@@ -616,23 +648,33 @@ async function main() {
         stats.failedBatches++
         const msg = sanitizeError(e)
         warn(`互译批次失败（target=${batch.target} apps=${batchApps.join(',')}）：${msg}`)
-        for (const appId of batchApps) {
-          const r = touchResult(appId)
-          r.errors.push(msg)
-          for (const t of batch.items.filter((x) => x.appId === appId)) {
-            r.failed.push(t.targetField)
-            stats.failedFields++
-          }
-        }
+        failTasks(batch.items, batchApps, msg)
       }
     }
 
     for (const batch of batches) {
+      if (fatalErr) {
+        const batchApps = [...new Set(batch.items.map((x) => x.appId))]
+        stats.failedBatches++
+        failTasks(batch.items, batchApps, sanitizeError(fatalErr))
+        continue
+      }
       await runBatch(batch)
     }
 
     // 补译一轮：漏返 / 校验失败的字段单独再请求一次，仍失败的记为跳过并留错误信息
-    if (repairByApp.size) {
+    if (fatalErr) {
+      const msg = sanitizeError(fatalErr)
+      for (const [appId, arr] of repairByApp) {
+        const r = touchResult(appId)
+        r.errors.push(msg)
+        for (const t of arr) {
+          r.failed.push(t.targetField)
+          stats.failedFields++
+        }
+      }
+      repairByApp.clear()
+    } else if (repairByApp.size) {
       const repairBatches = planBatches(repairByApp)
       const repairCount = [...repairByApp.values()].reduce((n, arr) => n + arr.length, 0)
       line(`auto-translate: 补译 ${repairByApp.size} 个软件 / ${repairCount} 字段（${repairBatches.length} 批）`)
@@ -660,15 +702,9 @@ async function main() {
             })
           }
         } catch (e) {
+          if (e && e.fatal && !fatalErr) fatalErr = e
           const msg = sanitizeError(e)
-          for (const appId of batchApps) {
-            const r = touchResult(appId)
-            r.errors.push(msg)
-            for (const t of rb.items.filter((x) => x.appId === appId)) {
-              r.failed.push(t.targetField)
-              stats.failedFields++
-            }
-          }
+          failTasks(rb.items, batchApps, msg)
         }
       }
     }
@@ -732,6 +768,9 @@ async function main() {
   if (missingKeySkipped) {
     status = 'skipped'
     reason = '未配置 DEEPSEEK_API_KEY，已回退跳过，配置后下次巡检自动补全'
+  } else if (fatalErr) {
+    status = stats.updatedFields > 0 || stats.sameFields > 0 ? 'partial' : 'failed'
+    reason = `翻译服务不可用，已中止后续请求：${sanitizeError(fatalErr)}`
   } else if (stats.failedFields > 0 || stats.skippedFields > 0 || stats.failedBatches > 0) {
     status = stats.updatedFields > 0 || stats.sameFields > 0 ? 'partial' : (stats.neededFields > 0 ? 'failed' : 'ok')
     reason = stats.updatedFields > 0 ? '部分字段调用或校验失败，已回退保留原字段' : 'API 调用或校验失败，已回退未修改数据'
@@ -770,6 +809,7 @@ async function main() {
       batches: stats.batches,
       splitBatches: stats.splitBatches,
       failedBatches: stats.failedBatches,
+      fatal: fatalErr ? sanitizeError(fatalErr) : '',
     },
     scannedApps: stats.scannedApps,
     neededApps: stats.neededApps,

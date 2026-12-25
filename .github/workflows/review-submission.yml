@@ -18,6 +18,7 @@ jobs:
       github.event.label.name == 'approved' || github.event.label.name == 'rejected'
       || github.event.label.name == '覆盖已存在' || github.event.label.name == 'overwrite'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     # 批量审核（UI 里勾选多个 Issue 一起打标签）会同时触发多个运行，它们从同一
     # HEAD 各自 commit，谁先 push 成功谁赢，其余全部 non-fast-forward 失败
     # （实测 2026-09-15 10:37 连续两次审核各挂一次，那次审核操作等于丢了）。

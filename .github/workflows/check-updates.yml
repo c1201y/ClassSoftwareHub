@@ -75,6 +75,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     # ⚠️ 并发组必须与 update-ignore-command.yml 的 tick / ignore 两个 job **同名**。
     #    三者都会「读 软件数据/update-ignore.json → 改 → 整份重写」（这里由 --apply 顺手清
     #    过期的 `_skip_once` 记录），而并发组不同就是**互不排队**：

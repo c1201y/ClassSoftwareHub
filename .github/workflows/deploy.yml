@@ -26,6 +26,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: 取出源码
         uses: actions/checkout@v4
@@ -67,8 +68,28 @@ jobs:
             exit 0
           fi
           git commit -m "chore(data): 自动同步图标、中英互译、繁中派生与运行状态 [skip ci]"
-          if ! git push origin HEAD:main; then
-            echo "::warning::自动数据提交推送失败（可能并发更新），本次仍以当前工作区内容继续构建发布"
+          # 并发推送失败时 rebase 重试：仅自动生成的 JSON 允许冲突（以本次生成结果为准）
+          pushed=0
+          for i in 1 2 3 4 5 6; do
+            if git push origin HEAD:main; then pushed=1; break; fi
+            echo "::warning::自动数据推送失败（第 $i 次），拉取远端 main 后 rebase 重试"
+            git fetch origin main || true
+            if ! git rebase origin/main; then
+              bad=$(git diff --name-only --diff-filter=U | grep -vE '^(docs/software-ops-status\.json|public/software-ops-status\.json)$' || true)
+              if [ -n "$bad" ]; then
+                echo "::warning::rebase 冲突涉及非自动生成文件（$bad），放弃本次数据提交"
+                git rebase --abort || true
+                break
+              fi
+              for f in $(git diff --name-only --diff-filter=U); do
+                git checkout --theirs -- "$f" && git add "$f"
+              done
+              GIT_EDITOR=true git rebase --continue || { git rebase --abort || true; break; }
+            fi
+            sleep $((RANDOM % 3 + 1))
+          done
+          if [ "$pushed" != 1 ]; then
+            echo "::warning::自动数据提交推送失败（重试后仍冲突），本次仍以当前工作区内容继续构建发布"
           fi
 
       - name: 安装依赖
@@ -98,6 +119,7 @@ jobs:
   publish-ecs-branch:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
@@ -118,7 +140,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -q -m "deploy: ${GITHUB_SHA::7}"
-          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/deploy-ecs
+          for i in 1 2 3 4; do
+            if git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/deploy-ecs; then break; fi
+            if [ "$i" = 4 ]; then echo "::error::发布 deploy-ecs 分支失败（已重试 4 次）"; exit 1; fi
+            sleep $((RANDOM % 4 + 2))
+          done
 
   # ECS 由 csh-web-sync.timer 每 2 分钟从 deploy-ecs 分支拉取并原子替换，
   # 工作流不再持有任何 ECS SSH 私钥。
@@ -126,6 +152,7 @@ jobs:
   deploy-github-pages:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -140,6 +167,7 @@ jobs:
     # 「让重抓快一点」的加速器，挂了不该把一次成功的部署染色。
     needs: [deploy-github-pages, publish-ecs-branch]
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     continue-on-error: true
     steps:
       - name: 取出源码

@@ -53,6 +53,7 @@ jobs:
       && contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
       && (startsWith(github.event.comment.body, '/ignore') || startsWith(github.event.comment.body, '/unignore'))
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     # ⚠️ `update-ignore` 这个并发组**故意**和 check-updates.yml 的 check job 同名：
     #    两者都会整份重写 软件数据/update-ignore.json（体检那边由 --apply 清理过期的 _skip_once）。
     #    分组一旦不同就互不排队，后写的一方会基于旧快照把对方的改动覆盖掉。
@@ -192,6 +193,7 @@ jobs:
       && contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.sender.author_association)
       && github.event.sender.login != 'github-actions[bot]'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     # 同 ignore job：`update-ignore` 是「所有会重写 update-ignore.json 的地方」共用的串行队列
     concurrency:
       group: update-ignore
