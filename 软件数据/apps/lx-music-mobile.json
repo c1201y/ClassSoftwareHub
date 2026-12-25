@@ -10,7 +10,7 @@
   "taglineTw": "免費開源的移動端音樂播放器",
   "description": "基于 React Native 开发的免费开源移动端音乐播放器，无广告，需导入自定义音源后使用，与桌面端配置方式一致。",
   "descriptionEn": "A free, open-source, ad-free music app built with React Native. Like the desktop version, it requires importing custom sources.",
-  "descriptionTw": "無廣告，需匯入自定義音源後使用，與桌面端配置方式一致。",
+  "descriptionTw": "基於 React Native 開發的免費開源移動端音樂播放器，無廣告，需匯入自定義音源後使用，與桌面端配置方式一致。",
   "version": "v1.9.4",
   "size": "",
   "system": "Android",

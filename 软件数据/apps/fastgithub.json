@@ -8,7 +8,7 @@
   "taglineTw": "GitHub 訪問與下載加速",
   "description": "针对 GitHub 页面打不开、头像加载失败、Releases 上传下载缓慢以及 git 操作失败等问题提供网络加速，改善访问稳定性。",
   "descriptionEn": "A GitHub acceleration tool for common failures: GitHub not opening, avatars not loading, releases failing to upload or download, and git clone/pull/push errors.",
-  "descriptionTw": "改善 GitHub 頁面、頭像、Releases 下載及 git 操作的連線問題。",
+  "descriptionTw": "針對 GitHub 頁面打不開、頭像載入失敗、Releases 上傳下載緩慢以及 git 操作失敗等問題提供網路加速，改善訪問穩定性。",
   "version": "v2.1.5",
   "size": "",
   "system": "Windows / macOS / Linux",

@@ -10,7 +10,7 @@
   "taglineTw": "DISM 系統維護的圖形介面",
   "description": "把 DISM 系统映像修复、组件清理与系统管理等命令图形化，无需记忆命令行即可完成常见维护操作，适合教室电脑应急修复系统。",
   "descriptionEn": "A UWP tool that puts DISM and other system commands behind a graphical interface. Repair system images, clean up components and manage Windows without memorizing commands — handy for emergency repairs on classroom PCs.",
-  "descriptionTw": "將系統映像修復、元件清理等 DISM 命令圖形化，無需記憶命令即可完成系統維護。",
+  "descriptionTw": "把 DISM 系統映像修復、元件清理與系統管理等命令圖形化，無需記憶命令列即可完成常見維護操作，適合教室電腦應急修復系統。",
   "version": "跟随商店更新",
   "versionTw": "跟隨商店更新",
   "size": "17.3 MB",

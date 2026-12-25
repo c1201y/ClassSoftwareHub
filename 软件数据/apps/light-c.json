@@ -8,7 +8,7 @@
   "taglineTw": "磁碟與系統冗餘清理工具",
   "description": "清理磁盘垃圾、旧驱动、失效右键菜单与「此电脑」中的多余外壳图标，并可通过关闭休眠等方式为系统瘦身；提供安装版、便携版与离线安装版。",
   "descriptionEn": "Light-C cleans disks and old drivers, slims down the system (for example by disabling hibernation), and removes broken context-menu entries and third-party shell icons in This PC. It is designed to be safe and unlikely to damage the system. Installer, portable and offline editions are available.",
-  "descriptionTw": "清理磁碟垃圾、舊驅動、失效右鍵選單與多餘外殼圖示，可通過關閉休眠等方式瘦身系統，提供安裝版與便攜版。",
+  "descriptionTw": "清理磁碟垃圾、舊驅動、失效右鍵選單與「此電腦」中的多餘外殼圖示，並可通過關閉休眠等方式為系統瘦身；提供安裝版、便攜版與離線安裝版。",
   "version": "v2.19.5",
   "size": "20~25MB",
   "system": "Windows",

@@ -8,7 +8,7 @@
   "taglineTw": "解除檔案佔用，便於刪除或移動",
   "description": "解除文件占用后便于删除或移动，当文件被其他程序锁定、提示无法删除时，可用来释放占用并继续清理，适合整理旧课件与临时文件。",
   "descriptionEn": "Try it when a file you want to delete is reported as in use.",
-  "descriptionTw": "當檔案被其他程式佔用而無法刪除時，用於解除佔用並繼續清理。",
+  "descriptionTw": "解除檔案佔用後便於刪除或移動，當檔案被其他程式鎖定、提示無法刪除時，可用來釋放佔用並繼續清理，適合整理舊課件與臨時檔案。",
   "version": "1.3.0.12",
   "size": "2.18MB",
   "system": "Windows",

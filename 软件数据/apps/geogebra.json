@@ -10,7 +10,7 @@
   "taglineTw": "免費開源的數學繪圖與動態演示工具",
   "description": "面向数学教学的免费开源动态数学软件，集成函数绘图、几何、代数、表格、统计与 3D 视图，支持动态验证定理与使用在线课件，覆盖多平台。",
   "descriptionEn": "GeoGebra is free, open-source dynamic mathematics software for teaching. It combines geometry, algebra, spreadsheets, graphing, statistics and calculus. Plot functions, demonstrate geometry and verify theorems dynamically, with 3D graphing and online materials (the GeoGebra site has many ready-made applets). Available for Windows, macOS, Linux, web and mobile.",
-  "descriptionTw": "整合函式繪圖、幾何、代數、統計與 3D 檢視，支援動態驗證定理與使用線上課件，覆蓋桌面、網頁與移動端。",
+  "descriptionTw": "面向數學教學的免費開源動態數學軟體，整合函式繪圖、幾何、代數、表格、統計與 3D 檢視，支援動態驗證定理與使用線上課件，覆蓋多平臺。",
   "version": "6.0.940.0",
   "size": "68 MB ~ 134 MB",
   "system": "Windows / macOS / Linux，另有网页版与手机版",

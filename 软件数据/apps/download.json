@@ -10,7 +10,7 @@
   "taglineTw": "整合下載、BT 與直播錄製的下載工具",
   "description": "将 HTTP 下载、BT、电驴、直播录制与视频解析整合在同一程序中，按协议自动调用对应引擎，省去为不同来源分别安装软件。",
   "descriptionEn": "United yet distinct.\nDownload tools, BT clients, eMule clients, live stream recording, and video parsing once each required a separate piece of software; now they are all in one place, with no compromise on any of them.",
-  "descriptionTw": "將 HTTP 下載、BT、電驢、直播錄製與影片解析整合在一處，按協議自動呼叫對應引擎。",
+  "descriptionTw": "將 HTTP 下載、BT、電驢、直播錄製與影片解析整合在同一程式中，按協議自動呼叫對應引擎，省去為不同來源分別安裝軟體。",
   "version": "4.6.6",
   "size": "47.66MB",
   "system": "Android9+/Windows10+",

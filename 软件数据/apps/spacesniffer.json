@@ -8,7 +8,7 @@
   "taglineTw": "方塊圖磁碟空間分析工具",
   "description": "用方块图直观展示磁盘占用，方块越大对应文件越大，支持按名称、大小、日期过滤与导出报告；绿色便携版解压即用，不写注册表。",
   "descriptionEn": "SpaceSniffer visualizes disk usage as a treemap: bigger blocks mean bigger files or folders, so you can instantly see what filled the C: drive. Click to expand, double-click to zoom, and filter by name, size or date (for example *.jpg or >2years). You can color-tag files and export reports. It is portable: extract, double-click and run, with no registry writes.",
-  "descriptionTw": "以方塊大小直觀展示檔案與資料夾佔用，支援按名稱、大小、日期過濾及匯出報告，綠色便攜。",
+  "descriptionTw": "用方塊圖直觀展示磁碟佔用，方塊越大對應檔案越大，支援按名稱、大小、日期過濾與匯出報告；綠色便攜版解壓即用，不寫登錄檔。",
   "version": "2.2.0.27",
   "size": "约 2.9 MB",
   "sizeTw": "約 2.9 MB",

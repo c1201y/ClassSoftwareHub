@@ -10,7 +10,7 @@
   "taglineTw": "向日葵遠端控制",
   "description": "国内主流远程控制软件之一，支持远程桌面、文件传输与多端控制，基础功能免费，便于从校外协助处理教室电脑问题，一般安装 Windows 被控端即可。",
   "descriptionEn": "Sunlogin is one of China's mainstream remote control tools, in the same category as ToDesk and UU Remote. Basic features are free: install the controlled app on a classroom PC and connect remotely from outside school to fix software installation, system errors or files that will not open without making a trip. It also supports control from phones and tablets. The controlled and controller apps cover Windows, macOS, Linux, Android and iOS; classroom PCs usually only need the Windows controlled app.",
-  "descriptionTw": "支援遠端桌面、檔案傳輸與多端控制，基礎功能免費，便於從校外協助處理教室電腦問題。",
+  "descriptionTw": "國內主流遠端控制軟體之一，支援遠端桌面、檔案傳輸與多端控制，基礎功能免費，便於從校外協助處理教室電腦問題，一般安裝 Windows 被控端即可。",
   "version": "16.6.0.32198",
   "size": "视版本而定",
   "sizeTw": "視版本而定",

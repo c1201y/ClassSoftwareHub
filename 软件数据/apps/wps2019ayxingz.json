@@ -8,7 +8,7 @@
   "taglineTw": "無登入、無 AI 功能的 WPS 2019",
   "description": "保留基础办公功能，免登录即可使用，无新增 AI 功能，适合配置较低的电脑；自带自动更新，安装后需在配置工具中关闭升级与模板推荐。",
   "descriptionEn": "WPS 2019 keeps only the pure office features, without the cluttered AI functions, and all features can be used without signing in — suitable for memory-constrained PCs. Note! Note! Note! This software auto-updates. After downloading and installing, promptly find the WPS folder in the Start menu, select Configuration Tool, click Advanced, and disable automatic updates in the update settings. Also, if an upgrade prompt appears, do not upgrade. Additionally: in the feature customization sections of the Configuration Tool, turn off all template recommendations to reduce ads.",
-  "descriptionTw": "保留基礎辦公功能，免登入即可使用，適合配置較低的電腦；自帶自動更新，安裝後需在配置工具中關閉升級與模板推薦。",
+  "descriptionTw": "保留基礎辦公功能，免登入即可使用，無新增 AI 功能，適合配置較低的電腦；自帶自動更新，安裝後需在配置工具中關閉升級與模板推薦。",
   "version": "10314.12012.2019",
   "size": "153.4MB",
   "system": "Windows7及以上",

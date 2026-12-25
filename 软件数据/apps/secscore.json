@@ -8,7 +8,7 @@
   "taglineTw": "班級個人積分與排行榜管理",
   "description": "面向班级的积分管理软件，统一管理学生名单、加扣分记录、排行榜与阶段结算，支持表格导入导出、撤销与权限控制，可替代纸质计分表。",
   "descriptionEn": "SecScore is a class points manager developed and open-sourced by SECTL (GPL-3.0) as a replacement for paper score sheets and Excel. It manages rosters, point changes, leaderboards and term settlements. Students can be added manually or imported from xlsx (with preview and a name column; duplicates are skipped); points can be added or deducted with reasons, including preset reasons with values; recent records can be undone with automatic rollback. Leaderboards can show daily/weekly/monthly changes, export XLSX and show per-student details. “Settle and restart” archives unsettled records as a stage and resets points, and past stages remain viewable. Security includes an admin password and a points password, lock/read-only mode, a recovery string and JSON import/export. New versions add automatic point rules, multi-panel dashboards with SQL queries, PostgreSQL sync and built-in MCP/HTTP services for external tools.",
-  "descriptionTw": "統一管理學生名單、加扣分記錄、排行榜與階段結算，支援表格匯入匯出與許可權控制，替代紙質記分表。",
+  "descriptionTw": "面向班級的積分管理軟體，統一管理學生名單、加扣分記錄、排行榜與階段結算，支援表格匯入匯出、撤銷與許可權控制，可替代紙質計分表。",
   "version": "v0.9.0",
   "size": "约 5 MB ~ 79 MB（视平台）",
   "sizeTw": "約 5 MB ~ 79 MB（視平臺）",

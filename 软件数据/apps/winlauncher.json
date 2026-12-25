@@ -8,7 +8,7 @@
   "taglineTw": "動態磁貼風格開始選單",
   "description": "独立开始菜单工具，复刻 Windows 10/8 的动态磁贴布局，可自定义磁贴分组与大小，用于替代新版系统的开始菜单。",
   "descriptionEn": "A standalone Start menu tool that imitates Windows 10/8 live tiles.",
-  "descriptionTw": "復刻 Win10/Win8 動態磁貼佈局，作為獨立開始選單替代工具。",
+  "descriptionTw": "獨立開始選單工具，復刻 Windows 10/8 的動態磁貼佈局，可自定義磁貼分組與大小，用於替代新版系統的開始選單。",
   "version": "v3.0.0",
   "size": "",
   "system": "Windows 7+",

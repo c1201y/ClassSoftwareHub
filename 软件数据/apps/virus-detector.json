@@ -10,7 +10,7 @@
   "taglineTw": "銀狐木馬網頁檢測外掛",
   "description": "浏览器扩展，用于检测当前网页是否被植入银狐木马并提示官方网址，降低从假冒站点下载到木马安装包的概率，适合装机环境防护。",
   "descriptionEn": "A browser extension from a Bilibili creator that checks whether the current page has been implanted with the Silver Fox trojan and shows the correct official URL, preventing teachers from downloading trojan installers from fake sites — a declaration of war on malicious web pages.",
-  "descriptionTw": "檢測當前網頁是否被植入銀狐木馬並提示官方網址，降低從假冒站點下載到木馬的風險。",
+  "descriptionTw": "瀏覽器擴充套件，用於檢測當前網頁是否被植入銀狐木馬並提示官方網址，降低從假冒站點下載到木馬安裝包的機率，適合裝機環境防護。",
   "version": "2.5.2",
   "size": "0.1 MB",
   "system": "浏览器（Chrome/Edge 等）",

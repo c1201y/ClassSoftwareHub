@@ -42,6 +42,6 @@
   "taglineEn": "A quick-login tool for Seewo software, rebuilt from the ICCCE plugin",
   "taglineTw": "希沃軟體多賬號快捷登入",
   "descriptionEn": "Seewo Whiteboard does not remember login state by default, while classroom all-in-one PCs are shared by many people. This program removes that step: store your account on your own PC, and when Seewo asks for login it shows a tappable avatar. QR-code enrollment is supported. Features include multi-account management, a local SSO gateway, automatic account renewal and logs.",
-  "descriptionTw": "儲存賬號後為希沃白板提供快捷登入入口，支援掃碼錄入、多賬號管理與自動續期，適合多人輪流使用一體機。",
+  "descriptionTw": "把希沃白板賬號儲存在本機，需要登入時直接提供可點選的頭像，支援掃碼錄入、多賬號管理與自動續期，適合多人輪流使用教學一體機。",
   "systemEn": "Windows 10+"
 }

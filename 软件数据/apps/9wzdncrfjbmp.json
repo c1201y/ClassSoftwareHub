@@ -10,7 +10,7 @@
   "taglineTw": "微軟官方應用商店，正版安裝與統一更新",
   "description": "直达微软官方应用商店，软件经过审核、由商店统一推送更新，免于手动跟踪版本；不少常用工具提供正版免费版本，适合教室电脑集中装机。",
   "descriptionEn": "A direct link to Microsoft Store. Apps in the Store are reviewed by Microsoft and updated centrally, so you do not have to track versions yourself. Many popular free apps have genuine Store versions, which makes classroom deployment simpler.",
-  "descriptionTw": "提供經微軟稽核的正版應用，安裝後由商店統一更新，適合教室電腦批次獲取常用軟體。",
+  "descriptionTw": "直達微軟官方應用商店，軟體經過稽核、由商店統一推送更新，免於手動跟蹤版本；不少常用工具提供正版免費版本，適合教室電腦集中裝機。",
   "notice": "本机若没有「应用商店」，上面的商店链接会打不开，或反过来让你「先去商店里下载商店」——变成死循环。联网状态下按 Win+R 输入 wsreset -i 回车，Windows 会自动把商店装回来（1–3 分钟，期间没有进度条）；若仍无效，用管理员身份打开 PowerShell 执行 winget install 9WZDNCRFJBMP。装好后回到本页点「下载」即可。",
   "noticeEn": "If this PC has no Store app, the Store link above may fail or ask you to download the Store from the Store — a dead loop. While online, press Win+R and run wsreset -i; Windows will reinstall the Store automatically (1–3 minutes with no progress bar). If that fails, open PowerShell as administrator and run winget install 9WZDNCRFJBMP. Then return to this page and click Download.",
   "noticeTw": "本機若沒有「應用商店」，上面的商店連結會打不開，或反過來讓你「先去商店裡下載商店」——變成死迴圈。聯網狀態下按 Win+R 輸入 wsreset -i 回車，Windows 會自動把商店裝回來（1–3 分鐘，期間沒有進度條）；若仍無效，用管理員身份開啟 PowerShell 執行 winget install 9WZDNCRFJBMP。裝好後回到本頁點「下載」即可。",

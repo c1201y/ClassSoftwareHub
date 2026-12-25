@@ -8,7 +8,7 @@
   "taglineTw": "擴充套件系統音影片解碼能力",
   "description": "补齐系统与播放器缺失的音视频解码器，安装后即可打开 MKV、AVI、FLV、HEVC 等常见及少见格式，适合播放来源复杂的课件视频。",
   "descriptionEn": "Extends the codec support of Windows and media players. Windows only supports a limited set of audio/video formats; after installing K-Lite, your player (including the built-in one) can play almost all common and uncommon formats such as MKV, MP4, AVI, FLV and HEVC (H.265).",
-  "descriptionTw": "補齊常見與少見音影片格式的解碼器，安裝後播放器可開啟 MKV、AVI、HEVC 等檔案。",
+  "descriptionTw": "補齊系統與播放器缺失的音影片解碼器，安裝後即可開啟 MKV、AVI、FLV、HEVC 等常見及少見格式，適合播放來源復雜的課件影片。",
   "version": "20.2.0",
   "size": "",
   "system": "Windows",

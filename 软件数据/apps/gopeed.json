@@ -8,7 +8,7 @@
   "taglineTw": "開源多協議高速下載器",
   "description": "开源免费的高速下载器，支持 HTTP(S)、BitTorrent、磁力链与 ed2k 等多种协议，跨平台运行，界面简洁、无广告无捆绑。",
   "descriptionEn": "Gopeed is a free, open-source, high-speed downloader built with Golang + Flutter. It supports HTTP(S), BitTorrent, magnet links, ed2k and more, is cross-platform, and has a clean ad-free, bundle-free interface.",
-  "descriptionTw": "支援 HTTP、BT、磁力鏈與 ed2k，跨平臺、介面簡潔、無廣告。",
+  "descriptionTw": "開源免費的高速下載器，支援 HTTP(S)、BitTorrent、磁力鏈與 ed2k 等多種協議，跨平臺執行，介面簡潔、無廣告無捆綁。",
   "version": "v2.0.0",
   "system": "Windows / macOS / Linux / Android / iOS",
   "systemEn": "Windows / macOS / Linux / Android / iOS",

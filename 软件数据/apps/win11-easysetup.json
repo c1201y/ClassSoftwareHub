@@ -51,7 +51,7 @@
   "taglineEn": "Exactly what the name says",
   "taglineTw": "Windows 系統一鍵設定工具",
   "descriptionEn": "1. Manage Windows settings such as updates and backups with one click\n2. Disable Windows Defender with one click\n3. Install Microsoft Store apps online\n4. Install some commonly used applications",
-  "descriptionTw": "提供關閉系統更新與備份、管理 Defender、線上安裝商店應用等常用設定項。",
+  "descriptionTw": "面向 Windows 的一鍵設定工具，提供關閉系統更新與備份、管理 Defender、線上安裝微軟商店應用及常用軟體等功能，便於快速調整系統選項。",
   "systemEn": "Windows 10+",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxb57d5u-rgxkqp-1000001733.webp"
 }

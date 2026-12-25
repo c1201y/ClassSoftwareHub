@@ -8,7 +8,7 @@
   "taglineTw": "開源輕量防毒軟體",
   "description": "开源免费的杀毒软件，体积小、资源占用低，适合作为轻量防护补充；查杀策略较激进，部署前需注意误报可能。",
   "descriptionEn": "A powerful open-source antivirus with a small footprint and low resource use (aggressive heuristics can cause false positives).",
-  "descriptionTw": "體積小、佔用低，查殺策略較激進，使用時注意誤報可能。",
+  "descriptionTw": "開源免費的防毒軟體，體積小、資源佔用低，適合作為輕量防護補充；查殺策略較激進，部署前需注意誤報可能。",
   "version": "v3.7.5",
   "system": "Windows",
   "website": "https://pyas-security.com",

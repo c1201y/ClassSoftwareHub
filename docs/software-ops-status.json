@@ -1,14 +1,14 @@
 {
   "version": 1,
   "iconSync": {
-    "runId": "51703218335",
+    "runId": "51703714588",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "push",
-    "sha": "9a421e5",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51703218335",
-    "startedAt": "2026-12-25T01:39:06.857Z",
-    "finishedAt": "2026-12-25T01:39:08.815Z",
-    "durationMs": 1958,
+    "sha": "7fc3b86",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51703714588",
+    "startedAt": "2026-12-25T01:42:59.559Z",
+    "finishedAt": "2026-12-25T01:43:01.153Z",
+    "durationMs": 1594,
     "ok": false,
     "scanned": 155,
     "changed": 0,
@@ -24,16 +24,16 @@
     ],
     "items": []
   },
-  "updatedAt": "2026-12-25T01:39:09.028Z",
+  "updatedAt": "2026-12-25T01:43:01.265Z",
   "translate": {
-    "runId": "51703218335",
+    "runId": "51703714588",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "push",
-    "sha": "9a421e5",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51703218335",
-    "startedAt": "2026-12-25T01:39:08.865Z",
-    "finishedAt": "2026-12-25T01:39:09.028Z",
-    "durationMs": 163,
+    "sha": "7fc3b86",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51703714588",
+    "startedAt": "2026-12-25T01:43:01.208Z",
+    "finishedAt": "2026-12-25T01:43:01.264Z",
+    "durationMs": 57,
     "status": "ok",
     "ok": true,
     "reason": "全部软件双语言文字段已齐全，无需调用 API",
@@ -56,14 +56,14 @@
     "scannedApps": 155,
     "neededApps": 0,
     "neededFields": 0,
-    "updatedApps": 151,
+    "updatedApps": 131,
     "updatedFields": 0,
     "sameFields": 0,
     "skippedFields": 0,
     "failedFields": 0,
-    "twUpdatedApps": 151,
-    "twUpdatedFields": 296,
-    "twRemovedFields": 4,
+    "twUpdatedApps": 131,
+    "twUpdatedFields": 131,
+    "twRemovedFields": 0,
     "pendingApps": 0,
     "pendingFields": 0,
     "pendingSample": [],
@@ -72,7 +72,6 @@
         "app": "360-jijiuxiang",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -84,19 +83,6 @@
         "app": "360-safe-guard-speed",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "360-speed-browser",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -108,7 +94,6 @@
         "app": "7-zip",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -120,19 +105,6 @@
         "app": "9wzdncrfjbmp",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "asklink",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -144,19 +116,6 @@
         "app": "azusa-player-mobile",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "bandizip-6-29",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -168,19 +127,6 @@
         "app": "bbplayer",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "bili23-downloader",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -192,7 +138,6 @@
         "app": "bilibilidownloader",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -204,7 +149,6 @@
         "app": "bongocat",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -216,19 +160,6 @@
         "app": "centbrowser",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "cheeseschedule",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -240,19 +171,6 @@
         "app": "chrome",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "chromium-for-windows-7-rework",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -264,7 +182,6 @@
         "app": "class-optimizer",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -276,19 +193,6 @@
         "app": "class-tools",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "classisland-17",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -300,7 +204,6 @@
         "app": "classisland-innosetup",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -312,7 +215,6 @@
         "app": "classisland",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -324,7 +226,6 @@
         "app": "classtools",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -336,7 +237,6 @@
         "app": "classtopland",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -348,7 +248,6 @@
         "app": "classwidgets2",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -360,7 +259,6 @@
         "app": "contextmenumanager",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -372,7 +270,6 @@
         "app": "countboard",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -384,7 +281,6 @@
         "app": "countdowncontrol",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -396,7 +292,6 @@
         "app": "crystaldiskinfo",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -408,19 +303,6 @@
         "app": "dingtalk",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "directx-repair",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -432,7 +314,6 @@
         "app": "diskgenius",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -444,7 +325,6 @@
         "app": "dism-gui",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -456,19 +336,6 @@
         "app": "download",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "dreamscene2",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -480,7 +347,6 @@
         "app": "driver-ceo",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -492,7 +358,6 @@
         "app": "dsh-desktop",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -504,7 +369,6 @@
         "app": "easiauto",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -516,7 +380,6 @@
         "app": "easy-pdf",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -528,7 +391,6 @@
         "app": "everything",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -540,7 +402,6 @@
         "app": "fastgithub",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -552,7 +413,6 @@
         "app": "filetypesman",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -564,7 +424,6 @@
         "app": "firefox",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -576,7 +435,6 @@
         "app": "fluentview",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -588,7 +446,6 @@
         "app": "geek-uninstaller",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -600,7 +457,6 @@
         "app": "geogebra",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -612,7 +468,6 @@
         "app": "gomplayer",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -624,7 +479,6 @@
         "app": "gopeed",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -636,7 +490,6 @@
         "app": "heysafex",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -648,7 +501,6 @@
         "app": "hibit-uninstaller",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -660,7 +512,6 @@
         "app": "hikayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -672,7 +523,6 @@
         "app": "honghesendsetup",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -684,7 +534,6 @@
         "app": "honghetoupingjieshouduan",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -696,7 +545,6 @@
         "app": "huorong-security",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -708,7 +556,6 @@
         "app": "icc-ce",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -720,19 +567,6 @@
         "app": "idm",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "imageglass",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -744,7 +578,6 @@
         "app": "inkeys",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -756,7 +589,6 @@
         "app": "iobitunlockerayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -768,7 +600,6 @@
         "app": "klite",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -780,7 +611,6 @@
         "app": "light-c",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -792,7 +622,6 @@
         "app": "lingyun-class-widgets-2",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -804,7 +633,6 @@
         "app": "lingyun-class-widgets",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -816,7 +644,6 @@
         "app": "lively",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -828,7 +655,6 @@
         "app": "localsend",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -840,7 +666,6 @@
         "app": "locktime",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -852,7 +677,6 @@
         "app": "luminalium",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -864,7 +688,6 @@
         "app": "lx-ikun-music-sources",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -876,7 +699,6 @@
         "app": "lx-music-desktop",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -888,7 +710,6 @@
         "app": "lx-music-mobile",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -900,7 +721,6 @@
         "app": "maxhub-whiteboard",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -912,7 +732,6 @@
         "app": "memreduct",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -924,19 +743,6 @@
         "app": "mica",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "microsoft-edge",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -948,7 +754,6 @@
         "app": "microsoft-net-packages-aio-v13-05-25",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -960,7 +765,6 @@
         "app": "msime-windows",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -972,7 +776,6 @@
         "app": "mt",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -984,7 +787,6 @@
         "app": "musicfree",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -996,7 +798,6 @@
         "app": "mycomputermanager",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1008,7 +809,6 @@
         "app": "nanazip",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1020,7 +820,6 @@
         "app": "nexadesk-free-end",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1032,7 +831,6 @@
         "app": "nexbox",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1044,7 +842,6 @@
         "app": "notepad-plus-plus",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1056,7 +853,6 @@
         "app": "officetoolplus",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1068,7 +864,6 @@
         "app": "peazip",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1080,7 +875,6 @@
         "app": "pixlens",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1092,7 +886,6 @@
         "app": "potplayer",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1104,7 +897,6 @@
         "app": "powertoys",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1116,7 +908,6 @@
         "app": "ppt-touch-assist",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1128,7 +919,6 @@
         "app": "pulse",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1140,7 +930,6 @@
         "app": "pyas",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1163,7 +952,6 @@
         "app": "qq-music",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1175,7 +963,6 @@
         "app": "qq",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1187,7 +974,6 @@
         "app": "rammap",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1199,19 +985,6 @@
         "app": "rustdesk",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "screenbox",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1223,7 +996,6 @@
         "app": "seal",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1235,7 +1007,6 @@
         "app": "secrandom",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1247,7 +1018,6 @@
         "app": "secscore",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1259,7 +1029,6 @@
         "app": "seevvo-auto-login",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1271,7 +1040,6 @@
         "app": "seewo-assistant",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1283,7 +1051,6 @@
         "app": "seewo-custom-start",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1306,7 +1073,6 @@
         "app": "shiguangschedule",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1318,7 +1084,6 @@
         "app": "shiroha-quiz",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1330,7 +1095,6 @@
         "app": "snipaste",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1342,7 +1106,6 @@
         "app": "spacesniffer",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1354,7 +1117,6 @@
         "app": "starpie",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1366,7 +1128,6 @@
         "app": "sumatra-pdf",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1378,7 +1139,6 @@
         "app": "supermium",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1390,19 +1150,6 @@
         "app": "sxsrfayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "temurin17-binaries",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1414,7 +1161,6 @@
         "app": "tencent-meeting",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1426,7 +1172,6 @@
         "app": "timecontrol",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1438,7 +1183,6 @@
         "app": "todesk",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1450,19 +1194,6 @@
         "app": "toolsgcp",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "touchglide",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1474,19 +1205,6 @@
         "app": "translucenttbayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "tubatoolbox",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1498,7 +1216,6 @@
         "app": "usefulcontrol",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1510,43 +1227,6 @@
         "app": "uu-remote",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "vcredist-aio",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "vcredist",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "viewpdf",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1558,7 +1238,6 @@
         "app": "violet-toolbox",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1570,7 +1249,6 @@
         "app": "virus-detector",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1582,7 +1260,6 @@
         "app": "vlc",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1594,7 +1271,6 @@
         "app": "watttoolkit",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1606,7 +1282,6 @@
         "app": "wechat-input",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1618,7 +1293,6 @@
         "app": "wechat",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1630,7 +1304,6 @@
         "app": "wiliwili",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1642,7 +1315,6 @@
         "app": "win11-easysetup",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1654,7 +1326,6 @@
         "app": "winlauncher",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1666,7 +1337,6 @@
         "app": "winmemorycleaner",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1678,19 +1348,6 @@
         "app": "winrar",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "wintips",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1702,7 +1359,6 @@
         "app": "wisediskceaner-woij",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1714,7 +1370,6 @@
         "app": "wps-edu-exam-edition",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1726,7 +1381,6 @@
         "app": "wps",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1738,19 +1392,6 @@
         "app": "wps2019ayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
-        "skipped": [],
-        "failed": [],
-        "nochange": [],
-        "error": ""
-      },
-      {
-        "app": "wxxpayxingz",
-        "status": "updated",
-        "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1762,7 +1403,6 @@
         "app": "wyyyyayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1774,7 +1414,6 @@
         "app": "xiwopinke",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1786,7 +1425,6 @@
         "app": "xpddvc6xtqqkmm",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1798,7 +1436,6 @@
         "app": "xpfp7f8rl7mb1w",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1810,7 +1447,6 @@
         "app": "xrkayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1822,7 +1458,6 @@
         "app": "xwbb5",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1834,7 +1469,6 @@
         "app": "xwgjayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1846,7 +1480,6 @@
         "app": "xwspztayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1858,7 +1491,6 @@
         "app": "yjxzsayxingz",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1870,7 +1502,6 @@
         "app": "yunx",
         "status": "updated",
         "updated": [
-          "taglineTw",
           "descriptionTw"
         ],
         "skipped": [],
@@ -1881,6 +1512,34 @@
     ],
     "dryRun": false,
     "history": [
+      {
+        "runId": "51703714588",
+        "workflow": "部署站点（GitHub Pages）",
+        "trigger": "push",
+        "sha": "7fc3b86",
+        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51703714588",
+        "startedAt": "2026-12-25T01:43:01.208Z",
+        "finishedAt": "2026-12-25T01:43:01.264Z",
+        "durationMs": 57,
+        "status": "ok",
+        "ok": true,
+        "reason": "全部软件双语言文字段已齐全，无需调用 API",
+        "scannedApps": 155,
+        "neededApps": 0,
+        "neededFields": 0,
+        "updatedApps": 131,
+        "updatedFields": 0,
+        "failedFields": 0,
+        "skippedFields": 0,
+        "twUpdatedFields": 131,
+        "twRemovedFields": 0,
+        "pendingApps": 0,
+        "pendingFields": 0,
+        "apiRequests": 0,
+        "apiFailures": 0,
+        "apiRetries": 0,
+        "totalTokens": 0
+      },
       {
         "runId": "51703218335",
         "workflow": "部署站点（GitHub Pages）",
@@ -2156,32 +1815,6 @@
         "startedAt": "2026-12-23T15:34:07.141Z",
         "finishedAt": "2026-12-23T15:34:07.156Z",
         "durationMs": 15,
-        "status": "ok",
-        "ok": true,
-        "reason": "全部软件双语言文字段已齐全，无需调用 API",
-        "scannedApps": 155,
-        "neededApps": 0,
-        "neededFields": 0,
-        "updatedApps": 0,
-        "updatedFields": 0,
-        "failedFields": 0,
-        "skippedFields": 0,
-        "pendingApps": 0,
-        "pendingFields": 0,
-        "apiRequests": 0,
-        "apiFailures": 0,
-        "apiRetries": 0,
-        "totalTokens": 0
-      },
-      {
-        "runId": "51362689897",
-        "workflow": "部署站点（GitHub Pages）",
-        "trigger": "push",
-        "sha": "888da5a",
-        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51362689897",
-        "startedAt": "2026-12-23T14:59:51.674Z",
-        "finishedAt": "2026-12-23T14:59:51.684Z",
-        "durationMs": 10,
         "status": "ok",
         "ok": true,
         "reason": "全部软件双语言文字段已齐全，无需调用 API",

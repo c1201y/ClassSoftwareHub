@@ -9,7 +9,7 @@
   "taglineTw": "Android 雙視窗檔案管理與編輯工具",
   "description": "面向 Android 的文件管理与编辑工具，独创双窗口模式可同时浏览两个目录，内置文件编辑、打包与逆向相关功能，适合在手机上整理文件。",
   "descriptionEn": "Its dual-pane mode shows two directories at once, and forward/back/sync actions make file operations faster once you get used to it. It includes many powerful, constantly updated features, so one MT install covers many needs. After more than a decade of development it has become a must-have app for Android enthusiasts and tinkerers.",
-  "descriptionTw": "雙視窗並行瀏覽目錄，內建檔案編輯、打包與逆向相關功能，適合在安卓裝置上整理與修改檔案。",
+  "descriptionTw": "面向 Android 的檔案管理與編輯工具，獨創雙視窗模式可同時瀏覽兩個目錄，內建檔案編輯、打包與逆向相關功能，適合在手機上整理檔案。",
   "version": "v2.26.11",
   "system": "Android5+",
   "systemEn": "Android 5+",

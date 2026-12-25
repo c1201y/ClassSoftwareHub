@@ -39,7 +39,7 @@
   "taglineEn": "A lightweight quiz app with custom question banks, practice, mock exams and mistake review (now with AI checking and explanations)",
   "taglineTw": "輕量刷題與模擬考試工具",
   "descriptionEn": "Shiroha Quiz is a lightweight, open-source quiz tool supporting custom question banks, practice, exams and use across devices.\n\nYou may have Word, Excel, TXT or JSON files, or files with questions and answers in separate places. Shiroha Quiz tries to recognize them automatically into a personal question bank you can practice, test and review.",
-  "descriptionTw": "支援匯入 Word、Excel、TXT、JSON 等題庫檔案，提供練習、模擬考試、錯題複習與 AI 解析。",
+  "descriptionTw": "輕量開源的刷題工具，支援匯入 Word、Excel、TXT、JSON 及題答分離檔案，自動識別為個人題庫，提供練習、模擬考試、錯題複習與 AI 解析。",
   "systemEn": "Android 8 / 9 / 10 / other / web",
   "systemTw": "Android 8 / 9 / 10 / 其他 / 網頁版",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fshiroha-quiz-0a862fbf.webp"

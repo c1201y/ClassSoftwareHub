@@ -8,7 +8,7 @@
   "taglineTw": "多執行緒下載加速與斷點續傳",
   "description": "通过动态分段技术提升下载速度，支持中断后自动续传与损坏文件修复，可集成 Chrome、Edge、Firefox 等常见浏览器捕获下载链接，适合下载大体积教学资源。",
   "descriptionEn": "Install IDM and stop waiting for downloads. It repairs damaged downloads and resumes interrupted ones caused by lost connections, network problems or shutdowns. Its dynamic file segmentation keeps accelerating transfers, and it integrates with Chrome, Firefox, Edge, Opera, Safari, Internet Explorer and other popular browsers.",
-  "descriptionTw": "通過動態分段提升下載速度，支援中斷後續傳與修復損壞檔案，並可整合常見瀏覽器捕獲下載連結。",
+  "descriptionTw": "通過動態分段技術提升下載速度，支援中斷後自動續傳與損壞檔案修復，可整合 Chrome、Edge、Firefox 等常見瀏覽器捕獲下載連結，適合下載大體積教學資源。",
   "version": "6.43.20",
   "size": "",
   "system": "Windows7及以上",

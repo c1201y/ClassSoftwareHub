@@ -8,7 +8,7 @@
   "taglineTw": "經典壓縮與解壓軟體",
   "description": "经典压缩与解压软件，支持 RAR、ZIP 等常见格式的打包与解压，提供分卷压缩、加密与压缩包修复功能，兼容性好。",
   "descriptionEn": "Used to extract archives.",
-  "descriptionTw": "支援 RAR、ZIP 等常見格式的打包與解壓，提供分卷、加密與修復功能。",
+  "descriptionTw": "經典壓縮與解壓軟體，支援 RAR、ZIP 等常見格式的打包與解壓，提供分卷壓縮、加密與壓縮包修復功能，相容性好。",
   "version": "7.23",
   "system": "WinRAR 7.10及以上支持最低系统win7 x64或更高版本",
   "systemEn": "WinRAR 7.10 and later require Windows 7 x64 or newer",

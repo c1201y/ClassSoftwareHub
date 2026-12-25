@@ -9,7 +9,7 @@
   "taglineTw": "遊戲工具箱，含監控與畫面輔助",
   "description": "面向游戏场景的工具箱，集成硬件监控、悬浮窗、系统优化、显示器滤镜与辅助准心等功能，便于在游戏过程中查看状态与调整设置。",
   "descriptionEn": "NexBox is a gaming toolbox built for modern players, integrating hardware monitoring, system optimization, gaming assistance, and other practical features to help you get a smoother gaming experience. Its core features include: hardware monitoring, system optimization, crosshair overlay, monitoring overlay, display filters, DLSS model modification, and third-party tools",
-  "descriptionTw": "整合硬體監控、懸浮窗、系統最佳化、顯示器濾鏡與輔助準心等功能，面向遊戲場景。",
+  "descriptionTw": "面向遊戲場景的工具箱，整合硬體監控、懸浮窗、系統最佳化、顯示器濾鏡與輔助準心等功能，便於在遊戲過程中檢視狀態與調整設定。",
   "version": "v11.1.0",
   "size": "",
   "system": "Windows 10+",
