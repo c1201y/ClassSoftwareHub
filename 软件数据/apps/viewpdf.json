@@ -6,7 +6,7 @@
   "tagline": "演示批注工具，支持图片与 PDF",
   "taglineEn": "Lightweight presentation annotation tool for images, PDFs and Word",
   "taglineTw": "演示批註工具，支援圖片與 PDF",
-  "description": "可直接打开图片与 PDF，并借助 Office/WPS/LibreOffice 转换 Word 文档；提供书写、橡皮擦与撤销重做，适合讲题批注。",
+  "description": "可直接打开图片与 PDF，并借助 Office、WPS 或 LibreOffice 转换 Word 文档，提供书写、橡皮擦与撤销重做等批注功能，适合讲题与课堂演示。笔迹可保存，便于课后回看；复杂文档转换效果依赖本机已安装的办公软件，未安装时仅能处理图片与 PDF。",
   "descriptionEn": "ViewPDF is a small tool for presenting and annotating at the same time, useful in lessons and meetings. It opens images and PDFs directly and can present Word documents as PDFs via Office, WPS or LibreOffice. Annotation has move, draw and eraser modes, pressure-sensitive strokes and curve smoothing, with adjustable color and width and step-by-step undo/redo (up to 50 steps). The UI includes nine languages including Simplified Chinese, and canvas, pen, file association, cache and log settings can be exported to JSON. It can also be associated with file types so documents open with a double-click. The installer is only a few MB and starts fast, making it suitable for classroom all-in-one PCs.",
   "descriptionTw": "可直接開啟圖片與 PDF，並藉助 Office/WPS/LibreOffice 轉換 Word 文件；提供書寫、橡皮擦與撤銷重做，適合講題批註。",
   "version": "v0.7.0",

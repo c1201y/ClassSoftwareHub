@@ -6,7 +6,7 @@
   "tagline": "Python 运行环境",
   "taglineZh": "Python 语言",
   "taglineTw": "Python 語言",
-  "description": "通用编程语言的运行与开发环境，用于运行脚本、教学编程与数据处理；部分教学软件与开源小工具依赖 Python 环境，安装后可直接使用。",
+  "description": "通用编程语言的运行与开发环境，用于运行脚本、教学编程与数据处理；部分教学软件与开源小工具依赖 Python 环境，安装后可直接使用。提供安装包与解释器，可按需要勾选加入环境变量与 pip 包管理工具，便于后续安装第三方库；教学用途建议保持版本稳定，避免多版本并存导致路径冲突。安装后可运行自带 IDLE 编写简单脚本，也可配合常见编辑器开展编程教学。",
   "descriptionEn": "The great Python — no introduction needed.",
   "descriptionTw": "通用程式語言的執行與開發環境，用於執行指令碼、教學程式設計與資料處理；部分教學軟體與開源小工具依賴 Python 環境，安裝後可直接使用。",
   "version": "",

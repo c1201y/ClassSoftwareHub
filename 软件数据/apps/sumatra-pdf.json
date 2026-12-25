@@ -4,7 +4,7 @@
   "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F11%2Fmwmcqhlw-l65cn6-1.ico",
   "category": "system",
   "tagline": "轻量 PDF 与图片阅读器",
-  "description": "轻量级 PDF 与图片阅读器，启动快、体积小、无广告，支持多格式文档查看，对硬件要求低，适合配置较老的教室电脑使用。",
+  "description": "轻量级 PDF 与图片阅读器，启动快、体积小、无广告，支持 PDF、EPUB、XPS、CBZ 及常见图片格式查看，对硬件要求低，适合配置较老的教室电脑使用。不支持文档编辑与表单填写，需要批注或格式转换时宜配合其他工具；支持快捷键翻页与连续滚动。",
   "version": "3.6.1",
   "size": "10.5 MB",
   "system": "Windows 7+",

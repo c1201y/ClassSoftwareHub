@@ -6,7 +6,7 @@
   "tagline": "轻量端点防护，实时拦截木马与勒索软件",
   "taglineEn": "Windows endpoint protection that blocks threats in real time, shows what was handled and isolates them in one click",
   "taglineTw": "輕量端點防護，即時攔截木馬與勒索軟體",
-  "description": "面向 Windows 的轻量端点防护，实时拦截病毒、木马与勒索软件，清晰展示处置过程，必要时可一键隔离，兼顾安全防护与低打扰。",
+  "description": "面向 Windows 的轻量端点防护，实时拦截病毒、木马与勒索软件，清晰展示处置过程，必要时可一键隔离可疑文件或进程。兼顾安全防护与低打扰，适合需要额外防护但不想引入重型安全套件的电脑；与其他杀毒软件同时开启可能产生冲突，部署时建议只保留一套实时防护。",
   "descriptionEn": "HeySafe-X offers clean, low-noise endpoint protection for Windows. It blocks viruses, trojans and ransomware in real time, clearly shows what was handled, and can isolate threats in one click.",
   "descriptionTw": "面向 Windows 的輕量端點防護，即時攔截病毒、木馬與勒索軟體，清晰展示處置過程，必要時可一鍵隔離，兼顧安全防護與低打擾。",
   "version": "0.3.1",

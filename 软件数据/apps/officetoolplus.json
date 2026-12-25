@@ -6,7 +6,7 @@
   "tagline": "Office 图形化部署与安装工具",
   "taglineEn": "Graphical deployment and installation tool for Microsoft Office",
   "taglineTw": "Office 圖形化部署與安裝工具",
-  "description": "将微软官方 Office 部署工具图形化，可按需选择版本、组件与语言下载安装，并提供激活状态管理功能，省去命令行操作，适合集中部署。",
+  "description": "将微软官方 Office 部署工具图形化，可按需选择版本、组件、位数与语言下载安装，并提供激活状态管理与卸载清理功能，省去命令行操作。适合机房统一部署 Office 与按需精简组件；下载与安装需联网，涉及授权的部分应遵守学校软件许可，卸载清理前建议确认保留文档已备份。",
   "descriptionEn": "Office Tool Plus wraps Microsoft's Office Deployment Tool (ODT) in a graphical interface. Choose the Office version, components and languages to download and install, and use the included activation management features. Installing Office on classroom PCs no longer requires memorizing command lines.",
   "descriptionTw": "將微軟官方 Office 部署工具圖形化，可按需選擇版本、元件與語言下載安裝，並提供啟用狀態管理功能，省去命令列操作，適合集中部署。",
   "version": "v11.9.15.0",

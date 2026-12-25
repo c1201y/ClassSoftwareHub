@@ -8,7 +8,7 @@
   "tagline": "希沃 PPT 授课辅助工具",
   "taglineEn": "Seewo's official PPT teaching assistant",
   "taglineTw": "希沃 PPT 授課輔助工具",
-  "description": "希沃官方出品的 PPT 播放辅助工具，为 PowerPoint 与 WPS 添加便捷翻页按钮，支持手机扫码远程翻页与传屏，便于离开讲台讲解。",
+  "description": "希沃官方出品的 PPT 播放辅助工具，为 PowerPoint 与 WPS 添加便捷翻页按钮，支持手机扫码远程翻页与传屏，便于离开讲台讲解。还可调用激光笔、批注与倒计时等常用授课功能；需与希沃白板或对应移动端配合，适合已使用希沃生态的教室，扫码前需接入同一网络。",
   "descriptionEn": "An official PPT playback assistant from Seewo that adds Seewo Whiteboard 5-style page-turning controls to PowerPoint and WPS, and supports phone QR pairing for remote page turning and screen casting. Teachers can move away from the podium while presenting.",
   "descriptionTw": "希沃官方出品的 PPT 播放輔助工具，為 PowerPoint 與 WPS 新增便捷翻頁按鈕，支援手機掃碼遠端翻頁與傳屏，便於離開講臺講解。",
   "version": "0.0.3.1309",

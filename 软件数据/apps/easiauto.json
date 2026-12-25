@@ -6,7 +6,7 @@
   "tagline": "希沃白板自动登录",
   "taglineEn": "Automatically signs in to Seewo Whiteboard so you do not type the password every time",
   "taglineTw": "希沃白板自動登入",
-  "description": "开机后自动完成希沃白板登录，省去每次手动输入账号密码的步骤，简化课前准备；适合教室电脑使用固定账号且不便公开密码的场景。",
+  "description": "开机后自动完成希沃白板登录，省去每次手动输入账号密码的步骤，简化课前准备；适合教室电脑使用固定账号且不便公开密码的场景。凭据保存在本机，更换账号或卸载前需先解除自动登录，避免影响后续使用者；账号密码变更后需重新配置，否则会自动登录失败。",
   "descriptionEn": "EasiAuto automatically logs in to Seewo Whiteboard after the PC starts, going straight to the lesson screen and simplifying lesson preparation. It suits classroom PCs that use a fixed account without exposing the password.",
   "descriptionTw": "開機後自動完成希沃白板登入，省去每次手動輸入賬號密碼的步驟，簡化課前準備；適合教室電腦使用固定賬號且不便公開密碼的場景。",
   "version": "v1.2.1",

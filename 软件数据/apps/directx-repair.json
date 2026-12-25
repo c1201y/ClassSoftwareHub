@@ -8,7 +8,7 @@
   "tagline": "一键修复 DirectX 与运行库缺失",
   "taglineEn": "One-click detection and repair for DirectX and C++ runtimes",
   "taglineTw": "一鍵修復 DirectX 與執行庫缺失",
-  "description": "针对缺少 d3dx9_43.dll 等组件导致的程序无法启动，自动检测并修复 DirectX 与 C++ 运行库；推荐自带离线数据包的增强版，解压即用。",
+  "description": "针对缺少 d3dx9_43.dll 等组件导致的程序无法启动、游戏闪退等问题，自动检测并补齐 DirectX 与 C++ 运行库。推荐自带离线数据包的增强版，解压后即可在无网络环境下运行，适合教室电脑处理老旧教学软件与游戏的兼容性故障；修复完成后按提示重启，再重新打开报错程序。",
   "descriptionEn": "DirectX Repair, by Chinese developer VBcom, fixes common startup failures caused by missing DLLs such as d3dx9_43.dll or missing DirectX components. It detects and repairs DirectX in one click and can also detect and install C++ runtimes. The Enhanced edition is recommended: it is smaller than the Standard edition and includes offline data, so repairs work without a network. Extract the archive and run the exe; no installation is needed.",
   "descriptionTw": "針對缺少 d3dx9_43.dll 等元件導致的程式無法啟動，自動檢測並修復 DirectX 與 C++ 執行庫；推薦自帶離線資料包的增強版，解壓即用。",
   "version": "4.4.0.36953",

@@ -8,7 +8,7 @@
   "tagline": "硬件检测与系统维护工具箱",
   "taglineEn": "Hardware diagnostics and system maintenance toolbox, rebuilt with WinUI 3",
   "taglineTw": "硬體檢測與系統維護工具箱",
-  "description": "图吧工具箱的 WinUI 3 重制版，内置 CPU-Z、GPU-Z、AIDA64、CrystalDiskInfo 等数十款检测工具，适合装机验机与故障排查。",
+  "description": "图吧工具箱的 WinUI 3 重制版，内置 CPU-Z、GPU-Z、AIDA64、CrystalDiskInfo 等数十款硬件检测与系统维护工具，按类别集中收录，适合装机验机、硬件识别与故障排查。减少逐个查找下载的时间；工具来源多样，运行前建议核对版本，部分检测项需管理员权限。",
   "descriptionEn": "Tuba Toolbox CE is a modern WinUI 3 remake of the classic PC-building toolbox, open source, free and clean. It bundles dozens of hardware and system tools such as CPU-Z, GPU-Z, AIDA64, CrystalDiskInfo, CrystalDiskMark, MemTest and HWiNFO, and can download more plugins from the community library. It is suitable for build validation and hardware troubleshooting. The installer includes the full tool set; the portable build runs after extraction.",
   "descriptionTw": "圖吧工具箱的 WinUI 3 重製版，內建 CPU-Z、GPU-Z、AIDA64、CrystalDiskInfo 等數十款檢測工具，適合裝機驗機與故障排查。",
   "version": "1.9.3",

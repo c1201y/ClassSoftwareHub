@@ -8,7 +8,7 @@
   "tagline": "海康威视运维工具下载区",
   "taglineEn": "Download area for Hikvision maintenance tools",
   "taglineTw": "海康威視運維工具下載區",
-  "description": "汇集海康威视设备的运维工具下载入口，供设备检修与调试时按需取用，涉及专用工具，日常教学使用无需下载，建议由运维人员按设备型号选择。",
+  "description": "汇集海康威视设备的运维工具下载入口，供设备检修、固件升级与参数调试时按需取用。涉及专用工具与设备权限，日常教学使用无需下载，建议由运维人员按设备型号与固件版本选择对应程序，避免误刷不匹配的固件导致设备无法启动。",
   "descriptionEn": "Maintenance tools for repairs; not recommended for ordinary users.",
   "descriptionTw": "匯集海康威視裝置的運維工具下載入口，供裝置檢修與除錯時按需取用，涉及專用工具，日常教學使用無需下載，建議由運維人員按裝置型號選擇。",
   "version": "",

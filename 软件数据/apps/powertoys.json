@@ -6,7 +6,7 @@
   "tagline": "微软官方 Windows 效率工具合集",
   "taglineEn": "Microsoft's official productivity toolkit (always-on-top, color picker, batch rename and more)",
   "taglineTw": "微軟官方 Windows 效率工具合集",
-  "description": "微软官方出品的免费开源效率工具合集，包含窗口置顶、屏幕取色、批量重命名、窗口布局、屏幕取字与防息屏等模块，便于整理素材与课堂讲解。",
+  "description": "微软官方出品的免费开源效率工具合集，包含窗口置顶、屏幕取色、批量重命名、窗口布局、屏幕取字、快捷键重映射、文本提取与防息屏等模块，便于整理素材与课堂讲解。各模块可单独启用或关闭，资源占用可控，适合作为教室电脑的常驻辅助工具；部分功能对 Windows 版本有最低要求。窗口布局可预设分屏方案，批量重命名支持序号与正则替换，适合集中整理课件与教学图片。",
   "descriptionEn": "PowerToys is Microsoft's free, open-source collection of Windows productivity tools. Common tools include Always On Top, Color Picker, PowerRename, FancyZones, Text Extractor (OCR), Awake and the shortcut guide. For classroom technicians it makes highlighting during lessons, organizing assets and batch-renaming files much easier.",
   "descriptionTw": "微軟官方出品的免費開源效率工具合集，包含視窗置頂、螢幕取色、批次重新命名、窗口布局、螢幕取字與防息屏等模組，便於整理素材與課堂講解。",
   "version": "0.102.3290",

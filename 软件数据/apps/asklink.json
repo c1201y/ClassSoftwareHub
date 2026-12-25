@@ -4,7 +4,7 @@
   "icon": "",
   "category": "system",
   "tagline": "免费跨平台远程控制，不限时长",
-  "description": "支持 Windows、macOS、Linux、Android、iOS，提供远程桌面与文件传输，个人版免费且不限连接时长。",
+  "description": "免费跨平台远程控制工具，支持 Windows、macOS、Linux、Android 与 iOS 之间的相互连接，提供远程桌面、文件传输与剪切板同步，个人版不限连接时长。适合从办公室或家中查看教室电脑状态、分发文件与协助处理软件问题，远程操作时可按需设置访问密码，连接质量取决于双方网络条件。",
   "version": "Full v4.4.1.0 (2026.11)",
   "size": "33.53MB",
   "system": "Windows 7 及以上",

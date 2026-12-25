@@ -6,7 +6,7 @@
   "tagline": "键盘与鼠标使用统计",
   "taglineZh": "macOS / Windows 键盘与鼠标使用统计",
   "taglineTw": "macOS / Windows 鍵盤與滑鼠使用統計",
-  "description": "统计键盘与鼠标的使用情况，记录按键次数、点击量与输入数据，支持 Windows 与 macOS，便于了解日常输入习惯与设备使用强度。",
+  "description": "统计键盘与鼠标的使用情况，记录按键次数、点击量、输入字数与活跃时段，支持 Windows 与 macOS，数据以图表形式呈现。可用于了解日常输入习惯与设备使用强度，或统计课堂打字练习量；仅在本机记录并导出，不上传统计内容，适合长期留存对比。",
   "descriptionZh": "统计 macOS 与 Windows 上的键盘、鼠标使用情况，界面简洁，可常驻后台记录输入数据。",
   "descriptionTw": "統計 macOS 與 Windows 上的鍵盤、滑鼠使用情況，介面簡潔，可常駐後臺記錄輸入資料。",
   "version": "v1.58",

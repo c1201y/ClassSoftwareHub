@@ -6,7 +6,7 @@
   "tagline": "Windows 程序外观与行为定制平台",
   "taglineZh": "Windows 程序的自定义市场",
   "taglineTw": "Windows 程式的自定義市場",
-  "description": "Windows 程序的模组定制平台，通过社区提供的模块调整系统界面与第三方程序的行为细节，按需安装，便于个性化设置。",
+  "description": "Windows 程序的模组定制平台，通过社区提供的模块调整系统界面与第三方程序的行为细节，按需安装并支持随时停用，便于个性化设置。适合进阶用户优化任务栏、资源管理器等细节；模组来自社区，启用前应核对权限与兼容性，异常时可直接禁用对应模块恢复。",
   "descriptionZh": "Windows 程序的自定义市场：浏览并安装模块，调整系统与第三方程序的行为。官网：https://windhawk.net/",
   "descriptionTw": "Windows 程式的自定義市場：瀏覽並安裝模組，調整系統與第三方程式的行為。官網：https://windhawk.net/",
   "version": "v1.7.3",

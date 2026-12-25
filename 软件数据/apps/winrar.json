@@ -6,7 +6,7 @@
   "tagline": "经典压缩与解压软件",
   "taglineEn": "A very handy extraction tool",
   "taglineTw": "經典壓縮與解壓軟體",
-  "description": "经典压缩与解压软件，支持 RAR、ZIP 等常见格式的打包与解压，提供分卷压缩、加密与压缩包修复功能，兼容性好。",
+  "description": "经典压缩与解压软件，支持 RAR、ZIP 等常见格式的打包与解压，提供分卷压缩、加密、压缩包修复、恢复记录与自解压程序制作功能，兼容性好、格式支持历史悠久。试用版在每次启动时会提示购买许可，无功能限制；适合处理来源较老的 RAR 压缩包与教学资料归档，恢复记录有助于修复传输损坏的文件，分卷压缩便于通过 U 盘分段拷贝大体积素材。",
   "descriptionEn": "Used to extract archives.",
   "descriptionTw": "經典壓縮與解壓軟體，支援 RAR、ZIP 等常見格式的打包與解壓，提供分卷壓縮、加密與壓縮包修復功能，相容性好。",
   "version": "7.23",

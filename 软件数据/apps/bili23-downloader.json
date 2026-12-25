@@ -6,7 +6,7 @@
   "tagline": "开源 B 站视频下载工具，支持多线程与弹幕",
   "taglineEn": "Open-source Bilibili downloader with multithreaded acceleration, danmaku and separate audio/video",
   "taglineTw": "開源 B 站影片下載工具，支援多執行緒與彈幕",
-  "description": "粘贴链接即可下载 B 站视频，支持多线程加速、音视频分离、弹幕与封面保存，下载目录和文件名可自定义，适合归档网课与教学视频。",
+  "description": "粘贴链接即可下载 B 站视频，支持多线程加速、音视频分离、弹幕与封面保存，下载目录和文件名可自定义，并提供画质与音质选择。适合归档网课、教学视频与公开资料，便于在没有网络的教室大屏上离线播放；使用时需遵守平台的内容使用规范，part 较多时可按分 P 选择下载。",
   "descriptionEn": "Bili23-Downloader is a free, open-source, cross-platform downloader for Bilibili videos. It supports multithreaded acceleration, can save video and audio separately, and can also fetch danmaku, covers and other metadata. File names and folders are customizable, which helps archive online courses and teaching videos for offline playback. Builds are available for Windows, macOS and Linux (including a Windows 7-compatible installer); paste a link and start downloading.",
   "descriptionTw": "貼上連結即可下載 B 站影片，支援多執行緒加速、音影片分離、彈幕與封面儲存，下載目錄和檔名可自定義，適合歸檔網課與教學影片。",
   "version": "v2.22.1",

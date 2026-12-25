@@ -8,7 +8,7 @@
   "tagline": "视频会议与网课工具",
   "taglineEn": "Tencent's HD video meetings and online classes",
   "taglineTw": "視訊會議與網課工具",
-  "description": "腾讯推出的云视频会议工具，支持屏幕共享、会议录制、美颜与背景虚化，覆盖桌面、手机与网页入会，用于在线授课与远程会议。",
+  "description": "腾讯推出的云视频会议工具，支持屏幕共享、会议录制、实时字幕、美颜与背景虚化，覆盖桌面、手机与网页入会，用于在线授课、教研讨论与远程会议。主持人可管理参会成员、设置等候室、限制共享与指定联席主持人，录制文件可保存本地或云端；网络质量会影响画面清晰度，长时间授课建议优先使用有线网络或稳定无线环境，共享窗口时可勾选仅共享应用声音。",
   "descriptionEn": "Tencent Meeting is Tencent's smooth, easy-to-use cloud video meeting product, with screen sharing, beauty filters, background blur and recording. It is widely used for online classes and remote meetings, and is available for Windows, macOS and mobile, plus joining from a browser.",
   "descriptionTw": "騰訊推出的雲視訊會議工具，支援螢幕共享、會議錄製、美顏與背景虛化，覆蓋桌面、手機與網頁入會，用於線上授課與遠端會議。",
   "version": "3.50.0.441",

@@ -6,7 +6,7 @@
   "tagline": "大屏电脑实用工具集合",
   "taglineEn": "Utility collection for large-screen PCs such as Seewo panels",
   "taglineTw": "大屏電腦實用工具集合",
-  "description": "面向教学大屏编写的实用工具集合，提供系统操作、时钟锁屏、公告栏、图片展示与一键关闭课件等功能，普通电脑同样可以使用。",
+  "description": "面向教学大屏编写的实用工具集合，提供系统操作、时钟锁屏、公告栏、图片展示与一键关闭课件等功能，普通电脑同样可以使用。适合把常用课堂操作集中到单一入口，减少来回切换窗口；各功能可按需启用，公告内容在本机编辑后即时显示。",
   "descriptionEn": "A utility collection for large-screen PCs such as Seewo panels (ordinary PCs work too).\n\nFeatures:\n System actions (sleep, hibernate, lock, turn off screen, volume, force restart, force shutdown)\n Tools (clock screensaver, notice board, image display, one-click close of lesson apps)\n Simulated screens (Seewo/Lenovo shutdown screen, Windows shutdown screen, black screen)",
   "descriptionTw": "面向教學大屏編寫的實用工具集合，提供系統操作、時鐘鎖屏、公告欄、圖片展示與一鍵關閉課件等功能，普通電腦同樣可以使用。",
   "version": "1.0.15.25022",

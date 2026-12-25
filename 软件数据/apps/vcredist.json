@@ -9,7 +9,7 @@
   "tagline": "VC++ 2005~2026 运行库整合包",
   "taglineEn": "Installs VC++ 2005–2026 runtimes in one go — fixes missing msvcp140.dll errors",
   "taglineTw": "VC++ 2005~2026 執行庫整合包",
-  "description": "一次装齐各版本 x86 与 x64 运行库，安装前自动清理旧版；为第三方重打包版，Win7/8.1 最高支持 2022 版。",
+  "description": "一次装齐各版本 x86 与 x64 的 Visual C++ 运行库，安装前自动清理旧版并修复损坏条目，适合处理老旧教学软件与新程序的依赖问题。为第三方重打包版，Win7/8.1 最高支持 2022 版；部署前建议核对系统版本与打包来源，安装过程中不要强制中断。",
   "descriptionEn": "Errors such as “msvcp140.dll is missing” or “VCRUNTIME140.dll not found” usually mean the Visual C++ runtimes are incomplete. This AIO Repack bundles the x86 and x64 versions of VC++ 2005 / 2008 / 2010 / 2012 / 2013 / 2022 / 2026 and installs them together, cleaning up old versions first to avoid conflicts. Note: this is a third-party repack, not a Microsoft installer; Windows 7/8.1 receive the 2022 runtimes, and only Windows 10/11 support the 2026 runtimes.",
   "descriptionTw": "一次裝齊各版本 x86 與 x64 執行庫，安裝前自動清理舊版；為第三方重打包版，Win7/8.1 最高支援 2022 版。",
   "version": "v0.107.0",

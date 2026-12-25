@@ -6,7 +6,7 @@
   "category": "office",
   "tagline": "微信 3.2.1 老版本",
   "taglineEn": "WeChat 3.2.1 for older PCs that cannot run the current version",
-  "description": "保留聊天、群聊与文件收发等基础功能，体积与资源占用低于 4.x，适合带不动新版的旧电脑；官方已停止对 3.x 的更新。",
+  "description": "微信 3.2.1 老版本，保留聊天、群聊与文件收发等基础功能，体积与资源占用低于 4.x，适合带不动新版的旧电脑。官方已停止对 3.x 的更新，部分新功能与账号安全特性不可用；登录时可能提示升级，适合作为过渡方案，重要资料建议及时导出备份。",
   "descriptionEn": "WeChat 3.2.1 is an older Windows installer. Basic chat, image and file transfer, and group chat still work and sign-in works normally. It is much smaller than 4.x and has lower CPU and memory requirements, making it suitable for older classroom PCs that cannot install or run the current WeChat. Note: Tencent no longer updates 3.x, so some new features are unavailable; use the current WeChat from this site when the hardware allows.",
   "descriptionTw": "保留聊天、群聊與檔案收發等基礎功能，體積與資源佔用低於 4.x，適合帶不動新版的舊電腦；官方已停止對 3.x 的更新。",
   "version": "3.2.1",

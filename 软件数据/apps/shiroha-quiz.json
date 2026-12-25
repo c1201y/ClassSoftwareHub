@@ -4,7 +4,7 @@
   "icon": "https://avatars.githubusercontent.com/u/93467189?v=4",
   "category": "utility",
   "tagline": "轻量刷题与模拟考试工具",
-  "description": "轻量开源的刷题工具，支持导入 Word、Excel、TXT、JSON 及题答分离文件，自动识别为个人题库，提供练习、模拟考试、错题复习与 AI 解析。",
+  "description": "轻量开源的刷题工具，支持导入 Word、Excel、TXT、JSON 及题答分离文件，自动识别为个人题库，提供练习、模拟考试、错题复习与 AI 解析。适合备考与课前自测，题库保存在本机；AI 解析需配置对应模型服务，未配置时仍可正常练习与查看错题。",
   "version": "v2.8.12.1-beta",
   "size": "",
   "system": "Android 8 / 9 / 10 / 其他 / 网页版",

@@ -5,7 +5,7 @@
   "category": "office",
   "tagline": "WPS Office 官方正版",
   "taglineEn": "Official WPS Office download",
-  "description": "WPS Office 官方安装包，文字、表格、演示三件套齐全，兼容 Office 文档格式，个人版免费，适合打开课件与日常办公。",
+  "description": "WPS Office 官方安装包，文字、表格、演示三件套齐全，兼容 Office 文档格式，个人版免费，适合打开课件、编辑教案与日常办公。提供云文档、PDF 转换、模板库与文档校对等附加能力，界面贴近常见办公习惯，支持多人协同编辑与跨设备同步；安装时注意取消不需要的推荐组件，多人共用电脑时建议按需退出账号，避免文档混存与云盘自动同步到同一目录。",
   "descriptionEn": "The official WPS Office installer. It is small, starts quickly, and includes Writer, Spreadsheets and Presentation with compatibility for Microsoft Office formats. Opening lesson files, editing spreadsheets and reading documents on classroom PCs is smooth, and the personal edition is free.",
   "descriptionTw": "WPS Office 官方安裝包，文字、表格、演示三件套齊全，相容 Office 文件格式，個人版免費，適合開啟課件與日常辦公。",
   "version": "12.2.0.23196",

@@ -6,7 +6,7 @@
   "tagline": "现代风格 Windows 文件管理器",
   "taglineEn": "A modern file manager for Windows that makes browsing, searching and organizing easier",
   "taglineTw": "現代風格 Windows 檔案管理器",
-  "description": "面向 Windows 的现代文件管理器，对文件浏览、搜索与整理流程做了界面与交互优化，适合作为系统资源管理器的替代选择。",
+  "description": "面向 Windows 的现代文件管理器，对文件浏览、搜索与整理流程做了界面与交互优化，支持多标签与快捷操作，适合作为系统资源管理器的替代选择。界面偏现代风格，功能覆盖以日常文件管理为主；替代默认资源管理器前可先试用常用操作是否满足习惯，不影响系统自带组件。",
   "descriptionEn": "A modern file manager for Windows that makes browsing, searching and organizing files easier. | QQ Group 1043250162",
   "descriptionTw": "面向 Windows 的現代檔案管理器，對檔案瀏覽、搜尋與整理流程做了介面與互動最佳化，適合作為系統資源管理器的替代選擇。",
   "version": "v1.0.64",

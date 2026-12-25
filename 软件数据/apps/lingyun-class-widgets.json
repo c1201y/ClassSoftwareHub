@@ -6,7 +6,7 @@
   "tagline": "桌面课表小组件，含值日表与息屏时钟",
   "taglineEn": "Desktop timetable widgets: schedule, duty roster, lesson countdown and screensaver clock",
   "taglineTw": "桌面課表小元件，含值日表與息屏時鐘",
-  "description": "把课表、时间与倒计时做成桌面小组件，常驻显示当前与次日课程、值日表、考试倒计时，支持多班管理、云同步与 CSES 课表格式，并提供息屏时钟模式。",
+  "description": "把课表、时间与倒计时做成桌面小组件，常驻显示当前与次日课程、值日表、考试倒计时，支持多班管理、云同步与 CSES 课表格式，并提供息屏时钟模式。适合需要从教务系统导入课表的班级，配置一次即可在多端查看；云同步需登录账号，离线时本地课表仍可正常显示。",
   "descriptionEn": "LingYun Class Widgets turns the timetable, clock and countdowns into desktop widgets. It shows the current time and date, duty roster, today's and tomorrow's lessons, the current lesson and exam countdown, and offers an always-on-display mode with just a clean clock for self-study. It supports multiple classes and centralized control, with most settings synced to the cloud. Timetable and timeline editing is easy, holiday schedule changes are handled separately, and CSES timetable files can be imported, exported and switched quickly. Class start/end and preparation bells, automatic light/dark following and auto-update are included — another classroom timetable option besides Class Widgets.",
   "descriptionTw": "把課表、時間與倒計時做成桌面小元件，常駐顯示當前與次日課程、值日表、考試倒計時，支援多班管理、雲同步與 CSES 課表格式，並提供息屏時鐘模式。",
   "version": "v1.6.18",

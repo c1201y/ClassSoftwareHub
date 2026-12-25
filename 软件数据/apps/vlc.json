@@ -6,7 +6,7 @@
   "tagline": "开源万能音视频播放器",
   "taglineEn": "Open-source universal player that plays almost any format",
   "taglineTw": "開源萬能音影片播放器",
-  "description": "VideoLAN 出品的开源免费播放器，自带解码器，支持 MP4、MKV、RMVB、FLV、TS 等格式及字幕、倍速、截屏、录制与串流，无广告无捆绑。",
+  "description": "VideoLAN 出品的开源免费播放器，自带解码器，支持 MP4、MKV、RMVB、FLV、TS 等格式及外挂字幕、倍速、截屏、录制与网络串流，无广告无捆绑，覆盖 Windows、macOS、Linux 与移动端。适合播放来源复杂的课件与影音资料，也可作为轻量流媒体接收端；界面可换肤、扩展能力强，支持播放列表与音频滤镜。首次启动时可关闭网络元数据获取，减少联网请求。",
   "descriptionEn": "VLC from VideoLAN is a free, open-source player that supports almost every audio and video format (mp4, mkv, rmvb, flv, ts and more) with built-in codecs, no extra codec pack needed. It also supports subtitles, speed control, screenshots, recording, casting and network streams. It is ad-free and bundle-free, and handles lesson videos, listening materials and unusual formats with ease.",
   "descriptionTw": "VideoLAN 出品的開源免費播放器，自帶解碼器，支援 MP4、MKV、RMVB、FLV、TS 等格式及字幕、倍速、截圖、錄製與串流，無廣告無捆綁。",
   "version": "3.0.24",

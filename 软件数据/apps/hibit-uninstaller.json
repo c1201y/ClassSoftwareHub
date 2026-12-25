@@ -6,7 +6,7 @@
   "tagline": "免费卸载工具，支持批量卸载与残留清理",
   "taglineEn": "Free professional software uninstaller",
   "taglineTw": "免費解除安裝工具，支援批次解除安裝與殘留清理",
-  "description": "轻量免费的第三方卸载工具，支持强制卸载、卸载后残留扫描与批量卸载，还可管理浏览器扩展、右键菜单与开机启动项，适合清理顽固或捆绑软件。",
+  "description": "轻量免费的第三方卸载工具，支持强制卸载、卸载后残留扫描与批量卸载，还可管理浏览器扩展、右键菜单与开机启动项。适合清理顽固或捆绑软件，并提供系统还原点创建入口；批量操作前建议先确认列表，避免把系统组件一并移除，清理完成后按提示重启。",
   "descriptionEn": "HiBit Uninstaller is a lightweight, free, ad-free third-party uninstaller for Windows. Compared with the built-in Apps & features, it supports forced removal, leftover scanning, batch uninstalling, browser extension and context-menu management, and startup item cleanup. It is ideal for removing stubborn, bundled or broken programs — and unlike Geek Uninstaller, batch uninstalling is completely free.",
   "descriptionTw": "輕量免費的第三方解除安裝工具，支援強制解除安裝、解除安裝後殘留掃描與批次解除安裝，還可管理瀏覽器擴充套件、右鍵選單與開機啟動項，適合清理頑固或捆綁軟體。",
   "version": "4.0.10",

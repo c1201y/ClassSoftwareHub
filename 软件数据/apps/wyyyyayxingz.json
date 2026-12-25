@@ -8,7 +8,7 @@
   "tagline": "网易云音乐",
   "taglineEn": "A popular music streaming app",
   "taglineTw": "網易雲音樂",
-  "description": "常用的在线音乐平台，提供曲库检索、歌单与评论等听歌服务，需联网使用，适合课堂间隙与课余播放，可作为教室电脑的休闲音频入口。",
+  "description": "常用的在线音乐平台，提供曲库检索、歌单推荐、评论、歌词与音效等听歌服务，需联网使用，适合课堂间隙与课余播放，可作为教室电脑的休闲音频入口。支持本地音乐导入、歌单同步与桌面歌词，部分曲目受版权与会员权限限制；退出账号后私有歌单不可见，多人共用电脑时建议关闭自动登录，避免播放记录与推荐内容相互混杂。",
   "descriptionEn": "A music streaming app; no further introduction needed.",
   "descriptionTw": "常用的線上音樂平臺，提供曲庫檢索、歌單與評論等聽歌服務，需聯網使用，適合課堂間隙與課餘播放，可作為教室電腦的休閒音訊入口。",
   "system": "Windows XP+ / 其他 / macOS 10.15+ / 其他 / Linux（Ubuntu / Debian / Arch / Red Hat / SUSE / 其他） / Android 8+ / 其他 / iOS 12+ / 其他 / 网页版",

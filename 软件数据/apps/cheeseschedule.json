@@ -6,7 +6,7 @@
   "tagline": "教室大屏电子课表，含组件与随机抽选",
   "taglineEn": "Electronic timetable for classroom displays: multi-week rotation, widgets and random picking",
   "taglineTw": "教室大屏電子課表，含元件與隨機抽選",
-  "description": "支持多周轮换、临时换课与上下课语音提醒，附带时钟、倒计日等桌面组件及随机抽选；仅支持 Windows 10/11。",
+  "description": "面向教室大屏的电子课表工具，支持多周轮换、临时换课与上下课语音提醒，附带时钟、倒计日等桌面组件及随机抽选功能。课程与提醒设置一次配置即可长期生效，适合替代纸质课表张贴在讲台一侧；仅支持 Windows 10/11，换课操作可在课表界面直接完成。",
   "descriptionEn": "CheeseSchedule is a clean timetable app for classroom displays, built with Tauri + Vue. The installer is under 10 MB and memory use is about 150 MB, much lighter than similar tools. Beyond timetables (time and course editing, multi-week rotation, automatic daily switching, temporary swaps, time offsets), it bundles classroom utilities: voice reminders for class start and end, automatic always-on-top/bottom windows, desktop widgets for clock, countdowns, date progress and a word of the day, plus random picking with hotkeys, floating buttons, dynamic probability, no repeats and absence exclusion. It also supports CSES timetable import/export, editor password lock and USB-key unlock. Note: it requires Windows 10/11 and does not run on Windows 7.",
   "descriptionTw": "支援多周輪換、臨時換課與上下課語音提醒，附帶時鐘、倒計日等桌面元件及隨機抽選；僅支援 Windows 10/11。",
   "version": "v0.2.8",

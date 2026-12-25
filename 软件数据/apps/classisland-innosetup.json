@@ -6,7 +6,7 @@
   "tagline": "ClassIsland 的 InnoSetup 安装包",
   "taglineEn": "Inno Setup installer for ClassIsland",
   "taglineTw": "ClassIsland 的 InnoSetup 安裝包",
-  "description": "由 InnoSetup 打包的 ClassIsland 安装程序，提供可定制的班级大屏课表与信息展示，适合希望通过标准安装流程部署的教室电脑。",
+  "description": "由 InnoSetup 打包的 ClassIsland 安装程序，提供可定制的班级大屏课表与信息展示，包含课程倒计时、上下课提醒与自定义组件。适合希望通过标准安装流程部署、便于后续卸载与升级的教室电脑；与解压版共用同一份配置，安装前需确认未同时运行其他版本。",
   "descriptionEn": "An Inno Setup installer for ClassIsland. ClassIsland is a powerful, customizable, cross-platform timetable and information display tool for classroom multimedia screens, showing useful information at a glance.",
   "descriptionTw": "由 InnoSetup 打包的 ClassIsland 安裝程式，提供可定製的班級大屏課表與資訊展示，適合希望通過標準安裝流程部署的教室電腦。",
   "version": "2.1.0.1",

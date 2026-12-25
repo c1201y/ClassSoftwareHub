@@ -8,7 +8,7 @@
   "tagline": "MAXHUB 白板书写与协作",
   "taglineEn": "MAXHUB whiteboard: lightweight, easy-to-use enterprise whiteboard",
   "taglineTw": "MAXHUB 白板書寫與協作",
-  "description": "用于企业会议与课堂教学的书写批注工具，支持双指手势、智能图形识别、OCR、插入多媒体与内容保存分享，便于课后回顾板书。",
+  "description": "用于企业会议与课堂教学的书写批注工具，支持双指手势、智能图形识别、OCR、插入多媒体与内容保存分享，便于课后回顾板书。与 MAXHUB 一体机配套使用时可调用触控与手势能力；普通电脑也可安装，但部分硬件联动功能受设备限制，板书可导出图片留存。",
   "descriptionEn": "MAXHUB Whiteboard is used for writing and annotation in meetings and classrooms, multi-user collaboration, and saving or sharing content. It supports two-finger gestures, shape recognition, OCR and multimedia insertion, and is both lightweight and capable.",
   "descriptionTw": "用於企業會議與課堂教學的書寫批註工具，支援雙指手勢、智慧圖形識別、OCR、插入多媒體與內容儲存分享，便於課後回顧板書。",
   "version": "6.8.0.7815",

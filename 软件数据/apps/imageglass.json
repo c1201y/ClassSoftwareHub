@@ -6,7 +6,7 @@
   "tagline": "开源看图软件，支持 90 余种图片格式",
   "taglineEn": "Open-source image viewer with native support for 90+ formats, available for Windows / macOS / Linux",
   "taglineTw": "開源看圖軟體，支援 90 餘種圖片格式",
-  "description": "支持 WEBP、SVG、HEIC、AVIF、RAW 等格式，附带旋转、裁剪、取色与幻灯片浏览，适合查看各类课件图片；免费版已够用。",
+  "description": "开源免费的看图软件，支持 WEBP、SVG、HEIC、AVIF、RAW 等 90 余种图片格式，附带旋转、裁剪、取色、缩放与幻灯片浏览，适合查看各类课件图片与设计素材。支持深色界面、触控操作与扩展插件，启动快、占用低，免费版功能已足够日常使用；可作为系统看图程序的高级替代，右键菜单可按需集成，支持将图片设为壁纸与批量转换格式。",
   "descriptionEn": "ImageGlass is a free, open-source image viewer supporting more than 90 formats out of the box: JPEG, PNG, GIF and BMP, plus WEBP, SVG, HEIC (iPhone photos), AVIF, JXL and camera RAW, so almost any odd image format collected on classroom PCs can be viewed. It includes rotate, flip, crop, zoom, color picking and lossless compression, slideshow playback and EXIF details, and uses smart caching and Turbo mode for fast navigation. Windows can be borderless or full screen, and touch devices support gesture zoom. Note: the free Classic edition is GPLv3 and already capable; a paid Pro edition also exists.",
   "descriptionTw": "支援 WEBP、SVG、HEIC、AVIF、RAW 等格式，附帶旋轉、裁剪、取色與幻燈片瀏覽，適合檢視各類課件圖片；免費版已夠用。",
   "version": "10.0.6.906",

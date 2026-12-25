@@ -6,7 +6,7 @@
   "tagline": "简洁的 B 站音乐播放器",
   "taglineEn": "A simple, pleasant Bilibili music player",
   "taglineTw": "簡潔的 B 站音樂播放器",
-  "description": "用于播放 B 站音乐内容的桌面播放器，界面简约、占用轻，支持直接检索与收听，适合不想打开完整 B 站客户端时作为轻量听歌入口。",
+  "description": "用于播放 B 站音乐内容的桌面播放器，界面简约、占用轻，支持直接检索、歌单收藏与收听，适合不想打开完整 B 站客户端时作为轻量听歌入口。需联网使用，音源与账号权限依赖 B 站服务，可作为教学间隙的背景音乐工具；登录后可同步收藏内容，退出后不影响本机播放。",
   "descriptionEn": "A simple, pleasant Bilibili music player.",
   "descriptionTw": "用於播放 B 站音樂內容的桌面播放器，介面簡約、佔用輕，支援直接檢索與收聽，適合不想開啟完整 B 站客戶端時作為輕量聽歌入口。",
   "version": "v2.10.0",

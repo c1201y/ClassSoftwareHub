@@ -8,7 +8,7 @@
   "tagline": "微软官方应用商店，正版安装与统一更新",
   "taglineEn": "Microsoft's app store with one-click genuine apps",
   "taglineTw": "微軟官方應用商店，正版安裝與統一更新",
-  "description": "直达微软官方应用商店，软件经过审核、由商店统一推送更新，免于手动跟踪版本；不少常用工具提供正版免费版本，适合教室电脑集中装机。",
+  "description": "直达微软官方应用商店，应用经过审核、由商店统一推送更新，免于手动跟踪版本与核验安装包来源。不少常用工具、播放器与系统组件在此提供正版免费版本，适合教室电脑集中装机与后续维护；需登录微软账户，部分应用对系统版本和区域设置有要求，离线环境无法获取新应用。",
   "descriptionEn": "A direct link to Microsoft Store. Apps in the Store are reviewed by Microsoft and updated centrally, so you do not have to track versions yourself. Many popular free apps have genuine Store versions, which makes classroom deployment simpler.",
   "descriptionTw": "直達微軟官方應用商店，軟體經過稽核、由商店統一推送更新，免於手動跟蹤版本；不少常用工具提供正版免費版本，適合教室電腦集中裝機。",
   "notice": "本机若没有「应用商店」，上面的商店链接会打不开，或反过来让你「先去商店里下载商店」——变成死循环。联网状态下按 Win+R 输入 wsreset -i 回车，Windows 会自动把商店装回来（1–3 分钟，期间没有进度条）；若仍无效，用管理员身份打开 PowerShell 执行 winget install 9WZDNCRFJBMP。装好后回到本页点「下载」即可。",

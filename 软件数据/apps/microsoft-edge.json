@@ -6,7 +6,7 @@
   "tagline": "微软官方浏览器，附企业版 MSI 离线包",
   "taglineEn": "Microsoft's browser (enterprise MSI offline packages included)",
   "taglineTw": "微軟官方瀏覽器，附企業版 MSI 離線包",
-  "description": "与 Windows 深度集成，支持扩展、垂直标签页与朗读；提供固定指向最新版的 MSI 离线包，便于批量部署。",
+  "description": "与 Windows 深度集成的官方浏览器，支持扩展、垂直标签页、内置翻译、朗读、集锦与收藏夹同步，启动与网页兼容性表现稳定，内置跟踪防护与企业策略支持。此处提供固定指向最新版的 MSI 离线包，便于机房静默安装与批量部署；也支持通过策略集中配置首页、默认搜索引擎与扩展白名单，适合需要统一管理的教室电脑，登录账号后可在多台设备间同步数据。",
   "descriptionEn": "Microsoft Edge is a modern Chromium-based browser deeply integrated with Windows, supporting extensions, Collections, vertical tabs and Read Aloud, ready out of the box. Two installation paths are provided: enterprise MSI offline installers (x64 / x86) maintained at fixed Microsoft URLs that always point to the latest version, suitable for batch deployment or offline PCs; or Microsoft Store on machines with internet access.",
   "descriptionTw": "與 Windows 深度整合，支援擴充套件、垂直標籤頁與朗讀；提供固定指向最新版的 MSI 離線包，便於批次部署。",
   "version": "跟随官网",

@@ -6,7 +6,7 @@
   "tagline": "开源免费的高压缩率解压软件",
   "taglineEn": "Open-source archiver with high compression and no ads",
   "taglineTw": "開源免費的高壓縮率解壓軟體",
-  "description": "支持 7z、ZIP、RAR、ISO 等常见格式的压缩与解压，压缩率高、速度快，轻量纯净、无广告无捆绑，适合日常打包课件与解压安装包。",
+  "description": "开源免费的压缩与解压软件，支持 7z、ZIP、RAR、TAR、ISO 等常见格式，其中 7z 格式压缩率高，适合打包体积较大的课件与教学素材。提供分卷压缩、AES-256 加密、压缩包完整性测试、损坏修复与命令行调用能力，轻量纯净、无广告无捆绑，可复制到 U 盘便携使用，也是不少解压场景的默认选择。右键菜单可按需集成，批量解压时建议先测试压缩包完整性。",
   "descriptionEn": "7-Zip is a free, open-source file compression and extraction tool with high compression ratios and fast extraction. It supports 7z, ZIP, RAR, ISO and many other formats, and is lightweight, ad-free and bundle-free — a must-have for classroom PCs.",
   "descriptionTw": "支援 7z、ZIP、RAR、ISO 等常見格式的壓縮與解壓，壓縮率高、速度快，輕量純淨、無廣告無捆綁，適合日常打包課件與解壓安裝包。",
   "version": "26.06",

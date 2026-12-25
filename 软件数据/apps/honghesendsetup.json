@@ -8,7 +8,7 @@
   "tagline": "鸿合设备无线投屏发送端",
   "taglineEn": "Screen-sharing sender for HiteVision devices",
   "taglineTw": "鴻合裝置無線投屏傳送端",
-  "description": "鸿合无线投屏方案的发送端，安装在手机、平板或笔记本上，可将画面无线投射到教学大屏，支持反向控制与文件共享，适用于会议与课堂展示。",
+  "description": "鸿合无线投屏方案的发送端，安装在手机、平板或笔记本上，可将画面与声音无线投射到教学大屏，支持反向控制与文件共享。适用于会议与课堂展示，需与同一网络内的接收端配合；投屏前确认设备处于同一网段，多设备同时投屏时按提示切换主讲画面。",
   "descriptionEn": "The sender component of HiteVision's screen-sharing software, a cross-platform wireless casting solution for education, meetings and collaborative presentations. Phones, tablets and laptops can cast to an Android display (all-in-one panel), with reverse control, file sharing and multi-user collaboration.",
   "descriptionTw": "鴻合無線投屏方案的傳送端，安裝在手機、平板或筆記本上，可將畫面無線投射到教學大屏，支援反向控制與檔案共享，適用於會議與課堂展示。",
   "version": "3.1.6",

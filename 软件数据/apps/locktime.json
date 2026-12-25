@@ -6,7 +6,7 @@
   "tagline": "时钟锁屏屏保",
   "taglineEn": "Clock screensaver with light/dark themes, mica/acrylic backgrounds and Fluent UI",
   "taglineTw": "時鐘鎖屏屏保",
-  "description": "带有深浅色主题与云母、亚克力背景的时钟锁屏，可作屏幕保护程序，也可在自习时作为教学白板时钟使用，界面简洁不干扰显示。",
+  "description": "带有深浅色主题与云母、亚克力背景的时钟锁屏，可作屏幕保护程序，也可在自习时作为教学白板时钟使用，界面简洁不干扰显示。支持自定义时间与日期格式，适合固定挂在教室大屏上长期显示；锁屏状态下需通过快捷键或点击恢复桌面。",
   "descriptionEn": "A clock screensaver with light/dark themes, mica/acrylic backgrounds and a Fluent UI 2 interface. Use it as a screensaver or on a teaching whiteboard during self-study.",
   "descriptionTw": "帶有深淺色主題與雲母、亞克力背景的時鐘鎖屏，可作螢幕保護程式，也可在自習時作為教學白板時鐘使用，介面簡潔不幹擾顯示。",
   "version": "2.0.2.25013",

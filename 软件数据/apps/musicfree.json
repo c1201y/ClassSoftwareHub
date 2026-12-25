@@ -8,7 +8,7 @@
   "tagline": "插件化无广告音乐播放器",
   "taglineEn": "Plugin-based, customizable, ad-free free music player",
   "taglineTw": "外掛化無廣告音樂播放器",
-  "description": "插件化、可定制且无广告的免费音乐播放器，需自行导入音源后使用，可按需增减音源插件，适合集中管理不同来源的曲目。",
+  "description": "插件化、可定制且无广告的免费音乐播放器，需自行导入音源后使用，可按需增减音源插件，适合集中管理不同来源的曲目。界面简洁，支持歌单与本地播放；插件与音源由第三方维护，导入前需确认来源可靠，单一音源失效时可单独停用而不影响其余内容。",
   "descriptionEn": "A plugin-based, customizable, ad-free free music player. Audio sources must be imported.",
   "descriptionTw": "外掛化、可定製且無廣告的免費音樂播放器，需自行匯入音源後使用，可按需增減音源外掛，適合集中管理不同來源的曲目。",
   "version": "v0.6.2",

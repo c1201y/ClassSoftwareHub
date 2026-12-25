@@ -6,7 +6,7 @@
   "tagline": "轻量级课表与倒计时组件",
   "taglineEn": "Cross-platform Qt6 timetable and countdown widget",
   "taglineTw": "輕量級課表與倒計時元件",
-  "description": "轻量级课表与倒计时显示软件，占用资源低、配置简单，适合在配置较弱的教室电脑上常驻使用，避免与课表工具同时运行造成卡顿。",
+  "description": "轻量级课表与倒计时显示软件，占用资源低、配置简单，适合在配置较弱的教室电脑上常驻展示当前课程与考试倒计时。界面克制，不附带复杂组件，可避免与功能较全的课表工具同时运行造成卡顿；课程信息在本机维护，适合只需要基础展示的场景。",
   "descriptionEn": "A lightweight, easy-to-use timetable display app with low resource use and simple configuration. It is a good fit for whiteboards where resource usage spikes when running ClassIsland.",
   "descriptionTw": "輕量級課表與倒計時顯示軟體，佔用資源低、配置簡單，適合在配置較弱的教室電腦上常駐使用，避免與課表工具同時執行造成卡頓。",
   "version": "17ac32f",

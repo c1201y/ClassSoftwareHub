@@ -6,7 +6,7 @@
   "tagline": "开源应用商店，聚合 GitHub 等平台发布",
   "taglineZh": "免费开源的开发者发布应用商店（GitHub / Codeberg / Forgejo）",
   "taglineTw": "免費開源的開發者釋出應用商店（GitHub / Codeberg / Forgejo）",
-  "description": "免费开源的应用商店，汇集 GitHub、Codeberg 与 Forgejo 上的开发者发布，支持浏览、发现与一键安装，原名 GitHub Store。",
+  "description": "免费开源的应用商店，汇集 GitHub、Codeberg 与 Forgejo 上的开发者发布，支持浏览、搜索、版本对比与一键安装，原名 GitHub Store。适合集中发现和更新开源小工具；收录内容由社区维护，安装第三方发布包前仍需核对项目来源与更新状态，谨慎授权管理员权限。",
   "descriptionZh": "一个免费开源的开发者发布应用商店：在 GitHub、Codeberg 与 Forgejo 上浏览、发现并一键安装应用。原名 GitHub Store。",
   "descriptionTw": "一個免費開源的開發者釋出應用商店：在 GitHub、Codeberg 與 Forgejo 上瀏覽、發現並一鍵安裝應用。原名 GitHub Store。",
   "version": "v1.9.4",

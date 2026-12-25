@@ -6,7 +6,7 @@
   "tagline": "将视频或网页设为动态壁纸",
   "taglineEn": "Set a video or web page as your Windows desktop wallpaper",
   "taglineTw": "將影片或網頁設為動態桌布",
-  "description": "支持视频、本地网页与网址作为桌面背景，可指定显示器、开机自动播放，并在全屏应用运行时自动暂停；需 .NET Framework 4.7.2。",
+  "description": "支持视频、本地网页与网址作为桌面背景，可指定显示器、开机自动播放，并在全屏应用运行时自动暂停，减少资源占用。适合在大屏上展示动态宣传页或教学页面；需要 .NET Framework 4.7.2 运行环境，播放高分辨率视频时建议控制帧率，避免影响课件放映流畅度。",
   "descriptionEn": "DreamScene2 turns a video, URL or local HTML file into an animated Windows desktop. It can start playback at boot, target a specific monitor, pause when a fullscreen app is running (to avoid stealing performance) and play a specified file from the command line. It is tiny, but requires .NET Framework 4.7.2 (an online installer is included).",
   "descriptionTw": "支援影片、本地網頁與網址作為桌面背景，可指定顯示器、開機自動播放，並在全屏應用執行時自動暫停；需 .NET Framework 4.7.2。",
   "version": "v1.7",

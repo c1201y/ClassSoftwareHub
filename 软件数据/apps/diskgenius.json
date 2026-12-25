@@ -6,7 +6,7 @@
   "tagline": "磁盘分区管理与数据恢复",
   "taglineEn": "Partition management, data recovery and bad-sector testing",
   "taglineTw": "磁碟分割槽管理與資料恢復",
-  "description": "提供磁盘分区管理、数据恢复、坏道检测与系统迁移等功能，免费版已可满足常规维护需求，解压即用，适合电教人员处理硬盘问题。",
+  "description": "提供磁盘分区管理、格式化、数据恢复、坏道检测、分区表备份与系统迁移等功能，免费版已可满足常规维护需求，解压即用。适合电教人员处理硬盘分区调整、误删文件恢复与系统搬迁，支持从损坏分区中按文件类型扫描恢复；涉及分区表和分区删除的操作会直接影响数据，执行前应确认备份，并仔细核对目标磁盘编号与容量，恢复文件时避免写回原盘。",
   "descriptionEn": "DiskGenius is a powerful disk partition manager supporting partition management, data recovery, bad-sector testing and system migration. The free edition is enough for routine maintenance, and it runs after extraction — a practical tool for classroom PC maintenance.",
   "descriptionTw": "提供磁碟分割槽管理、資料恢復、壞道檢測與系統遷移等功能，免費版已可滿足常規維護需求，解壓即用，適合電教人員處理硬碟問題。",
   "version": "6.2.0",

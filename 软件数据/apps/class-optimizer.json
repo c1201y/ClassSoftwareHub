@@ -8,7 +8,7 @@
   "tagline": "希沃课堂评价与纪律管理工具",
   "taglineEn": "Seewo's classroom management and evaluation tool",
   "taglineTw": "希沃課堂評價與紀律管理工具",
-  "description": "希沃生态中的课堂管理工具，通过加减分、随机点名、小组评比等方式记录课堂表现，支持多维度评价，便于活跃课堂氛围与维护课堂纪律。",
+  "description": "希沃生态中的课堂评价与纪律管理工具，通过加减分、随机点名、小组评比等方式记录课堂表现，支持多维度评价与数据汇总。便于活跃课堂氛围与维护课堂纪律，可与希沃白板等教学软件配合使用；需按班级建立学生名单，评价记录可导出用于课后复盘与学期汇总。",
   "descriptionEn": "Seewo Class Optimizer is a classroom management tool in the Seewo ecosystem. Teachers use points, random roll call and group competitions to evaluate students in multiple dimensions, keeping the class engaged and helping manage discipline.",
   "descriptionTw": "希沃生態中的課堂管理工具，通過加減分、隨機點名、小組評比等方式記錄課堂表現，支援多維度評價，便於活躍課堂氛圍與維護課堂紀律。",
   "version": "2.1.0.3825",

@@ -8,7 +8,7 @@
   "tagline": "轻量无弹窗的安全防护软件",
   "taglineEn": "Lightweight, ad-free security suite — a top choice for classroom displays",
   "taglineTw": "輕量無彈窗的安全防護軟體",
-  "description": "集成反病毒、主动防御与防火墙三大模块，资源占用低、无广告弹窗，可拦截流氓软件与推广弹窗，适合教室大屏长期开启。",
+  "description": "集成反病毒、主动防御与防火墙三大模块，资源占用低、无广告弹窗，可拦截流氓软件、捆绑安装与推广弹窗，适合教室大屏长期开启。提供病毒查杀、实时监控、漏洞修复、启动项管理、弹窗拦截与自定义防护规则，界面清爽，不影响课堂讲解；查杀与防护规则可按机房需要集中调整，是旧电脑与教学一体机常用的轻量防护选择。全盘扫描建议在非授课时段执行，避免占用磁盘资源。",
   "descriptionEn": "Huorong Security combines antivirus, proactive defense and a firewall in one low-resource suite with no ad pop-ups. It also blocks bundled junkware and promotional pop-ups, keeping classroom PCs quiet and manageable.",
   "descriptionTw": "整合反病毒、主動防禦與防火牆三大模組，資源佔用低、無廣告彈窗，可攔截流氓軟體與推廣彈窗，適合教室大屏長期開啟。",
   "version": "6.0.13.4",

@@ -8,7 +8,7 @@
   "tagline": "Android 多功能刷机工具",
   "taglineEn": "Multi-purpose Android flashing toolbox",
   "taglineTw": "Android 多功能刷機工具",
-  "description": "面向 Android 设备开发与维护的多功能刷机工具，提供刷机、解锁与相关调试入口，适合具备安卓设备操作经验的人员使用。",
+  "description": "面向 Android 设备开发与维护的多功能刷机工具，提供刷机、解锁与相关调试入口，适合具备安卓设备操作经验的人员使用。涉及设备底层操作，执行前需核对机型与固件匹配关系，并提前备份数据；操作不当可能导致设备无法正常开机，课堂环境不建议随意尝试。",
   "descriptionEn": "Violet Toolbox is a multi-purpose Android flashing tool for Android development.",
   "descriptionTw": "面向 Android 裝置開發與維護的多功能刷機工具，提供刷機、解鎖與相關除錯入口，適合具備安卓裝置操作經驗的人員使用。",
   "version": "v3.7.0",

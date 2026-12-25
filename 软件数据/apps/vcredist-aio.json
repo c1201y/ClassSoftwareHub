@@ -9,7 +9,7 @@
   "tagline": "一键补全 VC++ 运行库",
   "taglineEn": "Fixes missing VC++ runtimes in one click",
   "taglineTw": "一鍵補全 VC++ 執行庫",
-  "description": "收录 2005 至 2022 全系列 Visual C++ 运行库，自动检测安装与修复，解决缺少 msvcp140.dll 等报错。",
+  "description": "收录 2005 至 2022 全系列 Visual C++ 运行库，自动检测安装与修复，解决程序启动时提示缺少 msvcp140.dll、msvcr120.dll 等报错。适合机房批量补齐运行库，减少逐个版本安装的麻烦；安装需管理员权限，完成后按提示重启，再重新打开报错的教学软件。",
   "descriptionEn": "Errors such as “msvcp140.dll is missing” or “0xc000007b” are usually caused by missing Visual C++ runtimes. This collection (VisualCppRedist AIO, maintained by abbodi1406 on GitHub) includes the full 2005–2022 Microsoft Visual C++ Redistributable series and automatically detects, installs or repairs them. Just run it and follow the prompts.",
   "descriptionTw": "收錄 2005 至 2022 全系列 Visual C++ 執行庫，自動檢測安裝與修復，解決缺少 msvcp140.dll 等報錯。",
   "version": "0.107.0",

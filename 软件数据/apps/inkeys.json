@@ -8,7 +8,7 @@
   "tagline": "屏幕批注与手写画笔工具",
   "taglineEn": "Smooth on-screen annotation tool",
   "taglineTw": "螢幕批註與手寫畫筆工具",
-  "description": "适用于 Windows 的屏幕批注工具，提供高性能手写画笔与多种批注功能，适配触控屏与普通电脑，上课时可直接在课件上圈画讲解。",
+  "description": "适用于 Windows 的屏幕批注工具，提供高性能手写画笔与多种批注功能，适配触控屏与普通电脑，上课时可直接在课件上圈画讲解。支持切换画笔颜色、粗细与橡皮擦，笔迹可一键清除；搭配投影或教学一体机使用，适合需要频繁板书的场景，对触控笔压感的支持取决于设备驱动。",
   "descriptionEn": "Inkeys is a Windows screen annotation tool with a high-performance, smooth pen, rich features and thoughtful details for touchscreens and ordinary PCs. It is handy for circling and explaining content during lessons, and is another strong annotation option alongside Seewo Classroom Assistant and Luminalium.",
   "descriptionTw": "適用於 Windows 的螢幕批註工具，提供高效能手寫畫筆與多種批註功能，適配觸控屏與普通電腦，上課時可直接在課件上圈畫講解。",
   "version": "20261109a",
