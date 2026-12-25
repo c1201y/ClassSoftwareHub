@@ -42,7 +42,7 @@ jobs:
         # 失败只告警不挡构建，下次巡检自动重试；网页端始终有首字兜底。
         run: node scripts/auto-icons.mjs
 
-      - name: 自动中英互译与繁中派生（DeepSeek + OpenCC）
+      - name: 自动三语互译（中/英/繁：DeepSeek + OpenCC）
         # 只补缺失的中文/英文字段，已有人工翻译不覆盖；同时用 OpenCC s2twp 生成/刷新繁中派生字段（*Tw），
         # 前端繁中界面优先读 *Tw。没有 Key / 限流 / 超时 / 返回非法 JSON 时回退不写翻译，
         # 并把调用明细与失败项写进 docs/software-ops-status.json，供观测台展示与下次巡检重试。
@@ -67,7 +67,7 @@ jobs:
             echo "软件数据与上传运行状态无需变更"
             exit 0
           fi
-          git commit -m "chore(data): 自动同步图标、中英互译、繁中派生与运行状态 [skip ci]"
+          git commit -m "chore(data): 自动同步图标、三语互译与运行状态 [skip ci]"
           # 并发推送失败时 rebase 重试：仅自动生成的 JSON 允许冲突（以本次生成结果为准）
           pushed=0
           for i in 1 2 3 4 5 6; do

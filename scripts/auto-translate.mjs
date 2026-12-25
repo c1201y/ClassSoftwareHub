@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 自动中英互译（DeepSeek，OpenAI 兼容的 /chat/completions）。
+ * 自动三语互译（简体 / 英文：DeepSeek；繁中：OpenCC s2twp 派生）。
  *
  * 目标：新软件入库 / 体检更新 / 人工修改数据后，自动把缺失的中文或英文字段补齐：
  *   · 中文原文缺 En 字段 → 翻成英文写入 *En
@@ -775,11 +775,11 @@ async function main() {
     status = stats.updatedFields > 0 || stats.sameFields > 0 ? 'partial' : (stats.neededFields > 0 ? 'failed' : 'ok')
     reason = stats.updatedFields > 0 ? '部分字段调用或校验失败，已回退保留原字段' : 'API 调用或校验失败，已回退未修改数据'
   } else if (stats.neededFields === 0) {
-    reason = '全部软件双语言文字段已齐全，无需调用 API'
+    reason = '全部软件三语字段已齐全（简体/英文/繁中），无需调用 API'
   } else if (stats.updatedFields === 0 && stats.sameFields > 0) {
     reason = '模型判断源文无需翻译（品牌名/技术标识等），未产生新字段'
   } else {
-    reason = '中英互译已自动完成'
+    reason = '三语处理已自动完成（中英互译 + 繁中派生）'
   }
 
   const finishedAt = new Date()
@@ -873,7 +873,7 @@ async function main() {
       line(`[plan] target=${b.target} apps=${new Set(b.items.map((x) => x.appId)).size} fields=${b.items.length}: ${[...new Set(b.items.map((x) => x.appId))].join(', ')}`)
     }
   }
-  summary(`### 自动中英互译（DeepSeek）\n\n- 状态：${status}${run.reason ? `（${run.reason}）` : ''}\n- 模型：\`${MODEL}\` · Key：${API_KEY ? '已配置' : '未配置'}\n- 扫描软件：${stats.scannedApps} · 需翻译：${stats.neededApps} 个软件 / ${stats.neededFields} 字段\n- 已写入：${stats.updatedApps} 个软件 / ${stats.updatedFields} 字段 · 无需变更：${stats.sameFields} · 跳过：${stats.skippedFields} · 失败：${stats.failedFields}\n- 繁中派生字段（*Tw，OpenCC s2twp）：${twChangedIds.size} 个软件 · 更新 ${stats.twUpdatedFields} 字段 · 清理 ${stats.twRemovedFields} 字段\n- API 请求：${stats.api.requests} 次（成功 ${stats.api.succeeded}，失败 ${stats.api.failures}，截断 ${stats.api.truncations}，重试 ${stats.api.retries}，拆批 ${stats.splitBatches}，tokens ${stats.api.totalTokens}）\n- 剩余待补全：${pendingApps} 个软件 / ${pendingFields} 字段\n\n| 软件 | 结果 | 更新字段 | 备注 |\n| --- | --- | --- | --- |\n${(items.length ? items : [{ app: '-', status: '无需变更', updated: [], error: '' }]).slice(0, 60).map((it) => `| ${it.app} | ${it.status} | ${(it.updated || []).join(', ') || '-'} | ${String(it.error || '').replace(/\|/g, '/').slice(0, 120) || '-'} |`).join('\n')}`)
+  summary(`### 自动三语互译（中/英/繁：DeepSeek + OpenCC）\n\n- 状态：${status}${run.reason ? `（${run.reason}）` : ''}\n- 模型：\`${MODEL}\` · Key：${API_KEY ? '已配置' : '未配置'}\n- 扫描软件：${stats.scannedApps} · 需翻译：${stats.neededApps} 个软件 / ${stats.neededFields} 字段\n- 已写入：${stats.updatedApps} 个软件 / ${stats.updatedFields} 字段 · 无需变更：${stats.sameFields} · 跳过：${stats.skippedFields} · 失败：${stats.failedFields}\n- 繁中派生字段（*Tw，OpenCC s2twp）：${twChangedIds.size} 个软件 · 更新 ${stats.twUpdatedFields} 字段 · 清理 ${stats.twRemovedFields} 字段\n- API 请求：${stats.api.requests} 次（成功 ${stats.api.succeeded}，失败 ${stats.api.failures}，截断 ${stats.api.truncations}，重试 ${stats.api.retries}，拆批 ${stats.splitBatches}，tokens ${stats.api.totalTokens}）\n- 剩余待补全：${pendingApps} 个软件 / ${pendingFields} 字段\n\n| 软件 | 结果 | 更新字段 | 备注 |\n| --- | --- | --- | --- |\n${(items.length ? items : [{ app: '-', status: '无需变更', updated: [], error: '' }]).slice(0, 60).map((it) => `| ${it.app} | ${it.status} | ${(it.updated || []).join(', ') || '-'} | ${String(it.error || '').replace(/\|/g, '/').slice(0, 120) || '-'} |`).join('\n')}`)
 }
 
 main().catch((e) => {
