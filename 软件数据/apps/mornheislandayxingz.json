@@ -1,12 +1,15 @@
 {
   "id": "mornheislandayxingz",
   "name": "MornheIsland莫宁岛",
+  "nameEn": "MornheIsland",
   "nameTw": "MornheIsland莫寧島",
   "icon": "https://avatars.githubusercontent.com/u/107523807?v=4",
   "category": "classroom",
   "tagline": "莫宁岛 · ClassIsland 集控服务，SaaS化，一班一策/一机一策",
+  "taglineEn": "MornheIsland · ClassIsland centralized control service, SaaS-based, one policy per class / one policy per machine",
   "taglineTw": "莫寧島 · ClassIsland 集控服務，SaaS化，一班一策/一機一策",
   "description": "莫宁岛 · ClassIsland 集控服务，SaaS化，一班一策/一机一策",
+  "descriptionEn": "MornheIsland · ClassIsland centralized control service, SaaS-based, one policy per class / one policy per machine",
   "descriptionTw": "莫寧島 · ClassIsland 集控服務，SaaS化，一班一策/一機一策",
   "version": "board-v0.0.1",
   "size": "",
@@ -16,6 +19,7 @@
   "downloads": [
     {
       "platform": "Windows x64 安装版",
+      "platformEn": "Windows x64 Installer",
       "platformTw": "Windows x64 安裝版",
       "note": "MornheIsland-Board_0.0.1_x64-setup.exe",
       "size": "3.3 MB",
@@ -24,12 +28,14 @@
     },
     {
       "platform": "控制台",
+      "platformEn": "Console",
       "platformTw": "控制臺",
       "url": "https://mornheisland.heycrab.xyz"
     }
   ],
   "sort": 0,
   "notice": "注意下载的这个时班级看板！不是集控控制台当前收录的是官方预发布版本 board-v0.0.1（Beta / Alpha），可能不够稳定；建议到 GitHub Releases 下载最新正式版。",
+  "noticeEn": "Note: What you are downloading is the class board! It is not the centralized control console. Currently listed is the official pre-release version board-v0.0.1 (Beta / Alpha), which may not be stable enough; it is recommended to download the latest stable version from GitHub Releases.",
   "noticeTw": "注意下載的這個時班級看板！不是集控控制臺當前收錄的是官方預釋出版本 board-v0.0.1（Beta / Alpha），可能不夠穩定；建議到 GitHub Releases 下載最新正式版。",
   "platforms": [
     "windows"
