@@ -25,8 +25,8 @@
   ],
   "nameEn": "NexaDesk",
   "taglineEn": "A free and open-source remote control tool",
-  "taglineTw": "一款免費且開源的遠端控制軟體",
+  "taglineTw": "免費開源遠端控制，支援高幀率",
   "descriptionEn": "A free and open-source remote control tool whose highlights include up to 4K 120 Hz, and support for LAN, Tailscale, NAT traversal and self-hosted relay servers. The host can be reached by entering its IP in a browser.\nNote: not suitable for users unfamiliar with networking and public-internet connections. For LAN access, make sure all devices are on the same LAN.",
-  "descriptionTw": "這是一款免費且開源的遠端控制軟體，其核心優勢是最高支援4k120Hz，支援區域網、Tailscale、內網穿透和自建中轉伺服器連結，\n主持瀏覽器輸入ip連結\n注意: 不適合對網路和外網連線不熟悉的新手使用，區域網訪問時請保證聯機裝置都處在同一區域網",
+  "descriptionTw": "最高支援 4K 120Hz，支援區域網、內網穿透與自建中轉，可通過瀏覽器訪問；需具備基礎網路配置條件。",
   "systemEn": "Windows 10+"
 }

@@ -5,10 +5,10 @@
   "category": "classroom",
   "tagline": "为桌面应用补回触屏滑动",
   "taglineEn": "Restores finger scrolling in Windows desktop apps that do not support touch",
-  "taglineTw": "讓不適配觸屏滾動的 Windows 桌面應用重新支援手指滑動。",
+  "taglineTw": "為桌面應用補回觸屏滑動",
   "description": "让未适配触屏滚动的 Windows 程序支持手指滑动；单文件运行，无需安装，支持 Windows 10/11。",
   "descriptionEn": "TouchGlide restores finger scrolling in Windows desktop apps that do not support touch. Single EXE, no installation, no runtime dependencies, Windows 10/11.",
-  "descriptionTw": "TouchGlide\n讓不適配觸屏滾動的 Windows 桌面應用重新支援手指滑動。單個 EXE · 無安裝 · 無執行時依賴 · Windows 10 / 11",
+  "descriptionTw": "讓未適配觸屏滾動的 Windows 程式支援手指滑動；單檔案執行，無需安裝，支援 Windows 10/11。",
   "version": "v0.1.0",
   "system": "Windows",
   "platforms": [

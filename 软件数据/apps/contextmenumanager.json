@@ -27,8 +27,8 @@
   ],
   "nameEn": "ContextMenuManager",
   "taglineEn": "🖱️ A Windows context menu manager",
-  "taglineTw": "🖱️ 一個管理 Windows 右鍵上下文選單的程式",
+  "taglineTw": "Windows 右鍵選單管理工具",
   "descriptionEn": "🖱️ A pure Windows context menu manager supporting Windows 7 ~ 11.",
-  "descriptionTw": "🖱️ 一個純粹的 Windows 右鍵選單管理器，支援 Windows 7 ~ 11",
+  "descriptionTw": "管理檔案與資料夾的右鍵選單項，支援清理多餘條目，相容 Windows 7 至 11。",
   "systemEn": "Windows 7 ~ 11"
 }

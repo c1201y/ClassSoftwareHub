@@ -5,10 +5,10 @@
   "category": "system",
   "tagline": "硬盘健康状态与参数查看",
   "taglineEn": "Shows the health status of HDDs and SSDs",
-  "taglineTw": "顯示機械硬碟/固態硬碟的健康狀態",
+  "taglineTw": "硬碟健康狀態與參數檢視",
   "description": "读取机械硬盘与固态硬盘的健康状态、温度及详细参数，用于日常排查磁盘异常。",
   "descriptionEn": "Displays the health status and detailed information of hard drives and SSDs.",
-  "descriptionTw": "顯示硬碟/固態硬碟的健康狀態，提供多種詳細資訊",
+  "descriptionTw": "讀取機械硬碟與固態硬碟的健康狀態、溫度及詳細參數，用於日常排查磁碟異常。",
   "system": "Windows 10+",
   "platforms": [
     "windows"

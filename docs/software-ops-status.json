@@ -1,14 +1,14 @@
 {
   "version": 1,
   "iconSync": {
-    "runId": "51686355148",
+    "runId": "51703218335",
     "workflow": "部署站点（GitHub Pages）",
-    "trigger": "schedule",
-    "sha": "3a40297",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51686355148",
-    "startedAt": "2026-12-24T23:28:23.478Z",
-    "finishedAt": "2026-12-24T23:28:25.333Z",
-    "durationMs": 1855,
+    "trigger": "push",
+    "sha": "9a421e5",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51703218335",
+    "startedAt": "2026-12-25T01:39:06.857Z",
+    "finishedAt": "2026-12-25T01:39:08.815Z",
+    "durationMs": 1958,
     "ok": false,
     "scanned": 155,
     "changed": 0,
@@ -24,16 +24,16 @@
     ],
     "items": []
   },
-  "updatedAt": "2026-12-24T23:28:25.669Z",
+  "updatedAt": "2026-12-25T01:39:09.028Z",
   "translate": {
-    "runId": "51686355148",
+    "runId": "51703218335",
     "workflow": "部署站点（GitHub Pages）",
-    "trigger": "schedule",
-    "sha": "3a40297",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51686355148",
-    "startedAt": "2026-12-24T23:28:25.625Z",
-    "finishedAt": "2026-12-24T23:28:25.667Z",
-    "durationMs": 43,
+    "trigger": "push",
+    "sha": "9a421e5",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51703218335",
+    "startedAt": "2026-12-25T01:39:08.865Z",
+    "finishedAt": "2026-12-25T01:39:09.028Z",
+    "durationMs": 163,
     "status": "ok",
     "ok": true,
     "reason": "全部软件双语言文字段已齐全，无需调用 API",
@@ -56,20 +56,1859 @@
     "scannedApps": 155,
     "neededApps": 0,
     "neededFields": 0,
-    "updatedApps": 0,
+    "updatedApps": 151,
     "updatedFields": 0,
     "sameFields": 0,
     "skippedFields": 0,
     "failedFields": 0,
-    "twUpdatedApps": 0,
-    "twUpdatedFields": 0,
-    "twRemovedFields": 0,
+    "twUpdatedApps": 151,
+    "twUpdatedFields": 296,
+    "twRemovedFields": 4,
     "pendingApps": 0,
     "pendingFields": 0,
     "pendingSample": [],
-    "items": [],
+    "items": [
+      {
+        "app": "360-jijiuxiang",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "360-safe-guard-speed",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "360-speed-browser",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "7-zip",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "9wzdncrfjbmp",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "asklink",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "azusa-player-mobile",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bandizip-6-29",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bbplayer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bili23-downloader",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bilibilidownloader",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "bongocat",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "centbrowser",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "cheeseschedule",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "chrome",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "chromium-for-windows-7-rework",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "class-optimizer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "class-tools",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classisland-17",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classisland-innosetup",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classisland",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classtools",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classtopland",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "classwidgets2",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "contextmenumanager",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "countboard",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "countdowncontrol",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "crystaldiskinfo",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "dingtalk",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "directx-repair",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "diskgenius",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "dism-gui",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "download",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "dreamscene2",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "driver-ceo",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "dsh-desktop",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "easiauto",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "easy-pdf",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "everything",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "fastgithub",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "filetypesman",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "firefox",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "fluentview",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "geek-uninstaller",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "geogebra",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "gomplayer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "gopeed",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "heysafex",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "hibit-uninstaller",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "hikayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "honghesendsetup",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "honghetoupingjieshouduan",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "huorong-security",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "icc-ce",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "idm",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "imageglass",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "inkeys",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "iobitunlockerayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "klite",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "light-c",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lingyun-class-widgets-2",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lingyun-class-widgets",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lively",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "localsend",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "locktime",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "luminalium",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lx-ikun-music-sources",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lx-music-desktop",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "lx-music-mobile",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "maxhub-whiteboard",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "memreduct",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "mica",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "microsoft-edge",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "microsoft-net-packages-aio-v13-05-25",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "msime-windows",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "mt",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "musicfree",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "mycomputermanager",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "nanazip",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "nexadesk-free-end",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "nexbox",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "notepad-plus-plus",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "officetoolplus",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "peazip",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "pixlens",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "potplayer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "powertoys",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "ppt-touch-assist",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "pulse",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "pyas",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "python",
+        "status": "updated",
+        "updated": [
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "qq-music",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "qq",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "rammap",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "rustdesk",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "screenbox",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seal",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "secrandom",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "secscore",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seevvo-auto-login",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seewo-assistant",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seewo-custom-start",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "seewoxzqayxibgz",
+        "status": "updated",
+        "updated": [
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "shiguangschedule",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "shiroha-quiz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "snipaste",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "spacesniffer",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "starpie",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "sumatra-pdf",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "supermium",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "sxsrfayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "temurin17-binaries",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "tencent-meeting",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "timecontrol",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "todesk",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "toolsgcp",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "touchglide",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "translucenttbayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "tubatoolbox",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "usefulcontrol",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "uu-remote",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "vcredist-aio",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "vcredist",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "viewpdf",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "violet-toolbox",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "virus-detector",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "vlc",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "watttoolkit",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wechat-input",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wechat",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wiliwili",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "win11-easysetup",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "winlauncher",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "winmemorycleaner",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "winrar",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wintips",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wisediskceaner-woij",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wps-edu-exam-edition",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wps",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wps2019ayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wxxpayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "wyyyyayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xiwopinke",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xpddvc6xtqqkmm",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xpfp7f8rl7mb1w",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xrkayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xwbb5",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xwgjayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "xwspztayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "yjxzsayxingz",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      },
+      {
+        "app": "yunx",
+        "status": "updated",
+        "updated": [
+          "taglineTw",
+          "descriptionTw"
+        ],
+        "skipped": [],
+        "failed": [],
+        "nochange": [],
+        "error": ""
+      }
+    ],
     "dryRun": false,
     "history": [
+      {
+        "runId": "51703218335",
+        "workflow": "部署站点（GitHub Pages）",
+        "trigger": "push",
+        "sha": "9a421e5",
+        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51703218335",
+        "startedAt": "2026-12-25T01:39:08.865Z",
+        "finishedAt": "2026-12-25T01:39:09.028Z",
+        "durationMs": 163,
+        "status": "ok",
+        "ok": true,
+        "reason": "全部软件双语言文字段已齐全，无需调用 API",
+        "scannedApps": 155,
+        "neededApps": 0,
+        "neededFields": 0,
+        "updatedApps": 151,
+        "updatedFields": 0,
+        "failedFields": 0,
+        "skippedFields": 0,
+        "twUpdatedFields": 296,
+        "twRemovedFields": 4,
+        "pendingApps": 0,
+        "pendingFields": 0,
+        "apiRequests": 0,
+        "apiFailures": 0,
+        "apiRetries": 0,
+        "totalTokens": 0
+      },
       {
         "runId": "51686355148",
         "workflow": "部署站点（GitHub Pages）",
@@ -343,32 +2182,6 @@
         "startedAt": "2026-12-23T14:59:51.674Z",
         "finishedAt": "2026-12-23T14:59:51.684Z",
         "durationMs": 10,
-        "status": "ok",
-        "ok": true,
-        "reason": "全部软件双语言文字段已齐全，无需调用 API",
-        "scannedApps": 155,
-        "neededApps": 0,
-        "neededFields": 0,
-        "updatedApps": 0,
-        "updatedFields": 0,
-        "failedFields": 0,
-        "skippedFields": 0,
-        "pendingApps": 0,
-        "pendingFields": 0,
-        "apiRequests": 0,
-        "apiFailures": 0,
-        "apiRetries": 0,
-        "totalTokens": 0
-      },
-      {
-        "runId": "51354280893",
-        "workflow": "部署站点（GitHub Pages）",
-        "trigger": "push",
-        "sha": "54beb63",
-        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/51354280893",
-        "startedAt": "2026-12-23T14:19:37.892Z",
-        "finishedAt": "2026-12-23T14:19:37.903Z",
-        "durationMs": 11,
         "status": "ok",
         "ok": true,
         "reason": "全部软件双语言文字段已齐全，无需调用 API",

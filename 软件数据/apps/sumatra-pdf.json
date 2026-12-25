@@ -48,9 +48,9 @@
   ],
   "nameEn": "SumatraPDF",
   "taglineEn": "A tiny PDF viewer that starts fast and stays small.",
-  "taglineTw": "超小杯檢視器，啟動快，體積小。",
+  "taglineTw": "輕量 PDF 與圖片閱讀器",
   "descriptionEn": "A lightweight PDF and image reader supporting multiple formats. Small, fast to start, ad-free, and suitable for low-spec devices.",
-  "descriptionTw": "輕量級 PDF 以及圖片閱讀器，支援多格式檢視，小巧輕便，啟動快，無廣告。適用於較低配置裝置。",
+  "descriptionTw": "啟動快、體積小、無廣告，支援 PDF 及常見圖片格式，適合低配置電腦。",
   "systemEn": "Windows 7+",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F11%2Fmwmcqhlw-l65cn6-1.ico"
 }

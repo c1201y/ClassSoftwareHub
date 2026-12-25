@@ -49,9 +49,9 @@
   "nameEn": "Win11 Easy Setup",
   "nameTw": "Win11輕鬆設定",
   "taglineEn": "Exactly what the name says",
-  "taglineTw": "顧名思義",
+  "taglineTw": "Windows 系統一鍵設定工具",
   "descriptionEn": "1. Manage Windows settings such as updates and backups with one click\n2. Disable Windows Defender with one click\n3. Install Microsoft Store apps online\n4. Install some commonly used applications",
-  "descriptionTw": "1.支援Windows系統設定，可以一鍵關閉更新、備份等\n2.支援一鍵停用WD\n3.支援線上安裝微軟商店應用\n4.上線安裝部分常用應用",
+  "descriptionTw": "提供關閉系統更新與備份、管理 Defender、線上安裝商店應用等常用設定項。",
   "systemEn": "Windows 10+",
   "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxb57d5u-rgxkqp-1000001733.webp"
 }
