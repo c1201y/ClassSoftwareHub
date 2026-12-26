@@ -1,0 +1,24 @@
+{
+  "id": "sevenendpointsecurity",
+  "name": "SevenEndpointSecurity",
+  "icon": "https://avatars.githubusercontent.com/u/246840962?v=4",
+  "category": "utility",
+  "tagline": "SevenEndPointSecurity…",
+  "description": "SevenEndPointSecurity，是一款Python+C语言编写的用户&内核态杀毒软件，结合了EPP和EDR，拥有规则驱动的SevenAgent与稳定的MiniFilter回调驱动，协议对非商业使用者十分宽松，基本可以随意，ETA行为引擎SevenAgent.c已不再开源，但规则仍开源",
+  "version": "Endpoint",
+  "size": "",
+  "system": "Windows 10+",
+  "website": "https://sevenep.newera2625.top/",
+  "github": "https://github.com/Pexaccount/SevenEndpointSecurity",
+  "downloads": [
+    {
+      "platform": "GitHub Rel",
+      "size": "网页",
+      "url": "https://github.com/Pexaccount/SevenEndpointSecurity/releases/tag/Endpoint"
+    }
+  ],
+  "sort": 0,
+  "platforms": [
+    "windows"
+  ]
+}
