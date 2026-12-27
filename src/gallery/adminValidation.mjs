@@ -13,7 +13,7 @@ function validUrl(value, field) {
   if (value === undefined || value === '') return true;
   if (typeof value !== 'string' || /[\\\u0000-\u0020\u007f]/.test(value)) return false;
   if (field === 'icon' && /^data:image\/(?:png|webp|jpeg|gif);base64,[a-z0-9+/]+=*$/i.test(value)) return true;
-  if (field === 'download' && /^oss:\/\/releases\/[\p{L}\p{N}_.()/-]+$/u.test(value)) {
+  if (field === 'download' && /^oss:\/\/[\p{L}\p{N}_.()/-]+$/u.test(value)) {
     return !value.split('/').some((part) => part === '.' || part === '..');
   }
   if (!/^https?:\/\//i.test(value)) return false;

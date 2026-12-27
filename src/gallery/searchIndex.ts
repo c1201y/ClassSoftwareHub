@@ -86,14 +86,6 @@ const SEARCH_PAGES: SearchPageDef[] = [
     keywords: 'submit 提交 投稿 收录 添加软件'
   },
   {
-    key: 'admin',
-    route: 'admin',
-    titleKey: 'nav.admin',
-    descKey: 'admin.search-desc',
-    icon: '\uE70F',
-    keywords: 'admin update edit 更新软件 修改软件 编辑 软件数据 版本 下载链接 GitHub PR'
-  },
-  {
     key: 'feedback',
     route: 'feedback',
     // 图标 E7BA(警告三角)——与左侧导航栏「反馈中心」用同一个字形
