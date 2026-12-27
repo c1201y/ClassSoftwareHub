@@ -420,7 +420,6 @@ export default {
   "about.qq-group": "Join the QQ group",
   "about.qq-group-url": "https://qm.qq.com/q/wByO7XG8Wk",
   "nav.feedback": "Feedback",
-  "nav.comments": "Comments",
   "desktop.hero-title": "Download ClassSoftwareHub",
   "desktop.hero-subtitle": "Software download station for classroom admins \u00b7 desktop and mobile",
   "desktop.loading": "Fetching release info\u2026",
@@ -561,8 +560,6 @@ export default {
   "search.initials-matched": "No direct match for “{query}” — showing results by pinyin initials",
   "search.page-feedback": "Feedback",
   "search.page-feedback-desc": "Report a problem or share an idea",
-  "search.page-comments": "Comments",
-  "search.page-comments-desc": "Leave a message, ask questions, and discuss",
   "feedback.title": "Help improve ClassSoftwareHub",
   "feedback.subtitle": "Report incorrect app details, broken download links, or other issues. You can also suggest features. Every report becomes a public issue tracked by the maintainers.",
   "feedback.flow-title": "How your report is handled",
@@ -621,9 +618,6 @@ export default {
   "feedback.popup-blocked-title": "The new window was blocked",
   "feedback.popup-blocked-desc": "The report has been copied to your clipboard. Allow pop-ups for this site and try again, or paste the copied text directly.",
 
-
-  "comments.title": "Comments",
-  "comments.subtitle": "Share your experience, ask questions, and chat with other classroom-PC admins. For formal problem reports and feature requests, please use the Feedback Centre.",
   "comments.section-title": "Comments",
   "comments.count": "{count} comments",
   "comments.loading": "Loading comments…",

@@ -636,9 +636,6 @@ export default {
       "feedback.popup-blocked-title": "新窗口被浏览器拦截",
       "feedback.popup-blocked-desc": "反馈内容已复制到剪贴板。请在浏览器中允许本站弹出窗口后重试，或直接粘贴已复制的内容。",
 
-      "nav.comments": "评论区",
-      "comments.title": "评论区",
-      "comments.subtitle": "说说使用体验、聊聊遇到的问题，或者和其他电教委员交流；正式的问题报告与功能建议请到「反馈中心」提交。",
       "comments.section-title": "评论",
       "comments.count": "{count} 条评论",
       "comments.loading": "正在加载评论…",
@@ -685,8 +682,6 @@ export default {
       "comments.reviewing": "待审核",
       "comments.anonymous": "匿名",
       "comments.hint": "评论由 Twikoo 评论服务提供并公开显示，请勿填写密码、手机号等敏感信息。",
-      "search.page-comments": "评论区",
-      "search.page-comments-desc": "留言、提问与交流",
 
       "nav.ai": "AI 导航",
       "nav.tools": "内置工具",
