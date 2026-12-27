@@ -1,4 +1,4 @@
-﻿<template>
+<template>
   <WinGrid class="admin-root" RowDefinitions="Auto,*">
     <WinTextBlock AutomationProperties.HeadingLevel="Level1" FontSize="28" FontWeight="600"
       LineHeight="36" Margin="36,24,36,12" :Text="t('nav.admin')" />
@@ -223,7 +223,7 @@
                 <WinTextBox :Header="t('admin.reason')" :PlaceholderText="t('admin.reason-example')"
                   AcceptsReturn MinHeight="88" :MaxLength="500" v-model:Text="reason" />
               </div>
-              <details v-if="changedFields.length">
+              <details v-if="dirty && changedFields.length">
                 <summary>{{ t('admin.preview', { count: changedFields.length }) }}</summary>
                 <ul>
                   <li v-for="field in changedFields" :key="field.name">
@@ -442,8 +442,37 @@ const proposedData = computed<Record<string, unknown> | null>(() => {
   if (!file.value || !baseData.value) return null;
   return buildData();
 });
-const dirty = computed(() => !!baseData.value && !!proposedData.value &&
-  canonical(proposedData.value) !== canonical(baseData.value));
+const stateSnapshot = ref('');
+function stateString(): string {
+  return JSON.stringify({
+    name: form.name,
+    icon: form.icon,
+    category: form.category,
+    tagline: form.tagline,
+    description: form.description,
+    version: form.version,
+    size: form.size,
+    system: form.system,
+    platforms: [...form.platforms],
+    website: form.website,
+    github: form.github,
+    author: form.author,
+    license: form.license,
+    notice: form.notice,
+    store: form.store,
+    sort: sortText.value,
+    previews: [...form.previews],
+    downloads: form.downloads.map((dl) => ({
+      platform: dl.platform,
+      note: dl.note,
+      size: dl.size,
+      url: dl.url,
+      hash: dl.hash,
+      kindIndex: dl.kindIndex
+    }))
+  });
+}
+const dirty = computed(() => !!file.value && stateString() !== stateSnapshot.value);
 const changedFields = computed(() => {
   if (!baseData.value || !proposedData.value) return [];
   const base = baseData.value;
@@ -798,6 +827,7 @@ async function loadFile() {
     }
     file.value = result;
     applyPayload(data);
+    stateSnapshot.value = stateString();
   } catch (error) {
     if (seq === loadSequence) showApiError(error);
   } finally {
@@ -833,6 +863,7 @@ async function reloadFile() {
 function resetFile() {
   if (!baseData.value || !window.confirm(t('admin.discard'))) return;
   applyPayload(baseData.value);
+  stateSnapshot.value = stateString();
   notice.value = '';
 }
 
@@ -890,6 +921,7 @@ async function submit() {
   try {
     prUrl.value = await createAdminPullRequest({ id: id.value, sha: file.value.sha, text: canonicalText, reason: explanation });
     file.value = { sha: file.value.sha, text: canonicalText };
+    stateSnapshot.value = stateString();
     showNotice('admin.success', false);
   } catch (error) { showApiError(error); }
   finally { busy.value = false; }
@@ -915,6 +947,11 @@ onMounted(async () => {
           id.value = draft.id;
           file.value = draft.file;
           reason.value = typeof draft.reason === 'string' ? draft.reason : '';
+          const base = parse(draft.file.text);
+          if (base) {
+            applyPayload(base);
+            stateSnapshot.value = stateString();
+          }
           const data = parse(draft.text);
           if (data) applyPayload(data);
         }
