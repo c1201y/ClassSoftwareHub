@@ -362,14 +362,16 @@ interface NavItem {
   MenuItems?: NavItem[];
 }
 
-const pageTags = new Set(['home', 'settings', 'submit', 'tools', 'ai', 'feedback']);
+const pageTags = new Set(['home', 'settings', 'submit', 'tools', 'ai', 'feedback', 'comments']);
 const footerMenuItems = computed<NavItem[]>(() => [
   { Tag: 'ai', Icon: '\uE99A', Content: t('nav.ai') },
   { Tag: 'tools', Icon: '\uEC7A', Content: t('nav.tools') },
   { Tag: 'submit', Icon: '\uE11C', Content: t('nav.submit') },
   // 图标 E7BA(警告三角)：反馈中心。SEGOEICONS-ui.TTF 是重映射过的子集，
   // 码点与标准 Segoe MDL2 不同，E7BA 实测对应警告三角（见 src/gallery/feedback.ts）
-  { Tag: 'feedback', Icon: '\uE7BA', Content: t('nav.feedback') }
+  { Tag: 'feedback', Icon: '\uE7BA', Content: t('nav.feedback') },
+  // 图标 E8BD：与回声洞卡片的标题图标同字形（消息 / 评论气泡）
+  { Tag: 'comments', Icon: '\uE8BD', Content: t('nav.comments') }
 ]);
 
 const navMenuItems = computed<NavItem[]>(() => [
@@ -404,6 +406,7 @@ const selectedNavigationItem = computed<NavItem | null>({
     if (currentPage.value === 'ai') return footerMenuItems.value.find((item) => item.Tag === 'ai') ?? null;
     if (currentPage.value === 'submit') return footerMenuItems.value.find((item) => item.Tag === 'submit') ?? null;
     if (currentPage.value === 'feedback') return footerMenuItems.value.find((item) => item.Tag === 'feedback') ?? null;
+    if (currentPage.value === 'comments') return footerMenuItems.value.find((item) => item.Tag === 'comments') ?? null;
     return null;
   },
   set: (item) => {

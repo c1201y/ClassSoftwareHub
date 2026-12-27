@@ -55,6 +55,12 @@ const routes: RouteRecordRaw[] = [
     component: lazyRoute(() => import('./pages/FeedbackPage.vue'))
   },
   {
+    // 评论页：Twikoo 评论服务（comment.hellocy.xyz）驱动的公共留言板
+    path: '/comments',
+    name: 'comments',
+    component: lazyRoute(() => import('./pages/CommentsPage.vue'))
+  },
+  {
     path: '/ai',
     name: 'ai',
     component: lazyRoute(() => import('./pages/AiNavPage.vue'))

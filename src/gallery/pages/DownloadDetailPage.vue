@@ -307,6 +307,10 @@
              故补充「如何恢复商店」的说明 —— wsreset -i 是 Windows 内置的静默重装开关 -->
         <p v-if="storeLink && !otherDownloads.length" class="detail-store-nostore">{{ t('detail.store-nostore') }}</p>
 
+        <CommentSection
+          :thread="`/#/download/${app.id}`"
+          :title="appName(app, locale)" />
+
         <GithubEmbedModal
           v-model:open="githubEmbedOpen"
           :github-url="app.github || ''"
@@ -327,6 +331,7 @@ import WinInfoBar from '../../components/WinInfoBar.vue';
 import WinButton from '../../components/WinButton.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
 import GithubEmbedModal from '../../components/GithubEmbedModal.vue';
+import CommentSection from '../CommentSection.vue';
 import { useI18n } from '../../components/i18n/index';
 import { toTraditional } from '../zhTw';
 import {

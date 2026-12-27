@@ -95,6 +95,15 @@ const SEARCH_PAGES: SearchPageDef[] = [
     keywords: 'feedback 反馈 报错 出错 问题 bug 建议 意见 issue 修正 有误 失效 打不开'
   },
   {
+    key: 'comments',
+    route: 'comments',
+    // 图标 E8BD——与左侧导航栏「评论区」用同一个字形
+    titleKey: 'search.page-comments',
+    descKey: 'search.page-comments-desc',
+    icon: '\uE8BD',
+    keywords: 'comments comment 评论 留言 讨论 聊天 交流 吐槽 message'
+  },
+  {
     key: 'settings',
     route: 'settings',
     titleKey: 'search.page-settings',
