@@ -29,6 +29,9 @@
               class="detail-share-btn"
               :Content="t('share.button')"
               @Click="shareOpen = !shareOpen" />
+            <RouterLink class="detail-update-link" :to="{ name: 'admin', query: { app: app.id } }">
+              {{ t('nav.admin') }}
+            </RouterLink>
           </div>
         </div>
 
@@ -729,3 +732,14 @@ watch(
   }
 );
 </script>
+
+<style scoped>
+.detail-update-link {
+  display: block;
+  margin-top: 8px;
+  color: var(--AccentTextFillColorPrimaryBrush, var(--text-primary));
+  text-decoration: underline;
+  text-align: center;
+  font-size: 13px;
+}
+</style>

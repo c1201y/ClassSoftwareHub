@@ -50,6 +50,11 @@ const routes: RouteRecordRaw[] = [
     component: lazyRoute(() => import('./pages/SubmitPage.vue'))
   },
   {
+    path: '/admin',
+    name: 'admin',
+    component: lazyRoute(() => import('./pages/AdminPage.vue'))
+  },
+  {
     path: '/feedback',
     name: 'feedback',
     component: lazyRoute(() => import('./pages/FeedbackPage.vue'))
