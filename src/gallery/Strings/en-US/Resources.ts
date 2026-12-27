@@ -1,4 +1,4 @@
-export default {
+﻿export default {
     "app.title": "Class IT Commissioner Software Download Site",
     "text.back": "Back",
     "text.copy": "Copy",
@@ -435,6 +435,8 @@ export default {
   "admin.select-title": "2. Select software",
   "admin.app": "Software to update",
   "admin.pick-app": "Select a listing",
+  "admin.search-app": "Search by name or ID",
+  "admin.no-match": "No matching software",
   "admin.loading": "Loading the latest data from GitHub…",
   "admin.retry": "Try loading again",
   "admin.manual": "Edit on GitHub",

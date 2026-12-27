@@ -1,4 +1,4 @@
-// 中文站文案：仅改引号内容，勿改 key；英文对应 src/gallery/Strings/en-US/Resources.ts
+﻿// 中文站文案：仅改引号内容，勿改 key；英文对应 src/gallery/Strings/en-US/Resources.ts
 export default {
       "app.title": "电教委员常用软件下载站",
       "text.back": "返回",
@@ -121,6 +121,8 @@ export default {
       "admin.select-title": "2. 选择软件",
       "admin.app": "要更新的软件",
       "admin.pick-app": "请选择一个软件",
+      "admin.search-app": "搜索软件名称或 ID",
+      "admin.no-match": "没有匹配的软件",
       "admin.loading": "正在从 GitHub 读取最新数据…",
       "admin.retry": "重新读取",
       "admin.manual": "在 GitHub 网页编辑",
