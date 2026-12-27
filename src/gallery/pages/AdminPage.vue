@@ -27,7 +27,8 @@
           <section class="admin-card admin-picker-card" :aria-busy="loading">
             <h3>{{ t('admin.select-title') }}</h3>
             <div class="admin-picker">
-              <WinButton class="admin-picker-trigger" Style="SubtleButtonStyle" :IsEnabled="!busy"
+              <label class="admin-picker-label" for="admin-app-picker">{{ t('admin.app') }}</label>
+              <WinButton id="admin-app-picker" class="admin-picker-trigger" Style="SubtleButtonStyle" :IsEnabled="!busy"
                 :Content="selectedAppLabel" @Click="pickerOpen = !pickerOpen" />
               <div v-if="pickerOpen" class="admin-picker-panel">
                 <input type="search" class="admin-picker-search" :placeholder="t('admin.search-app')"
@@ -1616,19 +1617,23 @@ onMounted(async () => {
 .admin-public-note { color: var(--text-secondary); font-size: 13px; line-height: 1.6; margin: 0 0 4px; }
 
 .admin-picker { position: relative; width: 100%; max-width: 620px; }
+.admin-picker-label { display: block; margin-bottom: 6px; color: var(--text-primary); font-size: 14px; }
 .admin-picker-trigger { width: 100%; justify-content: flex-start; text-align: left; }
 .admin-picker-panel {
   position: absolute;
-  z-index: 30;
+  z-index: 100;
   left: 0;
   right: 0;
-  top: 100%;
+  top: calc(100% + 26px);
   margin-top: 6px;
-  padding: 8px;
-  border: 1px solid var(--card-stroke, var(--ctrl-border, #8885));
+  padding: 10px;
+  border: 1px solid var(--ControlStrongStrokeColorDefaultBrush, var(--ctrl-border, rgba(128,128,128,.6)));
   border-radius: 8px;
-  background: var(--card-bg, var(--ctrl-fill-default, #fff));
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  background: var(--SolidBackgroundFillColorBase, var(--card-bg, #ffffff));
+  color: var(--text-primary, #1a1a1a);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  opacity: 1;
+  isolation: isolate;
 }
 .admin-picker-search {
   width: 100%;
@@ -1641,7 +1646,7 @@ onMounted(async () => {
   font: inherit;
   font-size: 14px;
 }
-.admin-picker-list { max-height: 300px; overflow-y: auto; margin-top: 8px; display: flex; flex-direction: column; gap: 2px; }
+.admin-picker-list { max-height: 300px; overflow-y: auto; margin-top: 8px; display: flex; flex-direction: column; gap: 2px; background: var(--SolidBackgroundFillColorBase, var(--card-bg, #ffffff)); }
 .admin-picker-option {
   display: flex;
   justify-content: space-between;
