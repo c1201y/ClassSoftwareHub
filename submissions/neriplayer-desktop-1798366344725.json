@@ -1,0 +1,81 @@
+{
+  "_提交时间": "2026-12-27T10:12:24.725Z",
+  "_原始ID冲突": false,
+  "id": "neriplayer-desktop",
+  "name": "NeriPlayer-Desktop",
+  "icon": "https://github.com/cwuom/NeriPlayer-Desktop/blob/main/docs/images/readme/readme-banner.svg",
+  "category": "media",
+  "tagline": "NeriPlayer Desktop-一款桌面端的音乐播放器，支持网易云和BiliBili",
+  "description": "NeriPlayer Desktop - 一款桌面端的音乐播放器，支持网易云、哔哩哔哩、YoutubeMusic和本地音乐播放，支持逐字歌词，桌面歌词，多设备同步，一起听等等。",
+  "version": "26.12.36167",
+  "size": "45mb",
+  "system": "Windows 10+ / macOS 10.15+ / Linux（Ubuntu / Debian / SUSE / 其他）",
+  "website": "https://neri.kano.kim",
+  "github": "https://github.com/cwuom/NeriPlayer-Desktop",
+  "downloads": [
+    {
+      "platform": "Windows X64",
+      "note": "NeriPlayer_26.12.36167_x64-setup.exe",
+      "size": "45.8MB",
+      "hash": "8a54453f1d7ef4b4b6a8e6ef70d3ec9dbc39b6a311e5ca8fd13f8151e17bed49",
+      "url": "https://github.com/cwuom/NeriPlayer-Desktop/releases/download/NeriPlayer-26.12.36167/NeriPlayer_26.12.36167_x64-setup.exe"
+    },
+    {
+      "platform": "MacOS Apple芯片",
+      "note": "NeriPlayer_26.12.36167_aarch64-adhoc.dmg",
+      "size": "55.8MB",
+      "hash": "11829c600f7d4f74c20e68f095ca99a69adbf7e42e6aca1de6bbfd6b5c3ed604",
+      "url": "https://github.com/cwuom/NeriPlayer-Desktop/releases/download/NeriPlayer-26.12.36167/NeriPlayer_26.12.36167_aarch64-adhoc.dmg"
+    },
+    {
+      "platform": "MacOS Inter芯片",
+      "note": "NeriPlayer_26.12.36167_x64-adhoc.dmg",
+      "size": "58.6MB",
+      "hash": "8ab21dde33a4d298562aae54c6bfbc78516738094ec5bf6369d7f56a560ddee3",
+      "url": "https://github.com/cwuom/NeriPlayer-Desktop/releases/download/NeriPlayer-26.12.36167/NeriPlayer_26.12.36167_x64-adhoc.dmg"
+    },
+    {
+      "platform": "linux deb",
+      "note": "NeriPlayer_26.12.36167_amd64.deb",
+      "size": "58.6MB",
+      "hash": "80b1c6e8b568f5da1d5a0d5bdd5ab0eed1d885d621da14648bbfa8bb7a4eaf8e",
+      "url": "https://github.com/cwuom/NeriPlayer-Desktop/releases/download/NeriPlayer-26.12.36167/NeriPlayer_26.12.36167_amd64.deb"
+    },
+    {
+      "platform": "linux rpm",
+      "note": "NeriPlayer-26.12.36167-1.x86_64.rpm",
+      "size": "57.7MB",
+      "hash": "4ad68b1a9fd0563978da27710a2609de6a2e62d2c884d7b9dfc429f7d6db4897",
+      "url": "https://github.com/cwuom/NeriPlayer-Desktop/releases/download/NeriPlayer-26.12.36167/NeriPlayer-26.12.36167-1.x86_64.rpm"
+    }
+  ],
+  "sort": 0,
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "_提交指纹": "e1938e16615e01dd",
+  "_系统版本": {
+    "linux": [
+      "ubuntu",
+      "debian",
+      "suse",
+      "other"
+    ],
+    "macos": [
+      "10.15",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "26"
+    ],
+    "windows": [
+      "10",
+      "11"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAwUEM5aWhiZVoxOHRDdjlp\nT25LKzJiL3BaTlk5amFuMDB0cS90eDBxYVhvCmFiaFpwMkl1V0ZHa2VFM0VwUkto\nRFhKOEtUT082Y00wVkZhaW95QVhpYUUKLS0tIGUvOUkxQkJqNFlPMlJwQUo0SS9y\nOWtaQ1ZZV1k3R0dJWTNNOGRuSGtWckkK/agtmLtGcxLXWMiHa2unRJn8IFROnjgN\nraQu8xqEx5A2TTJOZCdE2USH\n-----END AGE ENCRYPTED FILE-----"
+}
