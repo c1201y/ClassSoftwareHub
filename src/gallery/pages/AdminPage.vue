@@ -19,8 +19,8 @@
               <WinButton :Content="t('admin.logout')" :IsEnabled="!busy" @click="signOut" />
             </template>
             <template v-else>
-              <p>{{ t(adminLoginUrl ? 'admin.sign-in-note' : 'admin.manual-note') }}</p>
-              <WinButton v-if="adminLoginUrl" Style="AccentButtonStyle" :Content="t('admin.sign-in')" @click="signIn" />
+              <p>{{ t(apiAvailable ? 'admin.sign-in-note' : 'admin.manual-note') }}</p>
+              <WinButton v-if="apiAvailable" Style="AccentButtonStyle" :Content="t('admin.sign-in')" @click="signIn" />
             </template>
           </section>
 
@@ -139,6 +139,7 @@ const selectionKey = 'csh-admin-selection';
 const id = ref(isOption(route.query.app) ? route.query.app : '');
 const login = ref('');
 const checking = ref(!!adminLoginUrl);
+const apiAvailable = ref(!!adminLoginUrl);
 const loading = ref(false);
 const busy = ref(false);
 const file = ref<AdminFile | null>(null);
@@ -354,7 +355,11 @@ onMounted(async () => {
     } catch { /* Editing still works with browser storage disabled. */ }
     if (!file.value) await loadFile();
   } catch (error) {
-    if (!(error instanceof AdminApiError && error.code === 'unauthenticated')) showApiError(error, false);
+    if (!(error instanceof AdminApiError && error.code === 'unauthenticated')) {
+      // API 还没上线（404）或未配置环境（503）：降级到「GitHub 网页编辑」
+      apiAvailable.value = false;
+      showApiError(error, false);
+    }
   } finally { checking.value = false; }
   if (loginFailed) showNotice('admin.error-login', true, false);
 });
