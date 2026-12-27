@@ -99,6 +99,9 @@ jobs:
         # 以前是 npm run build:single —— 整站塞进一个约 2 MB 的 HTML，每次打开都全量重下。
         # 现在走普通多文件构建：assets/ 按路由分包、文件名带内容 hash，首屏只下当前页
         # 需要的几个文件，重复访问直接命中缓存。
+        env:
+          VITE_ADMIN_API_ORIGIN: ${{ vars.VITE_ADMIN_API_ORIGIN }}
+          VITE_ADMIN_SITE_ORIGIN: ${{ vars.VITE_ADMIN_SITE_ORIGIN || 'https://classsoftwarehub.cn' }}
         run: npm run build
 
       - name: 上传打包结果到 GitHub Pages Artifact
