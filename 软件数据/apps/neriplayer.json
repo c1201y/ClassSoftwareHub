@@ -1,6 +1,4 @@
 {
-  "_提交时间": "2026-12-27T10:16:23.096Z",
-  "_原始ID冲突": false,
   "id": "neriplayer",
   "name": "NeriPlayer",
   "icon": "https://github.com/cwuom/NeriPlayer-Desktop/blob/main/docs/images/readme/readme-banner.svg",
@@ -48,23 +46,5 @@
   "platforms": [
     "android",
     "ios"
-  ],
-  "_提交指纹": "f120049796382222",
-  "_系统版本": {
-    "android": [
-      "9",
-      "10",
-      "11",
-      "12",
-      "13",
-      "14",
-      "15",
-      "16"
-    ],
-    "ios": [
-      "18",
-      "26"
-    ]
-  },
-  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBNSG12djhDeGtqOWZDblBl\nNnJ5S0tSbHdqNjZNMm51OEhXOFNoZ3psOHpNCnBQbTQ2dkFxamp5WHIxMVgrMkZj\ncXlKRmNuV0owNTV3T3h2YU9MY3RsNzQKLS0tIHZOZTMyenB0NVFKWGNtM1E0Mm54\nTEUwZ1RCQjJQUkVZaFhCMlR1NWU0RUUKDWthB3FH/7KFxEcKpX1znPmATd6q4W3r\nEQzR0cYMCPCC/gZlVr9wEBEG\n-----END AGE ENCRYPTED FILE-----"
+  ]
 }
