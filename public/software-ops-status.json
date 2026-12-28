@@ -1,19 +1,19 @@
 {
   "version": 1,
   "iconSync": {
-    "runId": "52226935570",
+    "runId": "52330872598",
     "workflow": "部署站点（GitHub Pages）",
-    "trigger": "workflow_dispatch",
-    "sha": "d2d3440",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52226935570",
-    "startedAt": "2026-12-28T04:50:32.599Z",
-    "finishedAt": "2026-12-28T04:50:34.438Z",
-    "durationMs": 1839,
+    "trigger": "push",
+    "sha": "5f4080b",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52330872598",
+    "startedAt": "2026-12-28T15:55:06.307Z",
+    "finishedAt": "2026-12-28T15:55:09.507Z",
+    "durationMs": 3200,
     "ok": false,
     "scanned": 159,
-    "changed": 2,
+    "changed": 0,
     "uploaded": 0,
-    "normalized": 2,
+    "normalized": 0,
     "skippedSvg": 7,
     "warningCount": 4,
     "warningMessages": [
@@ -22,30 +22,21 @@
       "umi-ocr 外链图标无法下载（保持首字兜底）：https://camo.githubusercontent.com/1d1968417347550c063e70118aa094507238a9a5670f13b1e62e6f21edc611d4/68747470733a2f2f74757069616e2e6c692f696d616765732f323032322f31302f32372f69636f6e2d2d2d3235362e706e67",
       "wiliwili 外链图标无法下载（保持首字兜底）：https://imgproxy.flathub.org/insecure/dpr:2/f:avif/q:100/rs:fit:128:128/aHR0cHM6Ly9kbC5mbGF0aHViLm9yZy9tZWRpYS9jbi94ZmFuZ2Zhbmcvd2lsaXdpbGkvMDFmYTQyYjZlMTg1YjYwYmNkOTE0MTExZTU4YTcyYjgvaWNvbnMvMTI4eDEyOC9jbi54ZmFuZ2Zhbmcud2lsaXdpbGkucG5n"
     ],
-    "items": [
-      {
-        "app": "neriplayer-desktop",
-        "action": "修正原始图标地址（blob → raw）"
-      },
-      {
-        "app": "neriplayer",
-        "action": "修正原始图标地址（blob → raw）"
-      }
-    ]
+    "items": []
   },
-  "updatedAt": "2026-12-28T04:50:35.366Z",
+  "updatedAt": "2026-12-28T15:55:10.325Z",
   "translate": {
-    "runId": "52226935570",
+    "runId": "52330872598",
     "workflow": "部署站点（GitHub Pages）",
-    "trigger": "workflow_dispatch",
-    "sha": "d2d3440",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52226935570",
-    "startedAt": "2026-12-28T04:50:34.506Z",
-    "finishedAt": "2026-12-28T04:50:35.366Z",
-    "durationMs": 860,
+    "trigger": "push",
+    "sha": "5f4080b",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52330872598",
+    "startedAt": "2026-12-28T15:55:09.561Z",
+    "finishedAt": "2026-12-28T15:55:10.324Z",
+    "durationMs": 764,
     "status": "failed",
     "ok": false,
-    "reason": "翻译服务不可用，已中止后续请求：Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)",
+    "reason": "翻译服务不可用，已中止后续请求：Error: HTTP 402: Insufficient Balance (request_id: 9760ea49-6ec0-4ac2-b588-741c580dd592)",
     "model": "deepseek-chat",
     "apiBase": "https://api.deepseek.com",
     "api": {
@@ -61,18 +52,18 @@
       "batches": 0,
       "splitBatches": 0,
       "failedBatches": 1,
-      "fatal": "Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)"
+      "fatal": "Error: HTTP 402: Insufficient Balance (request_id: 9760ea49-6ec0-4ac2-b588-741c580dd592)"
     },
     "scannedApps": 159,
     "neededApps": 2,
     "neededFields": 7,
-    "updatedApps": 2,
+    "updatedApps": 0,
     "updatedFields": 0,
     "sameFields": 0,
     "skippedFields": 0,
     "failedFields": 7,
-    "twUpdatedApps": 2,
-    "twUpdatedFields": 6,
+    "twUpdatedApps": 0,
+    "twUpdatedFields": 0,
     "twRemovedFields": 0,
     "pendingApps": 2,
     "pendingFields": 7,
@@ -100,13 +91,8 @@
     "items": [
       {
         "app": "neriplayer-desktop",
-        "status": "partial",
-        "updated": [
-          "taglineTw",
-          "descriptionTw",
-          "downloads.1.platformTw",
-          "downloads.2.platformTw"
-        ],
+        "status": "failed",
+        "updated": [],
         "skipped": [],
         "failed": [
           "taglineEn",
@@ -116,26 +102,51 @@
           "platformEn"
         ],
         "nochange": [],
-        "error": "Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)"
+        "error": "Error: HTTP 402: Insufficient Balance (request_id: 9760ea49-6ec0-4ac2-b588-741c580dd592)"
       },
       {
         "app": "neriplayer",
-        "status": "partial",
-        "updated": [
-          "taglineTw",
-          "descriptionTw"
-        ],
+        "status": "failed",
+        "updated": [],
         "skipped": [],
         "failed": [
           "taglineEn",
           "descriptionEn"
         ],
         "nochange": [],
-        "error": "Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)"
+        "error": "Error: HTTP 402: Insufficient Balance (request_id: 9760ea49-6ec0-4ac2-b588-741c580dd592)"
       }
     ],
     "dryRun": false,
     "history": [
+      {
+        "runId": "52330872598",
+        "workflow": "部署站点（GitHub Pages）",
+        "trigger": "push",
+        "sha": "5f4080b",
+        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52330872598",
+        "startedAt": "2026-12-28T15:55:09.561Z",
+        "finishedAt": "2026-12-28T15:55:10.324Z",
+        "durationMs": 764,
+        "status": "failed",
+        "ok": false,
+        "reason": "翻译服务不可用，已中止后续请求：Error: HTTP 402: Insufficient Balance (request_id: 9760ea49-6ec0-4ac2-b588-741c580dd592)",
+        "scannedApps": 159,
+        "neededApps": 2,
+        "neededFields": 7,
+        "updatedApps": 0,
+        "updatedFields": 0,
+        "failedFields": 7,
+        "skippedFields": 0,
+        "twUpdatedFields": 0,
+        "twRemovedFields": 0,
+        "pendingApps": 2,
+        "pendingFields": 7,
+        "apiRequests": 1,
+        "apiFailures": 1,
+        "apiRetries": 0,
+        "totalTokens": 0
+      },
       {
         "runId": "52226935570",
         "workflow": "部署站点（GitHub Pages）",
@@ -425,34 +436,6 @@
         "startedAt": "2026-12-27T06:22:59.365Z",
         "finishedAt": "2026-12-27T06:22:59.400Z",
         "durationMs": 35,
-        "status": "ok",
-        "ok": true,
-        "reason": "全部软件三语字段已齐全（简体/英文/繁中），无需调用 API",
-        "scannedApps": 157,
-        "neededApps": 0,
-        "neededFields": 0,
-        "updatedApps": 0,
-        "updatedFields": 0,
-        "failedFields": 0,
-        "skippedFields": 0,
-        "twUpdatedFields": 0,
-        "twRemovedFields": 0,
-        "pendingApps": 0,
-        "pendingFields": 0,
-        "apiRequests": 0,
-        "apiFailures": 0,
-        "apiRetries": 0,
-        "totalTokens": 0
-      },
-      {
-        "runId": "52067178203",
-        "workflow": "部署站点（GitHub Pages）",
-        "trigger": "push",
-        "sha": "ad5a612",
-        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52067178203",
-        "startedAt": "2026-12-27T06:11:33.662Z",
-        "finishedAt": "2026-12-27T06:11:33.685Z",
-        "durationMs": 23,
         "status": "ok",
         "ok": true,
         "reason": "全部软件三语字段已齐全（简体/英文/繁中），无需调用 API",
