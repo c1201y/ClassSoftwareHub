@@ -1,0 +1,53 @@
+{
+  "_提交时间": "2026-12-28T15:54:47.654Z",
+  "_原始ID冲突": false,
+  "id": "classisland-net6",
+  "name": "ClassIsland .Net6",
+  "icon": "https://avatars.githubusercontent.com/u/170740237?v=4",
+  "category": "classroom",
+  "tagline": "ClassIsland .Net 6 版，兼容旧插件",
+  "description": "ClassIsland .Net6 兼容版,支持像原版一样展示课表等各类信息，兼容性优秀，但部分功能（如插件功能）无法使用，新系统推荐使用原版。",
+  "version": "1.6.0.5",
+  "size": "44MB",
+  "system": "Windows",
+  "website": "https://classisland.tech",
+  "github": "https://github.com/ClassIsland/ClassIsland-net6",
+  "downloads": [
+    {
+      "platform": "Windows ARM64 完整版压缩包",
+      "note": "ClassIsland_app_windows_arm64_full_singleFile.zip",
+      "size": "40.1 MB",
+      "url": "https://github.com/ClassIsland/ClassIsland-net6/releases/download/1.6.0.5/ClassIsland_app_windows_arm64_full_singleFile.zip"
+    },
+    {
+      "platform": "Windows x64 完整版压缩包",
+      "note": "ClassIsland_app_windows_x64_full_singleFile.zip",
+      "size": "44.0 MB",
+      "url": "https://github.com/ClassIsland/ClassIsland-net6/releases/download/1.6.0.5/ClassIsland_app_windows_x64_full_singleFile.zip"
+    },
+    {
+      "platform": "Windows x64 精简版压缩包",
+      "note": "ClassIsland_app_windows_x64_trimmed_singleFile.zip",
+      "size": "23.0 MB",
+      "url": "https://github.com/ClassIsland/ClassIsland-net6/releases/download/1.6.0.5/ClassIsland_app_windows_x64_trimmed_singleFile.zip"
+    },
+    {
+      "platform": "Windows x86 完整版压缩包",
+      "note": "ClassIsland_app_windows_x86_full_singleFile.zip",
+      "size": "43.2 MB",
+      "url": "https://github.com/ClassIsland/ClassIsland-net6/releases/download/1.6.0.5/ClassIsland_app_windows_x86_full_singleFile.zip"
+    },
+    {
+      "platform": "其他 精简版压缩包",
+      "note": "ClassIsland_AssetsTrimmed.zip",
+      "size": "23.0 MB",
+      "url": "https://github.com/ClassIsland/ClassIsland-net6/releases/download/1.6.0.5/ClassIsland_AssetsTrimmed.zip"
+    }
+  ],
+  "sort": 7,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "ddbad18ef18d49a0",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBsWWFJNGxGbkNIVzZUVjQz\nZEV0OVl6L08yVFNCSENWWTVlTFlqTmMzcFVJCmxJc09QYnNCSmJ3NzY1RVU0Ulhi\ndFFYaWdVOW90U0d1dHFzVGZWczVSR28KLS0tIDZ4NW8vZXFYRE5hem9RbXg4c3BD\naGYyY3AzVFREclcvcDJnRjJsSlFFOGsKh8WkhIEDTdedmKYAZjGznlS7ji0joejm\nqcEK8Bg6WK7jKVnr05uZBVkEJNNQs/8Y0g==\n-----END AGE ENCRYPTED FILE-----"
+}
