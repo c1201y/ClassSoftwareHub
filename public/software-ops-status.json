@@ -1,20 +1,20 @@
 {
   "version": 1,
   "iconSync": {
-    "runId": "52226882972",
+    "runId": "52226935570",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "workflow_dispatch",
-    "sha": "1102566",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52226882972",
-    "startedAt": "2026-12-28T04:49:36.611Z",
-    "finishedAt": "2026-12-28T04:49:37.471Z",
-    "durationMs": 860,
+    "sha": "d2d3440",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52226935570",
+    "startedAt": "2026-12-28T04:50:32.599Z",
+    "finishedAt": "2026-12-28T04:50:34.438Z",
+    "durationMs": 1839,
     "ok": false,
-    "scanned": 158,
-    "changed": 1,
+    "scanned": 159,
+    "changed": 2,
     "uploaded": 0,
-    "normalized": 1,
-    "skippedSvg": 6,
+    "normalized": 2,
+    "skippedSvg": 7,
     "warningCount": 4,
     "warningMessages": [
       "bbplayer 外链图标无法下载（保持首字兜底）：https://bbplayer.roitium.com/icon.png",
@@ -24,24 +24,28 @@
     ],
     "items": [
       {
+        "app": "neriplayer-desktop",
+        "action": "修正原始图标地址（blob → raw）"
+      },
+      {
         "app": "neriplayer",
         "action": "修正原始图标地址（blob → raw）"
       }
     ]
   },
-  "updatedAt": "2026-12-28T04:49:38.202Z",
+  "updatedAt": "2026-12-28T04:50:35.366Z",
   "translate": {
-    "runId": "52226882972",
+    "runId": "52226935570",
     "workflow": "部署站点（GitHub Pages）",
     "trigger": "workflow_dispatch",
-    "sha": "1102566",
-    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52226882972",
-    "startedAt": "2026-12-28T04:49:37.513Z",
-    "finishedAt": "2026-12-28T04:49:38.202Z",
-    "durationMs": 689,
+    "sha": "d2d3440",
+    "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52226935570",
+    "startedAt": "2026-12-28T04:50:34.506Z",
+    "finishedAt": "2026-12-28T04:50:35.366Z",
+    "durationMs": 860,
     "status": "failed",
     "ok": false,
-    "reason": "翻译服务不可用，已中止后续请求：Error: HTTP 402: Insufficient Balance (request_id: d790a6e4-ea47-45a9-915d-026738abaf1d)",
+    "reason": "翻译服务不可用，已中止后续请求：Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)",
     "model": "deepseek-chat",
     "apiBase": "https://api.deepseek.com",
     "api": {
@@ -57,22 +61,33 @@
       "batches": 0,
       "splitBatches": 0,
       "failedBatches": 1,
-      "fatal": "Error: HTTP 402: Insufficient Balance (request_id: d790a6e4-ea47-45a9-915d-026738abaf1d)"
+      "fatal": "Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)"
     },
-    "scannedApps": 158,
-    "neededApps": 1,
-    "neededFields": 2,
-    "updatedApps": 1,
+    "scannedApps": 159,
+    "neededApps": 2,
+    "neededFields": 7,
+    "updatedApps": 2,
     "updatedFields": 0,
     "sameFields": 0,
     "skippedFields": 0,
-    "failedFields": 2,
-    "twUpdatedApps": 1,
-    "twUpdatedFields": 2,
+    "failedFields": 7,
+    "twUpdatedApps": 2,
+    "twUpdatedFields": 6,
     "twRemovedFields": 0,
-    "pendingApps": 1,
-    "pendingFields": 2,
+    "pendingApps": 2,
+    "pendingFields": 7,
     "pendingSample": [
+      {
+        "app": "neriplayer-desktop",
+        "fields": [
+          "tagline",
+          "description",
+          "system",
+          "downloads.1.platform",
+          "downloads.2.platform"
+        ],
+        "more": 0
+      },
       {
         "app": "neriplayer",
         "fields": [
@@ -83,6 +98,26 @@
       }
     ],
     "items": [
+      {
+        "app": "neriplayer-desktop",
+        "status": "partial",
+        "updated": [
+          "taglineTw",
+          "descriptionTw",
+          "downloads.1.platformTw",
+          "downloads.2.platformTw"
+        ],
+        "skipped": [],
+        "failed": [
+          "taglineEn",
+          "descriptionEn",
+          "systemEn",
+          "platformEn",
+          "platformEn"
+        ],
+        "nochange": [],
+        "error": "Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)"
+      },
       {
         "app": "neriplayer",
         "status": "partial",
@@ -96,34 +131,34 @@
           "descriptionEn"
         ],
         "nochange": [],
-        "error": "Error: HTTP 402: Insufficient Balance (request_id: d790a6e4-ea47-45a9-915d-026738abaf1d)"
+        "error": "Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)"
       }
     ],
     "dryRun": false,
     "history": [
       {
-        "runId": "52226882972",
+        "runId": "52226935570",
         "workflow": "部署站点（GitHub Pages）",
         "trigger": "workflow_dispatch",
-        "sha": "1102566",
-        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52226882972",
-        "startedAt": "2026-12-28T04:49:37.513Z",
-        "finishedAt": "2026-12-28T04:49:38.202Z",
-        "durationMs": 689,
+        "sha": "d2d3440",
+        "runUrl": "https://github.com/c1201y/ClassSoftwareHub/actions/runs/52226935570",
+        "startedAt": "2026-12-28T04:50:34.506Z",
+        "finishedAt": "2026-12-28T04:50:35.366Z",
+        "durationMs": 860,
         "status": "failed",
         "ok": false,
-        "reason": "翻译服务不可用，已中止后续请求：Error: HTTP 402: Insufficient Balance (request_id: d790a6e4-ea47-45a9-915d-026738abaf1d)",
-        "scannedApps": 158,
-        "neededApps": 1,
-        "neededFields": 2,
-        "updatedApps": 1,
+        "reason": "翻译服务不可用，已中止后续请求：Error: HTTP 402: Insufficient Balance (request_id: e838a8f7-df42-4fd0-8475-d58ea7101100)",
+        "scannedApps": 159,
+        "neededApps": 2,
+        "neededFields": 7,
+        "updatedApps": 2,
         "updatedFields": 0,
-        "failedFields": 2,
+        "failedFields": 7,
         "skippedFields": 0,
-        "twUpdatedFields": 2,
+        "twUpdatedFields": 6,
         "twRemovedFields": 0,
-        "pendingApps": 1,
-        "pendingFields": 2,
+        "pendingApps": 2,
+        "pendingFields": 7,
         "apiRequests": 1,
         "apiFailures": 1,
         "apiRetries": 0,
