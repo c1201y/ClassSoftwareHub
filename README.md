@@ -3,6 +3,8 @@
 
 # ClassSoftwareHub
 
+[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+
 **电教委员常用软件下载站（Vue 源码版）**
 
 [![GitHub Stars](https://img.shields.io/github/stars/c1201y/ClassSoftwareHub?label=Stars)](https://github.com/c1201y/ClassSoftwareHub)
