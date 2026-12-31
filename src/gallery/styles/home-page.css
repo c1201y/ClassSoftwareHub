@@ -269,7 +269,7 @@
   width: 100%;
   height: auto;
   /* 高度取中间值：比“只露一条”大、又不至于整幅占满（超出部分从底部裁掉，正好被渐隐盖住） */
-  max-height: 620px;
+  max-height: 649px;
   object-fit: cover;
   object-position: top center;
 }
