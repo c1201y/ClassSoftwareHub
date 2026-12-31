@@ -1,0 +1,41 @@
+{
+  "_提交时间": "2026-12-31T12:54:07.601Z",
+  "_原始ID冲突": false,
+  "id": "wallpaper-engine",
+  "name": "Wallpaper Engine壁纸引擎",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmybkek72-ywn8ab-IMG_8118.png",
+  "category": "utility",
+  "tagline": "Wallpaper Engine壁纸引擎，Steam同款离线版",
+  "description": "Wallpaper Engine（别名“小红车”）是由Kristjan Skutta开发的一款动态壁纸软件，2016年10月10日发布初始版本，支持Windows与Android双平台。该软件通过内置编辑器支持用户创建个性化动态壁纸，兼容2D/3D动画、视频、网页等多种格式，并可借助Steam创意工坊进行作品分享。",
+  "version": "2.9.73",
+  "size": "550MB",
+  "system": "Windows 10",
+  "website": "https://www.wallpaperengine.cn/",
+  "github": "",
+  "downloads": [
+    {
+      "platform": "Windows x64/x32",
+      "note": "由第三方制作者Repack文件，非Steam下载",
+      "size": "577.6MB",
+      "kind": "netdisk",
+      "url": "https://pan.baidu.com/s/17Zr2Snnp7uucQLchJ1UOOg?pwd=Xf8X"
+    },
+    {
+      "platform": "Android",
+      "size": "162.1MB",
+      "kind": "file",
+      "url": "https://www.wallpaperengine.io/android/apk/wallpaper-engine.apk"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "495dcb3f3f907325",
+  "_系统版本": {
+    "windows": [
+      "10"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA4MDBKSkR0azFCZ1dPNXFO\naEYzcnhuMzR6UkhUQ21BRkM2SjlaRkdGVmh3Ckh4ZXpNN3BBZEo3VndraUExVEYw\nbHkySnRwVFRSU3M2MXhtSk9WRXAxWFEKLS0tIEZrclFGMkVqQlNCYkN0OVRMYXJC\naHEzSE5RR1dKZytLRUlMNFpHbyt0ZGsKd3aUKn3TIXh1LG/7fk5SDPs6G/rTzQNW\n6CeXa7ULPVj6bfg1IWS1Mgtp\n-----END AGE ENCRYPTED FILE-----"
+}
