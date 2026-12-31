@@ -27,7 +27,7 @@ export const HOLIDAY_THEMES: Record<'dark' | 'light', HolidayTheme> = {
   }
 };
 
-export const HOLIDAY_WINDOW = { from: '2026-12-13', to: '2026-12-19' };
+export const HOLIDAY_WINDOW = { from: '2027-01-01', to: '2027-01-07' };
 
 /** 节日皮肤开关（由维护控制台设置）：auto 按档期 / always 永久显示 / never 永不显示 */
 export type HolidayMode = 'auto' | 'always' | 'never';
