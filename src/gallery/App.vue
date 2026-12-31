@@ -138,6 +138,7 @@ import { trackVisit, hasTracked } from './visitor';
 import { rememberScroll, restoreScroll } from './scrollMemory';
 import appIcon from '../assets/AppIcon.ico';
 import { useRoute, useRouter } from 'vue-router';
+import { isChunkLoadError, autoreloadForChunkError } from './router';
 import { useI18n } from '../components/i18n/index';
 import { toTraditional } from './zhTw';
 import { apps, categories, categoryName, dataLoadIssues, appName } from './data';
@@ -336,6 +337,8 @@ const removeNavigationAfterEach = router.afterEach((to, from, failure) => {
 });
 const removeNavigationErrorHandler = router.onError((error) => {
   console.error('Route navigation failed.', error);
+  // 部署后旧页面引用的哈希 chunk 已不存在（或下载失败）：自动刷新拿到新外壳
+  if (isChunkLoadError(error) && autoreloadForChunkError()) return;
   routeResourceError.value = true;
   releaseNavigation();
 });

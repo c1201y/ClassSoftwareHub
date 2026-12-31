@@ -1,7 +1,7 @@
 import './styles/holiday.css';
 import { createApp } from 'vue'
 import App from './gallery/App.vue'
-import router from './gallery/router'
+import router, { autoreloadForChunkError } from './gallery/router'
 import './styles/theme.css'
 import manifestTemplate from './manifest.json'
 import appIconUrl from './assets/AppIcon.ico?url'
@@ -75,6 +75,11 @@ faviconLink.rel = 'icon'
 faviconLink.type = 'image/png'
 faviconLink.href = appIcon512Url
 document.head.appendChild(faviconLink)
+
+// Vite 预加载失败（多为部署后旧 chunk 已下线）时自动刷新一次
+window.addEventListener('vite:preloadError', (event) => {
+  if (autoreloadForChunkError()) event.preventDefault();
+});
 
 const app = createApp(App)
 app.use(router)
