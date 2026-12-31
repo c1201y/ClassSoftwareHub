@@ -15,19 +15,19 @@ export interface HolidayTheme {
   banner: string;
 }
 
-/** 深色模式 → 中秋；亮色模式 → 国庆 */
+/** 深色模式 → 元旦夜景（#293457）；亮色模式 → 元旦雪景（#BFACD2） */
 export const HOLIDAY_THEMES: Record<'dark' | 'light', HolidayTheme> = {
   dark: {
-    key: 'midautumn', labelKey: 'holiday.midautumn', mode: 'dark', accent: '#0F566C',
+    key: 'midautumn', labelKey: 'holiday.midautumn', mode: 'dark', accent: '#293457',
     banner: midautumnBanner
   },
   light: {
-    key: 'nationalday', labelKey: 'holiday.nationalday', mode: 'light', accent: '#C31D1D',
+    key: 'nationalday', labelKey: 'holiday.nationalday', mode: 'light', accent: '#BFACD2',
     banner: nationaldayBanner
   }
 };
 
-export const HOLIDAY_WINDOW = { from: '2027-01-01', to: '2027-01-07' };
+export const HOLIDAY_WINDOW = { from: '2027-01-01', to: '2027-01-14' };
 
 /** 节日皮肤开关（由维护控制台设置）：auto 按档期 / always 永久显示 / never 永不显示 */
 export type HolidayMode = 'auto' | 'always' | 'never';
