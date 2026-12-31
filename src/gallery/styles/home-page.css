@@ -260,16 +260,16 @@
   overflow: hidden;
   line-height: 0;
   -webkit-mask-image: linear-gradient(
-    to bottom, #000 0%, #000 90%, rgba(0, 0, 0, 0.4) 97%, transparent 100%);
+    to bottom, #000 0%, #000 92%, rgba(0, 0, 0, 0.4) 98%, transparent 100%);
   mask-image: linear-gradient(
-    to bottom, #000 0%, #000 90%, rgba(0, 0, 0, 0.4) 97%, transparent 100%);
+    to bottom, #000 0%, #000 92%, rgba(0, 0, 0, 0.4) 98%, transparent 100%);
 }
 .holiday-hero-image {
   display: block;
   width: 100%;
   height: auto;
   /* 高度取中间值：比“只露一条”大、又不至于整幅占满（超出部分从底部裁掉，正好被渐隐盖住） */
-  max-height: 580px;
+  max-height: 620px;
   object-fit: cover;
   object-position: top center;
 }
