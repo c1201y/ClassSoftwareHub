@@ -21,6 +21,7 @@ ClassSoftwareHub is a download site of commonly used software for audio-visual c
 
 - **Software downloads**: Browse software by category, view details, system requirements, version, size and checksums, and download files via direct links.
 - **Site-wide search**: Press `Ctrl + K` (or `Ctrl + F`) to open the search panel and search software, built-in tools, AI navigation sites and pages at once.
+- **Favorites and update alerts**: Tap the star on a home-page card or an app page to save it (stored only in this browser). When a saved app gets a new version in the site data, the favorites page, the sidebar badge and a bottom-right notice tell you; mark alerts as read one by one or all at once.
 - **AI navigation**: Built-in directory of commonly used AI websites for quick access.
 - **Welcome dialog**: First-time visitors see a WinUI-style welcome window with links to the repository, the author's homepage, related articles, the QQ group and ways to sponsor the author.
 - **Data fault tolerance**: A malformed software JSON only affects that entry; a red banner at the top of the page shows the offending file and the reason.

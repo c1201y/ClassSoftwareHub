@@ -524,10 +524,28 @@ html.theme-dark .detail-category-badge {
   }
 }
 
-.detail-share {
+.detail-heading-actions {
   flex: none;
   margin-left: auto;
   align-self: flex-start;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.detail-favorite-icon {
+  font-family: var(--SymbolThemeFontFamily, 'WinUIOnWebIcons');
+  font-size: 14px;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  /* 窄屏只留星标，给软件名让出位置 */
+  .detail-favorite-label {
+    display: none;
+  }
 }
 
 .detail-share-panel {

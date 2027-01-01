@@ -24,7 +24,16 @@
           </div>
           <!-- 分享：网页版相对桌面版最有价值的一处 —— 发出去是一条能直接
                打开这个软件页的链接，而不是笼统的站名。桌面版做不到。 -->
-          <div class="detail-share">
+          <div class="detail-heading-actions">
+            <WinToggleButton
+              class="detail-favorite-btn"
+              :IsChecked="favorited"
+              :title="t(favorited ? 'favorites.remove-named' : 'favorites.add-named', { name: appName(app, locale) })"
+              :aria-label="t(favorited ? 'favorites.remove-named' : 'favorites.add-named', { name: appName(app, locale) })"
+              @Click="onToggleFavorite">
+              <span class="detail-favorite-icon" aria-hidden="true">{{ favorited ? '\uE735' : '\uE734' }}</span>
+              <span class="detail-favorite-label">{{ favorited ? t('favorites.added') : t('favorites.action-add') }}</span>
+            </WinToggleButton>
             <WinButton
               class="detail-share-btn"
               :Content="t('share.button')"
@@ -329,6 +338,7 @@ import WinScrollViewer from '../../components/WinScrollViewer.vue';
 import WinHyperlinkButton from '../../components/WinHyperlinkButton.vue';
 import WinInfoBar from '../../components/WinInfoBar.vue';
 import WinButton from '../../components/WinButton.vue';
+import WinToggleButton from '../../components/WinToggleButton.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
 import GithubEmbedModal from '../../components/GithubEmbedModal.vue';
 import CommentSection from '../CommentSection.vue';
@@ -368,6 +378,7 @@ import type { MirrorChannel } from '../githubMirror';
 import { noteAcceleratedDownload } from '../downloadFeedback';
 import '../styles/download-detail-page.css';
 import { buildShareText, buildShareUrl, buildQrSvg, isShareableUrl } from '../share';
+import { isFavorite, markFavoriteSeen, toggleFavorite } from '../favorites';
 
 const { t, locale } = useI18n();
 
@@ -390,6 +401,19 @@ function openGithubEmbed() {
 
 /** 网址 #/download/<id> 里的 id 对应的软件 */
 const app = computed(() => findAppById(String(route.params.id ?? '')));
+
+/** 收藏夹状态：这个软件是否已收藏；进入详情页视为已看过新版本 */
+const favorited = computed(() => (app.value ? isFavorite(app.value.id) : false));
+const onToggleFavorite = () => {
+  if (app.value) toggleFavorite(app.value);
+};
+watch(
+  () => app.value?.id,
+  (id) => {
+    if (id) markFavoriteSeen(id);
+  },
+  { immediate: true }
+);
 
 const previewUrls = computed(() =>
   Array.isArray(app.value?.previews)

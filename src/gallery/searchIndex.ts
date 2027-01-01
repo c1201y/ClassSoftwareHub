@@ -54,6 +54,14 @@ const SEARCH_PAGES: SearchPageDef[] = [
     keywords: 'home 首页 主页 全部软件 start'
   },
   {
+    key: 'favorites',
+    route: 'favorites',
+    titleKey: 'search.page-favorites',
+    descKey: 'search.page-favorites-desc',
+    icon: '\uE734',
+    keywords: 'favorites favourite 收藏 收藏夹 星标 关注 更新提醒 update alert star'
+  },
+  {
     key: 'tools',
     route: 'tools',
     titleKey: 'search.page-tools',

@@ -197,18 +197,20 @@
           </a>
           <p v-if="filteredApps.length === 0" class="filter-empty">{{ t('filter.empty') }}</p>
           <div class="grid-view download-grid">
-            <button
+            <div
               v-for="app in filteredApps"
               :key="app.id"
-              type="button"
-              class="control-item download-card"
-              :class="{
-                'is-picked': pickMode && isPicked(app.id),
-                'just-picked': justPickedId === app.id
-              }"
-              @mouseenter="prefetchRoute('download-detail')"
-              @focus="prefetchRoute('download-detail')"
-              @click="onCardClick(app)">
+              class="download-card-wrap">
+              <button
+                type="button"
+                class="control-item download-card"
+                :class="{
+                  'is-picked': pickMode && isPicked(app.id),
+                  'just-picked': justPickedId === app.id
+                }"
+                @mouseenter="prefetchRoute('download-detail')"
+                @focus="prefetchRoute('download-detail')"
+                @click="onCardClick(app)">
               <span class="control-item-surface">
                 <span class="download-app-icon" :class="{ 'is-loaded': isIconLoaded(app) }">
                   <!-- 图标：本地优先；原站与 OSS 双接口依次回退；加载完成前/全部失败时始终显示首字兜底 -->
@@ -242,8 +244,22 @@
                   <span class="pick-mark-icon">{{ isPicked(app.id) ? '\uE73E' : '\uE710' }}</span>
                   <span v-if="isPicked(app.id)" class="pick-mark-text">{{ t('collection.picked-tag') }}</span>
                 </span>
-              </span>
-            </button>
+                </span>
+              </button>
+              <!-- 收藏星标：放在卡片按钮外面（按钮里不能再套按钮），
+                   挑选模式隐藏，避免和勾选角标抢右上角。 -->
+              <button
+                v-if="!pickMode"
+                type="button"
+                class="home-favorite-btn"
+                :class="{ 'is-on': isFavorite(app.id) }"
+                :title="t(isFavorite(app.id) ? 'favorites.remove-named' : 'favorites.add-named', { name: appName(app, locale) })"
+                :aria-label="t(isFavorite(app.id) ? 'favorites.remove-named' : 'favorites.add-named', { name: appName(app, locale) })"
+                :aria-pressed="isFavorite(app.id)"
+                @click="toggleCardFavorite(app)">
+                <span aria-hidden="true">{{ isFavorite(app.id) ? '\uE735' : '\uE734' }}</span>
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -357,6 +373,7 @@ import {
   saveDraft
 } from '../collection';
 import { buildQrSvg } from '../share';
+import { isFavorite, toggleFavorite } from '../favorites';
 import '../styles/home-page.css';
 import aiNav from '../../../AI导航文本';
 
@@ -562,6 +579,11 @@ const selectAll = () => {
 
 const openDetail = (app: SoftwareApp) => {
   void router.push({ name: 'download-detail', params: { id: app.id } });
+};
+
+/** 首页卡片上的星标：收藏 / 取消收藏（不影响卡片的其它点击行为） */
+const toggleCardFavorite = (app: SoftwareApp) => {
+  toggleFavorite(app);
 };
 
 type NoticeType = 'notice' | 'info' | 'success';

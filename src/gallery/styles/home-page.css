@@ -863,6 +863,53 @@ html.theme-dark .category-badge {
   position: relative;
 }
 
+/* 卡片外层：把收藏星标放在卡片按钮之外，避免按钮里套按钮 */
+.download-card-wrap {
+  position: relative;
+  min-width: 0;
+}
+
+.home-favorite-btn {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: 'WinUIOnWebIcons';
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background var(--faster-duration, 83ms) linear,
+    color var(--faster-duration, 83ms) linear;
+}
+
+.home-favorite-btn:hover {
+  background: var(--ctrl-fill-secondary, rgba(0, 0, 0, 0.04));
+  color: var(--text-primary);
+}
+
+.home-favorite-btn.is-on {
+  color: var(--accent-base, #0067c0);
+}
+
+.home-favorite-btn.is-on:hover {
+  color: var(--accent-base, #0067c0);
+}
+
+.home-favorite-btn:focus-visible {
+  outline: 2px solid var(--accent-base, #0067c0);
+  outline-offset: 1px;
+}
+
 .download-card.is-picked .control-item-surface {
   outline: 2px solid var(--accent-base, #0067C0);
   outline-offset: -2px;
