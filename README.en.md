@@ -113,4 +113,6 @@ See the LICENSE file in the repository root for license information.
 
 Copyright © 2026 Tiny-Nick . All rights reserved.
 
+<sub>This project is tested with BrowserStack</sub>
+
 </div>

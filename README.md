@@ -113,4 +113,6 @@ npm run type-check   # TypeScript 类型检查
 
 Copyright © 2026 Tiny-Nick . All rights reserved.
 
+<sub>This project is tested with BrowserStack</sub>
+
 </div>
