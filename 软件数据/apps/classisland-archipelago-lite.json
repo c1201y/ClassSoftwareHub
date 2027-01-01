@@ -1,25 +1,39 @@
 {
   "id": "classisland-archipelago-lite",
   "name": "Archipelago 群岛集控 Lite（ClassIsland 集控轻量版",
+  "nameEn": "Archipelago Lite (ClassIsland Central Control Lite)",
+  "nameTw": "Archipelago 群島集控 Lite（ClassIsland 集控輕量版",
   "icon": "https://avatars.githubusercontent.com/u/365553977?v=4",
   "category": "classroom",
   "tagline": "Archipelago 群岛集控 · Lite 轻量版 — 单端口 + SQLite，零外部依赖，一键起",
+  "taglineEn": "Archipelago Central Control · Lite — Single port + SQLite, zero external dependencies, one-click launch",
+  "taglineTw": "Archipelago 群島集控 · Lite 輕量版 — 單端口 + SQLite，零外部依賴，一鍵起",
   "description": "Archipelago 群岛集控 Lite 是面向 ClassIsland 教室多媒体屏的开源集控平台轻量版，为单校、年级组、实验室或网络隔离环境设计：不需要 MySQL，不需要 Redis，不需要 Python，也不用开两个端口。\n\n核心能力\n• 实例管理：预登记、分组、在线状态与会话、MAC 校验、客户端配置下发\n• 档案管理：科目 / 时间表 / 课表增删改查，可按分组或单台实例分发；支持 ClassIsland 档案 JSON 与 Excel 表格批量导入（含解析预览与逐行校验）\n• 分发配置：限制策略、凭据、默认设置、组件设置，按 实例 › 分组 › 全局 优先级生效\n• 集控文件：直接查看和修改每台终端实际拉取的 7 个数据文件，支持实例级覆盖、还原与推送更新\n• 命令下发：通知、重启、数据更新、获取客户端配置，并记录每台终端的送达 / 离线 / 失败结果\n• 审计与上传：客户端上报的审计事件与回传配置可查、可归档\n• 权限与审计：admin / teacher / viewer 三种角色，所有写操作留痕\n• AI 接入：内置 MCP 服务器（16+ 个工具），AI 客户端可直接查询终端、下发通知、修改集控文件\n• 自带客户端模拟器，不接真实大屏也能端到端验证握手、命令流、上传与审计\n\n部署方式\n• Docker：docker compose up -d --build（镜像 ghcr.io/zrl4142142/classisland-archipelago-lite）\n• 原生 Node.js：Node ≥ 22.5，npm start，数据只存一个 SQLite 文件\n• 雨云云应用一键部署（应用 ID 8264）\n默认单端口 21196 同时承载管理后台与 gRPC（Cyrene MSP 2.0.0.0）协议，也可切换到 MySQL。\n\n开源协议 MIT，源码与文档见 GitHub。本项目为独立第三方项目，与 ClassIsland 官方无隶属关系。",
+  "descriptionEn": "Archipelago Lite is the lightweight edition of the open-source central control platform for ClassIsland classroom multimedia screens, designed for single schools, grade groups, labs, or network-isolated environments: no MySQL, no Redis, no Python, and no need to open two ports.\n\nCore capabilities\n• Instance management: pre-registration, grouping, online status and sessions, MAC verification, client configuration distribution\n• Profile management: CRUD for subjects / timetables / class schedules, distributable by group or single instance; supports batch import of ClassIsland profile JSON and Excel spreadsheets (with parse preview and row-by-row validation)\n• Distribution configuration: restriction policies, credentials, default settings, component settings, applied in priority order Instance › Group › Global\n• Central control files: directly view and modify the 7 data files each terminal actually pulls, with instance-level overrides, restore, and push updates\n• Command dispatch: notifications, restart, data update, fetch client configuration, and record delivery / offline / failure results for each terminal\n• Audit and upload: client-reported audit events and returned configurations can be queried and archived\n• Permissions and auditing: three roles admin / teacher / viewer, all write operations are logged\n• AI integration: built-in MCP server (16+ tools); AI clients can directly query terminals, send notifications, and modify central control files\n• Built-in client simulator to verify handshake, command flow, upload, and auditing end-to-end without a real display\n\nDeployment\n• Docker: docker compose up -d --build (image ghcr.io/zrl4142142/classisland-archipelago-lite)\n• Native Node.js: Node ≥ 22.5, npm start, data stored in a single SQLite file\n• Rainyun Cloud App one-click deployment (App ID 8264)\nBy default, a single port 21196 serves both the admin console and the gRPC (Cyrene MSP 2.0.0.0) protocol; MySQL can also be used instead.\n\nOpen-source license MIT; source code and documentation on GitHub. This is an independent third-party project and is not affiliated with the official ClassIsland project.",
+  "descriptionTw": "Archipelago 群島集控 Lite 是面向 ClassIsland 教室多媒體屏的開源集控平臺輕量版，為單校、年級組、實驗室或網路隔離環境設計：不需要 MySQL，不需要 Redis，不需要 Python，也不用開兩個端口。\n\n核心能力\n• 例項管理：預登記、分組、線上狀態與會話、MAC 校驗、客戶端配置下發\n• 檔案管理：科目 / 時間表 / 課表增刪改查，可按分組或單臺例項分發；支援 ClassIsland 檔案 JSON 與 Excel 表格批次匯入（含解析預覽與逐行校驗）\n• 分發配置：限制策略、憑據、預設設定、元件設定，按 例項 › 分組 › 全域性 優先級生效\n• 集控檔案：直接檢視和修改每臺終端實際拉取的 7 個數據檔案，支援例項級覆蓋、還原與推送更新\n• 命令下發：通知、重啟、資料更新、獲取客戶端配置，並記錄每臺終端的送達 / 離線 / 失敗結果\n• 審計與上傳：客戶端上報的審計事件與回傳配置可查、可歸檔\n• 許可權與審計：admin / teacher / viewer 三種角色，所有寫操作留痕\n• AI 接入：內建 MCP 伺服器（16+ 個工具），AI 客戶端可直接查詢終端、下發通知、修改集控檔案\n• 自帶客戶端模擬器，不接真實大屏也能端到端驗證握手、命令流、上傳與審計\n\n部署方式\n• Docker：docker compose up -d --build（映象 ghcr.io/zrl4142142/classisland-archipelago-lite）\n• 原生 Node.js：Node ≥ 22.5，npm start，資料只存一個 SQLite 檔案\n• 雨雲雲應用一鍵部署（應用 ID 8264）\n預設單端口 21196 同時承載管理後臺與 gRPC（Cyrene MSP 2.0.0.0）協議，也可切換到 MySQL。\n\n開源協議 MIT，原始碼與文件見 GitHub。本專案為獨立第三方專案，與 ClassIsland 官方無隸屬關係。",
   "version": "v1.2.1",
   "size": "约 30 MB（源码）",
+  "sizeTw": "約 30 MB（原始碼）",
   "system": "Windows 10+ / macOS 10.15+ / Linux（Ubuntu / Debian / Arch / Red Hat / SUSE / 其他）",
+  "systemEn": "Windows 10+ / macOS 10.15+ / Linux (Ubuntu / Debian / Arch / Red Hat / SUSE / others)",
   "website": "https://github.com/ZRL4142142/classisland-archipelago-lite",
   "github": "https://github.com/ZRL4142142/classisland-archipelago-lite",
   "downloads": [
     {
       "platform": "Docker / Linux x64",
       "size": "约 30 MB（源码）",
+      "sizeTw": "約 30 MB（原始碼）",
       "url": "https://github.com/ZRL4142142/classisland-archipelago-lite/archive/refs/tags/v1.2.1.tar.gz"
     },
     {
       "platform": "应用 / 一键部署",
+      "platformEn": "App / One-click deployment",
+      "platformTw": "應用 / 一鍵部署",
       "note": "雨云云应用一键部署（端口 21196，卷挂载 /app/data）",
+      "noteEn": "Rainyun Cloud App one-click deployment (port 21196, volume mount /app/data)",
+      "noteTw": "雨雲雲應用一鍵部署（端口 21196，卷掛載 /app/data）",
       "size": "网页",
+      "sizeTw": "網頁",
       "url": "https://app.rainyun.com/apps/rca/store/8264?ref=577750"
     }
   ],
@@ -29,6 +43,8 @@
     "https://api.classsoftwarehub.cn/api/preview?k=preview%2F2027%2F01%2Fmycfu7cy-jvn5hw-4853.png"
   ],
   "notice": "升级前请备份 data/archipelago.db（SQLite 单文件）；升级后首次启动会自动扩展数据库结构，建议先在测试环境验证。",
+  "noticeEn": "Back up data/archipelago.db (single SQLite file) before upgrading; on first launch after upgrading, the database schema is extended automatically. It is recommended to verify in a test environment first.",
+  "noticeTw": "升級前請備份 data/archipelago.db（SQLite 單檔案）；升級後首次啟動會自動擴充套件資料庫結構，建議先在測試環境驗證。",
   "platforms": [
     "windows",
     "macos",
