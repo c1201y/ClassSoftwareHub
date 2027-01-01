@@ -1,0 +1,41 @@
+{
+  "_提交时间": "2027-01-01T13:10:07.690Z",
+  "_原始ID冲突": false,
+  "id": "csh-desktop-pet",
+  "name": "CSH娘桌宠",
+  "icon": "https://avatars.githubusercontent.com/u/285188874?v=4",
+  "category": "utility",
+  "tagline": "CSH娘桌宠 — Windows 桌面宠物（目前还在测试版）",
+  "description": "CSH娘桌宠 — Windows 桌面宠物（目前还在测试版，不稳定）",
+  "version": "v1.6.2",
+  "size": "",
+  "system": "Windows 10+",
+  "website": "",
+  "github": "https://github.com/umisamu/CSH-desktop-pet",
+  "downloads": [
+    {
+      "platform": "Windows 安装版",
+      "note": "CSH-desktop-pet-setup-1.6.2.exe",
+      "size": "84.3 MB",
+      "url": "https://github.com/umisamu/CSH-desktop-pet/releases/download/v1.6.2/CSH-desktop-pet-setup-1.6.2.exe"
+    },
+    {
+      "platform": "Windows x64 压缩包",
+      "note": "CSH-desktop-pet-win32-x64-1.6.2.zip",
+      "size": "115 MB",
+      "url": "https://github.com/umisamu/CSH-desktop-pet/releases/download/v1.6.2/CSH-desktop-pet-win32-x64-1.6.2.zip"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "031e9173991893ed",
+  "_系统版本": {
+    "windows": [
+      "10",
+      "11"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBPRFlLcFpzSDNuN3pNdWlt\naVZxZjF4YlBSU0dObzluVE1hZm9rZEdyUWcwCnkzSGl6WE4veGlxcjZ1UnE1TGRz\nWm9XK01aeVEwMVRGRVNyTmN2dHBXWDAKLS0tIEFxTUpXNTIvbUJ5ckZ5MU9nRmU4\nbFBOa1EzbzR1aDM1Q0dDNWZKamFQQW8Ko3CGTPwWskMco4jV8gG7DjV/DufKrE/D\njb2RcQpc9wDkFkCj9a2jJ2YS\n-----END AGE ENCRYPTED FILE-----"
+}
