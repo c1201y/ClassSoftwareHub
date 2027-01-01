@@ -62,14 +62,6 @@ const SEARCH_PAGES: SearchPageDef[] = [
     keywords: 'tools 工具 内置工具 小工具 计时器 二维码 取色'
   },
   {
-    key: 'ai',
-    route: 'ai',
-    titleKey: 'search.page-ai',
-    descKey: 'search.page-ai-desc',
-    icon: '\uE99A',
-    keywords: 'ai 人工智能 大模型 导航 chatgpt deepseek'
-  },
-  {
     key: 'desktop',
     route: 'desktop',
     titleKey: 'search.page-desktop',

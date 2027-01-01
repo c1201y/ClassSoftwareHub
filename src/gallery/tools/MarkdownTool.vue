@@ -3,15 +3,14 @@
     :title="t('tool.markdown.name')"
     :subtitle="t('tool.markdown.subtitle')">
     <div class="md-split">
-      <div class="tool-panel md-pane">
-        <div class="md-pane-head">
-          <span class="tool-section-title">Markdown</span>
+      <div class="md-pane">
+        <WinSettingsCard :Header="t('markdown.source')">
           <div class="tool-row">
-            <WinButton FontSize="13" Padding="10,0,10,0" :Content="t('markdown.sample')" @Click="insertSample" />
-            <WinButton FontSize="13" Padding="10,0,10,0" :Content="t('markdown.copy-source')" :IsEnabled="!!input" @Click="copy(input, 'Markdown')" />
-            <WinButton FontSize="13" Padding="10,0,10,0" :Content="t('markdown.copy-html')" :IsEnabled="!!html" @Click="copy(html, 'HTML')" />
+            <WinButton FontSize="13" :Content="t('markdown.sample')" @Click="insertSample" />
+            <WinButton FontSize="13" :Content="t('markdown.copy-source')" :IsEnabled="!!input" @Click="copy(input, 'Markdown')" />
+            <WinButton FontSize="13" :Content="t('markdown.copy-html')" :IsEnabled="!!html" @Click="copy(html, 'HTML')" />
           </div>
-        </div>
+        </WinSettingsCard>
         <WinTextBox
           class="md-input"
           v-model:Text="input"
@@ -23,8 +22,8 @@
           :FontSize="13" />
       </div>
 
-      <div class="tool-panel md-pane">
-        <span class="tool-section-title">{{ t('markdown.preview') }}</span>
+      <div class="md-pane">
+        <WinSettingsCard :Header="t('markdown.preview')" />
         <div class="md-body" v-html="html"></div>
       </div>
     </div>
@@ -41,6 +40,7 @@ import ToolShell from './ToolShell.vue';
 import { useCopy } from './useCopy';
 import WinTextBox from '../../components/WinTextBox.vue';
 import WinButton from '../../components/WinButton.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import { useI18n } from '../../components/i18n/index';
 
 const { t } = useI18n();
@@ -79,6 +79,17 @@ const insertSample = () => {
 .md-pane {
   display: flex;
   flex-direction: column;
+  gap: 12px;
+  box-sizing: border-box;
+  border: 1px solid var(--CardStrokeColorDefaultBrush, var(--card-stroke));
+  border-radius: var(--ControlCornerRadius, 4px);
+  background: var(--CardBackgroundFillColorDefaultBrush, var(--card-bg));
+  padding: 12px;
+}
+
+.md-pane .win-settings-card {
+  border: 0;
+  min-height: 0;
 }
 
 .md-pane-head {

@@ -2,41 +2,38 @@
   <ToolShell
     :title="t('tool.qrcode.name')"
     :subtitle="t('tool.qrcode.subtitle')">
-    <div class="tool-grid-2">
-      <div class="tool-panel">
-        <span class="tool-section-title">{{ t('qrcode.section') }}</span>
+    <!-- 桌面 QrCodeToolPage 是 MaxWidth 960 单列：输入与设置在上，二维码预览在下 -->
+    <div class="desk-single qr-layout">
+      <WinSettingsCard :Header="t('qrcode.section')">
         <WinTextBox
           :PlaceholderText="t('qrcode.placeholder')"
           AcceptsReturn
           TextWrapping="Wrap"
           :IsSpellCheckEnabled="false"
-          MinHeight="120"
+          MinHeight="100"
           v-model:Text="text" />
-        <div class="tool-row qr-opts">
-          <WinComboBox
-            class="qr-sel"
-            :Header="t('qrcode.ec')"
-            Width="180"
-            :ItemsSource="EC_ITEMS"
-            DisplayMemberPath="label"
-            v-model:SelectedIndex="ecIndex" />
-          <WinNumberBox
-            class="qr-num"
-            :Header="t('qrcode.size')"
-            Width="150"
-            :Minimum="128"
-            :Maximum="1024"
-            :SmallChange="32"
-            SpinButtonPlacementMode="Inline"
-            v-model:Value="size" />
-        </div>
-      </div>
+      </WinSettingsCard>
+      <WinSettingsCard :Header="t('qrcode.ec')">
+        <WinComboBox
+          Width="100%"
+          :ItemsSource="EC_ITEMS"
+          DisplayMemberPath="label"
+          v-model:SelectedIndex="ecIndex" />
+      </WinSettingsCard>
+      <WinSettingsCard :Header="t('qrcode.size')">
+        <WinNumberBox
+          Width="100%"
+          :Minimum="128"
+          :Maximum="1024"
+          :SmallChange="32"
+          SpinButtonPlacementMode="Inline"
+          v-model:Value="size" />
+      </WinSettingsCard>
 
-      <div class="tool-panel qr-stage">
-        <span class="tool-section-title">{{ t('qrcode.preview') }}</span>
+      <div class="qr-preview">
         <div v-if="error" class="tool-hint qr-error">{{ error }}</div>
         <canvas v-show="!error" ref="canvas" class="qr-canvas"></canvas>
-        <div class="tool-row qr-actions">
+        <div class="desk-main-action">
           <WinButton Style="AccentButtonStyle" :Content="t('qrcode.download')" :IsEnabled="!error" @Click="download" />
           <WinButton :Content="t('qrcode.copy')" :IsEnabled="!error" @Click="copyImage" />
         </div>
@@ -55,6 +52,7 @@ import { useCopy } from './useCopy';
 import WinButton from '../../components/WinButton.vue';
 import WinComboBox from '../../components/WinComboBox.vue';
 import WinNumberBox from '../../components/WinNumberBox.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
 import { useI18n } from '../../components/i18n/index';
 

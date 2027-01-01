@@ -616,6 +616,8 @@ html, body, #app {
   display: flex;
   flex-direction: column;
   padding: 24px 36px 36px;
+  /* 各页面自带 max-width，宽屏下统一居中，避免内容贴左、右侧空一大块 */
+  margin-inline: auto;
 }
 
 .gallery-item-page > .page-heading {

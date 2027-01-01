@@ -2,9 +2,9 @@
   <ToolShell
     :title="t('tool.clock.name')"
     :subtitle="t('tool.clock.subtitle')">
-    <div class="tool-grid-2">
-      <div class="tool-panel">
-        <span class="tool-section-title">{{ t('clock.preview') }}</span>
+    <div class="desk-split">
+      <!-- 左：预览 + 底部居中主操作 -->
+      <div class="desk-stage">
         <WinInfoBar
           class="clock-tip-bar"
           :IsOpen="true"
@@ -30,16 +30,12 @@
           <div v-show="dragOver" class="clock-drop">{{ t('clock.drop-hint') }}</div>
         </div>
 
-        <div class="clock-modes">
+        <div class="desk-main-action">
           <WinButton
             Style="AccentButtonStyle"
             :Content="t('clock.web-fullscreen')"
-            HorizontalContentAlignment="Center"
             @Click="enterWeb" />
-          <WinButton
-            :Content="t('clock.screen-fullscreen')"
-            HorizontalContentAlignment="Center"
-            @Click="enterScreen" />
+          <WinButton :Content="t('clock.screen-fullscreen')" @Click="enterScreen" />
         </div>
         <WinInfoBar
           class="clock-tip-bar clock-mode-hint"
@@ -51,82 +47,77 @@
 
         <div class="clock-sync">
           <WinButton :Content="t('clock.sync')" @Click="openTimeSync" />
-          <span class="tool-hint clock-sync-text">
-            {{ t('clock.sync-hint') }}
-          </span>
+          <span class="tool-hint clock-sync-text">{{ t('clock.sync-hint') }}</span>
         </div>
       </div>
 
-      <div class="tool-panel">
-        <span class="tool-section-title">{{ t('clock.appearance') }}</span>
+      <!-- 右：原生设置行 -->
+      <div class="desk-settings">
+        <WinSettingsCard :Header="t('clock.bg-image')" :Description="bgUrl ? bgName : t('clock.no-bg')">
+          <div class="tool-row">
+            <input ref="fileInput" class="clock-file-hidden" type="file" accept="image/*" @change="onFile" />
+            <WinButton :Content="t('clock.choose-image')" @Click="pickFile" />
+            <WinButton :Content="t('clock.remove-image')" :IsEnabled="!!bgUrl" @Click="clearBg" />
+          </div>
+        </WinSettingsCard>
 
-        <span class="tool-label">{{ t('clock.bg-image') }}</span>
-        <div class="tool-row">
-          <input ref="fileInput" class="clock-file-hidden" type="file" accept="image/*" @change="onFile" />
-          <WinButton :Content="t('clock.choose-image')" @Click="pickFile" />
-          <WinButton :Content="t('clock.remove-image')" :IsEnabled="!!bgUrl" @Click="clearBg" />
-        </div>
-        <div class="tool-hint clock-bgname">
-          {{ bgUrl ? bgName : t('clock.no-bg') }}
-        </div>
+        <WinSettingsCard :Header="t('clock.veil')">
+          <div class="clock-field">
+            <WinComboBox
+              Width="100%"
+              :ItemsSource="VEIL_ITEMS"
+              DisplayMemberPath="label"
+              v-model:SelectedIndex="veilIndex" />
+            <WinSlider
+              v-if="veil !== 'none'"
+              :Header="t('clock.veil-strength')"
+              Width="100%"
+              :Minimum="0"
+              :Maximum="100"
+              :StepFrequency="1"
+              v-model:Value="veilStrength" />
+          </div>
+        </WinSettingsCard>
 
-        <WinComboBox
-          class="clock-field"
-          :Header="t('clock.veil')"
-          Width="100%"
-          :ItemsSource="VEIL_ITEMS"
-          DisplayMemberPath="label"
-          v-model:SelectedIndex="veilIndex" />
-
-        <div v-if="veil !== 'none'" class="clock-field">
-          <WinSlider
-            :Header="t('clock.veil-strength')"
+        <WinSettingsCard :Header="t('clock.tone')">
+          <WinComboBox
+            class="clock-field"
             Width="100%"
-            :Minimum="0"
-            :Maximum="100"
-            :StepFrequency="1"
-            v-model:Value="veilStrength" />
-        </div>
-
-        <WinComboBox
-          class="clock-field"
-          :Header="t('clock.tone')"
-          Width="100%"
-          :ItemsSource="TONE_ITEMS"
-          DisplayMemberPath="label"
-          v-model:SelectedIndex="toneIndex" />
-
-        <WinComboBox
-          class="clock-field"
-          :Header="t('clock.ink')"
-          Width="100%"
-          :ItemsSource="INK_ITEMS"
-          DisplayMemberPath="label"
-          v-model:SelectedIndex="inkIndex" />
-
-        <WinComboBox
-          class="clock-field"
-          :Header="t('clock.font')"
-          Width="100%"
-          :ItemsSource="FONT_OPTIONS"
-          DisplayMemberPath="label"
-          v-model:SelectedIndex="fontIndex" />
-
-        <div class="clock-field">
+            :ItemsSource="TONE_ITEMS"
+            DisplayMemberPath="label"
+            v-model:SelectedIndex="toneIndex" />
+        </WinSettingsCard>
+        <WinSettingsCard :Header="t('clock.ink')">
+          <WinComboBox
+            class="clock-field"
+            Width="100%"
+            :ItemsSource="INK_ITEMS"
+            DisplayMemberPath="label"
+            v-model:SelectedIndex="inkIndex" />
+        </WinSettingsCard>
+        <WinSettingsCard :Header="t('clock.font')">
+          <WinComboBox
+            class="clock-field"
+            Width="100%"
+            :ItemsSource="FONT_OPTIONS"
+            DisplayMemberPath="label"
+            v-model:SelectedIndex="fontIndex" />
+        </WinSettingsCard>
+        <WinSettingsCard :Header="t('clock.size', { n: Math.round(scale * 100) })">
           <WinSlider
-            :Header="t('clock.size', { n: Math.round(scale * 100) })"
             Width="100%"
             :Minimum="0.6"
             :Maximum="1.3"
             :StepFrequency="0.05"
             v-model:Value="scale" />
-        </div>
-
-        <div class="clock-checks">
-          <WinCheckBox :Content="t('clock.show-seconds')" v-model:IsChecked="showSeconds" />
-          <WinCheckBox :Content="t('clock.show-date')" v-model:IsChecked="showDate" />
-          <WinCheckBox :Content="t('clock.hour12')" v-model:IsChecked="hour12" />
-        </div>
+        </WinSettingsCard>
+        <WinSettingsCard :Header="t('clock.display-options')">
+          <div class="clock-checks">
+            <WinCheckBox :Content="t('clock.show-seconds')" v-model:IsChecked="showSeconds" />
+            <WinCheckBox :Content="t('clock.show-date')" v-model:IsChecked="showDate" />
+            <WinCheckBox :Content="t('clock.hour12')" v-model:IsChecked="hour12" />
+          </div>
+        </WinSettingsCard>
       </div>
     </div>
 
@@ -161,6 +152,7 @@ import WinButton from '../../components/WinButton.vue';
 import WinCheckBox from '../../components/WinCheckBox.vue';
 import WinComboBox from '../../components/WinComboBox.vue';
 import WinInfoBar from '../../components/WinInfoBar.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import WinSlider from '../../components/WinSlider.vue';
 import { useI18n } from '../../components/i18n/index';
 

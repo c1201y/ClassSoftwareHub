@@ -2,88 +2,93 @@
   <ToolShell
     :title="t('tool.image-color.name')"
     :subtitle="t('tool.image-color.subtitle')">
-    <div
-      class="color-drop"
-      :class="{ 'is-dragging': dragging, 'has-image': !!previewUrl }"
-      role="button"
-      tabindex="0"
-      @click="pickFile"
-      @keydown.enter.prevent="pickFile"
-      @keydown.space.prevent="pickFile"
-      @dragover.prevent="dragging = true"
-      @dragleave.prevent="dragging = false"
-      @drop.prevent="onDrop">
-      <template v-if="previewUrl">
-        <img :src="previewUrl" class="color-preview" :alt="t('image-color.preview-alt')" />
-        <div class="color-drop-text">
-          <span class="color-drop-title">{{ t('image-color.drop-replace') }}</span>
-          <span class="tool-hint">{{ t('image-color.drop-replace-hint') }}</span>
+    <!-- 桌面 ImageColorToolPage 是 MaxWidth 960 居中单列：选图 → 种子色 → 配色表 -->
+    <div class="desk-single">
+      <!-- 选图区 -->
+        <div
+          class="color-drop"
+          :class="{ 'is-dragging': dragging, 'has-image': !!previewUrl }"
+          role="button"
+          tabindex="0"
+          @click="pickFile"
+          @keydown.enter.prevent="pickFile"
+          @keydown.space.prevent="pickFile"
+          @dragover.prevent="dragging = true"
+          @dragleave.prevent="dragging = false"
+          @drop.prevent="onDrop">
+          <template v-if="previewUrl">
+            <img :src="previewUrl" class="color-preview" :alt="t('image-color.preview-alt')" />
+            <div class="color-drop-text">
+              <span class="color-drop-title">{{ t('image-color.drop-replace') }}</span>
+              <span class="tool-hint">{{ t('image-color.drop-replace-hint') }}</span>
+            </div>
+          </template>
+          <template v-else>
+            <span class="color-drop-icon" aria-hidden="true">&#xEB9F;</span>
+            <div class="color-drop-text">
+              <span class="color-drop-title">{{ t('image-color.drop-choose') }}</span>
+              <span class="tool-hint">{{ t('image-color.drop-hint') }}</span>
+            </div>
+          </template>
         </div>
-      </template>
-      <template v-else>
-        <span class="color-drop-icon" aria-hidden="true">&#xEB9F;</span>
-        <div class="color-drop-text">
-          <span class="color-drop-title">{{ t('image-color.drop-choose') }}</span>
-          <span class="tool-hint">{{ t('image-color.drop-hint') }}</span>
+        <input ref="fileInput" type="file" accept="image/*" class="color-file" @change="onFileChange" />
+
+        <div v-if="error" class="color-error">{{ error }}</div>
+
+        <template v-if="palette">
+          <WinSettingsCard :Header="t('image-color.seed')">
+            <div class="color-seed">
+              <span class="color-seed-chip" :style="{ background: palette.seedHex }"></span>
+              <div class="color-seed-text">
+                <span class="color-seed-value">{{ palette.seedHex }} · {{ hslText(palette.seedHsl) }}</span>
+              </div>
+            </div>
+          </WinSettingsCard>
+
+          <div class="color-result-head">
+            <span class="tool-section-title">{{ t('image-color.palette') }}</span>
+            <span class="tool-hint">{{ t('image-color.copy-hint') }}</span>
+          </div>
+
+          <div class="color-swatches">
+            <button
+              v-for="variant in palette.variants"
+              :key="variant.key"
+              type="button"
+              class="color-swatch"
+              :title="t('image-color.copy-title', { hex: variant.hex })"
+              @click="copy(variant.hex)">
+              <span class="color-swatch-block" :style="{ background: variant.hex }">
+                <span v-if="copied === variant.hex" class="color-swatch-check" aria-hidden="true">&#xE73E;</span>
+              </span>
+              <span class="color-swatch-name">{{ t(`image-color.variant.${variant.key}`) }}</span>
+              <span class="color-swatch-hex">{{ variant.hex }}</span>
+            </button>
+          </div>
+        </template>
+
+        <template v-if="palette">
+          <WinSettingsCard :Header="t('image-color.hsl-copy')">
+            <div class="color-hsl-chips">
+              <WinButton
+                v-for="variant in palette.variants"
+                :key="variant.key"
+                class="color-hsl-copy"
+                Style="SubtleButtonStyle"
+                FontSize="11"
+                FontFamily="Consolas, 'Courier New', monospace"
+                Padding="4,2,4,2"
+                :title="t('image-color.hsl-copy-title', { value: hslText(variant.hsl) })"
+                :Content="hslShort(variant.hsl)"
+                @Click="copy(hslText(variant.hsl))" />
+            </div>
+          </WinSettingsCard>
+        <div class="desk-main-action">
+          <WinButton :Content="t('image-color.change')" @Click="pickFile" />
+          <WinButton :Content="t('common.clear')" @Click="reset" />
         </div>
-      </template>
+        </template>
     </div>
-    <input ref="fileInput" type="file" accept="image/*" class="color-file" @change="onFileChange" />
-
-    <div v-if="error" class="color-error tool-panel">{{ error }}</div>
-
-    <template v-if="palette">
-      <div class="color-seed tool-panel">
-        <span class="color-seed-chip" :style="{ background: palette.seedHex }"></span>
-        <div class="color-seed-text">
-          <span class="tool-hint">{{ t('image-color.seed') }}</span>
-          <span class="color-seed-value">{{ palette.seedHex }} · {{ hslText(palette.seedHsl) }}</span>
-        </div>
-      </div>
-
-      <div class="color-result-head">
-        <span class="tool-section-title">{{ t('image-color.palette') }}</span>
-        <span class="tool-hint">{{ t('image-color.copy-hint') }}</span>
-      </div>
-
-      <div class="color-swatches">
-        <button
-          v-for="variant in palette.variants"
-          :key="variant.key"
-          type="button"
-          class="color-swatch"
-          :title="t('image-color.copy-title', { hex: variant.hex })"
-          @click="copy(variant.hex)">
-          <span class="color-swatch-block" :style="{ background: variant.hex }">
-            <span v-if="copied === variant.hex" class="color-swatch-check" aria-hidden="true">&#xE73E;</span>
-          </span>
-          <span class="color-swatch-name">{{ t(`image-color.variant.${variant.key}`) }}</span>
-          <span class="color-swatch-hex">{{ variant.hex }}</span>
-        </button>
-      </div>
-
-      <div class="color-hsl-block">
-        <span class="tool-label">{{ t('image-color.hsl-copy') }}</span>
-        <div class="color-hsl-chips">
-          <WinButton
-            v-for="variant in palette.variants"
-            :key="variant.key"
-            class="color-hsl-copy"
-            Style="SubtleButtonStyle"
-            FontSize="11"
-            FontFamily="Consolas, 'Courier New', monospace"
-            Padding="4,2,4,2"
-            :title="t('image-color.hsl-copy-title', { value: hslText(variant.hsl) })"
-            :Content="hslShort(variant.hsl)"
-            @Click="copy(hslText(variant.hsl))" />
-        </div>
-      </div>
-
-      <div class="color-actions">
-        <WinButton :Content="t('image-color.change')" @Click="pickFile" />
-        <WinButton :Content="t('common.clear')" @Click="reset" />
-      </div>
-    </template>
 
     <div v-if="toast" class="tool-toast" role="status">{{ toast }}</div>
   </ToolShell>
@@ -96,6 +101,7 @@ import { useCopy } from './useCopy';
 import { extractPalette } from '../imageColors';
 import type { Hsl, PaletteResult } from '../imageColors';
 import WinButton from '../../components/WinButton.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import { useI18n } from '../../components/i18n/index';
 
 /** 图片缩放目标最长边（像素）：尺寸过大会显著拖慢取色 */

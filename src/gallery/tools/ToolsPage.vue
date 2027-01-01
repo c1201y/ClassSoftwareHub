@@ -89,6 +89,9 @@ const totalCount = TOOLS.length;
   display: flex;
   flex-direction: column;
   gap: 6px;
+  /* 与 .tools-page-body 同宽同边距，避免 auto margin 把页头收缩到内容宽度后居中 */
+  width: min(100%, 1064px);
+  margin-inline: auto;
   padding: 24px 36px 0;
 }
 

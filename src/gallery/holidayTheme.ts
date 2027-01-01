@@ -15,10 +15,10 @@ export interface HolidayTheme {
   banner: string;
 }
 
-/** 深色模式 → 元旦夜景（#293457）；亮色模式 → 元旦雪景（#BFACD2） */
+/** 深色模式 → 元旦雾蓝（#7884AB）；亮色模式 → 元旦雪景（#BFACD2） */
 export const HOLIDAY_THEMES: Record<'dark' | 'light', HolidayTheme> = {
   dark: {
-    key: 'midautumn', labelKey: 'holiday.midautumn', mode: 'dark', accent: '#293457',
+    key: 'midautumn', labelKey: 'holiday.midautumn', mode: 'dark', accent: '#7884AB',
     banner: midautumnBanner
   },
   light: {

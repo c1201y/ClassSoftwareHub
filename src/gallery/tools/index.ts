@@ -191,6 +191,14 @@ export const TOOLS: ToolDef[] = [
     icon: '\uE896',
     groupKey: 'tool.group.utility',
     load: () => import('./MirrorDownloadTool.vue')
+  },
+  {
+    id: 'ai-nav',
+    nameKey: 'tool.ai-nav.name',
+    descKey: 'tool.ai-nav.desc',
+    icon: '\uE99A',
+    groupKey: 'tool.group.utility',
+    load: () => import('../pages/AiNavPage.vue')
   }
 ];
 
