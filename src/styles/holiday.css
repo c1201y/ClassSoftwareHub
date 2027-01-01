@@ -1,0 +1,51 @@
+
+
+/* ── 元旦（深色）：夜蓝 #293457 ────────────────────────────────── */
+/* 深色模式挂 holiday-midautumn，浅色模式挂 holiday-nationalday（对应关系见 gallery/holidayTheme.ts） */
+html.holiday-skin.holiday-midautumn {
+  --accent-base: #293457;
+  --accent: #293457;
+  --accent-hover: rgba(41, 52, 87, 0.90);
+  --accent-pressed: rgba(41, 52, 87, 0.80);
+  --accent-aa-fill: #202944;
+  --accent-aa-text: #FFFFFF;
+  --accent-text: #FFFFFF;
+  --accent-text-secondary: rgba(255, 255, 255, 0.70);
+  --accent-text-fill-color-primary: #BFACD2;
+  --AccentFillColorDefaultBrush: #293457;
+  --AccentFillColorSecondaryBrush: rgba(41, 52, 87, 0.90);
+  --AccentFillColorTertiaryBrush: rgba(41, 52, 87, 0.80);
+  --SystemFillColorAttentionBrush: #293457;
+  --TextOnAccentFillColorPrimaryBrush: #FFFFFF;
+  --TextOnAccentFillColorSecondaryBrush: rgba(255, 255, 255, 0.70);
+}
+
+/* 分类角标在深色模式默认是亮蓝，换成配套的浅紫 */
+html.holiday-skin.holiday-midautumn .category-badge {
+  color: #BFACD2;
+}
+
+/* ── 元旦（浅色）：雪紫 #BFACD2 ────────────────────────────────── */
+html.holiday-skin.holiday-nationalday {
+  --accent-base: #BFACD2;
+  --accent: #BFACD2;
+  --accent-hover: rgba(191, 172, 210, 0.90);
+  --accent-pressed: rgba(191, 172, 210, 0.80);
+  --accent-aa-fill: #6B5A8A;
+  --accent-aa-text: #FFFFFF;
+  --accent-text: #293457;
+  --accent-text-secondary: rgba(41, 52, 87, 0.70);
+  --accent-text-fill-color-primary: #655586;
+  --AccentFillColorDefaultBrush: #BFACD2;
+  --AccentFillColorSecondaryBrush: rgba(191, 172, 210, 0.90);
+  --AccentFillColorTertiaryBrush: rgba(191, 172, 210, 0.80);
+  --SystemFillColorAttentionBrush: #BFACD2;
+  --TextOnAccentFillColorPrimaryBrush: #293457;
+  --TextOnAccentFillColorSecondaryBrush: rgba(41, 52, 87, 0.70);
+}
+
+/* 浅色模式角标：淡紫字在浅底上偏淡，改用同色系深紫 */
+html.holiday-skin.holiday-nationalday .category-badge,
+html.holiday-skin.holiday-nationalday .detail-category-badge {
+  color: #655586;
+}

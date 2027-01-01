@@ -1,0 +1,36 @@
+{
+  "id": "winrar",
+  "name": "WinRAR",
+  "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBcjBw68iTR2FjqoZMHl49Qvqux8PKlo5toJVHxAqhcMwVcEXXTPCJKOuZVvStMzE4R0XoV3ULYK_GZtcSMpac4I-&format=source&h=134",
+  "category": "system",
+  "tagline": "经典压缩与解压软件",
+  "taglineEn": "A very handy extraction tool",
+  "taglineTw": "經典壓縮與解壓軟體",
+  "description": "经典压缩与解压软件，支持 RAR、ZIP 等常见格式的打包与解压，提供分卷压缩、加密、压缩包修复、恢复记录与自解压程序制作功能，兼容性好、格式支持历史悠久。试用版在每次启动时会提示购买许可，无功能限制；适合处理来源较老的 RAR 压缩包与教学资料归档，恢复记录有助于修复传输损坏的文件，分卷压缩便于通过 U 盘分段拷贝大体积素材。",
+  "descriptionEn": "Used to extract archives.",
+  "descriptionTw": "經典壓縮與解壓軟體，支援 RAR、ZIP 等常見格式的打包與解壓，提供分卷壓縮、加密、壓縮包修復、恢復記錄與自解壓程式製作功能，相容性好、格式支援歷史悠久。試用版在每次啟動時會提示購買許可，無功能限制；適合處理來源較老的 RAR 壓縮包與教學資料歸檔，恢復記錄有助於修復傳輸損壞的檔案，分卷壓縮便於通過 U 盤分段拷貝大體積素材。",
+  "version": "7.23",
+  "system": "WinRAR 7.10及以上支持最低系统win7 x64或更高版本",
+  "systemEn": "WinRAR 7.10 and later require Windows 7 x64 or newer",
+  "systemTw": "WinRAR 7.10及以上支援最低系統win7 x64或更高版本",
+  "platforms": [
+    "windows"
+  ],
+  "author": "RARLAB",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "note": "RARLAB 官方简体中文版；32 位与便携版可在官网下载页获取",
+      "url": "https://www.rarlab.com/rar/winrar-x64-730sc.exe",
+      "kind": "file",
+      "size": "3.8 MB",
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
+      "noteEn": "Official RARLAB Simplified Chinese build; 32-bit and portable versions are available on the official download page",
+      "noteTw": "RARLAB 官方簡體中文版；32 位與便攜版可在官網下載頁獲取"
+    }
+  ],
+  "sort": 51,
+  "nameEn": "WinRAR",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwinrar-b1a4e862.webp"
+}

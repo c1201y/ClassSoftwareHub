@@ -1,0 +1,63 @@
+{
+  "id": "officetoolplus",
+  "name": "Office Tool Plus",
+  "icon": "https://www.officetool.plus/images/office-tool-plus-logo-large.webp",
+  "category": "office",
+  "tagline": "Office 图形化部署与安装工具",
+  "taglineEn": "Graphical deployment and installation tool for Microsoft Office",
+  "taglineTw": "Office 圖形化部署與安裝工具",
+  "description": "将微软官方 Office 部署工具图形化，可按需选择版本、组件、位数与语言下载安装，并提供激活状态管理与卸载清理功能，省去命令行操作。适合机房统一部署 Office 与按需精简组件；下载与安装需联网，涉及授权的部分应遵守学校软件许可，卸载清理前建议确认保留文档已备份。",
+  "descriptionEn": "Office Tool Plus wraps Microsoft's Office Deployment Tool (ODT) in a graphical interface. Choose the Office version, components and languages to download and install, and use the included activation management features. Installing Office on classroom PCs no longer requires memorizing command lines.",
+  "descriptionTw": "將微軟官方 Office 部署工具圖形化，可按需選擇版本、元件、位數與語言下載安裝，並提供啟用狀態管理與解除安裝清理功能，省去命令列操作。適合機房統一部署 Office 與按需精簡元件；下載與安裝需聯網，涉及授權的部分應遵守學校軟體許可，解除安裝清理前建議確認保留文件已備份。",
+  "version": "v11.9.15.0",
+  "size": "10 MB ~ 78 MB",
+  "system": "Windows 7+",
+  "systemEn": "Windows 7+",
+  "platforms": [
+    "windows"
+  ],
+  "website": "https://www.officetool.plus/zh-cn/",
+  "github": "https://github.com/YerongAI/Office-Tool",
+  "author": "YerongAI",
+  "license": "MIT",
+  "downloads": [
+    {
+      "platform": "Windows x64 含运行时（推荐）",
+      "note": "自带 .NET 运行时，解压即用；官网另有 7z 版与其它镜像源",
+      "size": "77.7 MB",
+      "kind": "file",
+      "hash": "91fa23e06334836b6864d0df26390264792baf9bfc74b78a34ec36292f213250",
+      "url": "https://github.com/YerongAI/Office-Tool/releases/download/v11.9.15.0/Office_Tool_with_runtime_v11.9.15.0_x64.zip",
+      "platformEn": "Windows x64 with runtime (recommended)",
+      "platformTw": "Windows x64 含執行時（推薦）",
+      "noteEn": "Bundles the .NET runtime, unzip and run; the official site also offers a 7z build and other mirrors",
+      "noteTw": "自帶 .NET 執行時，解壓即用；官網另有 7z 版與其它映象源"
+    },
+    {
+      "platform": "Windows x64 精简版",
+      "note": "不含运行时，体积小；系统若已有 .NET 选这个",
+      "size": "10.3 MB",
+      "kind": "file",
+      "hash": "58a359104d99f39f001adeb7aec4c92f998250b3fc176c5fa3622f610b6ac19d",
+      "url": "https://github.com/YerongAI/Office-Tool/releases/download/v11.9.15.0/Office_Tool_v11.9.15.0_x64.zip",
+      "platformEn": "Windows x64 Lite",
+      "platformTw": "Windows x64 精簡版",
+      "noteEn": "No runtime included, smaller; choose this if the system already has .NET",
+      "noteTw": "不含執行時，體積小；系統若已有 .NET 選這個"
+    },
+    {
+      "platform": "官网介绍 / 下载页",
+      "note": "有多条国内镜像源，官网下载慢时可以走这里",
+      "kind": "page",
+      "url": "https://www.officetool.plus/zh-cn/introduction/download.html",
+      "platformEn": "Official intro / download page",
+      "platformTw": "官網介紹 / 下載頁",
+      "noteEn": "Multiple domestic mirrors; use these when the official site is slow",
+      "noteTw": "有多條國內映象源，官網下載慢時可以走這裡"
+    }
+  ],
+  "sort": 34,
+  "nameEn": "Office Tool Plus",
+  "nameZh": "Office Tool Plus",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fofficetoolplus-0050b694.webp"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "easy-pdf",
+  "name": "Easy PDF",
+  "icon": "https://store-images.s-microsoft.com/image/apps.12156.14469075154290609.fdf68dd1-44b5-46ad-bd5c-8db7f4fc1547.ed841955-a203-4e78-8429-c10e181cf8b8?h=170",
+  "category": "office",
+  "tagline": "轻量 PDF 阅读、合并、拆分与转换",
+  "taglineEn": "Lightweight PDF reading, merging, splitting and conversion",
+  "taglineTw": "輕量 PDF 閱讀、合併、拆分與轉換",
+  "description": "轻量 PDF 处理工具，覆盖阅读、合并、拆分、旋转与格式转换等日常需求，无需安装体积庞大的专业软件，适合教室电脑临时处理课件与讲义文件。界面简洁、启动快；涉及复杂排版调整或扫描件文字识别的需求需另用专业工具，转换效果与原文件字体嵌入情况有关。",
+  "descriptionEn": "A lightweight PDF tool focused on the basics: reading, merging, splitting and format conversion. It covers everyday needs without installing a several-hundred-megabyte professional suite — one small app is enough for a classroom PC.",
+  "descriptionTw": "輕量 PDF 處理工具，覆蓋閱讀、合併、拆分、旋轉與格式轉換等日常需求，無需安裝體積龐大的專業軟體，適合教室電腦臨時處理課件與講義檔案。介面簡潔、啟動快；涉及復雜排版調整或掃描件文字識別的需求需另用專業工具，轉換效果與原檔案字型嵌入情況有關。",
+  "version": "上次更新日期  2026/8/7",
+  "size": "269.7 MB",
+  "system": "Windows 10/11",
+  "platforms": [
+    "windows"
+  ],
+  "website": "https://apps.microsoft.com/detail/9p02klsbznmn?hl=zh-CN&gl=CN",
+  "downloads": [
+    {
+      "platform": "通过 Microsoft Store 下载",
+      "url": "https://apps.microsoft.com/detail/9p02klsbznmn?hl=zh-CN&gl=CN",
+      "platformEn": "Download via Microsoft Store",
+      "platformTw": "通過 Microsoft Store 下載"
+    }
+  ],
+  "sort": 85,
+  "nameEn": "Easy PDF",
+  "nameZh": "Easy PDF",
+  "systemEn": "Windows 10/11",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Feasy-pdf-6246af4c.webp"
+}

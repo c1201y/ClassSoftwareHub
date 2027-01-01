@@ -1,0 +1,507 @@
+
+.desktop-page {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 4rem;
+  color: var(--text-primary, var(--TextFillColorPrimaryBrush));
+}
+
+/* ── Hero ────────────────────────────────────────────────────────── */
+
+.dl-hero {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.dl-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+}
+
+.dl-hero h1 {
+  margin: 0.8rem 0 0.25rem;
+  font-size: 2rem;
+  letter-spacing: -0.01em;
+  color: var(--text-primary, var(--TextFillColorPrimaryBrush));
+}
+
+.dl-hero p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary, var(--TextFillColorSecondaryBrush));
+}
+
+/* ── 工具栏：通道切换 + 线路选择 ─────────────────────────────────── */
+
+.dl-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.dl-channel-slot {
+  display: inline-flex;
+}
+
+.dl-source-picker {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dl-source-label {
+  font-size: 0.82rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.dl-source-combo {
+  min-width: 200px;
+}
+
+/* ── 提示条（对应文档站的 .dl-notice）─────────────────────────────── */
+
+.dl-notice {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  font-size: 0.83rem;
+  line-height: 1.5;
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.38);
+}
+
+.dl-notice.is-info {
+  background: var(--accent-soft, var(--SubtleFillColorSecondaryBrush));
+  border-color: transparent;
+}
+
+.dl-notice-text {
+  flex: 1;
+}
+
+/* ── 状态区（加载中 / 错误）──────────────────────────────────────── */
+
+.dl-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 3rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.dl-state-icon {
+  font-family: 'WinUIOnWebIcons';
+  font-size: 22px;
+}
+
+.dl-spin {
+  animation: dl-spin 0.9s linear infinite;
+}
+
+@keyframes dl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.dl-error strong {
+  font-size: 1.05rem;
+  color: var(--text-primary, var(--TextFillColorPrimaryBrush));
+}
+
+.dl-error p {
+  margin: 0;
+}
+
+.dl-state-actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+/* ── 版本卡片网格（两列）────────────────────────────────────────── */
+
+.dl-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.edition-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--card-border, var(--CardStrokeColorDefaultBrush));
+  background: var(--card-bg, var(--CardBackgroundFillColorDefaultBrush));
+}
+.icon-glyph {
+  font-family: var(--SymbolThemeFontFamily, 'WinUIOnWebIcons');
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+  display: inline-block;
+}
+
+.edition-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--card-border, var(--CardStrokeColorDefaultBrush));
+  background: var(--card-bg, var(--CardBackgroundFillColorDefaultBrush));
+}
+
+.edition-head {
+  display: flex;
+  gap: 0.85rem;
+}
+
+.edition-icon {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  font-family: 'WinUIOnWebIcons';
+  font-size: 21px;
+  color: var(--accent-text, var(--TextOnAccentFillColorPrimaryBrush));
+  background: var(--accent-fill-rest, var(--AccentFillColorDefaultBrush));
+}
+
+.edition-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.edition-title h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.2rem;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--text-primary, var(--TextFillColorPrimaryBrush));
+}
+
+.edition-title p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-secondary, var(--TextFillColorSecondaryBrush));
+}
+
+.edition-badge {
+  padding: 0.1rem 0.42rem;
+  border-radius: 999px;
+  border: 1px solid var(--card-border, var(--CardStrokeColorDefaultBrush));
+  background: var(--card-bg, var(--CardBackgroundFillColorDefaultBrush));
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.edition-sys {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.7rem 0 0;
+  font-size: 0.76rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.edition-version {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.8rem 0 0.2rem;
+  font-size: 0.79rem;
+  color: var(--text-secondary, var(--TextFillColorSecondaryBrush));
+}
+
+.version-tag {
+  padding: 0.1rem 0.42rem;
+  border-radius: 6px;
+  font-family: 'Consolas', ui-monospace, monospace;
+  font-weight: 600;
+  background: var(--accent-soft, var(--SubtleFillColorSecondaryBrush));
+  color: var(--accent, var(--AccentTextFillColorPrimaryBrush));
+}
+
+/* ── 卡片内下载行 ────────────────────────────────────────────────── */
+
+.download-rows {
+  margin-top: auto;
+}
+
+.download-row {
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--card-border, var(--CardStrokeColorDefaultBrush));
+}
+
+.row-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.row-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary, var(--TextFillColorPrimaryBrush));
+}
+
+.row-size {
+  font-size: 0.75rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.row-hint {
+  font-size: 0.72rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.row-actions .row-primary {
+  flex: 1;
+}
+
+/* 仓库入口：只留排版，颜色与悬停反馈交给 WinHyperlinkButton */
+.card-link {
+  margin-top: 0.9rem;
+  font-size: 0.76rem;
+}
+
+.edition-empty {
+  margin: 1rem 0 0;
+  font-size: 0.84rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+/* ── 历史版本 ────────────────────────────────────────────────────── */
+
+.history-section {
+  margin-top: 2.75rem;
+}
+
+.section-head h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--text-primary, var(--TextFillColorPrimaryBrush));
+}
+
+.section-head p {
+  margin: 0.2rem 0 1rem;
+  font-size: 0.8rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.history-column h3 {
+  margin: 0 0 0.6rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary, var(--TextFillColorSecondaryBrush));
+}
+
+.history-item {
+  margin-bottom: 0.5rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid var(--card-border, var(--CardStrokeColorDefaultBrush));
+  background: var(--card-bg, var(--CardBackgroundFillColorDefaultBrush));
+}
+
+.history-item summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.history-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.history-tag {
+  font-family: 'Consolas', ui-monospace, monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary, var(--TextFillColorPrimaryBrush));
+}
+
+.history-latest {
+  padding: 0.05rem 0.35rem;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  background: var(--accent-soft, var(--SubtleFillColorSecondaryBrush));
+  color: var(--accent, var(--AccentTextFillColorPrimaryBrush));
+}
+
+.history-date {
+  margin-left: auto;
+  font-size: 0.72rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.history-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--card-border, var(--CardStrokeColorDefaultBrush));
+}
+
+.history-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.77rem;
+}
+
+.history-kind {
+  color: var(--text-secondary, var(--TextFillColorSecondaryBrush));
+}
+
+.history-size {
+  font-size: 0.71rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.history-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: auto;
+  padding: 0.18rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  text-decoration: none;
+  color: var(--accent-text, var(--TextOnAccentFillColorPrimaryBrush));
+  background: var(--accent-fill-rest, var(--AccentFillColorDefaultBrush));
+}
+
+.history-download:hover {
+  filter: brightness(1.08);
+}
+
+.history-download.ghost {
+  margin-left: 0;
+  border: 1px solid var(--card-border, var(--CardStrokeColorDefaultBrush));
+  background: none;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.history-download.ghost:hover {
+  color: var(--accent, var(--AccentTextFillColorPrimaryBrush));
+}
+
+.history-more {
+  margin-top: 0.2rem;
+}
+
+.history-empty {
+  font-size: 0.8rem;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+/* ── 网页端链接行 ────────────────────────────────────────────────── */
+
+.web-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--card-border, var(--CardStrokeColorDefaultBrush));
+  font-size: 0.83rem;
+}
+
+.web-links-label {
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+.web-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  text-decoration: none;
+  color: var(--accent, var(--AccentTextFillColorPrimaryBrush));
+}
+
+.web-links a:hover {
+  text-decoration: underline;
+}
+
+.dl-footnote {
+  margin: 1rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--text-tertiary, var(--TextFillColorTertiaryBrush));
+}
+
+@media (max-width: 860px) {
+  .dl-grid,
+  .history-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dl-hero h1 {
+    font-size: 1.65rem;
+  }
+
+  .dl-toolbar {
+    align-items: flex-start;
+  }
+
+  .dl-source-picker {
+    width: 100%;
+  }
+
+  .dl-source-combo {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .desktop-page {
+    padding: 1.25rem 0.9rem 3rem;
+  }
+
+  .edition-card {
+    padding: 1rem;
+  }
+}
+
+.card-link-hint, .web-link-hint { font-size: 11px; color: var(--text-secondary, #666); }

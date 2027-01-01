@@ -1,0 +1,34 @@
+{
+  "id": "nexbox",
+  "name": "新境盒 | NexBox",
+  "nameEn": "NexBox",
+  "icon": "https://store-images.s-microsoft.com/image/apps.45489.13837652145092894.7f3610bc-2703-4ed9-addf-e9bc1481c407.5468de34-8cac-4e9f-af8a-b4ce0dc8f6f1?h=307",
+  "category": "utility",
+  "tagline": "游戏工具箱，含监控与画面辅助",
+  "taglineEn": "A gaming toolbox built for modern players",
+  "taglineTw": "遊戲工具箱，含監控與畫面輔助",
+  "description": "面向游戏场景的工具箱，集成硬件监控、悬浮窗、系统优化、显示器滤镜与辅助准心等功能，便于在游戏过程中查看状态与调整设置。功能以游戏辅助为主，与教学场景关联较小；部分模块需管理员权限或显卡驱动支持，退出后悬浮窗不会常驻桌面。",
+  "descriptionEn": "NexBox is a gaming toolbox built for modern players, integrating hardware monitoring, system optimization, gaming assistance, and other practical features to help you get a smoother gaming experience. Its core features include: hardware monitoring, system optimization, crosshair overlay, monitoring overlay, display filters, DLSS model modification, and third-party tools",
+  "descriptionTw": "面向遊戲場景的工具箱，整合硬體監控、懸浮窗、系統最佳化、顯示器濾鏡與輔助準心等功能，便於在遊戲過程中檢視狀態與調整設定。功能以遊戲輔助為主，與教學場景關聯較小；部分模組需管理員許可權或顯示卡驅動支援，退出後懸浮窗不會常駐桌面。",
+  "version": "v11.2.5",
+  "size": "",
+  "system": "Windows 10+",
+  "website": "https://nexbox.cn",
+  "github": "https://github.com/MuLiuSaMa/NexBox",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
+      "note": "NexBox_11.1.0_Windows_x86_64.exe",
+      "size": "82.3 MB",
+      "url": "https://atomgit.com/MuLiuSaMa/NexBox/releases/download/v11.1.0/NexBox_11.1.0_Windows_x86_64.exe"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "store": "https://apps.microsoft.com/detail/9mwkldp3ptb1",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxu1vq2l-2b4xvx-nexbox.png"
+}

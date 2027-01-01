@@ -1,0 +1,45 @@
+{
+  "id": "360-speed-browser",
+  "name": "360极速浏览器",
+  "nameEn": "360 Speed Browser",
+  "nameTw": "360極速瀏覽器",
+  "icon": "https://p2.ssl.qhimg.com//dm/72_72_100/t01e07b53460b856918.png",
+  "category": "office",
+  "tagline": "Chromium 内核浏览器，兼容 Chrome 扩展",
+  "taglineEn": "Fast Chromium-based browser with Chrome extension support",
+  "taglineTw": "Chromium 核心瀏覽器，相容 Chrome 擴充套件",
+  "description": "基于 Chromium 内核的浏览器，启动快、网页兼容性好，扩展可兼容 Chrome 生态，提供 32 位与 64 位版本以适配不同配置的教室电脑。内置常用快捷操作与广告过滤入口，适合在旧机器或需要保留特定扩展环境的机房中作为日常上网工具使用，减少因内核过旧带来的网页显示异常。",
+  "descriptionEn": "360 Speed Browser is built on Chromium, starts quickly and supports Chrome extensions, making it suitable for everyday browsing on classroom displays. Both 64-bit and 32-bit builds are provided; pick the one that matches the PC.",
+  "descriptionTw": "基於 Chromium 核心的瀏覽器，啟動快、網頁相容性好，擴充套件可相容 Chrome 生態，提供 32 位與 64 位版本以適配不同配置的教室電腦。內建常用快捷操作與廣告過濾入口，適合在舊機器或需要保留特定擴充套件環境的機房中作為日常上網工具使用，減少因核心過舊帶來的網頁顯示異常。",
+  "version": "23.1.1253.64",
+  "size": "144 MB",
+  "system": "Windows XP +",
+  "platforms": [
+    "windows"
+  ],
+  "website": "https://browser.360.cn/ee/",
+  "author": "360",
+  "downloads": [
+    {
+      "platform": "Windows 64位 官方下载",
+      "note": "64位版本，推荐配置较好的电脑使用",
+      "url": "https://sedl.360tpcdn.com/cse/360csex_23.1.1253.64.exe",
+      "platformEn": "Windows 64-bit Official download",
+      "platformTw": "Windows 64位 官方下載",
+      "noteEn": "64-bit build, recommended for better-equipped PCs",
+      "noteTw": "64位版本，推薦配置較好的電腦使用"
+    },
+    {
+      "platform": "Windows 32位 官方下载",
+      "note": "32位版本，适合老旧电脑",
+      "url": "https://sedl.360tpcdn.com/cse/360cse_23.0.1253.0.exe",
+      "platformEn": "Windows 32-bit Official download",
+      "platformTw": "Windows 32位 官方下載",
+      "noteEn": "32-bit build, suitable for older PCs",
+      "noteTw": "32位版本，適合老舊電腦"
+    }
+  ],
+  "sort": 46,
+  "systemEn": "Windows XP+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2F360-speed-browser-d7aea136.webp"
+}

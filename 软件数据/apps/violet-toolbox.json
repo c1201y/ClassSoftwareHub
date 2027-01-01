@@ -1,0 +1,34 @@
+{
+  "id": "violet-toolbox",
+  "name": "紫罗兰工具箱",
+  "nameEn": "Violet Toolbox",
+  "nameTw": "紫羅蘭工具箱",
+  "icon": "https://avatars.githubusercontent.com/u/208893381?s=60&v=4",
+  "category": "system",
+  "tagline": "Android 多功能刷机工具",
+  "taglineEn": "Multi-purpose Android flashing toolbox",
+  "taglineTw": "Android 多功能刷機工具",
+  "description": "面向 Android 设备开发与维护的多功能刷机工具，提供刷机、解锁与相关调试入口，适合具备安卓设备操作经验的人员使用。涉及设备底层操作，执行前需核对机型与固件匹配关系，并提前备份数据；操作不当可能导致设备无法正常开机，课堂环境不建议随意尝试。",
+  "descriptionEn": "Violet Toolbox is a multi-purpose Android flashing tool for Android development.",
+  "descriptionTw": "面向 Android 裝置開發與維護的多功能刷機工具，提供刷機、解鎖與相關除錯入口，適合具備安卓裝置操作經驗的人員使用。涉及裝置底層操作，執行前需核對機型與固件匹配關係，並提前備份資料；操作不當可能導致裝置無法正常開機，課堂環境不建議隨意嘗試。",
+  "version": "v3.7.0",
+  "size": "34.9 MB",
+  "system": "Windows",
+  "platforms": [
+    "windows"
+  ],
+  "github": "https://github.com/Smart-Paocai/VioletToolBox",
+  "author": "Smart-Paocai",
+  "license": "GPL-3.0",
+  "downloads": [
+    {
+      "url": "https://developer4.lanrar.com/file/?BGJQbgs6UmMCCwoyCz5VOQA/VGxX71DmAKxRsFa3BJIC51uJDOEDsla3BfZQ4QKGBusG5F+uUOMEVVpvAXMEMgQqUGILLlJjAnIKOgs2VTgAP1QOV2FQNgA6UWRWOAQ3AjZbOwxiA25WNQVjUCICZQYvBj5fM1BmBDpabwFoBDIEMFA/C3BSdgIkCmELbVVkAGhUZ1cnUGMAN1F4VjoEMAItW20MNQNmVjcFalBgAjQGagYwXzBQMARiWmkBOAQ1BGdQNgtvUjQCbAptC21VNwBuVGFXbVBgAGFRb1ZoBD0CNFsiDDQDL1ZlBXVQcQJwBjkGcV9pUDYEPlpoAWwEMQQwUDULYlIxAnIKKAs2VTkAP1Q3VzVQYwAwUW5WOAQ3AjZbPgxlA2dWOQV1UGICbwYrBj5fMVBlBDpabgFvBDEENVA/C2ZSMwJyCikLL1UjAGdUYFc/UGsANlFlVjoEMgI0WzsMZgNxVnUFOlB0Aj4GbQY7XzNQfAQxWm0BagQrBDVQPgtlUigCYwptC3lVMAA2VGxXOA==",
+      "platform": "Windows x64 安装版",
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版"
+    }
+  ],
+  "sort": 90,
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fviolet-toolbox-0149ab3c.webp"
+}

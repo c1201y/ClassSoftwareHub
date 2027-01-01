@@ -1,0 +1,45 @@
+{
+  "id": "xrkayxingz",
+  "name": "向日葵远程",
+  "nameEn": "Sunlogin Remote",
+  "nameTw": "向日葵遠端",
+  "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBUPoAV7IWf4N9aBTOry356naPW9kMnSngru7N0KsczsCmGqbHLhab6n1ar4nAq0b6OJNxnOhgfu1lf9qrvQCjsU-&format=source&h=134",
+  "category": "network",
+  "tagline": "向日葵远程控制",
+  "taglineEn": "Popular remote control software with free basics for helping teachers with PC issues",
+  "taglineTw": "向日葵遠端控制",
+  "description": "国内主流远程控制软件之一，支持远程桌面、文件传输、多端控制与远程开机，基础功能免费，便于从校外协助处理教室电脑问题。一般安装 Windows 被控端即可，通过设备码与访问密码建立连接，也可绑定常用设备列表；无人值守场景需提前配置开机自启与密码，并留意账号安全。网络条件不佳时可降低画质，文件传输支持断点续传与目录整包发送。",
+  "descriptionEn": "Sunlogin is one of China's mainstream remote control tools, in the same category as ToDesk and UU Remote. Basic features are free: install the controlled app on a classroom PC and connect remotely from outside school to fix software installation, system errors or files that will not open without making a trip. It also supports control from phones and tablets. The controlled and controller apps cover Windows, macOS, Linux, Android and iOS; classroom PCs usually only need the Windows controlled app.",
+  "descriptionTw": "國內主流遠端控制軟體之一，支援遠端桌面、檔案傳輸、多端控制與遠端開機，基礎功能免費，便於從校外協助處理教室電腦問題。一般安裝 Windows 被控端即可，通過裝置碼與訪問密碼建立連線，也可繫結常用裝置列表；無人值守場景需提前配置開機自啟與密碼，並留意賬號安全。網路條件不佳時可降低畫質，檔案傳輸支援斷點續傳與目錄整包傳送。",
+  "version": "16.6.0.32198",
+  "size": "视版本而定",
+  "sizeTw": "視版本而定",
+  "system": "Windows / macOS / Linux / Android / iOS",
+  "systemEn": "Windows / macOS / Linux / Android / iOS",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "website": "https://sunlogin.oray.com/download",
+  "notice": "该软件更新频繁，请到官网下载",
+  "noticeEn": "This software updates frequently; download it from the official site.",
+  "noticeTw": "該軟體更新頻繁，請到官網下載",
+  "author": "Oray（贝锐）",
+  "authorEn": "Oray",
+  "authorTw": "Oray（貝銳）",
+  "downloads": [
+    {
+      "platform": "官方安装网站",
+      "size": "视版本而定",
+      "sizeTw": "視版本而定",
+      "url": "https://sunlogin.oray.com/download",
+      "platformEn": "Official install site",
+      "platformTw": "官方安裝網站"
+    }
+  ],
+  "sort": 74,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fxrkayxingz-2588c67b.webp"
+}

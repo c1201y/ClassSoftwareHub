@@ -1,0 +1,62 @@
+{
+  "id": "rustdesk",
+  "name": "rustdesk",
+  "icon": "https://avatars.githubusercontent.com/u/71636191?v=4",
+  "category": "network",
+  "tagline": "开源远程控制，支持自建服务器",
+  "taglineEn": "Fast open-source remote access and support software",
+  "taglineTw": "開源遠端控制，支援自建伺服器",
+  "description": "免费开源远程控制软件，可连接局域网设备或使用自建中转服务器，远程桌面数据由自己掌控，适合对连接私密性有要求、愿意自行配置的场景。支持文件传输、剪贴板同步与多端互控，内置中继服务可用于临时连接；自建服务器需准备公网主机并配置端口与密钥。",
+  "descriptionEn": "Fast open-source remote access and support software\nSwitch from TeamViewer or Sunlogin to RustDesk and enjoy a secure and reliable remote desktop experience with your own self-hosted server.",
+  "descriptionTw": "免費開源遠端控制軟體，可連線區域網裝置或使用自建中轉伺服器，遠端桌面資料由自己掌控，適合對連線私密性有要求、願意自行配置的場景。支援檔案傳輸、剪貼簿同步與多端互控，內建中繼服務可用於臨時連線；自建伺服器需準備公網主機並配置端口與金鑰。",
+  "version": "1.5.5",
+  "size": "",
+  "system": "Windows 7+ / macOS（其他） / Linux（其他） / Android 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15 / 其他",
+  "systemEn": "Windows 7+ / macOS (Other) / Linux (Other) / Android 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15 / Other",
+  "website": "https://rustdesk.com",
+  "github": "https://github.com/rustdesk/rustdesk",
+  "downloads": [
+    {
+      "platform": "Android ARM64（APK）",
+      "note": "rustdesk-1.5.5-aarch64-signed.apk",
+      "size": "28.0 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64-signed.apk"
+    },
+    {
+      "platform": "Linux ARM64（.deb）",
+      "note": "rustdesk-1.5.5-aarch64.deb",
+      "size": "22.8 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.deb"
+    },
+    {
+      "platform": "macOS（Apple 芯片）（磁盘映像）",
+      "platformEn": "macOS (Apple Silicon) (Disk Image)",
+      "platformTw": "macOS（Apple 晶片）（磁碟映像）",
+      "note": "rustdesk-1.5.5-aarch64.dmg",
+      "size": "30.0 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg"
+    },
+    {
+      "platform": "Windows ARM64 安装版",
+      "platformEn": "Windows ARM64 Installer",
+      "platformTw": "Windows ARM64 安裝版",
+      "note": "rustdesk-1.5.5-aarch64.exe",
+      "size": "23.2 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe"
+    },
+    {
+      "platform": "Windows x86_64",
+      "note": "rustdesk-1.5.5-x86_64.exe",
+      "size": "23.8 MB",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Frustdesk-955a32e0.webp"
+}

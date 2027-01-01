@@ -1,0 +1,37 @@
+{
+  "id": "xwbb5",
+  "name": "希沃白板",
+  "nameEn": "Seewo Whiteboard",
+  "icon": "https://imlizhi-store-https.seewo.com/937781dc53634b05b6d062bc76580938",
+  "category": "classroom",
+  "tagline": "希沃白板 5 官方正版",
+  "taglineEn": "Official Seewo Whiteboard 5 download",
+  "description": "希沃互动课件与授课工具，支持课件制作、学科工具、课堂活动与投屏互动，提供云课件同步与教案资源，适合教学一体机上的常态化授课。内置题库、计时、随机抽选与板书等常用教学组件，可把课堂活动直接嵌入课件；此处提供官方正版下载入口，确保安装到最新版本且无第三方捆绑。部分云资源与互动功能需登录教师账号，离线时本地课件仍可正常打开与放映。",
+  "descriptionEn": "Seewo Whiteboard 5 is the interactive courseware and teaching tool in the Seewo ecosystem, supporting courseware creation, classroom activities and casting. This is the official download entry, so you get the latest version without third-party bundles.",
+  "descriptionTw": "希沃互動課件與授課工具，支援課件製作、學科工具、課堂活動與投屏互動，提供雲課件同步與教案資源，適合教學一體機上的常態化授課。內建題庫、計時、隨機抽選與板書等常用教學元件，可把課堂活動直接嵌入課件；此處提供官方正版下載入口，確保安裝到最新版本且無第三方捆綁。部分雲資源與互動功能需登入教師賬號，離線時本地課件仍可正常開啟與放映。",
+  "version": "5.2.4.12240",
+  "size": "195 MB",
+  "system": "Windows 7 +",
+  "systemEn": "Windows 7+",
+  "platforms": [
+    "windows"
+  ],
+  "website": "https://easinote.seewo.com/",
+  "author": "希沃（视源股份）",
+  "authorEn": "Seewo (CVTE)",
+  "authorTw": "希沃（視源股份）",
+  "downloads": [
+    {
+      "platform": "Windows",
+      "note": "Linux版可访问官网下载；官方按产品码下发，永远是最新版",
+      "size": "227 MB",
+      "kind": "file",
+      "url": "https://e.seewo.com/download/file?code=EasiNote5",
+      "platformEn": "Windows",
+      "noteEn": "The Linux build is available from the official site; served by product code, always the latest version",
+      "noteTw": "Linux版可訪問官網下載；官方按產品碼下發，永遠是最新版"
+    }
+  ],
+  "sort": 21,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fxwbb5-966a5267.webp"
+}

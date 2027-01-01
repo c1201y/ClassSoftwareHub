@@ -1,0 +1,57 @@
+{
+  "id": "win11-easysetup",
+  "name": "Win11轻松设置",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxb57d5u-rgxkqp-1000001733.webp",
+  "category": "system",
+  "tagline": "Windows 系统一键设置工具",
+  "description": "面向 Windows 的一键设置工具，提供关闭系统更新与备份、管理 Defender、在线安装微软商店应用及常用软件等功能，便于快速调整系统选项。适合机房装机后统一关闭推广与自动更新；各项开关集中展示，调整前建议了解对应后果，避免影响安全更新与设备稳定性。",
+  "version": "1.14正式版",
+  "size": "0.3",
+  "system": "Windows 10+",
+  "website": "",
+  "github": "",
+  "downloads": [
+    {
+      "platform": "Windows10/11",
+      "note": "主用下载网盘，属于我私人nas，基本上时事更新",
+      "size": "0.3",
+      "kind": "netdisk",
+      "url": "http://tw-1.qwq.fan:63508/s/18b916db6cf54c3082",
+      "platformEn": "Windows10/11",
+      "noteEn": "Primary download drive — my personal NAS, updated in near real time",
+      "noteTw": "主用下載網盤，屬於我私人nas，基本上時事更新"
+    },
+    {
+      "platform": "Windows10/11",
+      "note": "备用下载网盘",
+      "size": "0.3",
+      "kind": "netdisk",
+      "url": "https://pan.cdn.ad/s/GDwCm",
+      "platformEn": "Windows10/11",
+      "noteEn": "Backup download drive",
+      "noteTw": "備用下載網盤"
+    },
+    {
+      "platform": "Windows10/11",
+      "note": "备用网盘2",
+      "size": "0.3",
+      "kind": "netdisk",
+      "url": "https://oyksoft.lanzouu.com/b009i45tzc",
+      "platformEn": "Windows10/11",
+      "noteEn": "Backup drive 2",
+      "noteTw": "備用網盤2"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "nameEn": "Win11 Easy Setup",
+  "nameTw": "Win11輕鬆設定",
+  "taglineEn": "Exactly what the name says",
+  "taglineTw": "Windows 系統一鍵設定工具",
+  "descriptionEn": "1. Manage Windows settings such as updates and backups with one click\n2. Disable Windows Defender with one click\n3. Install Microsoft Store apps online\n4. Install some commonly used applications",
+  "descriptionTw": "面向 Windows 的一鍵設定工具，提供關閉系統更新與備份、管理 Defender、線上安裝微軟商店應用及常用軟體等功能，便於快速調整系統選項。適合機房裝機後統一關閉推廣與自動更新；各項開關集中展示，調整前建議瞭解對應後果，避免影響安全更新與裝置穩定性。",
+  "systemEn": "Windows 10+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fmxb57d5u-rgxkqp-1000001733.webp"
+}

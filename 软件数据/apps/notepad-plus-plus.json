@@ -1,0 +1,34 @@
+{
+  "id": "notepad-plus-plus",
+  "name": "Notepad",
+  "icon": "https://avatars.githubusercontent.com/u/12589084?s=60&v=4",
+  "category": "system",
+  "tagline": "轻量源代码与文本编辑器",
+  "description": "免费开源的源代码编辑器与记事本替代品，支持多种编程语言语法高亮、代码折叠、批量查找替换与正则表达式处理，启动快、体积小，适合替代系统自带记事本。可同时打开多个标签页，支持宏录制、插件扩展、编码转换与行尾符切换，用于查看日志、编辑配置文件与整理课件文本；处理超大文件时性能取决于内存容量，误关闭的标签可通过会话恢复重新打开。",
+  "version": "8.9.9.1",
+  "size": "6.72 MB",
+  "system": "Windows 7+",
+  "website": "https://notepad-plus-plus.org",
+  "github": "https://github.com/notepad-plus-plus/notepad-plus-plus",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版 (exe)",
+      "size": "6.72 MB",
+      "hash": "ce3267f5c4e7e42f847e00f4b20234da6150647203033cdde34a69593efc3152",
+      "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
+      "platformEn": "Windows x64 Installer (exe)",
+      "platformTw": "Windows x64 安裝版 (exe)"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "nameEn": "Notepad",
+  "taglineEn": "A better Notepad than the built-in one",
+  "taglineTw": "輕量原始碼與文本編輯器",
+  "descriptionEn": "Notepad++ is a free source code editor and Notepad replacement supporting multiple programming languages. It runs on Microsoft Windows and is distributed under the GNU General Public License.\n\nBased on the powerful Scintilla editing component and written in C++ with pure Win32 API and STL, Notepad++ achieves higher execution speed and a smaller program size. By optimizing as many routines as possible without losing user friendliness, Notepad++ is also working to reduce global carbon dioxide emissions: using less CPU power lets PCs downclock and save energy, which is better for the environment.",
+  "descriptionTw": "免費開源的原始碼編輯器與記事本替代品，支援多種程式語言語法高亮、程式碼摺疊、批次查詢替換與正則表示式處理，啟動快、體積小，適合替代系統自帶記事本。可同時開啟多個標籤頁，支援宏錄製、外掛擴充套件、編碼轉換與行尾符切換，用於檢視日誌、編輯配置檔案與整理課件文本；處理超大檔案時效能取決於記憶體容量，誤關閉的標籤可通過會話恢復重新開啟。",
+  "systemEn": "Windows 7+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fnotepad-plus-plus-9d15c7c4.webp"
+}

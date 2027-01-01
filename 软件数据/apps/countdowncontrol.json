@@ -1,0 +1,55 @@
+{
+  "id": "countdowncontrol",
+  "name": "CountDownControl 倒计时小工具",
+  "nameEn": "CountDownControl",
+  "nameTw": "CountDownControl 倒計時小工具",
+  "icon": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F10%2Fmvaglof3-0kyv47-time.webp",
+  "category": "classroom",
+  "tagline": "可高度自定义的倒计时小工具",
+  "taglineEn": "Lightweight, highly customizable countdown timer",
+  "taglineTw": "可高度自定義的倒計時小工具",
+  "description": "占用小、可高度自定义的倒计时小工具，支持自定义显示格式、文字颜色与深浅色主题，窗口可置顶并调整透明度，并提供集中配置能力。适合课堂限时练习、考试计时与活动倒计时，兼容 Windows 8 及以上版本；计时结束后可按设置播放提示音，便于教师控制课堂节奏。",
+  "descriptionEn": "A lightweight, highly customizable countdown timer.\n\nFeatures:\n Countdown (core)\n Light and dark modes\n Multiple themes (customizable)\n Custom countdown format and text\n Group Policy configuration\n Saves your settings\n UIAccess-level topmost window (requires Windows 8 or later)",
+  "descriptionTw": "佔用小、可高度自定義的倒計時小工具，支援自定義顯示格式、文字顏色與深淺色主題，視窗可置頂並調整透明度，並提供集中配置能力。適合課堂限時練習、考試計時與活動倒計時，相容 Windows 8 及以上版本；計時結束後可按設定播放提示音，便於教師控制課堂節奏。",
+  "version": "1.0.4.26081",
+  "size": "<1mb",
+  "system": "Windows",
+  "platforms": [
+    "windows"
+  ],
+  "github": "https://github.com/cjhdevact/CountDownControl",
+  "author": "cjhdevact",
+  "license": "GPL-3.0",
+  "downloads": [
+    {
+      "platform": "x86 x64 安装包",
+      "note": "CountDownControl-1.0.4.26081-Bin.7z",
+      "size": "287 KB",
+      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControl-1.0.4.26081-Bin.7z",
+      "platformEn": "x86 x64 Installer",
+      "platformTw": "x86 x64 安裝包",
+      "noteEn": "CountDownControl-1.0.4.26081-Bin.7z"
+    },
+    {
+      "platform": "Windows XP 组策略文件",
+      "note": "CountDownControl.adm",
+      "size": "7.0 KB",
+      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControl.adm",
+      "platformEn": "Windows XP Group Policy file",
+      "platformTw": "Windows XP 組策略檔案",
+      "noteEn": "CountDownControl.adm"
+    },
+    {
+      "platform": "Windows Vista+ 组策略文件",
+      "note": "CountDownControlAdmxs.exe",
+      "size": "363 KB",
+      "url": "https://github.com/cjhdevact/CountDownControl/releases/download/1.0.4.26081/CountDownControlAdmxs.exe",
+      "platformEn": "Windows Vista+ Group Policy file",
+      "platformTw": "Windows Vista+ 組策略檔案",
+      "noteEn": "CountDownControlAdmxs.exe"
+    }
+  ],
+  "sort": 20,
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F10%2Fmvaglof3-0kyv47-time.webp"
+}

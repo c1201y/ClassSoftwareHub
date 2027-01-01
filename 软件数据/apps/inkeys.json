@@ -1,0 +1,56 @@
+{
+  "id": "inkeys",
+  "name": "智绘教 Inkeys",
+  "nameEn": "Inkeys",
+  "nameTw": "智繪教 Inkeys",
+  "icon": "https://soft-img.30405.com/2026/0727/07271532002464.png?resize=p_5,w_128",
+  "category": "classroom",
+  "tagline": "屏幕批注与手写画笔工具",
+  "taglineEn": "Smooth on-screen annotation tool",
+  "taglineTw": "螢幕批註與手寫畫筆工具",
+  "description": "适用于 Windows 的屏幕批注工具，提供高性能手写画笔与多种批注功能，适配触控屏与普通电脑，上课时可直接在课件上圈画讲解。支持切换画笔颜色、粗细与橡皮擦，笔迹可一键清除；搭配投影或教学一体机使用，适合需要频繁板书的场景，对触控笔压感的支持取决于设备驱动。",
+  "descriptionEn": "Inkeys is a Windows screen annotation tool with a high-performance, smooth pen, rich features and thoughtful details for touchscreens and ordinary PCs. It is handy for circling and explaining content during lessons, and is another strong annotation option alongside Seewo Classroom Assistant and Luminalium.",
+  "descriptionTw": "適用於 Windows 的螢幕批註工具，提供高效能手寫畫筆與多種批註功能，適配觸控屏與普通電腦，上課時可直接在課件上圈畫講解。支援切換畫筆顏色、粗細與橡皮擦，筆跡可一鍵清除；搭配投影或教學一體機使用，適合需要頻繁板書的場景，對觸控筆壓感的支援取決於裝置驅動。",
+  "version": "20261109a",
+  "size": "35.5 MB ~ 36.3 MB",
+  "system": "Windows 7+",
+  "systemEn": "Windows 7+",
+  "platforms": [
+    "windows"
+  ],
+  "website": "https://www.inkeys.top/",
+  "github": "https://github.com/Alan-CRL/Inkeys",
+  "author": "Alan-CRL",
+  "license": "GPL-3.0",
+  "downloads": [
+    {
+      "platform": "x64",
+      "note": "Github 下载源",
+      "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-x64.zip",
+      "size": "36.3 MB",
+      "platformEn": "x64",
+      "noteEn": "GitHub download source",
+      "noteTw": "Github 下載源"
+    },
+    {
+      "platform": "x86",
+      "note": "Github 下载源",
+      "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-x86.zip",
+      "size": "35.5 MB",
+      "platformEn": "x86",
+      "noteEn": "GitHub download source",
+      "noteTw": "Github 下載源"
+    },
+    {
+      "platform": "Arm64",
+      "note": "Github 下载源",
+      "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-arm64.zip",
+      "size": "35.8 MB",
+      "platformEn": "Arm64",
+      "noteEn": "GitHub download source",
+      "noteTw": "Github 下載源"
+    }
+  ],
+  "sort": 16,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Finkeys-975f9deb.webp"
+}

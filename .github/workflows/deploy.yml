@@ -1,0 +1,186 @@
+name: 部署站点（GitHub Pages）
+
+on:
+  push:
+    branches: [main]
+  # 每日兜底巡检：补全新软件图标镜像、双接口字段归一化；无变更时照常构建发布
+  schedule:
+    - cron: '20 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  # 自动图标同步会在构建前把 iconMirror 写回主分支（[skip ci]），因此需要写权限
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  # ⚠️ 必须 false（GitHub 官方 Pages 模板也是 false）：
+  #    本工作流除了 push 之外还会被 check-updates.yml / review-submission.yml 主动派发，
+  #    两处接连派发是常态，用 true 就等于给「发布到一半被掐掉」留了后门。
+  #    false 时新来的那一次只是排队（GitHub 只保留 1 个 running + 1 个 pending，
+  #    更新的 pending 会顶掉旧的 pending），永远不会打断正在进行的发布。
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: 取出源码
+        uses: actions/checkout@v4
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 自动同步图标双接口（原站 icon + OSS 镜像 iconMirror）
+        # 新软件入库/体检更新后自动执行：修正原始图标地址、补齐 iconMirror、把外链图标上传到 OSS。
+        # 失败只告警不挡构建，下次巡检自动重试；网页端始终有首字兜底。
+        run: node scripts/auto-icons.mjs
+
+      - name: 自动三语互译（中/英/繁：DeepSeek + OpenCC）
+        # 只补缺失的中文/英文字段，已有人工翻译不覆盖；同时用 OpenCC s2twp 生成/刷新繁中派生字段（*Tw），
+        # 前端繁中界面优先读 *Tw。没有 Key / 限流 / 超时 / 返回非法 JSON 时回退不写翻译，
+        # 并把调用明细与失败项写进 docs/software-ops-status.json，供观测台展示与下次巡检重试。
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: node scripts/auto-translate.mjs
+
+      - name: 提交自动修复的数据与软件上传运行状态
+        # 使用 GITHUB_TOKEN 推送的提交不会再触发 push 工作流；[skip ci] 再兜一层，避免死循环。
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config core.quotePath false
+          mkdir -p docs public
+          if [ ! -f docs/software-ops-status.json ]; then
+            printf '{"version":1}\n' > docs/software-ops-status.json
+          fi
+          cp docs/software-ops-status.json public/software-ops-status.json
+          git add 软件数据/apps docs/software-ops-status.json public/software-ops-status.json
+          if git diff --cached --quiet; then
+            echo "软件数据与上传运行状态无需变更"
+            exit 0
+          fi
+          git commit -m "chore(data): 自动同步图标、三语互译与运行状态 [skip ci]"
+          # 并发推送失败时 rebase 重试：仅自动生成的 JSON 允许冲突（以本次生成结果为准）
+          pushed=0
+          for i in 1 2 3 4 5 6; do
+            if git push origin HEAD:main; then pushed=1; break; fi
+            echo "::warning::自动数据推送失败（第 $i 次），拉取远端 main 后 rebase 重试"
+            git fetch origin main || true
+            if ! git rebase origin/main; then
+              bad=$(git diff --name-only --diff-filter=U | grep -vE '^(docs/software-ops-status\.json|public/software-ops-status\.json)$' || true)
+              if [ -n "$bad" ]; then
+                echo "::warning::rebase 冲突涉及非自动生成文件（$bad），放弃本次数据提交"
+                git rebase --abort || true
+                break
+              fi
+              for f in $(git diff --name-only --diff-filter=U); do
+                git checkout --theirs -- "$f" && git add "$f"
+              done
+              GIT_EDITOR=true git rebase --continue || { git rebase --abort || true; break; }
+            fi
+            sleep $((RANDOM % 3 + 1))
+          done
+          if [ "$pushed" != 1 ]; then
+            echo "::warning::自动数据提交推送失败（重试后仍冲突），本次仍以当前工作区内容继续构建发布"
+          fi
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 打包站点（多文件：index.html + assets/）
+        # 以前是 npm run build:single —— 整站塞进一个约 2 MB 的 HTML，每次打开都全量重下。
+        # 现在走普通多文件构建：assets/ 按路由分包、文件名带内容 hash，首屏只下当前页
+        # 需要的几个文件，重复访问直接命中缓存。
+        env:
+          VITE_ADMIN_API_ORIGIN: ${{ vars.VITE_ADMIN_API_ORIGIN }}
+          VITE_ADMIN_SITE_ORIGIN: ${{ vars.VITE_ADMIN_SITE_ORIGIN || 'https://classsoftwarehub.cn' }}
+        run: npm run build
+
+      - name: 上传打包结果到 GitHub Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: 上传打包结果（供 publish-ecs-branch 复用）
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-dist
+          path: dist
+          retention-days: 1
+
+  # 把同一份构建产物再发布到独立的 deploy-ecs 分支。
+  # ECS（国内入口）用定时器只读拉取这个分支：不需要任何 SSH 凭据，
+  # 也不需要在这台 1.6 GB 的小机器上装 Node 去构建。
+  publish-ecs-branch:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: 取出构建产物
+        uses: actions/download-artifact@v4
+        with:
+          name: site-dist
+          path: dist
+
+      - name: 发布 dist/ 到 deploy-ecs 分支（每次单提交，强制覆盖）
+        # 只保留一条提交：Force push 后分支体积恒定，ECS 的 `--depth 1` 拉取也快。
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "deploy: ${GITHUB_SHA::7}"
+          for i in 1 2 3 4; do
+            if git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/deploy-ecs; then break; fi
+            if [ "$i" = 4 ]; then echo "::error::发布 deploy-ecs 分支失败（已重试 4 次）"; exit 1; fi
+            sleep $((RANDOM % 4 + 2))
+          done
+
+  # ECS 由 csh-web-sync.timer 每 2 分钟从 deploy-ecs 分支拉取并原子替换，
+  # 工作流不再持有任何 ECS SSH 私钥。
+
+  deploy-github-pages:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  notify-indexnow:
+    # 站点发完之后再通知搜索引擎，否则引擎来抓时可能还是旧页面。
+    # 这一步永远不失败（脚本内部把一切异常都降级成 warning）：IndexNow 只是
+    # 「让重抓快一点」的加速器，挂了不该把一次成功的部署染色。
+    needs: [deploy-github-pages, publish-ecs-branch]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    steps:
+      - name: 取出源码
+        # scripts/indexnow.mjs 与 public/<key>.txt 都在仓库里，这一步不能省。
+        uses: actions/checkout@v4
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 通知 Bing / Yandex 等 IndexNow 引擎（本站只有首页可提交，见 AGENTS.md）
+        run: node scripts/indexnow.mjs

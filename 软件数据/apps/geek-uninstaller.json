@@ -1,0 +1,38 @@
+{
+  "id": "geek-uninstaller",
+  "name": "Geek Uninstaller",
+  "icon": "https://ts4.tc.mm.bing.net/th/id/ODF.ytgfeSURamIxStoRL-3p_w?w=32&h=32&qlt=90&pcl=fffffa&r=0&o=6&pid=1.2",
+  "category": "system",
+  "tagline": "单文件免安装的深度卸载工具",
+  "taglineEn": "Single-file, portable deep uninstaller that cleans leftovers",
+  "taglineTw": "單檔案免安裝的深度解除安裝工具",
+  "description": "单文件绿色版卸载工具，免安装即可运行。卸载时先调用软件自带卸载程序，再自动扫描残留文件、文件夹与注册表项并逐项清理，还可强制删除卸载程序损坏或拒绝卸载的顽固软件。适合定期清理机房里反复安装的教学软件与捆绑程序；强制删除前需确认目标条目，避免误删共享组件。",
+  "descriptionEn": "Geek Uninstaller is a well-regarded Windows uninstaller supplied as a single portable file. It runs the app's own uninstaller, then scans for and removes leftover files, folders and registry entries. Stubborn programs that refuse to uninstall can be force-removed — ideal for a classroom PC cleanup.",
+  "descriptionTw": "單檔案綠色版解除安裝工具，免安裝即可執行。解除安裝時先呼叫軟體自帶解除安裝程式，再自動掃描殘留檔案、資料夾與登錄檔項並逐項清理，還可強制刪除解除安裝程式損壞或拒絕解除安裝的頑固軟體。適合定期清理機房裡反覆安裝的教學軟體與捆綁程式；強制刪除前需確認目標條目，避免誤刪共享元件。",
+  "version": "1.6.1.201",
+  "size": "3.04 MB",
+  "system": "Windows 7 ~ 11",
+  "platforms": [
+    "windows"
+  ],
+  "website": "https://geekuninstaller.com/",
+  "author": "Thomas Koen",
+  "downloads": [
+    {
+      "platform": "Windows 单文件版",
+      "note": "官方直链，有时候不稳定",
+      "size": "3.04 MB",
+      "url": "https://geekuninstaller.com/geek.zip",
+      "platformEn": "Windows Single-file",
+      "platformTw": "Windows 單檔案版",
+      "noteEn": "Official direct link, sometimes unstable",
+      "noteTw": "官方直鏈，有時候不穩定"
+    }
+  ],
+  "sort": 62,
+  "维护备注": "闭源软件，无 GitHub",
+  "nameEn": "Geek Uninstaller",
+  "nameZh": "Geek Uninstaller",
+  "systemEn": "Windows 7 ~ 11",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fgeek-uninstaller-cab286b7.webp"
+}

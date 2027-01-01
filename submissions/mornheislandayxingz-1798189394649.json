@@ -1,0 +1,41 @@
+{
+  "_提交时间": "2026-12-25T09:03:14.649Z",
+  "_原始ID冲突": false,
+  "id": "mornheislandayxingz",
+  "name": "MornheIsland莫宁岛",
+  "icon": "https://avatars.githubusercontent.com/u/107523807?v=4",
+  "category": "classroom",
+  "tagline": "莫宁岛 · ClassIsland 集控服务，SaaS化，一班一策/一机一策",
+  "description": "莫宁岛 · ClassIsland 集控服务，SaaS化，一班一策/一机一策",
+  "version": "board-v0.0.1",
+  "size": "",
+  "system": "Windows 10+",
+  "website": "https://mornheisland.heycrab.xyz/bds",
+  "github": "https://github.com/HeyCrab3/MornheIsland",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "note": "MornheIsland-Board_0.0.1_x64-setup.exe",
+      "size": "3.3 MB",
+      "kind": "file",
+      "url": "https://github.com/HeyCrab3/MornheIsland/releases/download/board-v0.0.1/MornheIsland-Board_0.0.1_x64-setup.exe"
+    },
+    {
+      "platform": "控制台",
+      "url": "https://mornheisland.heycrab.xyz"
+    }
+  ],
+  "sort": 0,
+  "notice": "注意下载的这个时班级看板！不是集控控制台当前收录的是官方预发布版本 board-v0.0.1（Beta / Alpha），可能不够稳定；建议到 GitHub Releases 下载最新正式版。",
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "ee629ff64255da65",
+  "_系统版本": {
+    "windows": [
+      "10",
+      "11"
+    ]
+  },
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBRLzdQZnpIZkpnclBYaS9P\nSFhQbXFPRHFMYldkcU8vZ3BQbTBpejByaFVRCjk4VmlRM1g3SDB3QmZ1WWFYdTJX\nRGNQc3lYMFFrTzZJZlUxUU9kUGpTN3MKLS0tIGFZbk82UE1KdHduY2c0cUFDSm9V\nTzhxY1BvLzl6TGtubmZoWGE3djRpaUEKqg5Bv97ipotEqZwhgK3+Zk8JzGvLM3JS\nlEx7rKz5vmNUY9tmhXwhAw==\n-----END AGE ENCRYPTED FILE-----"
+}

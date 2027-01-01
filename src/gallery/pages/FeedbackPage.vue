@@ -1,0 +1,953 @@
+<!-- 反馈中心页（#/feedback）—— 仿微软「反馈中心」：先选择类型卡片，再填写表单。
+     提交走站点自身的提交服务（Cloudflare Worker `classhub` 的 /api/feedback），
+     与「提交软件」「回声洞」共用同一入口：POST 在仓库 submissions/ 落一份草稿，
+     由 .github/workflows/create-review-issue.yml 开出一张带「用户反馈」等标签的 Issue。
+     与前两者不同的是：反馈没有审核合并环节 —— Issue 本身即为其归宿。
+     提交服务不可用时才退回「打开 GitHub 的预填新建 Issue 页」或「复制反馈内容」。
+     逻辑（分类表 / 正文拼装 / 校验 / 草稿）全在 src/gallery/feedback.ts，
+     文案全在根目录 文字设置.ts 的 feedback.* 与 nav.feedback 键。 -->
+<template>
+  <WinGrid class="feedback-page-root" RowDefinitions="Auto,*">
+    <WinTextBlock
+      class="feedback-page-header"
+      AutomationProperties.HeadingLevel="Level1"
+      FontSize="28"
+      FontWeight="600"
+      LineHeight="36"
+      Margin="36,24,36,12"
+      TextWrapping="NoWrap"
+      :Text="t('nav.feedback')" />
+
+    <WinScrollViewer
+      class="feedback-page-scroll"
+      VerticalScrollBarVisibility="Auto"
+      VerticalScrollMode="Auto">
+      <div class="gallery-item-page feedback-page-body">
+        <div class="gallery-page-content">
+
+          <section v-if="!activeKind" class="feedback-hero">
+            <div class="feedback-hero-inner">
+              <div class="feedback-hero-main">
+                <WinTextBlock
+                  class="feedback-hero-title"
+                  AutomationProperties.HeadingLevel="Level2"
+                  FontSize="40"
+                  FontWeight="600"
+                  LineHeight="48"
+                  TextWrapping="Wrap"
+                  :Text="t('feedback.title')" />
+                <WinTextBlock
+                  class="feedback-hero-desc"
+                  FontSize="14"
+                  LineHeight="22"
+                  TextWrapping="Wrap"
+                  :Text="t('feedback.subtitle')" />
+              </div>
+            </div>
+          </section>
+
+          <div v-if="!activeKind" class="feedback-kind-list">
+            <button
+              v-for="kind in FEEDBACK_KINDS"
+              :key="kind.key"
+              class="feedback-kind-card"
+              type="button"
+              @click="chooseKind(kind.key)">
+              <span class="feedback-kind-icon-wrap" aria-hidden="true">
+                <img class="feedback-kind-icon" :src="kindIcons[kind.key]" alt="" />
+              </span>
+              <span class="feedback-kind-text">
+                <span class="feedback-kind-title">{{ t(kind.titleKey) }}</span>
+                <span class="feedback-kind-desc">{{ t(kind.descKey) }}</span>
+              </span>
+              <span class="feedback-kind-chevron" aria-hidden="true">&#xE76C;</span>
+            </button>
+          </div>
+
+          <section v-if="!activeKind" class="feedback-flow">
+            <WinTextBlock
+              class="feedback-flow-title"
+              AutomationProperties.HeadingLevel="Level2"
+              FontSize="16"
+              FontWeight="600"
+              :Text="t('feedback.flow-title')" />
+            <ol class="feedback-flow-list">
+              <li v-for="step in FLOW_STEPS" :key="step.titleKey" class="feedback-flow-step">
+                <span class="feedback-flow-index" aria-hidden="true" />
+                <span class="feedback-flow-text">
+                  <span class="feedback-flow-step-title">{{ t(step.titleKey) }}</span>
+                  <span class="feedback-flow-step-desc">{{ t(step.descKey) }}</span>
+                </span>
+              </li>
+            </ol>
+          </section>
+
+          <section v-if="!activeKind" class="feedback-existing">
+            <span class="feedback-existing-text">
+              <span class="feedback-existing-title">{{ t('feedback.existing-title') }}</span>
+              <span class="feedback-existing-desc">{{ t('feedback.existing-desc') }}</span>
+            </span>
+            <WinButton
+              class="feedback-existing-button"
+              Style="SubtleButtonStyle"
+              @Click="openIssueList">
+              <span>{{ t('feedback.existing-open') }}</span>
+              <span class="feedback-external-glyph" aria-hidden="true">&#xE8A7;</span>
+            </WinButton>
+          </section>
+
+          <template v-else>
+            <!-- 表单头：返回按钮在左，标题与图标居中 -->
+            <div class="feedback-form-head">
+              <WinButton
+                class="feedback-form-back"
+                Style="SubtleButtonStyle"
+                @Click="backToKinds">
+                <span class="feedback-back-glyph" aria-hidden="true">&#xE72B;</span>
+                <span>{{ t('feedback.back') }}</span>
+              </WinButton>
+              <span class="feedback-form-kind-wrap">
+                <img
+                  v-if="activeKind"
+                  class="feedback-form-kind-icon"
+                  :src="kindIcons[activeKind]"
+                  alt="" />
+                <WinTextBlock
+                  class="feedback-form-kind"
+                  FontSize="20"
+                  FontWeight="600"
+                  :Text="t(currentKind!.titleKey)" />
+              </span>
+            </div>
+
+            <!-- 隐私提示置顶，不使用弱化样式 -->
+            <WinInfoBar
+              class="feedback-notice"
+              :IsOpen="true"
+              :IsClosable="false"
+              Severity="Informational"
+              :Title="t('feedback.privacy-title')"
+              :Message="t('feedback.privacy-desc')" />
+
+            <section class="feedback-section">
+              <WinTextBlock
+                class="feedback-section-title"
+                FontSize="16"
+                FontWeight="600"
+                :Text="t('feedback.section-basic')" />
+
+              <div class="feedback-fields">
+                <!-- 子类型：仅「报告问题」使用 -->
+                <WinComboBox
+                  v-if="activeKind === 'report'"
+                  :Header="t('feedback.sub-kind')"
+                  RequiredMark
+                  :PlaceholderText="t('feedback.sub-kind-placeholder')"
+                  :ItemsSource="subKindItems"
+                  DisplayMemberPath="name"
+                  v-model:SelectedIndex="subKindIndex" />
+
+                <WinComboBox
+                  :Header="t('feedback.app')"
+                  :PlaceholderText="t('feedback.app-placeholder')"
+                  :ItemsSource="appItems"
+                  DisplayMemberPath="name"
+                  v-model:SelectedIndex="appIndex" />
+
+                <WinTextBox
+                  :Header="t('feedback.subject')"
+                  :PlaceholderText="t('feedback.subject-placeholder')"
+                  :MaxLength="TITLE_MAX"
+                  v-model:Text="form.title">
+                  <template #header>
+                    {{ t('feedback.subject') }}<span class="feedback-required-star" aria-hidden="true">*</span>
+                  </template>
+                </WinTextBox>
+
+                <WinTextBox
+                  :Header="t('feedback.detail')"
+                  :PlaceholderText="t('feedback.detail-placeholder')"
+                  AcceptsReturn
+                  MinHeight="160"
+                  v-model:Text="form.detail">
+                  <template #header>
+                    {{ t('feedback.detail') }}<span class="feedback-required-star" aria-hidden="true">*</span>
+                  </template>
+                </WinTextBox>
+              </div>
+
+              <div class="feedback-section-divider" aria-hidden="true" />
+
+              <WinTextBlock
+                class="feedback-section-title"
+                FontSize="16"
+                FontWeight="600"
+                :Text="t('feedback.section-contact')" />
+
+              <div class="feedback-fields">
+                <WinTextBox
+                  :PlaceholderText="t('feedback.contact-placeholder')"
+                  :Description="t('feedback.contact-desc')"
+                  v-model:Text="form.contact" />
+              </div>
+
+              <!-- 提交成功：清空草稿与表单 -->
+              <WinInfoBar
+                v-if="submitted"
+                class="feedback-notice"
+                :IsOpen="true"
+                :IsClosable="false"
+                Severity="Success"
+                :Title="t('feedback.success-title')"
+                :Message="successMessage" />
+
+              <WinInfoBar
+                v-if="errorText"
+                class="feedback-notice"
+                :IsOpen="true"
+                :IsClosable="false"
+                Severity="Error"
+                :Title="t('feedback.error-title')"
+                :Message="errorText" />
+
+              <!-- 兜底路径：预填链接过长导致正文截断 -->
+              <WinInfoBar
+                v-if="truncated"
+                class="feedback-notice"
+                :IsOpen="true"
+                :IsClosable="false"
+                Severity="Warning"
+                :Title="t('feedback.truncated-title')"
+                :Message="t('feedback.truncated-desc')" />
+
+              <!-- 兜底路径：新窗口被拦截时改为复制 -->
+              <WinInfoBar
+                v-if="popupBlocked"
+                class="feedback-notice"
+                :IsOpen="true"
+                :IsClosable="false"
+                Severity="Warning"
+                :Title="t('feedback.popup-blocked-title')"
+                :Message="t('feedback.popup-blocked-desc')" />
+
+              <div class="feedback-actions">
+                <WinButton
+                  Style="AccentButtonStyle"
+                  :Content="submitting ? t('feedback.submitting') : t('feedback.submit')"
+                  :IsEnabled="!submitting"
+                  @Click="submitFeedback" />
+                <WinButton
+                  v-if="fallback"
+                  :Content="t('feedback.fallback-github')"
+                  @Click="openGithub" />
+                <WinButton
+                  :Content="copied ? t('feedback.copied') : t('feedback.copy')"
+                  @Click="copyReport" />
+                <WinButton
+                  v-if="hasDraft"
+                  Style="SubtleButtonStyle"
+                  :Content="t('feedback.restore')"
+                  @Click="restoreDraft" />
+              </div>
+
+              <WinTextBlock
+                class="feedback-hint"
+                FontSize="12"
+                Foreground="var(--TextFillColorSecondaryBrush, var(--text-secondary))"
+                TextWrapping="Wrap"
+                :Text="t('feedback.github-hint')" />
+            </section>
+          </template>
+        </div>
+      </div>
+    </WinScrollViewer>
+  </WinGrid>
+</template>
+
+<script setup lang="ts">
+import { computed, onMounted, reactive, ref, watch } from 'vue';
+import { useRoute } from 'vue-router';
+import WinGrid from '../../components/WinGrid.vue';
+import WinScrollViewer from '../../components/WinScrollViewer.vue';
+import WinTextBlock from '../../components/WinTextBlock.vue';
+import WinButton from '../../components/WinButton.vue';
+import WinTextBox from '../../components/WinTextBox.vue';
+import WinComboBox from '../../components/WinComboBox.vue';
+import WinInfoBar from '../../components/WinInfoBar.vue';
+import { useI18n } from '../../components/i18n/index';
+import { apps } from '../data';
+import reportIcon from '../../assets/feedback/report.png';
+import suggestIcon from '../../assets/feedback/suggest.png';
+import {
+  CONTACT_PUBLIC_KEY,
+
+  FEEDBACK_KINDS,
+  REPORT_SUBKINDS,
+  REPO_URL,
+  TITLE_MAX,
+  buildIssueBody,
+  buildIssueUrl,
+  clearFeedbackDraft,
+  copyText,
+  emptyDraft,
+  readFeedbackDraft,
+  saveFeedbackDraft,
+  validateFeedback
+} from '../feedback';
+import type { FeedbackDraft, FeedbackKind } from '../feedback';
+import { orderedEndpoints, rememberEndpoint, SUBMIT_TIMEOUT_MS } from '../submitEndpoints';
+
+const { t } = useI18n();
+const route = useRoute();
+
+
+/** 大类 -> 图标。键名与 FEEDBACK_KINDS 里各项的 icon 字段一致 */
+const kindIcons: Record<FeedbackKind, string> = {
+  report: reportIcon,
+  suggestion: suggestIcon
+};
+
+/** 提交后流程三步（序号由 CSS 计数器画，这里只管文案 key） */
+const FLOW_STEPS = [
+  { titleKey: 'feedback.flow-step-1-title', descKey: 'feedback.flow-step-1-desc' },
+  { titleKey: 'feedback.flow-step-2-title', descKey: 'feedback.flow-step-2-desc' },
+  { titleKey: 'feedback.flow-step-3-title', descKey: 'feedback.flow-step-3-desc' }
+] as const;
+
+/** 议题列表直链。复用 feedback.ts 的 REPO_URL，避免仓库地址两处维护 */
+const ISSUE_LIST_URL = `${REPO_URL}/issues`;
+
+// 提交入口统一由 submitEndpoints.ts 维护（原先这里复制了一份，改一处会漏另一处）
+
+/** 打开公开议题列表（先查重，再决定要不要提交） */
+const openIssueList = () => {
+  window.open(ISSUE_LIST_URL, '_blank', 'noopener,noreferrer');
+};
+
+/** 空串 = 还在选类型；有值 = 展开表单 */
+const activeKind = ref<FeedbackKind | ''>('');
+
+const form = reactive<FeedbackDraft>(emptyDraft());
+
+/** 下拉的选中项下标；-1 = 未选（软件那一项留空是允许的） */
+const subKindIndex = ref(-1);
+const appIndex = ref(-1);
+
+const errorText = ref('');
+const truncated = ref(false);
+const popupBlocked = ref(false);
+const copied = ref(false);
+/** 正在向提交服务 POST（按钮同时当进度指示用） */
+const submitting = ref(false);
+/** 提交成功：显示绿色回执条 */
+const submitted = ref(false);
+const successMessage = ref('');
+/** 提交服务连不上才置 true —— 此时才露出「改用 GitHub 提交」这个兜底入口 */
+const fallback = ref(false);
+
+/** 当前大类定义（表单态标题、子类型是否显示都看它） */
+const currentKind = computed(() =>
+  FEEDBACK_KINDS.find((k) => k.key === activeKind.value) ?? null
+);
+
+const subKindItems = computed(() =>
+  REPORT_SUBKINDS.map((s) => ({ key: s.key, name: t(s.labelKey) }))
+);
+const appItems = computed(() => apps.map((a) => ({ id: a.id, name: a.name })));
+
+/** 选中的软件对象（拼正文时注入「涉及软件」和详情页直链） */
+const selectedApp = computed(() => apps.find((a) => a.id === form.appId) ?? null);
+
+const hasDraft = ref(false);
+watch(subKindIndex, (i) => {
+  form.subKind = i >= 0 ? REPORT_SUBKINDS[i].key : '';
+});
+watch(appIndex, (i) => {
+  form.appId = i >= 0 ? apps[i].id : '';
+});
+watch(activeKind, (kind) => {
+  form.kind = kind;
+  if (kind !== 'report') {
+    form.subKind = '';
+    subKindIndex.value = -1;
+  }
+  errorText.value = '';
+  submitted.value = false;
+  fallback.value = false;
+});
+
+const chooseKind = (kind: FeedbackKind) => {
+  activeKind.value = kind;
+};
+
+const backToKinds = () => {
+  activeKind.value = '';
+};
+
+/** 把草稿填回表单（含下拉选中项） */
+const applyDraft = (draft: FeedbackDraft) => {
+  Object.assign(form, draft);
+  if (!draft.kind) return;
+  // 顺序敏感：先置 activeKind；watch 对 report 不清子类型
+  activeKind.value = draft.kind;
+  subKindIndex.value = REPORT_SUBKINDS.findIndex((s) => s.key === draft.subKind);
+  appIndex.value = apps.findIndex((a) => a.id === draft.appId);
+};
+
+const restoreDraft = () => {
+  const draft = readFeedbackDraft();
+  if (draft) applyDraft(draft);
+  hasDraft.value = false;
+};
+async function encryptContact(): Promise<{ cipher: string; failed: boolean }> {
+  const contact = form.contact.trim();
+  if (!contact) return { cipher: '', failed: false };
+  try {
+    const age = await import('age-encryption');
+    const encrypter = new age.Encrypter();
+    encrypter.addRecipient(CONTACT_PUBLIC_KEY);
+    return { cipher: age.armor.encode(await encrypter.encrypt(contact)), failed: false };
+  } catch {
+    return { cipher: '', failed: true };
+  }
+}
+const prepareOutgoing = async () => {
+  const key = validateFeedback(form);
+  if (key) {
+    errorText.value = key === 'feedback.error-title-too-long'
+      ? t(key, { max: TITLE_MAX })
+      : t(key);
+    return null;
+  }
+  errorText.value = '';
+
+  const { cipher, failed } = await encryptContact();
+  if (failed) {
+    errorText.value = t('feedback.error-encrypt');
+    return null;
+  }
+  const outgoing: FeedbackDraft = cipher ? { ...form, contact: cipher } : form;
+  return {
+    outgoing,
+    payload: {
+      kind: form.kind,
+      subKind: form.subKind,
+      appId: form.appId,
+      title: form.title.trim(),
+      detail: form.detail.trim(),
+      contact: cipher
+    }
+  };
+};
+
+/** 服务端明确应答（拿到 JSON 且给了 error）就算定局，不再换入口重试 */
+class DefinitiveError extends Error {}
+async function postFeedback(
+  base: string,
+  payload: Record<string, unknown>
+): Promise<{ message?: string }> {
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), SUBMIT_TIMEOUT_MS);
+  try {
+    const res = await fetch(`${base}/api/feedback`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      signal: controller.signal
+    });
+    const data = (await res.json()) as { success?: boolean; message?: string; error?: string };
+    if (data?.success === true) return data;
+    if (typeof data?.error === 'string' && data.error) {
+      throw new DefinitiveError(data.error);
+    }
+    throw new Error('unexpected-reply');
+  } finally {
+    window.clearTimeout(timer);
+  }
+}
+const submitFeedback = async () => {
+  if (submitting.value) return;
+
+  const built = await prepareOutgoing();
+  if (!built) return;
+
+  saveFeedbackDraft(form);
+  submitting.value = true;
+  submitted.value = false;
+  fallback.value = false;
+  truncated.value = false;
+  popupBlocked.value = false;
+  errorText.value = '';
+
+  let reply: { message?: string } | null = null;
+  let failure = '';
+  try {
+    for (const base of orderedEndpoints()) {
+      try {
+        reply = await postFeedback(base, built.payload);
+        rememberEndpoint(base);
+        break;
+      } catch (err) {
+        failure = err instanceof DefinitiveError
+          ? err.message
+          : err instanceof Error && err.name === 'AbortError'
+            ? t('feedback.error-timeout', { seconds: Math.round(SUBMIT_TIMEOUT_MS / 1000) })
+            : t('feedback.error-network');
+        if (err instanceof DefinitiveError) break; // 服务端明确拒绝，换入口也没用
+      }
+    }
+
+    if (reply) {
+      submitted.value = true;
+      successMessage.value = reply.message?.trim() || t('feedback.success-desc');
+      clearFeedbackDraft();
+      hasDraft.value = false;
+      form.title = '';
+      form.detail = '';
+      form.contact = '';
+      return;
+    }
+
+    errorText.value = failure || t('feedback.error-network');
+    fallback.value = true;
+  } finally {
+    submitting.value = false;
+  }
+};
+const openGithub = async () => {
+  const built = await prepareOutgoing();
+  if (!built) return;
+  const issue = buildIssueUrl(built.outgoing, selectedApp.value);
+  truncated.value = issue.truncated;
+  saveFeedbackDraft(form);
+  popupBlocked.value = false;
+  const win = window.open(issue.url, '_blank', 'noopener,noreferrer');
+  if (!win) {
+    // 新窗口被拦截：退回复制路径，避免内容丢失
+    void copyText(issue.body).then((ok) => {
+      copied.value = ok;
+      popupBlocked.value = true;
+    });
+  }
+};
+
+/** 兜底操作：复制正文（Issue 形态的 Markdown），可粘贴至 QQ 群等渠道 */
+const copyReport = async () => {
+  const built = await prepareOutgoing();
+  if (!built) return;
+  saveFeedbackDraft(form);
+  const ok = await copyText(buildIssueBody(built.outgoing, selectedApp.value));
+  copied.value = ok;
+  if (ok) {
+    window.setTimeout(() => {
+      copied.value = false;
+    }, 2000);
+  }
+};
+
+onMounted(() => {
+  hasDraft.value = readFeedbackDraft() !== null;
+  const preset = String(route.query.app ?? '');
+  if (preset) {
+    const i = apps.findIndex((a) => a.id === preset);
+    if (i >= 0) appIndex.value = i;
+  }
+});
+</script>
+
+<style scoped>
+.feedback-page-root {
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.feedback-page-header {
+  max-width: 1064px;
+}
+
+.feedback-page-scroll {
+  grid-row: 2;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.feedback-page-body {
+  padding-top: 0;
+  max-width: 1064px;
+}
+.feedback-hero {
+  position: relative;
+  overflow: hidden;
+  margin-top: 4px;
+  padding: 36px 28px 40px;
+  border: 1px solid var(--card-stroke, var(--ctrl-border, rgba(0, 0, 0, 0.12)));
+  border-radius: 8px;
+  /* 横向渐变：左侧主题色逐渐淡出，比纯色块更有层次 */
+  background:
+    linear-gradient(
+      100deg,
+      var(--accent-fill-rest, rgba(0, 95, 184, 0.16)) 0%,
+      var(--card-bg-secondary, var(--layer-default, rgba(0, 0, 0, 0.02))) 58%,
+      var(--card-bg, var(--ctrl-fill-default, rgba(255, 255, 255, 0.5))) 100%
+    );
+}
+
+/* 横幅内仅文字一栏，不再需要 grid 分栏 */
+.feedback-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.feedback-hero-main {
+  min-width: 0;
+  /* 说明文字铺得太宽不好读，留上限；大标题（约 40px）需要更宽才不断行 */
+  max-width: 680px;
+}
+
+.feedback-hero-title {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--text-primary);
+}
+
+.feedback-hero-desc {
+  display: block;
+  color: var(--text-secondary);
+}
+
+/* ── 选择态：两张并排卡片 ─────────────────────────────────────────── */
+.feedback-kind-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* 卡片：横向「图标色块 + 文字 + 箭头」，比竖排堆叠更接近微软反馈中心的选项卡 */
+.feedback-kind-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 22px;
+  border: 1px solid var(--card-stroke, var(--ctrl-border, rgba(0, 0, 0, 0.12)));
+  border-radius: 8px;
+  background: var(--card-bg, var(--ctrl-fill-default, rgba(255, 255, 255, 0.5)));
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.feedback-kind-card:hover {
+  background: var(--ctrl-fill-secondary, rgba(0, 0, 0, 0.04));
+  border-color: var(--ctrl-border-focus, var(--accent, rgba(0, 0, 0, 0.24)));
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.feedback-kind-card:focus-visible {
+  outline: 2px solid var(--SystemFillColorAttentionBrush, var(--accent, #005fb8));
+  outline-offset: 2px;
+}
+.feedback-kind-icon-wrap {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+}
+
+.feedback-kind-icon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  /* 深色主题下图片易与背景融合，叠加浅投影以拉开层次 */
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.16));
+  user-select: none;
+}
+
+.feedback-kind-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.feedback-kind-title {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.feedback-kind-desc {
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--TextFillColorSecondaryBrush, var(--text-secondary));
+}
+
+/* 右侧箭头：暗示「这一项可进入」，与 Fluent 列表项一致 */
+.feedback-kind-chevron {
+  font-family: 'WinUIOnWebIcons';
+  font-size: 14px;
+  line-height: 1;
+  color: var(--TextFillColorSecondaryBrush, var(--text-secondary));
+  opacity: 0.7;
+}
+
+/* ── 提交后流程（三步）────────────────────────────────────────────── */
+.feedback-flow {
+  margin-top: 28px;
+}
+
+.feedback-flow-title {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.feedback-flow-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  /* 序号由这里数，模板里不写死数字 */
+  counter-reset: feedback-step;
+}
+
+.feedback-flow-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 18px 20px;
+  border: 1px solid var(--card-stroke, var(--ctrl-border, rgba(0, 0, 0, 0.1)));
+  border-radius: 8px;
+  background: var(--card-bg-secondary, var(--ctrl-fill-default, rgba(255, 255, 255, 0.4)));
+}
+
+/* 序号：圆底 + 计数内容，颜色取主题强调色 */
+.feedback-flow-index {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--accent-fill-rest, rgba(0, 95, 184, 0.14));
+  color: var(--accent-text, var(--accent, #005fb8));
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.feedback-flow-index::before {
+  counter-increment: feedback-step;
+  content: counter(feedback-step);
+}
+
+.feedback-flow-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.feedback-flow-step-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.feedback-flow-step-desc {
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--TextFillColorSecondaryBrush, var(--text-secondary));
+}
+
+/* ── 已有反馈入口 ─────────────────────────────────────────────────── */
+.feedback-existing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px 20px;
+  border: 1px solid var(--card-stroke, var(--ctrl-border, rgba(0, 0, 0, 0.1)));
+  border-radius: 8px;
+  background: var(--subtle-secondary, rgba(0, 0, 0, 0.02));
+}
+
+.feedback-existing-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.feedback-existing-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.feedback-existing-desc {
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--TextFillColorSecondaryBrush, var(--text-secondary));
+}
+
+.feedback-existing-button {
+  flex: 0 0 auto;
+}
+
+/* 外链字形：提示「会离开本站」，与站内跳转区分 */
+.feedback-external-glyph {
+  font-family: 'WinUIOnWebIcons';
+  font-size: 12px;
+  line-height: 1;
+  margin-left: 8px;
+}
+
+/* ── 表单态 ─────────────────────────────────────────────────────── */
+/* 返回在左、类型标题居中偏左：返回是导航动作，层级上先于当前步骤 */
+.feedback-form-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+  padding-bottom: 4px;
+}
+
+.feedback-form-back {
+  flex: 0 0 auto;
+}
+
+.feedback-back-glyph {
+  font-family: 'WinUIOnWebIcons';
+  font-size: 13px;
+  line-height: 1;
+  margin-right: 8px;
+}
+
+.feedback-form-kind-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.feedback-form-kind-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  user-select: none;
+}
+
+.feedback-form-kind {
+  display: block;
+}
+
+.feedback-notice {
+  margin-top: 16px;
+}
+
+/* 分区卡片：与提交页 .submit-section 同风格 */
+.feedback-section {
+  margin-top: 24px;
+  padding: 20px 22px 24px;
+  border: 1px solid var(--card-stroke, var(--ctrl-border, rgba(0, 0, 0, 0.12)));
+  border-radius: 8px;
+  background: var(--card-bg, var(--ctrl-fill-default, rgba(255, 255, 255, 0.5)));
+}
+
+/* 分区小标题：表单字段多，需要中间层次把「基本信息」和「联系方式」分开 */
+.feedback-section-title {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.feedback-section-divider {
+  height: 1px;
+  margin: 28px 0 24px;
+  background: var(--stroke-divider, rgba(0, 0, 0, 0.08));
+}
+
+.feedback-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* 字段标签与上方分区标题的间距：不拉开就会看起来像两行标题 */
+.feedback-section-title + .feedback-fields {
+  margin-top: 20px;
+}
+
+.feedback-fields :deep(.win-textbox),
+.feedback-fields :deep(.win-combo-box) {
+  width: 100%;
+}
+
+/* 必填星号：与提交页一致，用 WinUI 的 Critical 色 */
+.feedback-required-star {
+  margin-left: 4px;
+  color: var(--SystemFillColorCriticalBrush, #c42b1c);
+  font-weight: 600;
+}
+
+.feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.feedback-hint {
+  display: block;
+  margin-top: 14px;
+  line-height: 18px;
+}
+
+/* 窄屏：三步流程与入口行改为竖向排列 */
+@media (max-width: 820px) {
+  .feedback-flow-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .feedback-kind-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .feedback-hero {
+    padding: 28px 24px 30px;
+  }
+
+  .feedback-hero-title {
+    /* 窄屏下 40px 过大，标题字号缩小一档 */
+    font-size: 30px !important;
+    line-height: 38px !important;
+  }
+
+  /* 步骤卡片窄屏是竖排，序号和文字之间不需要那么宽 */
+  .feedback-flow-step {
+    gap: 10px;
+    padding: 16px 16px 18px;
+  }
+
+  .feedback-form-head {
+    flex-wrap: wrap;
+  }
+
+  .feedback-existing {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+</style>

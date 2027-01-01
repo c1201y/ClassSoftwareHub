@@ -1,0 +1,32 @@
+{
+  "id": "wyyyyayxingz",
+  "name": "网易云音乐",
+  "nameEn": "NetEase Cloud Music",
+  "nameTw": "網易雲音樂",
+  "icon": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxmJ1fOmu4McDOQ5s.KQKHr9FvkoEcPa0laJJa8jHWv1oY61Yzqch0gdGQXiaFKscg.h0ujDBJc5MDExEDuVskz0-&format=webp&h=134",
+  "category": "media",
+  "tagline": "网易云音乐",
+  "taglineEn": "A popular music streaming app",
+  "taglineTw": "網易雲音樂",
+  "description": "常用的在线音乐平台，提供曲库检索、歌单推荐、评论、歌词与音效等听歌服务，需联网使用，适合课堂间隙与课余播放，可作为教室电脑的休闲音频入口。支持本地音乐导入、歌单同步与桌面歌词，部分曲目受版权与会员权限限制；退出账号后私有歌单不可见，多人共用电脑时建议关闭自动登录，避免播放记录与推荐内容相互混杂。",
+  "descriptionEn": "A music streaming app; no further introduction needed.",
+  "descriptionTw": "常用的線上音樂平臺，提供曲庫檢索、歌單推薦、評論、歌詞與音效等聽歌服務，需聯網使用，適合課堂間隙與課餘播放，可作為教室電腦的休閒音訊入口。支援本地音樂匯入、歌單同步與桌面歌詞，部分曲目受版權與會員許可權限制；退出賬號後私有歌單不可見，多人共用電腦時建議關閉自動登入，避免播放記錄與推薦內容相互混雜。",
+  "system": "Windows XP+ / 其他 / macOS 10.15+ / 其他 / Linux（Ubuntu / Debian / Arch / Red Hat / SUSE / 其他） / Android 8+ / 其他 / iOS 12+ / 其他 / 网页版",
+  "systemEn": "Windows XP+ / other / macOS 10.15+ / other / Linux (Ubuntu / Debian / Arch / Red Hat / SUSE / other) / Android 8+ / other / iOS 12+ / other / web",
+  "systemTw": "Windows XP+ / 其他 / macOS 10.15+ / 其他 / Linux（Ubuntu / Debian / Arch / Red Hat / SUSE / 其他） / Android 8+ / 其他 / iOS 12+ / 其他 / 網頁版",
+  "website": "https://music.163.com/",
+  "notice": "该软件为商业软件，故引导至官网下载",
+  "noticeEn": "This is commercial software, so it is linked to the official download page.",
+  "noticeTw": "該軟體為商業軟體，故引導至官網下載",
+  "store": "https://apps.microsoft.com/detail/9nblggh6g0jf?hl=zh-CN&gl=CN",
+  "downloads": [
+    {
+      "platform": "官方网页",
+      "url": "https://music.163.com/#/download",
+      "platformEn": "OfficialWeb",
+      "platformTw": "官方網頁"
+    }
+  ],
+  "sort": 20,
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fwyyyyayxingz-fd3fe0d3.webp"
+}

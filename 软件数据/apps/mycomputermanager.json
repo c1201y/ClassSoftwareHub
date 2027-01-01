@@ -1,0 +1,38 @@
+{
+  "id": "mycomputermanager",
+  "name": "MyComputerManager",
+  "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F11%2Fmwu2oa54-ko1sam-csh-icon-8acba109d0cc49bbb8273764600fddad.png",
+  "category": "system",
+  "tagline": "管理「此电脑」中的快捷方式条目",
+  "description": "清理「此电脑」及侧边栏中无法直接删除的快捷方式条目，也可按需添加自定义入口，便于整理资源管理器中的冗余项目。适合装机后统一规范文件资源管理器视图；操作仅影响显示条目，不会删除磁盘上的实际文件，误删的入口可通过重新添加恢复。",
+  "version": "v1.03",
+  "size": "2.1MB",
+  "system": "Windows",
+  "website": "",
+  "github": "https://github.com/1357310795/MyComputerManager",
+  "downloads": [
+    {
+      "platform": "Windows x64 便携版",
+      "note": "MyComputerManager-x64.exe",
+      "size": "2.1 MB",
+      "url": "https://github.com/1357310795/MyComputerManager/releases/download/v1.03/MyComputerManager-x64.exe",
+      "platformEn": "Windows x64 Portable",
+      "platformTw": "Windows x64 便攜版",
+      "noteEn": "MyComputerManager-x64.exe"
+    }
+  ],
+  "sort": 99,
+  "notice": "软件日期2022-可能不支持win7及其他旧版系统-请验证后使用",
+  "platforms": [
+    "windows"
+  ],
+  "nameEn": "MyComputerManager",
+  "taglineEn": "Manage the stubborn shortcuts in \"This PC\" (including the sidebar) and add your own",
+  "taglineTw": "管理「此電腦」中的快捷方式條目",
+  "descriptionEn": "Manage the stubborn shortcuts in \"This PC\" (including the sidebar) and add your own such shortcuts.",
+  "descriptionTw": "清理「此電腦」及側邊欄中無法直接刪除的快捷方式條目，也可按需新增自定義入口，便於整理資源管理器中的冗餘專案。適合裝機後統一規範檔案資源管理器檢視；操作僅影響顯示條目，不會刪除磁碟上的實際檔案，誤刪的入口可通過重新新增恢復。",
+  "noticeEn": "Released in 2022 — Windows 7 and other old systems may not be supported. Please verify before use.",
+  "noticeTw": "軟體日期2022-可能不支援win7及其他舊版系統-請驗證後使用",
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F11%2Fmwu2oa54-ko1sam-csh-icon-8acba109d0cc49bbb8273764600fddad.png"
+}

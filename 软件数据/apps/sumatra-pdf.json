@@ -1,0 +1,56 @@
+{
+  "id": "sumatra-pdf",
+  "name": "SumatraPDF",
+  "icon": "https://submit.132614.xyz/api/icon?k=icon%2F2026%2F11%2Fmwmcqhlw-l65cn6-1.ico",
+  "category": "system",
+  "tagline": "轻量 PDF 与图片阅读器",
+  "description": "轻量级 PDF 与图片阅读器，启动快、体积小、无广告，支持 PDF、EPUB、XPS、CBZ 及常见图片格式查看，对硬件要求低，适合配置较老的教室电脑使用。不支持文档编辑与表单填写，需要批注或格式转换时宜配合其他工具；支持快捷键翻页与连续滚动。",
+  "version": "3.6.1",
+  "size": "10.5 MB",
+  "system": "Windows 7+",
+  "website": "https://www.sumatrapdfreader.org/",
+  "github": "https://github.com/sumatrapdfreader/sumatrapdf",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "url": "oss://releases/2026/11/mwmcudv6-cwptkr-SumatraPDF-3.6.1-64-install.exe",
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版"
+    },
+    {
+      "platform": "Windows x86 安装版",
+      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-install.exe",
+      "platformEn": "Windows x86 Installer",
+      "platformTw": "Windows x86 安裝版"
+    },
+    {
+      "platform": "Windows Arm64 安装版",
+      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-arm64-install.exe",
+      "platformEn": "Windows Arm64 Installer",
+      "platformTw": "Windows Arm64 安裝版"
+    },
+    {
+      "platform": "Windows x64 便携版",
+      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64.zip",
+      "platformEn": "Windows x64 Portable",
+      "platformTw": "Windows x64 便攜版"
+    },
+    {
+      "platform": "Windows x86 便携版",
+      "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1.zip",
+      "platformEn": "Windows x86 Portable",
+      "platformTw": "Windows x86 便攜版"
+    }
+  ],
+  "sort": 25,
+  "platforms": [
+    "windows"
+  ],
+  "nameEn": "SumatraPDF",
+  "taglineEn": "A tiny PDF viewer that starts fast and stays small.",
+  "taglineTw": "輕量 PDF 與圖片閱讀器",
+  "descriptionEn": "A lightweight PDF and image reader supporting multiple formats. Small, fast to start, ad-free, and suitable for low-spec devices.",
+  "descriptionTw": "輕量級 PDF 與圖片閱讀器，啟動快、體積小、無廣告，支援 PDF、EPUB、XPS、CBZ 及常見圖片格式檢視，對硬體要求低，適合配置較老的教室電腦使用。不支援文件編輯與表單填寫，需要批註或格式轉換時宜配合其他工具；支援快捷鍵翻頁與連續滾動。",
+  "systemEn": "Windows 7+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F11%2Fmwmcqhlw-l65cn6-1.ico"
+}

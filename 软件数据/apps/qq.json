@@ -1,0 +1,36 @@
+{
+  "id": "qq",
+  "name": "QQ",
+  "icon": "https://ts1.tc.mm.bing.net/th/id/OIP-C.vAfIO_n4xCHQMfn1ga7mQwHaHa?w=108&h=108&c=1&bgcl=4184f9&r=0&o=7&dpr=2&pid=ImgRC&rm=3",
+  "category": "office",
+  "tagline": "QQ Windows 版官方安装包",
+  "taglineEn": "Official QQ for Windows",
+  "taglineTw": "QQ Windows 版官方安裝包",
+  "description": "QQ Windows 版官方安装包，支持即时消息、群聊、文件传输、屏幕共享与远程协助，便于班级收发课件、传输大文件与在线沟通。聊天记录与文件可在手机与电脑间同步，群文件、群相册与群公告便于集中保存班级资料，大文件可借助离线文件暂存；远程协助可用于应急处理电脑问题，使用时需确认对方身份并留意授权范围，离开时及时结束会话。",
+  "descriptionEn": "The official QQ installer for Windows, supporting messaging, file transfer, screen sharing and remote assistance. It is convenient for sending lesson files and large files in class, and remote assistance can help when a teacher's PC has problems.",
+  "descriptionTw": "QQ Windows 版官方安裝包，支援即時訊息、群聊、檔案傳輸、螢幕共享與遠端協助，便於班級收發課件、傳輸大檔案與線上溝通。聊天記錄與檔案可在手機與電腦間同步，群檔案、群相簿與群公告便於集中儲存班級資料，大檔案可藉助離線檔案暫存；遠端協助可用於應急處理電腦問題，使用時需確認對方身份並留意授權範圍，離開時及時結束會話。",
+  "version": "9.9.38.55173",
+  "size": "未知",
+  "system": "Windows 7+",
+  "platforms": [
+    "windows"
+  ],
+  "website": "https://im.qq.com/index/#/",
+  "author": "腾讯",
+  "authorEn": "Tencent",
+  "authorTw": "騰訊",
+  "downloads": [
+    {
+      "platform": "Windows 安装版",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_x64.exe",
+      "kind": "file",
+      "size": "319 MB",
+      "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版"
+    }
+  ],
+  "sort": 38,
+  "nameEn": "QQ",
+  "systemEn": "Windows 7+",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fqq-29032103.webp"
+}

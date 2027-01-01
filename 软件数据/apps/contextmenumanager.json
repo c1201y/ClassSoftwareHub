@@ -1,0 +1,34 @@
+{
+  "id": "contextmenumanager",
+  "name": "ContextMenuManager",
+  "icon": "",
+  "category": "system",
+  "tagline": "Windows 右键菜单管理工具",
+  "description": "纯粹的 Windows 右键菜单管理工具，支持查看、禁用与清理文件和文件夹的右键菜单项，也可恢复已隐藏的系统条目，兼容 Windows 7 至 11。适合整理装机后堆积的第三方菜单，让右键列表保持整洁；修改前可先导出备份，便于误操作后还原，不改变软件本身的功能。",
+  "version": "4.0.0.9",
+  "size": "15.4 MB",
+  "system": "Windows 7 ~ 11",
+  "website": "",
+  "github": "https://github.com/Jack251970/ContextMenuManager",
+  "downloads": [
+    {
+      "platform": "Windows 便携版",
+      "note": "ContextMenuManager.exe",
+      "size": "15.4 MB",
+      "url": "https://github.com/Jack251970/ContextMenuManager/releases/download/4.0.0.9/ContextMenuManager.exe",
+      "platformEn": "Windows Portable",
+      "platformTw": "Windows 便攜版",
+      "noteEn": "ContextMenuManager.exe"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "nameEn": "ContextMenuManager",
+  "taglineEn": "🖱️ A Windows context menu manager",
+  "taglineTw": "Windows 右鍵選單管理工具",
+  "descriptionEn": "🖱️ A pure Windows context menu manager supporting Windows 7 ~ 11.",
+  "descriptionTw": "純粹的 Windows 右鍵選單管理工具，支援檢視、停用與清理檔案和資料夾的右鍵選單項，也可恢復已隱藏的系統條目，相容 Windows 7 至 11。適合整理裝機後堆積的第三方選單，讓右鍵列表保持整潔；修改前可先匯出備份，便於誤操作後還原，不改變軟體本身的功能。",
+  "systemEn": "Windows 7 ~ 11"
+}

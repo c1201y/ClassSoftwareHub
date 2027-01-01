@@ -1,0 +1,39 @@
+{
+  "id": "toolsgcp",
+  "name": "ToolsGCP",
+  "icon": "https://github.com/Galen563/ToolsGCP/raw/main/.ToolsGCP/logo.png",
+  "category": "network",
+  "tagline": "实用软件与网站导航",
+  "description": "汇总实用软件与网站的导航入口，方便查找正版资源与常用工具，减少从不明渠道下载到捆绑软件或盗版程序的风险。按类别整理常用站点，适合电教人员快速定位官方下载地址；收录内容以外部链接为主，打开前仍应核对网址，避免访问仿冒页面。",
+  "version": "v1.0.0-beta.4",
+  "size": "",
+  "system": "Windows",
+  "website": "https://toolsgcp.pages.dev",
+  "github": "https://github.com/Galen563/ToolsGCP",
+  "downloads": [
+    {
+      "platform": "Windows 安装版",
+      "note": "ToolsGCP.exe",
+      "size": "36.9 MB",
+      "hash": "75995f4982c494eb763dc5c482ba0d6a74f1155ef9d5aa32b5b4fe2e0583916b",
+      "url": "https://github.com/Galen563/ToolsGCP/releases/download/v1.0.0-beta.4/ToolsGCP.exe",
+      "platformEn": "Windows Installer",
+      "platformTw": "Windows 安裝版",
+      "noteEn": "ToolsGCP.exe"
+    }
+  ],
+  "sort": 99,
+  "notice": "当前提交的为预发布版本（v1.0.0-beta.4），稳定版需等待正式发布。",
+  "platforms": [
+    "windows"
+  ],
+  "nameEn": "ToolsGCP",
+  "taglineEn": "A curated collection of useful software and websites, avoiding pirated or infected downloads",
+  "taglineTw": "實用軟體與網站導航",
+  "descriptionEn": "A curated collection of practical software and websites across the web, avoiding pirated and infected downloads. Recommended by the founder of ClassSoftwareHub.",
+  "descriptionTw": "彙總實用軟體與網站的導航入口，方便查詢正版資源與常用工具，減少從不明渠道下載到捆綁軟體或盜版程式的風險。按類別整理常用站點，適合電教人員快速定位官方下載地址；收錄內容以外部連結為主，開啟前仍應核對網址，避免訪問仿冒頁面。",
+  "noticeEn": "The current submission is a pre-release (v1.0.0-beta.4); please wait for the stable release.",
+  "noticeTw": "當前提交的為預釋出版本（v1.0.0-beta.4），穩定版需等待正式釋出。",
+  "systemEn": "Windows",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Ftoolsgcp-31deb230.webp"
+}

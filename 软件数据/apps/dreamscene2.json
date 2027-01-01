@@ -1,0 +1,48 @@
+{
+  "id": "dreamscene2",
+  "name": "DreamScene2",
+  "icon": "https://store-images.s-microsoft.com/image/apps.46996.14313494737087364.6a2abb62-603b-4bc7-a961-2db2b4de9ef3.862a6626-2d1f-431f-a0cc-2f842632a618?h=134",
+  "category": "media",
+  "tagline": "将视频或网页设为动态壁纸",
+  "taglineEn": "Set a video or web page as your Windows desktop wallpaper",
+  "taglineTw": "將影片或網頁設為動態桌布",
+  "description": "支持视频、本地网页与网址作为桌面背景，可指定显示器、开机自动播放，并在全屏应用运行时自动暂停，减少资源占用。适合在大屏上展示动态宣传页或教学页面；需要 .NET Framework 4.7.2 运行环境，播放高分辨率视频时建议控制帧率，避免影响课件放映流畅度。",
+  "descriptionEn": "DreamScene2 turns a video, URL or local HTML file into an animated Windows desktop. It can start playback at boot, target a specific monitor, pause when a fullscreen app is running (to avoid stealing performance) and play a specified file from the command line. It is tiny, but requires .NET Framework 4.7.2 (an online installer is included).",
+  "descriptionTw": "支援影片、本地網頁與網址作為桌面背景，可指定顯示器、開機自動播放，並在全屏應用執行時自動暫停，減少資源佔用。適合在大屏上展示動態宣傳頁或教學頁面；需要 .NET Framework 4.7.2 執行環境，播放高解析度影片時建議控制幀率，避免影響課件放映流暢度。",
+  "version": "v1.7",
+  "size": "约 255 KB（不含 .NET 运行时）",
+  "sizeTw": "約 255 KB（不含 .NET 執行時）",
+  "system": "Windows 10 / 11（需 .NET Framework 4.7.2）",
+  "systemEn": "Windows 10 / 11 (.NET Framework 4.7.2 required)",
+  "platforms": [
+    "windows"
+  ],
+  "github": "https://github.com/he55/DreamScene2",
+  "author": "he55",
+  "license": "MIT",
+  "store": "https://apps.microsoft.com/detail/9PLPG9M93TLC?hl=zh-CN&gl=CN",
+  "downloads": [
+    {
+      "platform": "Windows x64 便携版",
+      "note": "有.Net Framework 4.7.2前置",
+      "size": "255 KB",
+      "url": "https://github.com/he55/DreamScene2/releases/download/v1.7/net472.zip",
+      "platformEn": "Windows x64 Portable",
+      "platformTw": "Windows x64 便攜版",
+      "noteEn": "Requires .NET Framework 4.7.2"
+    },
+    {
+      "platform": "前置运行时",
+      "note": "前置运行时",
+      "size": "1.33MB",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/1f5af042-d0e4-4002-9c59-9ba66bcf15f6/124d2afe5c8f67dfa910da5f9e3db9c1/ndp472-kb4054531-web.exe",
+      "platformEn": "Prerequisite runtime",
+      "platformTw": "前置執行時",
+      "noteEn": "Prerequisite runtime",
+      "noteTw": "前置執行時"
+    }
+  ],
+  "sort": 104,
+  "nameEn": "DreamScene2",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fdreamscene2-4215da44.webp"
+}

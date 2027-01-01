@@ -1,0 +1,137 @@
+{
+  "id": "bili23-downloader",
+  "name": "Bili23-Downloader",
+  "icon": "https://img.pcsoft.com.cn/soft/202609/142445-6abcab2de6aeb.jpg",
+  "category": "network",
+  "tagline": "开源 B 站视频下载工具，支持多线程与弹幕",
+  "taglineEn": "Open-source Bilibili downloader with multithreaded acceleration, danmaku and separate audio/video",
+  "taglineTw": "開源 B 站影片下載工具，支援多執行緒與彈幕",
+  "description": "粘贴链接即可下载 B 站视频，支持多线程加速、音视频分离、弹幕与封面保存，下载目录和文件名可自定义，并提供画质与音质选择。适合归档网课、教学视频与公开资料，便于在没有网络的教室大屏上离线播放；使用时需遵守平台的内容使用规范，part 较多时可按分 P 选择下载。",
+  "descriptionEn": "Bili23-Downloader is a free, open-source, cross-platform downloader for Bilibili videos. It supports multithreaded acceleration, can save video and audio separately, and can also fetch danmaku, covers and other metadata. File names and folders are customizable, which helps archive online courses and teaching videos for offline playback. Builds are available for Windows, macOS and Linux (including a Windows 7-compatible installer); paste a link and start downloading.",
+  "descriptionTw": "貼上連結即可下載 B 站影片，支援多執行緒加速、音影片分離、彈幕與封面儲存，下載目錄和檔名可自定義，並提供畫質與音質選擇。適合歸檔網課、教學影片與公開資料，便於在沒有網路的教室大屏上離線播放；使用時需遵守平臺的內容使用規範，part 較多時可按分 P 選擇下載。",
+  "version": "v2.22.1",
+  "size": "约 32 MB",
+  "sizeTw": "約 32 MB",
+  "system": "Windows 7 ~ 11（x64）、macOS（Intel / Apple 芯片）、Linux（x64 / ARM64）",
+  "systemEn": "Windows 7 ~ 11 (x64), macOS (Intel / Apple silicon), Linux (x64 / ARM64)",
+  "systemTw": "Windows 7 ~ 11（x64）、macOS（Intel / Apple 晶片）、Linux（x64 / ARM64）",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "website": "https://bili23.scott-sloan.cn/",
+  "github": "https://github.com/ScottSloan/Bili23-Downloader",
+  "author": "ScottSloan",
+  "license": "GPL-3.0",
+  "notice": "本工具为合法开源软件，仅供个人学习、研究使用。切勿用于任何商业用途或公开传播。切勿利用该工具进行批量抓取、传播盗版视频或任何违反B站用户协议的行为。用户需自行承担因不当使用所产生的一切法律风险。",
+  "noticeEn": "This is lawful open-source software for personal study and research only. Do not use it commercially or redistribute content publicly. Do not use it for bulk scraping, piracy or any behavior that violates Bilibili's terms. Users are responsible for any legal risk caused by misuse.",
+  "noticeTw": "本工具為合法開源軟體，僅供個人學習、研究使用。切勿用於任何商業用途或公開傳播。切勿利用該工具進行批次抓取、傳播盜版影片或任何違反B站使用者協議的行為。使用者需自行承擔因不當使用所產生的一切法律風險。",
+  "downloads": [
+    {
+      "platform": "Linux ARM64（AppImage）",
+      "note": "Bili23-Downloader_2.15.0_linux_aarch64.AppImage",
+      "size": "55 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_aarch64.AppImage",
+      "platformEn": "Linux ARM64（AppImage）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_aarch64.AppImage"
+    },
+    {
+      "platform": "Linux ARM64（.rpm）",
+      "note": "Bili23-Downloader_2.15.0_linux_aarch64.rpm",
+      "size": "60 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_aarch64.rpm",
+      "platformEn": "Linux ARM64（.rpm）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_aarch64.rpm"
+    },
+    {
+      "platform": "Linux x64（.deb）",
+      "note": "Bili23-Downloader_2.15.0_linux_amd64.deb",
+      "size": "48 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_amd64.deb",
+      "platformEn": "Linux x64（.deb）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_amd64.deb"
+    },
+    {
+      "platform": "Linux x64 便携版",
+      "note": "Bili23-Downloader_2.15.0_linux_amd64_portable.tar.gz",
+      "size": "65 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_amd64_portable.tar.gz",
+      "platformEn": "Linux x64 Portable",
+      "platformTw": "Linux x64 便攜版",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_amd64_portable.tar.gz"
+    },
+    {
+      "platform": "Linux ARM64（.deb）",
+      "note": "Bili23-Downloader_2.15.0_linux_arm64.deb",
+      "size": "46 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_arm64.deb",
+      "platformEn": "Linux ARM64（.deb）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_arm64.deb"
+    },
+    {
+      "platform": "Linux ARM64 便携版",
+      "note": "Bili23-Downloader_2.15.0_linux_arm64_portable.tar.gz",
+      "size": "60 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_arm64_portable.tar.gz",
+      "platformEn": "Linux ARM64 Portable",
+      "platformTw": "Linux ARM64 便攜版",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_arm64_portable.tar.gz"
+    },
+    {
+      "platform": "Linux x64（AppImage）",
+      "note": "Bili23-Downloader_2.15.0_linux_x86_64.AppImage",
+      "size": "59 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_x86_64.AppImage",
+      "platformEn": "Linux x64（AppImage）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_x86_64.AppImage"
+    },
+    {
+      "platform": "Linux x64（.rpm）",
+      "note": "Bili23-Downloader_2.15.0_linux_x86_64.rpm",
+      "size": "49 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_linux_x86_64.rpm",
+      "platformEn": "Linux x64（.rpm）",
+      "noteEn": "Bili23-Downloader_2.15.0_linux_x86_64.rpm"
+    },
+    {
+      "platform": "macOS（Apple 芯片）（磁盘映像）",
+      "note": "Bili23-Downloader_2.15.0_macos_aarch64.dmg",
+      "size": "59 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_macos_aarch64.dmg",
+      "platformEn": "macOS (Apple silicon) (disk image)",
+      "platformTw": "macOS（Apple 晶片）（磁碟映像）",
+      "noteEn": "Bili23-Downloader_2.15.0_macos_aarch64.dmg"
+    },
+    {
+      "platform": "macOS（Intel）（磁盘映像）",
+      "note": "Bili23-Downloader_2.15.0_macos_x86_64.dmg",
+      "size": "60 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_macos_x86_64.dmg",
+      "platformEn": "macOS (Intel) (Disk image)",
+      "platformTw": "macOS（Intel）（磁碟映像）",
+      "noteEn": "Bili23-Downloader_2.15.0_macos_x86_64.dmg"
+    },
+    {
+      "platform": "Windows x64 安装版",
+      "note": "Bili23-Downloader_2.15.0_windows_x64.exe",
+      "size": "31 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64.exe",
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
+      "noteEn": "Bili23-Downloader_2.15.0_windows_x64.exe"
+    },
+    {
+      "platform": "Windows x64 安装版",
+      "note": "Bili23-Downloader_2.15.0_windows_x64_for_win7.exe",
+      "size": "32 MB",
+      "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64_for_win7.exe",
+      "platformEn": "Windows x64 Installer",
+      "platformTw": "Windows x64 安裝版",
+      "noteEn": "Bili23-Downloader_2.15.0_windows_x64_for_win7.exe"
+    }
+  ],
+  "sort": 117,
+  "nameEn": "Bili23-Downloader",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fbili23-downloader-7fc576a4.webp"
+}

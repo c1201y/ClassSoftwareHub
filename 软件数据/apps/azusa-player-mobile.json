@@ -1,0 +1,38 @@
+{
+  "id": "azusa-player-mobile",
+  "name": "azusa-player-mobile",
+  "icon": "https://avatars.githubusercontent.com/u/106490582?v=4",
+  "category": "media",
+  "tagline": "移动端 B 站音乐播放器",
+  "taglineEn": "Experimental Bilibili music player for mobile",
+  "taglineTw": "移動端 B 站音樂播放器",
+  "description": "面向手机端的 B 站音乐播放工具，用于检索和收听 B 站音频内容，支持歌单管理与后台播放，界面简洁、无多余推荐。适合在移动端整理收藏的音乐，作为桌面端之外的收听补充；使用过程中需按提示完成账号授权，可播放的曲目取决于 B 站服务与账号权限。",
+  "descriptionEn": "An experimental Bilibili music player for mobile devices.",
+  "descriptionTw": "面向手機端的 B 站音樂播放工具，用於檢索和收聽 B 站音訊內容，支援歌單管理與後臺播放，介面簡潔、無多餘推薦。適合在移動端整理收藏的音樂，作為桌面端之外的收聽補充；使用過程中需按提示完成賬號授權，可播放的曲目取決於 B 站服務與賬號許可權。",
+  "version": "v4.4.3",
+  "size": "",
+  "system": "Android",
+  "platforms": [
+    "android"
+  ],
+  "website": "https://azusa-player-mobile.vercel.app/",
+  "github": "https://github.com/lovegaoshi/azusa-player-mobile",
+  "author": "lovegaoshi",
+  "license": "AGPL-3.0",
+  "downloads": [
+    {
+      "platform": "Android ARM64（APK）",
+      "size": "106.3 MB",
+      "url": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/v4.4.3/app-arm64-v8a-release.apk",
+      "kind": "file",
+      "platformEn": "Android ARM64（APK）"
+    }
+  ],
+  "sort": 123,
+  "notice": "收录的是 GitHub 上的最新正式版；官方另有每日 dev-build 预发布（更新更勤但可能不稳定），需要的话可到 Releases 页自行下载。",
+  "noticeEn": "This entry tracks the latest stable release on GitHub. The project also publishes daily dev builds (updated more often but potentially unstable); download them from the Releases page if needed.",
+  "noticeTw": "收錄的是 GitHub 上的最新正式版；官方另有每日 dev-build 預釋出（更新更勤但可能不穩定），需要的話可到 Releases 頁自行下載。",
+  "nameEn": "azusa-player-mobile",
+  "systemEn": "Android",
+  "iconMirror": "https://api.classsoftwarehub.cn/api/icon?k=icon%2F2026%2F12%2Fazusa-player-mobile-ad4db4b1.webp"
+}
