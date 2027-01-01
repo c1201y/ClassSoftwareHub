@@ -1,5 +1,35 @@
 # 更新日志 (Changelog)
 
+## v2.4.1 - Aurora（20270101PR01）发布！
+
+本次更新把内置工具页逐页对齐桌面版布局并修复一批页面错位，AI 导航并入内置工具，鸣谢区改用 GitHub 头像与用户名并补全贡献者名单，同时新增 11 款电教委员常用软件，软件库增至 161 款。
+
+### 更新日志
+
+- 【新增】 **新增 11 款电教委员常用软件**，软件库增至 161 款：**Archipelago 群岛集控 Lite（ClassIsland 集控轻量版）、ClassIsland .Net6、Ghost download、凌云班级组件 2、Mica、MornheIsland 莫宁岛、NeriPlayer / NeriPlayer-Desktop、新境盒 NexBox、RustDesk、SevenEndpointSecurity**，并更新 FluentView 等软件至上游最新版。（by[@椰汁](https://github.com/c1201y/)）
+- 【变更】 **内置工具页逐页对齐桌面版布局**：抽号、分组、计时、时钟、词典改为左右双列，取色、二维码、配平、哈希、喊话改为居中单列，控件顺序、按钮尺寸与卡片样式逐页对照桌面版修正，不再出现错位。（by[@椰汁](https://github.com/c1201y/)）
+- 【变更】 **AI 导航并入内置工具**：AI 导航不再作为独立页面，改在内置工具中打开，旧链接自动跳转。（by[@椰汁](https://github.com/c1201y/)）
+- 【变更】 **鸣谢区改版**：贡献者展示 GitHub 头像与用户名，主页一键直达；新增 kkt446、Xr080606 与形象设计师林竹海寒，更新各成员简介，分组标题改为「贡献者」并去除跨组重复。（by[@椰汁](https://github.com/c1201y/)）
+- 【变更】 **元旦节日皮肤深色主题色调整为雾蓝色**，并修正强调色前景在深浅模式下的配色规则。（by[@椰汁](https://github.com/c1201y/)）
+- 【变更】 **首页节日横幅整图显示**：横幅不再裁切、底部渐隐加高，节日氛围更完整。（by[@凭舟吟](https://github.com/pang-zhengyang)）
+- 【优化】 **页面标题与内容列对齐**：设置、反馈、投稿、管理等页面的标题与卡片共用同一内容列，宽屏下整体居中，移除工具页内重复的返回按钮。（by[@椰汁](https://github.com/c1201y/)）
+- 【优化】 **图标字体改为 woff2 分发**：体积由 454K 降至 141K，首次加载更快。（by[@椰汁](https://github.com/c1201y/)）
+- 【修复】 **部署后页面自动恢复**：新版本发布后旧页面引用的模块缓存失效时，自动刷新一次完成恢复，不再需要手动刷新。（by[@凭舟吟](https://github.com/pang-zhengyang)）
+
+### 其他内容
+
+- 网站链接1：[电教委员常用软件下载站](https://classsoftwarehub.cn/#/home)
+- 网站链接2：[备用站](https://classsoftwarehub.132614.xyz/#/home)
+  > 【提示】福建闽北，闽西地区的用户可能会遇上打不开的问题。
+- 夸克网盘：[夸克网盘分享](https://pan.quark.cn/s/7cbf21203ad9)
+- 投喂作者：[爱发电 · 连接创作者与粉丝的会员制平台](https://ifdian.net/a/TinyNickCSHub)
+- Github 主页：[c1201y/ClassSoftwareHub](https://github.com/c1201y/ClassSoftwareHub)
+- Github 更新文章：[Releases · c1201y/ClassSoftwareHub](https://github.com/c1201y/ClassSoftwareHub/releases)
+- 智教论坛：[Programmer\_Nick - 智教联盟论坛](https://forum.smart-teach.cn/u/Programmer_Nick)
+- 此项目由人类构建。
+
+---
+
 ## v2.3.5 - Tangram（20261007PR01）发布！
 
 本次更新将 GitHub 加速下载升级为自建节点并接入限时签名直链，新增法律条款页，投稿改为 OSS 直传并加固下载链路，反馈中心改为经 Worker 提交，并逐条处置安全审计报告的问题。同时新增 7 款电教委员常用软件。
