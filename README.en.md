@@ -111,7 +111,7 @@ Pull Requests and Issues are welcome. Before contributing, please read README-�
 See the LICENSE file in the repository root for license information.
 <div align="center">
 
-Copyright © 2026 Tiny-Nick . All rights reserved.
+Copyright © 2027 Tiny-Nick . All rights reserved.
 
 <sub>This project is tested with BrowserStack</sub>
 
