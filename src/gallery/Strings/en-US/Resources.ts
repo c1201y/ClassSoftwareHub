@@ -493,6 +493,7 @@
   "admin.validation-invalid-downloads": "Check the download item structure and platform fields.",
   "admin.validation-invalid-url": "Invalid link. Use a valid HTTP/HTTPS URL or an existing supported internal asset format.",
   "admin.validation-invalid-hash": "Download checksums must be hexadecimal and have a supported length.",
+  "admin.validation-invalid-previews": "Invalid app preview image URL (only hosted /api/preview URLs are supported, up to 5).",
   "admin.validation-too-large": "Software JSON must be no larger than 64 KiB.",
   "desktop.hero-title": "Download ClassSoftwareHub",
   "desktop.hero-subtitle": "Software download station for classroom admins \u00b7 desktop and mobile",

@@ -9,6 +9,39 @@ const isObject = (value) => value !== null && typeof value === 'object' && !Arra
 const isNonEmpty = (value) => typeof value === 'string' && !!value.trim();
 const hasOptionalStrings = (value, names) => names.every((name) => !Object.hasOwn(value, name) || typeof value[name] === 'string');
 
+const PREVIEW_HOSTS = new Set([
+  'api.classsoftwarehub.cn',
+  'classsoftwarehub.cn',
+  'www.classsoftwarehub.cn',
+  'submit.132614.xyz',
+  'cshapi.132614.xyz',
+  'classsoftwarehub.132614.xyz',
+  'classsoftwarehub.us.ci',
+  'classsoftwarehub.xfane.com'
+]);
+
+function isPreviewKey(key) {
+  return typeof key === 'string' && key.length >= 8 && key.length <= 300
+    && key.startsWith('preview/') && !key.includes('..') && !key.includes('//') && !key.includes('%')
+    && !/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069\?#]/.test(key)
+    && key.split('/').every((part) => !!part && part !== '.' && part !== '..');
+}
+
+function normalizePreviewUrl(value) {
+  if (typeof value !== 'string') return '';
+  const trimmed = value.trim();
+  if (!trimmed || trimmed.length > 2048) return '';
+  if (/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/.test(trimmed)) return '';
+  let url;
+  try { url = new URL(trimmed); } catch { return ''; }
+  if (url.protocol !== 'https:' || !PREVIEW_HOSTS.has(url.hostname) || url.pathname !== '/api/preview') return '';
+  if (url.username || url.password || url.hash) return '';
+  const keys = [...url.searchParams.keys()];
+  if (keys.length !== 1 || keys[0] !== 'k') return '';
+  const key = url.searchParams.get('k');
+  return isPreviewKey(key) ? `https://api.classsoftwarehub.cn/api/preview?k=${encodeURIComponent(key)}` : '';
+}
+
 function validUrl(value, field) {
   if (value === undefined || value === '') return true;
   if (typeof value !== 'string' || /[\\\u0000-\u0020\u007f]/.test(value)) return false;
@@ -43,6 +76,16 @@ export function validateAdminApp(text, id, categories, platforms) {
       && (!Object.hasOwn(item, 'kind') || ['file', 'store', 'netdisk', 'page'].includes(item.kind)))) invalid('invalid-downloads');
     if (!data.downloads.every((item) => validUrl(item.url, 'download'))) invalid('invalid-url');
     if (!data.downloads.every((item) => !item.hash || /^(?:[a-f0-9]{32}|[a-f0-9]{40}|[a-f0-9]{56}|[a-f0-9]{64}|[a-f0-9]{96}|[a-f0-9]{128})$/i.test(item.hash))) invalid('invalid-hash');
+  }
+  if (Object.hasOwn(data, 'previews')) {
+    if (!Array.isArray(data.previews) || data.previews.length > 5) invalid('invalid-previews');
+    const normalized = [];
+    for (const item of data.previews) {
+      const url = normalizePreviewUrl(item);
+      if (!url) invalid('invalid-previews');
+      if (!normalized.includes(url)) normalized.push(url);
+    }
+    data.previews = normalized;
   }
   return data;
 }

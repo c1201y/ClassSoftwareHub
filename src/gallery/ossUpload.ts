@@ -6,6 +6,8 @@ export const UPLOAD_MAX_BYTES = 2.5 * 1024 * 1024 * 1024;
 
 /** 应用预览图单张上限，与服务端 PREVIEW_MAX_BYTES 保持一致 */
 export const PREVIEW_MAX_BYTES = 5 * 1024 * 1024;
+/** 预览图的规范公开地址：服务端只认这一规范域名（各上传入口在保存前都会归一化到这里） */
+export const PREVIEW_PUBLIC_ORIGIN = 'https://api.classsoftwarehub.cn';
 export const ICON_MAX_BYTES = 1024 * 1024;
 
 /** 超过此大小给「文件较大、上传较慢」的提示，但不阻止上传 */
@@ -256,7 +258,7 @@ export async function uploadToOss(
   if (purpose === 'preview') {
     return {
       key: target.key,
-      url: `${base}/api/preview?k=${encodeURIComponent(target.key)}`,
+      url: `${PREVIEW_PUBLIC_ORIGIN}/api/preview?k=${encodeURIComponent(target.key)}`,
       orphanMinutes: target.orphanMinutes
     };
   }

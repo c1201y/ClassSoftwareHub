@@ -179,6 +179,7 @@ export default {
       "admin.validation-invalid-downloads": "请检查下载项结构及平台字段。",
       "admin.validation-invalid-url": "链接格式不正确；请使用有效的 HTTP/HTTPS 链接，或保留项目支持的内部资源格式。",
       "admin.validation-invalid-hash": "下载校验值应为有效长度的十六进制字符串。",
+      "admin.validation-invalid-previews": "应用预览图地址无效（仅支持本站 /api/preview 托管地址，最多 5 张）。",
       "admin.validation-too-large": "软件 JSON 不能超过 64 KiB。",
       "desktop.hero-title": "下载 ClassSoftwareHub",
       "desktop.hero-subtitle": "电教委员常用软件下载站 · 桌面客户端与移动端",
