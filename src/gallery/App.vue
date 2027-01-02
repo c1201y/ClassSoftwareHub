@@ -3,6 +3,7 @@
   <!-- 欢迎弹窗：首次进入显示一次 -->
   <WelcomeDialog v-model:open="welcomeDialogOpen" />
   <DownloadFeedbackToast />
+  <FavoriteUpdateToast />
   <!-- 搜索下拉：锚定标题栏搜索框 -->
   <GlobalSearch
     ref="searchRef"
@@ -131,6 +132,7 @@ import WinToolTipService from '../components/WinToolTipService.vue';
 import WinHyperlinkButton from '../components/WinHyperlinkButton.vue';
 import WelcomeDialog from './WelcomeDialog.vue';
 import DownloadFeedbackToast from './DownloadFeedbackToast.vue';
+import FavoriteUpdateToast from './FavoriteUpdateToast.vue';
 import GlobalSearch from './GlobalSearch.vue';
 import { syncHolidayTheme, isHolidaySeason, type HolidayTheme } from './holidayTheme';
 import { appIconUrl } from './appIcons';
@@ -142,6 +144,7 @@ import { isChunkLoadError, autoreloadForChunkError } from './router';
 import { useI18n } from '../components/i18n/index';
 import { toTraditional } from './zhTw';
 import { apps, categories, categoryName, dataLoadIssues, appName } from './data';
+import { FAVORITES_STORAGE_KEY, favoriteUpdateCount, syncFavoritesFromStorage } from './favorites';
 import {
   DefaultNavigationTransitionInfo,
   NavigationTrigger_NavigatingAway,
@@ -362,10 +365,12 @@ interface NavItem {
   Content: string;
   Icon?: string;
   SelectsOnInvoked?: boolean;
+  /** WinNavigationView 的信息徽标（收藏夹用来显示待读的更新数量） */
+  InfoBadge?: { Value?: number } | null;
   MenuItems?: NavItem[];
 }
 
-const pageTags = new Set(['home', 'settings', 'submit', 'tools', 'feedback']);
+const pageTags = new Set(['home', 'favorites', 'settings', 'submit', 'tools', 'feedback']);
 const footerMenuItems = computed<NavItem[]>(() => [
   { Tag: 'tools', Icon: '\uEC7A', Content: t('nav.tools') },
   { Tag: 'submit', Icon: '\uE11C', Content: t('nav.submit') },
@@ -376,6 +381,12 @@ const footerMenuItems = computed<NavItem[]>(() => [
 
 const navMenuItems = computed<NavItem[]>(() => [
   { Tag: 'home', Icon: '\uE80F', Content: t('nav.home') },
+  {
+    Tag: 'favorites',
+    Icon: '\uE734',
+    Content: t('nav.favorites'),
+    InfoBadge: favoriteUpdateCount.value > 0 ? { Value: favoriteUpdateCount.value } : null
+  },
   ...categories.map((category) => ({
     Tag: `category:${category.key}`,
     Icon: category.icon,
@@ -400,6 +411,9 @@ const selectedNavigationItem = computed<NavItem | null>({
       }
     }
     if (currentPage.value === 'home') return navMenuItems.value[0] ?? null;
+    if (currentPage.value === 'favorites') {
+      return navMenuItems.value.find((item) => item.Tag === 'favorites') ?? null;
+    }
     if (currentPage.value === 'tools' || (currentPage.value ?? '').startsWith('tool-')) {
       return footerMenuItems.value.find((item) => item.Tag === 'tools') ?? null;
     }
@@ -477,6 +491,11 @@ const onTopBarToggle = () => {
   isPaneOpen.value = !isPaneOpen.value;
 };
 
+/** 另一个标签页改了收藏夹（收藏 / 取消 / 已读）时，本页的徽标角标跟着刷新 */
+const onFavoritesStorage = (event: StorageEvent) => {
+  if (event.key === FAVORITES_STORAGE_KEY || event.key === null) syncFavoritesFromStorage();
+};
+
 function applyTheme(mode: string) {
   const html = document.documentElement;
   html.classList.remove('theme-light', 'theme-dark');
@@ -528,6 +547,7 @@ onMounted(() => {
   postUwpSetting('theme', themeSetting.value);
   postUwpSetting('material', materialSetting.value);
   window.addEventListener('keydown', onWindowKeydown);
+  window.addEventListener('storage', onFavoritesStorage);
 });
 
 onBeforeUnmount(() => {
@@ -540,6 +560,7 @@ onBeforeUnmount(() => {
   document.getElementById('app')?.removeAttribute('aria-busy');
   systemThemeQuery.removeEventListener('change', onSystemThemeChange);
   window.removeEventListener('keydown', onWindowKeydown);
+  window.removeEventListener('storage', onFavoritesStorage);
 });
 
 watch(themeSetting, (value) => postUwpSetting('theme', value));

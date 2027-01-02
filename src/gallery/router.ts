@@ -45,6 +45,11 @@ const routes: RouteRecordRaw[] = [
     component: lazyRoute(() => import('./pages/HomePage.vue'))
   },
   {
+    path: '/favorites',
+    name: 'favorites',
+    component: lazyRoute(() => import('./pages/FavoritesPage.vue'))
+  },
+  {
     path: '/download/:id',
     name: 'download-detail',
     component: lazyRoute(() => import('./pages/DownloadDetailPage.vue'))
