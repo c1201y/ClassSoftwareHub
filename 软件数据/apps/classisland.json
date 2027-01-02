@@ -24,72 +24,100 @@
   "downloads": [
     {
       "platform": "Windows x64 selfContained",
+      "platformZh": "Windows x64 含运行时",
+      "platformTw": "Windows x64 含執行時",
       "note": "主流 64 位系统，含运行时，推荐下载这个！",
+      "noteEn": "Mainstream 64-bit systems, includes runtime. Recommended download!",
+      "noteTw": "主流 64 位系統，含執行時，推薦下載這個！",
       "size": "126 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_selfContained_folder.zip"
     },
     {
       "platform": "Windows x86 selfContained",
+      "platformZh": "Windows x86 含运行时",
+      "platformTw": "Windows x86 含執行時",
       "note": "适用于老旧 32 位系统，含运行时",
+      "noteEn": "For older 32-bit systems, includes runtime",
+      "noteTw": "適用於老舊 32 位系統，含執行時",
       "size": "120 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_selfContained_folder.zip"
     },
     {
       "platform": "Windows x64 full_folder",
       "note": "64 位 Windows 系统，不含运行时",
+      "noteEn": "64-bit Windows systems, without runtime",
+      "noteTw": "64 位 Windows 系統，不含執行時",
       "size": "64.8 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x64_full_folder.zip"
     },
     {
       "platform": "Windows x86 full_folder",
       "note": "32 位 Windows 系统，不含运行时",
+      "noteEn": "32-bit Windows systems, without runtime",
+      "noteTw": "32 位 Windows 系統，不含執行時",
       "size": "64 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_x86_full_folder.zip"
     },
     {
       "platform": "Windows ARM selfContained",
+      "platformZh": "Windows ARM 含运行时",
+      "platformTw": "Windows ARM 含執行時",
       "note": "Windows on ARM，含运行时",
+      "noteEn": "Windows on ARM, includes runtime",
+      "noteTw": "Windows on ARM，含執行時",
       "size": "120 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_selfContained_folder.zip"
     },
     {
       "platform": "Windows ARM full_folder",
       "note": "Windows on ARM，不含运行时",
+      "noteEn": "Windows on ARM, without runtime",
+      "noteTw": "Windows on ARM，不含執行時",
       "size": "63.5 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_windows_arm64_full_folder.zip"
     },
     {
       "platform": "MacOS x64",
       "note": "MacOS 版本",
+      "noteEn": "macOS version",
       "size": "91.6 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_macos_x64_selfContained_pkg.pkg"
     },
     {
       "platform": "MacOS arm64",
       "note": "MacOS 版本",
+      "noteEn": "macOS version",
       "size": "90.1 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_macos_arm64_selfContained_pkg.pkg"
     },
     {
       "platform": "Linux x64 含运行时",
+      "platformEn": "Linux x64 with runtime",
+      "platformTw": "Linux x64 含執行時",
       "note": "",
       "size": "88.5 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_x64_selfContained_folder.zip"
     },
     {
       "platform": "Linux arm64 含运行时",
+      "platformEn": "Linux arm64 with runtime",
+      "platformTw": "Linux arm64 含執行時",
       "note": "",
       "size": "86 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_arm64_selfContained_folder.zip"
     },
     {
       "platform": "Linux x64 便携版",
+      "platformEn": "Linux x64 portable",
+      "platformTw": "Linux x64 便攜版",
       "note": "",
       "size": "64.9 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_x64_selfContained_deb.deb"
     },
     {
       "platform": "Linux arm64 便携版",
+      "platformEn": "Linux arm64 portable",
+      "platformTw": "Linux arm64 便攜版",
       "note": "",
       "size": "62 MB",
       "url": "https://github.com/ClassIsland/ClassIsland/releases/download/2.1.0.1/ClassIsland_app_linux_arm64_selfContained_deb.deb"
