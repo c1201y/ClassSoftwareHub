@@ -1,7 +1,10 @@
 <template>
   <WinGrid class="admin-root" RowDefinitions="Auto,*">
-    <WinTextBlock AutomationProperties.HeadingLevel="Level1" FontSize="28" FontWeight="600"
-      LineHeight="36" Margin="36,24,36,12" :Text="t('nav.admin')" />
+    <!-- WinTextBlock 是多根组件，父级 scoped 样式够不到它的根节点，定位类必须包在 div 上 -->
+    <div class="admin-page-header">
+      <WinTextBlock AutomationProperties.HeadingLevel="Level1" FontSize="28" FontWeight="600"
+        LineHeight="36" :Text="t('nav.admin')" />
+    </div>
     <WinScrollViewer class="admin-scroll" VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto">
       <div class="gallery-item-page admin-body">
         <div class="gallery-page-content admin-content">
@@ -978,8 +981,10 @@ onMounted(async () => {
   min-height: 0;
 }
 
-.submit-page-header {
-  max-width: 1064px;
+.admin-page-header {
+  width: min(100%, 1064px);
+  margin: 24px auto 12px;
+  padding: 0 36px;
 }
 
 .submit-page-scroll {

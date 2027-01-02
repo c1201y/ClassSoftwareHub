@@ -113,6 +113,8 @@ const rowStyle = (site: AiNavSite) => (site.color ? { '--badge': site.color } : 
   display: flex;
   flex-direction: column;
   gap: 6px;
+  width: min(100%, 1064px);
+  margin-inline: auto;
   padding: 24px 36px 0;
 }
 

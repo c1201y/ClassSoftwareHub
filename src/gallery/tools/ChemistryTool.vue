@@ -1,70 +1,80 @@
 <template>
   <ToolShell :title="t('tool.chemistry.name')" :subtitle="t('tool.chemistry.subtitle')">
-    <div class="chem-input-row tool-row">
-      <WinTextBox
-        class="chem-input"
-        :Text="equation"
-        :PlaceholderText="t('chem.placeholder')"
-        @Update:Text="onInput" />
-      <WinButton :Content="t('chem.balance')" Style="AccentButtonStyle" @Click="balance" />
-      <WinButton :Content="t('chem.clear')" @Click="clear" />
-    </div>
+    <!-- 桌面 ChemistryPage 是居中单列骨架，不是左右双列 -->
+    <div class="desk-single">
+      <!-- 输入区：方程式 + 示例 + 配平操作 -->
+      <WinSettingsCard :Header="t('chem.input')">
+        <WinTextBox
+          class="chem-input"
+          :Text="equation"
+          :PlaceholderText="t('chem.placeholder')"
+          @Update:Text="onInput" />
+      </WinSettingsCard>
+      <WinSettingsCard :Header="t('chem.samples')">
+        <div class="chem-samples">
+          <WinButton
+            v-for="s in SAMPLES"
+            :key="s.eq"
+            Style="SubtleButtonStyle"
+            FontSize="12"
+            :Content="s.label"
+            @Click="loadSample(s.eq)" />
+        </div>
+      </WinSettingsCard>
+      <div class="desk-main-action">
+        <WinButton Style="AccentButtonStyle" :Content="t('chem.balance')" @Click="balance" />
+        <WinButton :Content="t('chem.clear')" @Click="clear" />
+      </div>
 
-    <div class="chem-samples tool-row">
-      <span class="tool-hint">{{ t('chem.samples') }}</span>
-      <WinButton
-        v-for="s in SAMPLES"
-        :key="s.eq"
-        Style="SubtleButtonStyle"
-        FontSize="12"
-        :Content="s.label"
-        @Click="loadSample(s.eq)" />
-    </div>
+      <!-- 结果区：方程式 + 守恒表 -->
+      <div class="chem-result-host">
+        <div class="desk-stage-center">
+          <div v-if="error" class="chem-error">
+            <span class="chem-error-icon" aria-hidden="true">&#xE7BA;</span>
+            <span>{{ error }}</span>
+          </div>
 
-    <div v-if="error" class="chem-error tool-panel">
-      <span class="chem-error-icon" aria-hidden="true">&#xE7BA;</span>
-      <span>{{ error }}</span>
-    </div>
+          <template v-else-if="result">
+            <div class="chem-result">
+              <div class="chem-result-eq">
+                <template v-for="(term, i) in result.terms" :key="i">
+                  <span v-if="i > 0" class="chem-op">{{ term.op === '=' ? ' → ' : ` + ` }}</span>
+                  <span class="chem-term">
+                    <span v-if="term.coef > 1" class="chem-coef">{{ term.coef }}</span>
+                    <span class="chem-formula">{{ term.label }}</span>
+                  </span>
+                </template>
+              </div>
+              <div class="chem-result-meta">
+                <span>{{ t('chem.balanced') }}</span>
+                <WinButton FontSize="12" :Content="copied ? t('chem.copied') : t('chem.copy')" @Click="copyResult" />
+              </div>
+            </div>
 
-    <template v-else-if="result">
-      <div class="chem-result tool-panel">
-        <div class="chem-result-eq">
-          <template v-for="(term, i) in result.terms" :key="i">
-            <span v-if="i > 0" class="chem-op">{{ term.op === '=' ? ' → ' : ` + ` }}</span>
-            <span class="chem-term">
-              <span v-if="term.coef > 1" class="chem-coef">{{ term.coef }}</span>
-              <span class="chem-formula">{{ term.label }}</span>
-            </span>
+            <div class="chem-table-wrap">
+              <table class="chem-table">
+                <thead>
+                  <tr>
+                    <th>{{ t('chem.element') }}</th>
+                    <th>{{ t('chem.left') }}</th>
+                    <th>{{ t('chem.right') }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="row in result.elements" :key="row.symbol">
+                    <td class="chem-el">{{ row.symbol }}</td>
+                    <td>{{ row.left }}</td>
+                    <td>{{ row.right }}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </template>
-        </div>
-        <div class="chem-result-meta">
-          <span>{{ t('chem.balanced') }}</span>
-          <WinButton FontSize="12" :Content="copied ? t('chem.copied') : t('chem.copy')" @Click="copyResult" />
+
+          <span v-else class="tool-hint">{{ t('chem.tip') }}</span>
         </div>
       </div>
-
-      <!-- 元素守恒表：供人工核对 -->
-      <div class="chem-table-wrap tool-panel">
-        <table class="chem-table">
-          <thead>
-            <tr>
-              <th>{{ t('chem.element') }}</th>
-              <th>{{ t('chem.left') }}</th>
-              <th>{{ t('chem.right') }}</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr v-for="row in result.elements" :key="row.symbol">
-              <td class="chem-el">{{ row.symbol }}</td>
-              <td>{{ row.left }}</td>
-              <td>{{ row.right }}</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </template>
-
-    <p class="tool-hint chem-tip">{{ t('chem.tip') }}</p>
+    </div>
   </ToolShell>
 </template>
 
@@ -73,6 +83,7 @@ import { computed, ref } from 'vue';
 import ToolShell from './ToolShell.vue';
 import WinButton from '../../components/WinButton.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import { useI18n } from '../../components/i18n/index';
 
 const { t } = useI18n();

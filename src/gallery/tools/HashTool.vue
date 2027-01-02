@@ -1,15 +1,21 @@
 <template>
   <ToolShell :title="t('tool.hash.name')" :subtitle="t('tool.hash.subtitle')">
-    <div class="tool-grid-2">
-      <div class="tool-panel hash-source">
-        <div class="hash-mode-row">
-          <button type="button" class="hash-mode" :class="{ active: mode === 'text' }" @click="mode = 'text'">
-            {{ t('hash.mode-text') }}
-          </button>
-          <button type="button" class="hash-mode" :class="{ active: mode === 'file' }" @click="mode = 'file'">
-            {{ t('hash.mode-file') }}
-          </button>
-        </div>
+    <!-- 桌面 HashCheckWindow 是单列 StackPanel：输入源 → 校验值 → 四种哈希结果 -->
+    <div class="desk-single">
+      <!-- 输入源 + 主操作 -->
+      <div class="hash-source">
+        <WinToggleButton
+          class="hash-mode"
+          FontSize="13"
+          :IsChecked="mode === 'text'"
+          :Content="t('hash.mode-text')"
+          @Click="mode = 'text'" />
+        <WinToggleButton
+          class="hash-mode"
+          FontSize="13"
+          :IsChecked="mode === 'file'"
+          :Content="t('hash.mode-file')"
+          @Click="mode = 'file'" />
 
         <template v-if="mode === 'text'">
           <WinTextBox
@@ -42,10 +48,27 @@
         </template>
 
         <div v-if="error" class="hash-error">{{ error }}</div>
+
+        <div class="desk-main-action">
+          <WinButton
+            Style="AccentButtonStyle"
+            FontSize="13"
+            :Content="busy ? t('hash.calculating') : t('hash.recalc')"
+            :IsEnabled="!busy"
+            @Click="computeNow" />
+          <WinButton FontSize="13" :Content="t('hash.clear')" @Click="resetAll" />
+        </div>
       </div>
 
-      <div class="tool-panel">
-        <span class="tool-section-title">{{ t('hash.result') }}</span>
+      <!-- 校验值 + 结果 -->
+        <WinSettingsCard :Header="t('hash.expect')" :Description="t('hash.expect-hint')">
+          <WinTextBox
+            v-model:Text="expected"
+            :PlaceholderText="t('hash.expect-placeholder')"
+            FontFamily="Consolas, 'Courier New', monospace" />
+        </WinSettingsCard>
+
+        <WinTextBlock class="tool-section-title" :Text="t('hash.result')" FontSize="14" FontWeight="600" />
         <div class="hash-list">
           <div v-for="row in rows" :key="row.key" class="hash-row" :class="{ 'is-match': row.status === 'match', 'is-miss': row.status === 'miss' }">
             <span class="hash-algo">{{ row.label }}</span>
@@ -57,22 +80,13 @@
           </div>
         </div>
 
-        <div class="hash-expect">
-          <span class="tool-section-title">{{ t('hash.expect') }}</span>
-          <WinTextBox
-            v-model:Text="expected"
-            :PlaceholderText="t('hash.expect-placeholder')"
-            FontFamily="Consolas, 'Courier New', monospace" />
-          <div class="tool-hint">{{ t('hash.expect-hint') }}</div>
-        </div>
-
-        <div class="hash-actions">
-          <WinButton FontSize="13" :Content="busy ? t('hash.calculating') : t('hash.recalc')" :IsEnabled="!busy" @Click="computeNow" />
-          <WinButton FontSize="13" :Content="t('hash.clear')" @Click="resetAll" />
-        </div>
-
-        <div v-if="toast" class="tool-toast">{{ toast }}</div>
-      </div>
+        <WinInfoBar
+          v-if="toast"
+          class="tool-toast-inline"
+          :IsOpen="true"
+          :IsClosable="false"
+          Severity="Success"
+          :Message="toast" />
     </div>
   </ToolShell>
 </template>
@@ -84,6 +98,10 @@ import { md5 } from './md5';
 import { useCopy } from './useCopy';
 import WinButton from '../../components/WinButton.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
+import WinTextBlock from '../../components/WinTextBlock.vue';
+import WinToggleButton from '../../components/WinToggleButton.vue';
+import WinInfoBar from '../../components/WinInfoBar.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import { useI18n } from '../../components/i18n/index';
 
 const { t } = useI18n();
@@ -248,20 +266,7 @@ onBeforeUnmount(() => {
 }
 
 .hash-mode {
-  height: 30px;
-  padding: 0 14px;
-  border-radius: 6px;
-  border: 1px solid var(--ControlStrokeColorDefaultBrush, rgba(0, 0, 0, 0.1));
-  background: var(--ControlFillColorDefaultBrush, rgba(255, 255, 255, 0.7));
-  color: inherit;
-  font-size: 13px;
-  cursor: pointer;
-}
-
-.hash-mode.active {
-  background: var(--AccentFillColorDefaultBrush, #0067c0);
-  border-color: transparent;
-  color: #fff;
+  min-width: 0;
 }
 
 .hash-textarea {
@@ -344,13 +349,13 @@ onBeforeUnmount(() => {
 }
 
 .hash-chip.match {
-  color: #0f7b0f;
-  background: rgba(15, 123, 15, 0.12);
+  color: var(--SystemFillColorSuccessBrush, #0f7b0f);
+  background: var(--SystemFillColorSuccessBackgroundBrush, rgba(15, 123, 15, 0.12));
 }
 
 .hash-chip.miss {
-  color: #c42b1c;
-  background: rgba(196, 43, 28, 0.12);
+  color: var(--SystemFillColorCriticalBrush, #c42b1c);
+  background: var(--SystemFillColorCriticalBackgroundBrush, rgba(196, 43, 28, 0.12));
 }
 
 .hash-expect {
@@ -367,13 +372,11 @@ onBeforeUnmount(() => {
 
 .hash-error {
   margin-top: 10px;
-  color: #c42b1c;
+  color: var(--SystemFillColorCriticalBrush, #c42b1c);
   font-size: 12.5px;
 }
 
-.tool-toast {
+.tool-toast-inline {
   margin-top: 10px;
-  font-size: 12.5px;
-  color: var(--TextFillColorSecondaryBrush, var(--muted));
 }
 </style>

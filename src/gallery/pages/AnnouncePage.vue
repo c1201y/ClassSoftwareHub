@@ -3,75 +3,12 @@
   <ToolShell
     :title="t('tool.announce.name')"
     :subtitle="t('tool.announce.desc')">
-    <div class="announce-root">
-      <section class="an-card">
-        <div class="an-fields">
-          <WinTextBox
-            class="an-code"
-            :MaxLength="6"
-            :PlaceholderText="t('announce.code-placeholder')"
-            :Text="pairCode"
-            @update:Text="onCodeInput">
-            <template #header>{{ t('announce.code-label') }}<span class="an-required-star" aria-hidden="true">*</span></template>
-          </WinTextBox>
-          <p class="an-hint">{{ t('announce.code-hint') }}</p>
-
-          <WinTextBox
-            :Header="t('announce.content-label')"
-            AcceptsReturn
-            MinHeight="96"
-            :MaxLength="100"
-            :PlaceholderText="t('announce.content-placeholder')"
-            v-model:Text="text">
-            <template #header>{{ t('announce.content-label') }}<span class="an-required-star" aria-hidden="true">*</span></template>
-          </WinTextBox>
-          <p class="an-char-count" :class="{ 'is-full': text.length >= 100 }">{{ text.length }} / 100</p>
-
-          <WinTextBox
-            :Header="t('announce.signer-label')"
-            :MaxLength="20"
-            :PlaceholderText="t('announce.signer-placeholder')"
-            v-model:Text="from" />
-
-          <div class="an-field">
-            <span class="an-label">{{ t('announce.duration-label') }}</span>
-            <div class="an-duration-row" role="group" :aria-label="t('announce.duration-label')">
-              <WinToggleButton
-                v-for="opt in DURATIONS"
-                :key="opt"
-                FontSize="13"
-                :Content="t('announce.seconds', { count: opt })"
-                :IsChecked="duration === opt"
-                @Click="duration = opt" />
-            </div>
-          </div>
-        </div>
-
-        <div class="an-section-divider" aria-hidden="true" />
-
-        <!-- 发送行：主按钮 + 忙碌态 + 结果 InfoBar -->
-        <div class="an-send-row">
-          <WinButton class="an-send" Style="AccentButtonStyle" :IsEnabled="!sending" @Click="send">
-            <WinProgressRing
-              v-if="sending"
-              class="an-send-ring"
-              :Width="16" :Height="16"
-              IsActive IsIndeterminate />
-            <span>{{ sending ? t('announce.sending') : t('announce.send') }}</span>
-            <span class="an-send-glyph" aria-hidden="true">&#xE724;</span>
-          </WinButton>
-        </div>
-        <WinInfoBar
-          v-if="result"
-          class="an-result-bar"
-          :IsOpen="true"
-          :IsClosable="false"
-          :Severity="resultKind === 'ok' ? 'Success' : 'Error'"
-          :Message="result" />
-      </section>
-
+    <!-- 桌面 AnnouncePage 是分页卡片列表；网页端仅发送页，按居中单列排布 -->
+    <div class="desk-single announce-root">
       <section class="an-howto">
-        <WinTextBlock class="an-howto-title" FontSize="15" FontWeight="600" :Text="t('announce.howto-title')" />
+        <div class="an-howto-title">
+          <WinTextBlock FontSize="15" FontWeight="600" :Text="t('announce.howto-title')" />
+        </div>
         <ol class="an-howto-list">
           <li>{{ t('announce.howto-1') }}</li>
           <li>{{ t('announce.howto-2') }}</li>
@@ -79,6 +16,63 @@
           <li>{{ t('announce.howto-4') }}</li>
         </ol>
       </section>
+
+        <WinSettingsCard :Header="t('announce.code-label')" :Description="t('announce.code-hint')">
+          <WinTextBox
+            class="an-code"
+            :MaxLength="6"
+            :PlaceholderText="t('announce.code-placeholder')"
+            :Text="pairCode"
+            @update:Text="onCodeInput" />
+        </WinSettingsCard>
+        <WinSettingsCard :Header="t('announce.content-label')" ContentAlignment="Vertical">
+          <div class="an-content-field">
+            <WinTextBox
+              AcceptsReturn
+              MinHeight="96"
+              :MaxLength="100"
+              :PlaceholderText="t('announce.content-placeholder')"
+              v-model:Text="text" />
+            <p class="an-char-count" :class="{ 'is-full': text.length >= 100 }">{{ text.length }} / 100</p>
+          </div>
+        </WinSettingsCard>
+        <WinSettingsCard :Header="t('announce.signer-label')">
+          <WinTextBox
+            class="an-inline-field"
+            :MaxLength="20"
+            :PlaceholderText="t('announce.signer-placeholder')"
+            v-model:Text="from" />
+        </WinSettingsCard>
+        <WinSettingsCard :Header="t('announce.duration-label')">
+          <div class="an-duration-row" role="group" :aria-label="t('announce.duration-label')">
+            <WinToggleButton
+              v-for="opt in DURATIONS"
+              :key="opt"
+              FontSize="13"
+              :Content="t('announce.seconds', { count: opt })"
+              :IsChecked="duration === opt"
+              @Click="duration = opt" />
+          </div>
+        </WinSettingsCard>
+
+      <div class="desk-main-action">
+        <WinButton Style="AccentButtonStyle" :IsEnabled="!sending" @Click="send">
+          <WinProgressRing
+            v-if="sending"
+            class="an-send-ring"
+            :Width="16" :Height="16"
+            IsActive IsIndeterminate />
+          <span>{{ sending ? t('announce.sending') : t('announce.send') }}</span>
+          <span class="an-send-glyph" aria-hidden="true">&#xE724;</span>
+        </WinButton>
+      </div>
+      <WinInfoBar
+        v-if="result"
+        class="an-result-bar"
+        :IsOpen="true"
+        :IsClosable="false"
+        :Severity="resultKind === 'ok' ? 'Success' : 'Error'"
+        :Message="result" />
     </div>
   </ToolShell>
 </template>
@@ -91,6 +85,7 @@ import WinInfoBar from '../../components/WinInfoBar.vue';
 import WinProgressRing from '../../components/WinProgressRing.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
 import WinTextBlock from '../../components/WinTextBlock.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import { useI18n } from '../../components/i18n/index';
 import ToolShell from '../tools/ToolShell.vue';
 import { SUBMIT_TIMEOUT_MS, orderedEndpoints, rememberEndpoint } from '../submitEndpoints';
@@ -230,9 +225,22 @@ function showResult(message: string, kind: 'ok' | 'error') {
 
 <style scoped>
 .announce-root {
-  max-width: 640px;
-  padding: 4px 0 48px;
-  box-sizing: border-box;
+  padding-bottom: 48px;
+}
+
+/* 设置卡右列内容：桌面端为右对齐定宽，避免输入框被拉伸到整行 */
+.an-code,
+.an-inline-field {
+  width: 220px;
+}
+
+/* 竖排内容卡：多行文本框铺满卡片宽度 */
+.an-content-field {
+  width: 100%;
+}
+
+.an-content-field :deep(.win-textbox) {
+  width: 100%;
 }
 
 /* ── 表单卡 ── */
@@ -335,7 +343,6 @@ function showResult(message: string, kind: 'ok' | 'error') {
 
 /* ── 开启说明 ── */
 .an-howto {
-  margin-top: 20px;
   border: 1px solid var(--card-stroke, var(--ctrl-border, rgba(0, 0, 0, 0.12)));
   border-radius: 8px;
   background: var(--card-bg, var(--ctrl-fill-default, rgba(255, 255, 255, 0.04)));

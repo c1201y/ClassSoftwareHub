@@ -8,15 +8,16 @@
      文案全在根目录 文字设置.ts 的 feedback.* 与 nav.feedback 键。 -->
 <template>
   <WinGrid class="feedback-page-root" RowDefinitions="Auto,*">
-    <WinTextBlock
-      class="feedback-page-header"
-      AutomationProperties.HeadingLevel="Level1"
-      FontSize="28"
-      FontWeight="600"
-      LineHeight="36"
-      Margin="36,24,36,12"
-      TextWrapping="NoWrap"
-      :Text="t('nav.feedback')" />
+    <!-- WinTextBlock 是多根组件，父级 scoped 样式够不到它的根节点，定位类必须包在 div 上 -->
+    <div class="feedback-page-header">
+      <WinTextBlock
+        AutomationProperties.HeadingLevel="Level1"
+        FontSize="28"
+        FontWeight="600"
+        LineHeight="36"
+        TextWrapping="NoWrap"
+        :Text="t('nav.feedback')" />
+    </div>
 
     <WinScrollViewer
       class="feedback-page-scroll"
@@ -563,7 +564,9 @@ onMounted(() => {
 }
 
 .feedback-page-header {
-  max-width: 1064px;
+  width: min(100%, 1064px);
+  margin: 24px auto 12px;
+  padding: 0 36px;
 }
 
 .feedback-page-scroll {

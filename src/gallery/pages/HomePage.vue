@@ -759,8 +759,8 @@ const openTools = () => {
   void router.push({ name: 'tools' });
 };
 
-/** 首页「AI 导航」入口卡片：文字来自根目录 AI导航文本.ts */
+/** 首页「AI 导航」入口卡片：文字来自根目录 AI导航文本.ts，现已并入内置工具 */
 const openAiNav = () => {
-  void router.push({ name: 'ai' });
+  void router.push({ name: 'tool-ai-nav' });
 };
 </script>

@@ -2,15 +2,16 @@
   <!-- 提交新软件页：版式与设置页保持一致（页头 WinTextBlock + 滚动区 + .gallery-item-page 容器），
        控件全部用 WinUIonWeb 组件，文案全部走 文字设置.ts 的 submit.* 键 -->
   <WinGrid class="submit-page-root" RowDefinitions="Auto,*">
-    <WinTextBlock
-      class="submit-page-header"
-      AutomationProperties.HeadingLevel="Level1"
-      FontSize="28"
-      FontWeight="600"
-      LineHeight="36"
-      Margin="36,24,36,12"
-      TextWrapping="NoWrap"
-      :Text="t('nav.submit')" />
+    <!-- WinTextBlock 是多根组件，父级 scoped 样式够不到它的根节点，定位类必须包在 div 上 -->
+    <div class="submit-page-header">
+      <WinTextBlock
+        AutomationProperties.HeadingLevel="Level1"
+        FontSize="28"
+        FontWeight="600"
+        LineHeight="36"
+        TextWrapping="NoWrap"
+        :Text="t('nav.submit')" />
+    </div>
     <WinScrollViewer
       class="submit-page-scroll"
       VerticalScrollBarVisibility="Auto"
@@ -1763,7 +1764,9 @@ async function submit() {
 }
 
 .submit-page-header {
-  max-width: 1064px;
+  width: min(100%, 1064px);
+  margin: 24px auto 12px;
+  padding: 0 36px;
 }
 
 .submit-page-scroll {

@@ -86,9 +86,9 @@ const routes: RouteRecordRaw[] = [
     component: lazyRoute(() => import('./pages/FeedbackPage.vue'))
   },
   {
+    // AI 导航已并入内置工具（/tools/ai-nav）；旧链接保留重定向，避免外部收藏失效
     path: '/ai',
-    name: 'ai',
-    component: lazyRoute(() => import('./pages/AiNavPage.vue'))
+    redirect: { name: 'tool-ai-nav' }
   },
   {
     path: '/desktop',

@@ -112,7 +112,7 @@ npm run type-check   # TypeScript 類型檢查
 授權資訊請參見倉庫根目錄的 LICENSE 檔案。
 <div align="center">
 
-Copyright © 2026 Tiny-Nick . All rights reserved.
+Copyright © 2027 Tiny-Nick . All rights reserved.
 
 <sub>This project is tested with BrowserStack</sub>
 

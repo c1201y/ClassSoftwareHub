@@ -2,41 +2,51 @@
   <ToolShell
     :title="t('tool.timer.name')"
     :subtitle="t('tool.timer.subtitle')">
-    <div class="tool-row timer-modes">
-      <WinButton :Style="mode === 'countdown' ? 'AccentButtonStyle' : ''" :Content="t('timer.countdown')" @Click="setMode('countdown')" />
-      <WinButton :Style="mode === 'stopwatch' ? 'AccentButtonStyle' : ''" :Content="t('timer.stopwatch')" @Click="setMode('stopwatch')" />
-    </div>
-
-    <div class="tool-panel timer-stage">
-      <div class="timer-display" :class="{ done: finished }">{{ display }}</div>
-      <div class="timer-bar"><span :style="{ width: progress + '%' }"></span></div>
-
-      <div class="timer-controls">
-        <WinButton
-          Style="AccentButtonStyle"
-          Height="40"
-          MinWidth="96"
-          FontSize="15"
-          :Content="running ? t('timer.pause') : (finished ? t('timer.restart') : t('timer.start'))"
-          @Click="toggle" />
-        <WinButton Height="40" MinWidth="96" FontSize="15" :Content="t('timer.reset')" @Click="reset" />
-      </div>
-    </div>
-
-    <template v-if="mode === 'countdown'">
-      <div class="tool-panel timer-set">
-        <span class="tool-section-title">{{ t('timer.set-duration') }}</span>
-        <div class="tool-row">
-          <WinNumberBox class="timer-num" :Minimum="0" :Maximum="999" :IsEnabled="!running" v-model:Value="min" />
-          <span class="tool-hint">{{ t('timer.minutes-unit') }}</span>
-          <WinNumberBox class="timer-num" :Minimum="0" :Maximum="59" :IsEnabled="!running" v-model:Value="sec" />
-          <span class="tool-hint">{{ t('timer.seconds-unit') }}</span>
+    <div class="desk-split">
+      <!-- 左：大字号计时（含毫秒）+ 底部居中主操作，对应 TimerToolPage.xaml DisplayHost -->
+      <div class="desk-stage timer-stage">
+        <div class="desk-stage-center">
+          <div class="timer-readout" :class="{ done: finished }">
+            <span class="timer-display">{{ display }}</span>
+            <span class="timer-ms">.{{ msText }}</span>
+          </div>
+          <div v-if="mode === 'countdown'" class="timer-bar"><span :style="{ width: progress + '%' }"></span></div>
         </div>
-        <div class="tool-row timer-presets">
-          <WinButton v-for="p in presets" :key="p" :Content="t('timer.minutes', { count: p })" :IsEnabled="!running" @Click="applyPreset(p)" />
+
+        <div class="desk-main-action timer-actions">
+          <WinButton
+            class="timer-start"
+            Style="AccentButtonStyle"
+            :Content="running ? t('timer.pause') : (finished ? t('timer.restart') : t('timer.start'))"
+            @Click="toggle" />
+          <WinButton class="timer-reset" :Content="t('timer.reset')" @Click="reset" />
         </div>
       </div>
-    </template>
+
+      <!-- 右：原生设置行，顺序 1:1 对应 TimerToolPage.xaml SettingsScroll -->
+      <div class="desk-settings">
+        <WinSelectorBar
+          class="timer-modes"
+          :Items="MODE_ITEMS"
+          :SelectedItem="MODE_ITEMS[mode === 'countdown' ? 0 : 1]"
+          @SelectionChanged="onModeChanged" />
+
+        <template v-if="mode === 'countdown'">
+          <div class="tool-hint timer-set-title">{{ t('timer.set-duration') }}</div>
+          <WinSettingsCard :Header="t('timer.minute-field')">
+            <WinNumberBox :Width="200" :Minimum="0" :Maximum="999" :SmallChange="1" :IsEnabled="!running" v-model:Value="min" />
+          </WinSettingsCard>
+          <WinSettingsCard :Header="t('timer.second-field')">
+            <WinNumberBox :Width="200" :Minimum="0" :Maximum="59" :SmallChange="1" :IsEnabled="!running" v-model:Value="sec" />
+          </WinSettingsCard>
+          <WinSettingsCard :Header="t('timer.quick-duration')">
+            <div class="timer-presets">
+              <WinButton v-for="p in presets" :key="p" :Content="t('timer.minutes', { count: p })" :IsEnabled="!running" @Click="applyPreset(p)" />
+            </div>
+          </WinSettingsCard>
+        </template>
+      </div>
+    </div>
 
     <div v-if="toast" class="tool-toast" role="status">{{ toast }}</div>
   </ToolShell>
@@ -48,9 +58,20 @@ import ToolShell from './ToolShell.vue';
 import { useCopy } from './useCopy';
 import WinButton from '../../components/WinButton.vue';
 import WinNumberBox from '../../components/WinNumberBox.vue';
+import WinSelectorBar from '../../components/WinSelectorBar.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import { useI18n } from '../../components/i18n/index';
 
 const { t } = useI18n();
+
+const MODE_ITEMS = computed(() => [
+  { Text: t('timer.countdown'), Tag: 'countdown' },
+  { Text: t('timer.stopwatch'), Tag: 'stopwatch' }
+]);
+const onModeChanged = (sender: { SelectedItem?: { Tag?: string } } | null) => {
+  const tag = sender?.SelectedItem?.Tag;
+  if (tag === 'countdown' || tag === 'stopwatch') setMode(tag);
+};
 const { toast } = useCopy();
 
 const mode = ref<'countdown' | 'stopwatch'>('countdown');
@@ -68,6 +89,11 @@ let raf = 0;
 let endAt = 0;
 let startAt = 0;
 let baseElapsed = 0;
+
+const msText = computed(() => {
+  const ms = mode.value === 'countdown' ? remainingMs.value : elapsedMs.value;
+  return String(Math.max(0, Math.floor(ms % 1000))).padStart(3, '0');
+});
 
 const display = computed(() => {
   const ms = mode.value === 'countdown' ? remainingMs.value : elapsedMs.value;
@@ -206,27 +232,40 @@ onBeforeUnmount(stopLoop);
 
 <style scoped>
 .timer-modes {
-  margin-bottom: 16px;
+  margin-bottom: 8px;
 }
 
 .timer-stage {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 18px;
   padding: 28px 16px;
+  min-height: 320px;
+}
+
+.timer-readout {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  color: var(--text-primary);
 }
 
 .timer-display {
-  font-size: 96px;
+  font-size: 104px;
   font-weight: 700;
   line-height: 1;
   font-variant-numeric: tabular-nums;
   font-family: Consolas, 'Courier New', monospace;
-  color: var(--text-primary);
 }
 
-.timer-display.done {
+.timer-ms {
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 10px;
+  font-variant-numeric: tabular-nums;
+  font-family: Consolas, 'Courier New', monospace;
+}
+
+.timer-readout.done {
   color: var(--accent-base, #0067C0);
   animation: timer-blink 0.9s steps(2, start) infinite;
 }
@@ -251,33 +290,31 @@ onBeforeUnmount(stopLoop);
   transition: width 0.12s linear;
 }
 
-.timer-controls {
-  display: flex;
-  gap: 10px;
+.timer-set-title {
+  margin: 4px 0 2px;
 }
 
-.timer-btn {
-  min-width: 96px;
-  height: 40px;
-  font-size: 15px;
+/* 桌面 TimerToolPage.xaml：开始 220/52/26，重置 92/52 */
+.timer-actions > .timer-start {
+  min-width: 220px;
+  height: 52px;
+  border-radius: 26px;
 }
 
-.timer-set {
-  margin-top: 16px;
-}
-
-.timer-num {
-  width: 92px !important;
-  flex: 0 0 auto;
+.timer-actions > .timer-reset {
+  min-width: 92px;
+  height: 52px;
 }
 
 .timer-presets {
-  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  min-width: 300px;
 }
 
 @media (max-width: 640px) {
-  .timer-display {
-    font-size: 64px;
-  }
+  .timer-display { font-size: 64px; }
+  .timer-ms { font-size: 28px; }
 }
 </style>

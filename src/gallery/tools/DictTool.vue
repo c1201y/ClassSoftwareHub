@@ -2,74 +2,71 @@
   <ToolShell
     :title="t('tool.dict.name')"
     :subtitle="t('tool.dict.subtitle')">
-    <!-- 查询栏 -->
-    <div class="tool-row dt-search-row">
-      <WinTextBox
-        class="dt-input"
-        v-model:Text="query"
-        :PlaceholderText="t('dict.placeholder')"
-        :IsSpellCheckEnabled="false"
-        :FontSize="16" />
-      <WinButton
-        Style="AccentButtonStyle"
-        FontSize="14"
-        Padding="14,0,14,0"
-        :Content="t('dict.search')"
-        @Click="runSearch" />
-      <WinButton
-        FontSize="13"
-        Padding="10,0,10,0"
-        :Content="t('dict.clear')"
-        :IsEnabled="!!query"
-        @Click="clearAll" />
-    </div>
+    <div class="desk-split">
+      <!-- 左：查询结果展示 -->
+      <div class="desk-stage">
+        <div class="desk-stage-center">
+          <div v-if="exact" class="dt-card">
+            <div class="dt-head">
+              <span class="dt-word">{{ exact.word }}</span>
+              <span v-if="exact.phonetic" class="dt-phonetic">{{ exact.phonetic }}</span>
+              <WinButton class="dt-speak" :title="t('dict.speak')" :aria-label="t('dict.speak')" @Click="speak(exact.word)">
+                <span class="dt-speak-icon" aria-hidden="true">&#xE995;</span>
+              </WinButton>
+            </div>
+            <p class="dt-sense">{{ exact.sense }}</p>
+          </div>
 
-    <!-- 状态行：加载中 / 未找到 / 已加载块数 -->
-    <p class="dt-status tool-hint">{{ statusText }}</p>
+          <div v-else-if="prefix.length" class="dt-card">
+            <span class="tool-section-title">{{ t('dict.prefix-title', { query: query.trim() }) }}</span>
+            <div class="dt-prefix-list">
+              <button
+                v-for="item in prefix"
+                :key="item.word"
+                type="button"
+                class="dt-prefix-item"
+                @click="pick(item)">
+                <span class="dt-prefix-word">{{ item.word }}</span>
+                <span class="dt-prefix-sense">{{ item.sense }}</span>
+              </button>
+            </div>
+          </div>
 
-    <!-- 结果 -->
-    <div v-if="exact" class="tool-panel dt-card">
-      <div class="dt-head">
-        <span class="dt-word">{{ exact.word }}</span>
-        <span v-if="exact.phonetic" class="dt-phonetic">{{ exact.phonetic }}</span>
-        <WinButton class="dt-speak" :title="t('dict.speak')" :aria-label="t('dict.speak')" @Click="speak(exact.word)">
-          <span class="dt-speak-icon" aria-hidden="true">&#xE995;</span>
-        </WinButton>
+          <div v-else-if="searched && !loading" class="dt-card dt-empty">
+            <p class="dt-empty-title">{{ t('dict.not-found', { query: query.trim() }) }}</p>
+            <p class="dt-empty-desc">{{ t('dict.not-found-desc') }}</p>
+          </div>
+
+          <div v-else class="dt-tips">
+            <span class="tool-section-title">{{ t('dict.tips-title') }}</span>
+            <ul class="dt-tip-list">
+              <li>{{ t('dict.tip-1') }}</li>
+              <li>{{ t('dict.tip-2') }}</li>
+              <li>{{ t('dict.tip-3') }}</li>
+            </ul>
+            <p class="tool-hint dt-total">{{ t('dict.total', { count: TOTAL_WORDS }) }}</p>
+          </div>
+        </div>
       </div>
-      <p class="dt-sense">{{ exact.sense }}</p>
-    </div>
 
-    <!-- 前缀匹配 -->
-    <div v-else-if="prefix.length" class="tool-panel dt-card">
-      <span class="tool-section-title">{{ t('dict.prefix-title', { query: query.trim() }) }}</span>
-      <div class="dt-prefix-list">
-        <button
-          v-for="item in prefix"
-          :key="item.word"
-          type="button"
-          class="dt-prefix-item"
-          @click="pick(item)">
-          <span class="dt-prefix-word">{{ item.word }}</span>
-          <span class="dt-prefix-sense">{{ item.sense }}</span>
-        </button>
+      <!-- 右：查询设置行 -->
+      <div class="desk-settings">
+        <WinSettingsCard :Header="t('dict.search')">
+          <WinTextBox
+            class="dt-input"
+            v-model:Text="query"
+            :PlaceholderText="t('dict.placeholder')"
+            :IsSpellCheckEnabled="false" />
+        </WinSettingsCard>
+        <div class="desk-main-action">
+          <WinButton
+            Style="AccentButtonStyle"
+            :Content="t('dict.search')"
+            @Click="runSearch" />
+          <WinButton :Content="t('dict.clear')" :IsEnabled="!!query" @Click="clearAll" />
+        </div>
+        <p class="dt-status tool-hint">{{ statusText }}</p>
       </div>
-    </div>
-
-    <!-- 没找到 -->
-    <div v-else-if="searched && !loading" class="tool-panel dt-card dt-empty">
-      <p class="dt-empty-title">{{ t('dict.not-found', { query: query.trim() }) }}</p>
-      <p class="dt-empty-desc">{{ t('dict.not-found-desc') }}</p>
-    </div>
-
-    <!-- 初始态：使用说明 -->
-    <div v-if="!searched" class="tool-panel dt-tips">
-      <span class="tool-section-title">{{ t('dict.tips-title') }}</span>
-      <ul class="dt-tip-list">
-        <li>{{ t('dict.tip-1') }}</li>
-        <li>{{ t('dict.tip-2') }}</li>
-        <li>{{ t('dict.tip-3') }}</li>
-      </ul>
-      <p class="tool-hint dt-total">{{ t('dict.total', { count: TOTAL_WORDS }) }}</p>
     </div>
   </ToolShell>
 </template>
@@ -79,6 +76,7 @@ import { ref, watch } from 'vue';
 import ToolShell from './ToolShell.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
 import WinButton from '../../components/WinButton.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import { useI18n } from '../../components/i18n/index';
 import { lookup, type DictEntry } from '../dict';
 

@@ -2,96 +2,109 @@
   <ToolShell
     :title="t('tool.pick-number.name')"
     :subtitle="t('tool.pick-number.subtitle')">
-    <div class="tool-grid-2">
-      <div class="tool-panel">
-        <span class="tool-section-title">{{ t('pick.section') }}</span>
-        <div class="pick-range">
-          <WinNumberBox class="pick-numbox" :Minimum="0" :SmallChange="1" v-model:Value="from" />
-          <span class="pick-tilde">~</span>
-          <WinNumberBox class="pick-numbox" :Minimum="0" :SmallChange="1" v-model:Value="to" />
-        </div>
-        <div class="tool-row pick-opt">
-          <WinNumberBox class="pick-count" :Header="t('pick.count')" :Minimum="1" :SmallChange="1" v-model:Value="count" />
-          <WinCheckBox :Content="t('pick.no-repeat')" v-model:IsChecked="noRepeat" />
+    <div class="desk-split">
+      <!-- 左：展示区 + 底部居中主操作 -->
+      <div class="desk-stage">
+        <div class="desk-stage-center">
+          <template v-if="activeTask === 0">
+            <div v-if="result.length" class="pick-result" :class="{ rolling }">
+              <span v-for="(n, i) in result" :key="i" class="pick-num">{{ n }}</span>
+            </div>
+            <span v-else class="tool-hint">{{ t('pick.result-empty') }}</span>
+          </template>
+          <template v-else>
+            <div v-if="groups.length" class="pick-groups">
+              <div v-for="(g, i) in groups" :key="i" class="pick-group">
+                <span class="pick-group-title">{{ t('pick.group-title', { index: i + 1, count: g.length }) }}</span>
+                <span class="pick-group-nums">
+                  <span v-for="n in g" :key="n" class="pick-chip">{{ n }}</span>
+                </span>
+              </div>
+            </div>
+            <span v-else class="tool-hint">{{ t('pick.group-empty') }}</span>
+          </template>
         </div>
 
-        <div class="pick-start">
+        <div class="desk-main-action">
           <WinButton
+            v-if="activeTask === 0"
             Style="AccentButtonStyle"
-            Width="100%"
             :Content="rolling ? t('pick.rolling') : t('pick.start')"
             :IsEnabled="!rolling"
             @Click="start" />
-        </div>
-
-        <!-- 参数摘要：便于发现范围错误 -->
-        <div class="tool-hint pick-summary">
-          {{ t('pick.summary', { lo, hi, count: pickCount }) }}<span v-if="noRepeat">{{ t('pick.summary-repeat') }}</span>
-        </div>
-
-        <!-- 不重复模式显示剩余可抽数 -->
-        <div v-if="noRepeat" class="tool-hint pick-remain">
-          {{ t('pick.remain', { remain }) }}<template v-if="usedInRange">{{ t('pick.remain-used', { used: usedInRange }) }}</template>
-          <template v-if="remain === 0">{{ t('pick.remain-empty') }}</template>
-        </div>
-
-        <div class="pick-result-box">
-          <div v-if="result.length" class="pick-result" :class="{ rolling }">
-            <span v-for="(n, i) in result" :key="i" class="pick-num">{{ n }}</span>
-          </div>
-          <div v-else class="tool-hint">{{ t('pick.result-empty') }}</div>
-        </div>
-
-        <div v-if="error" class="pick-error">{{ error }}</div>
-
-        <div v-if="used.length" class="pick-used">
-          <div class="pick-used-head">
-            <span class="tool-hint">{{ t('pick.used', { count: used.length, list: used.join(listSep) }) }}</span>
-            <WinButton :Content="t('pick.reset-used')" @Click="resetUsed" />
-          </div>
-        </div>
-
-        <!-- 公平性自检：本地抽样 2 万次统计分布 -->
-        <div class="pick-checkbar">
-          <WinButton :Content="t('pick.fair-check')" @Click="runFairCheck" />
-          <span class="tool-hint">{{ t('pick.fair-check-hint') }}</span>
-        </div>
-        <div v-if="fairCheck" class="pick-hist">
-          <div class="pick-hist-chart">
-            <div v-for="b in fairCheck.bars" :key="b.label" class="pick-hist-col" :title="t('pick.fair-title', { label: b.label, count: b.count })">
-              <div class="pick-hist-bar" :style="{ height: b.pct + '%' }" />
-              <span class="pick-hist-label">{{ b.label }}</span>
-            </div>
-          </div>
-          <div class="tool-hint pick-hist-note">{{ fairCheck.note }}</div>
+          <WinButton
+            v-else
+            Style="AccentButtonStyle"
+            :Content="t('pick.group-start')"
+            @Click="doGroup" />
         </div>
       </div>
 
-      <div class="tool-panel">
-        <span class="tool-section-title">{{ t('pick.group-section') }}</span>
-        <div class="tool-row">
-          <WinComboBox
-            class="pick-gmode"
-            Width="100%"
-            :ItemsSource="GROUP_ITEMS"
-            DisplayMemberPath="label"
-            v-model:SelectedIndex="groupModeIndex" />
-          <WinNumberBox class="pick-count" :Minimum="1" :SmallChange="1" v-model:Value="groupValue" />
-        </div>
-        <div class="tool-hint pick-ghint">{{ t('pick.group-hint', { from, to }) }}</div>
-        <div class="pick-start">
-          <WinButton Width="100%" :Content="t('pick.group-start')" @Click="doGroup" />
-        </div>
+      <!-- 右：原生设置行（顺序 1:1 对应 PickNumberToolPage.xaml 的 SettingsScroll） -->
+      <div class="desk-settings">
+        <WinSelectorBar
+          class="pick-taskbar"
+          :Items="TASK_ITEMS"
+          :SelectedItem="TASK_ITEMS[activeTask]"
+          @SelectionChanged="onTaskChanged" />
 
-        <div v-if="groups.length" class="pick-groups">
-          <div v-for="(g, i) in groups" :key="i" class="pick-group">
-            <span class="pick-group-title">{{ t('pick.group-title', { index: i + 1, count: g.length }) }}</span>
-            <span class="pick-group-nums">
-              <span v-for="n in g" :key="n" class="pick-chip">{{ n }}</span>
-            </span>
+        <template v-if="activeTask === 0">
+          <WinSettingsCard :Header="t('pick.from')">
+            <WinNumberBox :Width="200" :Minimum="0" :Maximum="9999" :SmallChange="1" v-model:Value="from" />
+          </WinSettingsCard>
+          <WinSettingsCard :Header="t('pick.to')">
+            <WinNumberBox :Width="200" :Minimum="0" :Maximum="9999" :SmallChange="1" v-model:Value="to" />
+          </WinSettingsCard>
+          <WinSettingsCard :Header="t('pick.count')">
+            <div class="pick-count-row">
+              <WinNumberBox :Width="200" :Minimum="1" :Maximum="9999" :SmallChange="1" v-model:Value="count" />
+              <WinCheckBox v-model:IsChecked="noRepeat" :Content="t('pick.no-repeat-inline')" />
+            </div>
+          </WinSettingsCard>
+
+          <div class="tool-hint pick-summary">
+            {{ t('pick.summary', { lo, hi, count: pickCount }) }}<span v-if="noRepeat">{{ t('pick.summary-repeat') }}</span>
           </div>
-        </div>
-        <div v-else class="tool-hint">{{ t('pick.group-empty') }}</div>
+          <div v-if="noRepeat" class="tool-hint pick-remain">
+            {{ t('pick.remain', { remain }) }}<template v-if="usedInRange">{{ t('pick.remain-used', { used: usedInRange }) }}</template>
+            <template v-if="remain === 0">{{ t('pick.remain-empty') }}</template>
+          </div>
+          <div v-if="error" class="pick-error">{{ error }}</div>
+
+          <div v-if="used.length" class="pick-used">
+            <div class="pick-used-head">
+              <span class="tool-hint">{{ t('pick.used', { count: used.length, list: used.join(listSep) }) }}</span>
+              <WinButton :Content="t('pick.reset-used')" @Click="resetUsed" />
+            </div>
+          </div>
+
+          <WinSettingsCard :Header="t('pick.fair-check')" :Description="t('pick.fair-check-hint')">
+            <WinButton :Content="t('pick.fair-check')" @Click="runFairCheck" />
+          </WinSettingsCard>
+          <div v-if="fairCheck" class="pick-hist">
+            <div class="pick-hist-chart">
+              <div v-for="b in fairCheck.bars" :key="b.label" class="pick-hist-col" :title="t('pick.fair-title', { label: b.label, count: b.count })">
+                <div class="pick-hist-bar" :style="{ height: b.pct + '%' }" />
+                <span class="pick-hist-label">{{ b.label }}</span>
+              </div>
+            </div>
+            <div class="tool-hint pick-hist-note">{{ fairCheck.note }}</div>
+          </div>
+        </template>
+
+        <template v-else>
+          <WinSettingsCard :Header="t('random-group.mode')">
+            <WinComboBox
+              class="pick-gmode"
+              :ItemsSource="GROUP_ITEMS"
+              DisplayMemberPath="label"
+              v-model:SelectedIndex="groupModeIndex" />
+          </WinSettingsCard>
+          <WinSettingsCard :Header="t('random-group.groups')">
+            <WinNumberBox class="pick-count" :Minimum="1" :SmallChange="1" v-model:Value="groupValue" />
+          </WinSettingsCard>
+          <div class="tool-hint pick-ghint">{{ t('pick.group-hint', { from, to }) }}</div>
+        </template>
       </div>
     </div>
 
@@ -107,11 +120,23 @@ import WinButton from '../../components/WinButton.vue';
 import WinCheckBox from '../../components/WinCheckBox.vue';
 import WinComboBox from '../../components/WinComboBox.vue';
 import WinNumberBox from '../../components/WinNumberBox.vue';
+import WinSelectorBar from '../../components/WinSelectorBar.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import { useI18n } from '../../components/i18n/index';
 
 const { t, locale } = useI18n();
 const listSep = locale === 'en-US' ? ', ' : '、';
 const { toast, flash } = useCopy();
+
+/** 任务切换：桌面端 SelectorBar（抽号 / 随机分组） */
+const TASK_ITEMS = computed(() => [
+  { Text: t('pick.task-draw'), Tag: 'draw' },
+  { Text: t('pick.task-group'), Tag: 'group' }
+]);
+const activeTask = ref(0);
+const onTaskChanged = (sender: { SelectedItem?: { Tag?: string } } | null) => {
+  activeTask.value = sender?.SelectedItem?.Tag === 'group' ? 1 : 0;
+};
 
 const CFG_KEY = 'tool.pick.cfg';
 const USED_KEY = 'tool.pick.used';
@@ -373,33 +398,18 @@ onBeforeUnmount(() => {
 </script>
 
 <style scoped>
-.pick-range {
+.pick-taskbar {
+  margin-bottom: 8px;
+}
+
+.pick-count-row {
   display: flex;
   align-items: center;
-  gap: 10px;
-}
-
-.pick-numbox {
-  flex: 1 1 0;
-  min-width: 0;
-}
-
-.pick-tilde {
-  color: var(--text-secondary);
-}
-
-.pick-opt {
-  margin-top: 14px;
-  align-items: flex-end;
-}
-
-.pick-field {
-  flex: 0 0 96px;
+  gap: 12px;
 }
 
 .pick-count {
-  width: 96px !important;
-  flex: 0 0 96px;
+  width: 200px !important;
 }
 
 .pick-check {
@@ -411,22 +421,6 @@ onBeforeUnmount(() => {
   color: var(--text-primary);
   cursor: pointer;
   user-select: none;
-}
-
-.pick-start {
-  margin-top: 16px;
-  width: 100%;
-}
-
-.pick-result-box {
-  margin-top: 14px;
-  min-height: 104px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 8px;
-  background: var(--ctrl-fill-secondary, rgba(0, 0, 0, 0.04));
-  padding: 14px;
 }
 
 .pick-result {

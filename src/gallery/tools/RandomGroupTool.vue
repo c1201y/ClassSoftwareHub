@@ -2,15 +2,63 @@
   <ToolShell
     :title="t('tool.random-group.name')"
     :subtitle="t('tool.random-group.subtitle')">
-    <div class="tool-grid-2">
-      <div class="tool-panel">
-        <span class="tool-section-title">{{ t('random-group.names') }}</span>
-        <WinTextBox
-          AcceptsReturn
-          MinHeight="180"
-          :IsSpellCheckEnabled="false"
-          :PlaceholderText="t('random-group.names-placeholder')"
-          v-model:Text="namesText" />
+    <div class="desk-split">
+      <!-- 左：展示区 + 底部居中主操作 -->
+      <div class="desk-stage">
+        <div class="desk-stage-center">
+          <template v-if="activeTask === 0">
+            <div v-if="groups.length" class="rg-groups">
+              <div v-for="(group, index) in groups" :key="index" class="rg-group">
+                <div class="rg-group-head">
+                  <span class="rg-group-title">{{ t('random-group.group-title', { index: index + 1, count: group.length }) }}</span>
+                </div>
+                <div class="rg-chips">
+                  <span v-for="name in group" :key="name" class="rg-chip">{{ name }}</span>
+                </div>
+              </div>
+            </div>
+            <span v-else class="tool-hint">{{ t('random-group.empty') }}</span>
+          </template>
+          <template v-else>
+            <div v-if="seats.length" class="rg-seat-grid" :style="{ gridTemplateColumns: `repeat(${seatCols}, minmax(64px, 1fr))` }">
+              <div v-for="(name, index) in seats" :key="index" class="rg-seat-cell" :class="{ 'is-empty': !name }">
+                {{ name }}
+              </div>
+            </div>
+            <span v-else class="tool-hint">{{ t('random-group.seat-hint') }}</span>
+          </template>
+        </div>
+
+        <div class="desk-main-action">
+          <WinButton
+            v-if="activeTask === 0"
+            Style="AccentButtonStyle"
+            :Content="t('random-group.group')"
+            @Click="makeGroups" />
+          <WinButton
+            v-else
+            Style="AccentButtonStyle"
+            :Content="t('random-group.seat')"
+            @Click="makeSeats" />
+        </div>
+      </div>
+
+      <!-- 右：原生设置行（SelectorBar 在顶部，与抽号页一致） -->
+      <div class="desk-settings">
+        <WinSelectorBar
+          class="rg-taskbar"
+          :Items="TASK_ITEMS"
+          :SelectedItem="TASK_ITEMS[activeTask]"
+          @SelectionChanged="onTaskChanged" />
+
+        <WinSettingsCard :Header="t('random-group.names')">
+          <WinTextBox
+            AcceptsReturn
+            MinHeight="140"
+            :IsSpellCheckEnabled="false"
+            :PlaceholderText="t('random-group.names-placeholder')"
+            v-model:Text="namesText" />
+        </WinSettingsCard>
         <div class="tool-row rg-meta">
           <span class="tool-hint">{{ t('random-group.count', { n: names.length }) }}</span>
           <div class="tool-row">
@@ -19,74 +67,39 @@
           </div>
         </div>
 
-        <div class="rg-options">
-          <WinComboBox
-            :Header="t('random-group.mode')"
-            Width="100%"
-            :ItemsSource="modeItems"
-            DisplayMemberPath="label"
-            SelectedValuePath="value"
-            v-model:SelectedValue="mode" />
-          <div class="tool-row rg-countrow">
-            <template v-if="mode === 'groups'">
-              <span class="tool-hint">{{ t('random-group.groups') }}</span>
-              <WinNumberBox class="rg-num" :Width="88" :Minimum="1" :Maximum="99" :SmallChange="1" v-model:Value="groupCount" />
-            </template>
-            <template v-else>
-              <span class="tool-hint">{{ t('random-group.per-group') }}</span>
-              <WinNumberBox class="rg-num" :Width="88" :Minimum="1" :Maximum="99" :SmallChange="1" v-model:Value="perGroup" />
-            </template>
-          </div>
-        </div>
-
-        <div class="rg-actions">
-          <WinButton class="rg-main" Style="AccentButtonStyle" :Content="t('random-group.group')" @Click="makeGroups" />
-        </div>
-        <div v-if="error" class="rg-error">{{ error }}</div>
-      </div>
-
-      <div class="tool-panel">
-        <div class="rg-result-head">
-          <span class="tool-section-title">{{ t('random-group.result') }}</span>
+        <template v-if="activeTask === 0">
+          <WinSettingsCard :Header="t('random-group.mode')">
+            <WinComboBox
+              :ItemsSource="modeItems"
+              DisplayMemberPath="label"
+              SelectedValuePath="value"
+              v-model:SelectedValue="mode" />
+          </WinSettingsCard>
+          <WinSettingsCard v-if="mode === 'groups'" :Header="t('random-group.groups')">
+            <WinNumberBox class="rg-num" :Width="88" :Minimum="1" :Maximum="99" :SmallChange="1" v-model:Value="groupCount" />
+          </WinSettingsCard>
+          <WinSettingsCard v-else :Header="t('random-group.per-group')">
+            <WinNumberBox class="rg-num" :Width="88" :Minimum="1" :Maximum="99" :SmallChange="1" v-model:Value="perGroup" />
+          </WinSettingsCard>
+          <div v-if="error" class="rg-error">{{ error }}</div>
           <div class="tool-row">
             <WinButton :Content="t('random-group.copy-groups')" :IsEnabled="groups.length > 0" @Click="copyGroups" />
             <WinButton :Content="t('random-group.csv')" :IsEnabled="groups.length > 0" @Click="exportGroupsCsv" />
           </div>
-        </div>
-        <div v-if="groups.length" class="rg-groups">
-          <div v-for="(group, index) in groups" :key="index" class="rg-group">
-            <div class="rg-group-head">
-              <span class="rg-group-title">{{ t('random-group.group-title', { index: index + 1, count: group.length }) }}</span>
-            </div>
-            <div class="rg-chips">
-              <span v-for="name in group" :key="name" class="rg-chip">{{ name }}</span>
-            </div>
-          </div>
-        </div>
-        <div v-else class="tool-hint">{{ t('random-group.empty') }}</div>
-      </div>
-    </div>
+        </template>
 
-    <div class="tool-panel rg-seat-panel">
-      <div class="rg-result-head">
-        <span class="tool-section-title">{{ t('random-group.seat-title') }}</span>
-        <div class="tool-row">
-          <WinButton :Content="t('random-group.seat-copy')" :IsEnabled="seats.length > 0" @Click="copySeats" />
-        </div>
-      </div>
-      <div class="tool-row rg-seatopts">
-        <span class="tool-hint">{{ t('random-group.rows') }}</span>
-        <WinNumberBox class="rg-num" :Width="88" :Minimum="1" :Maximum="30" :SmallChange="1" v-model:Value="rows" />
-        <span class="tool-hint">{{ t('random-group.cols') }}</span>
-        <WinNumberBox class="rg-num" :Width="88" :Minimum="1" :Maximum="30" :SmallChange="1" v-model:Value="cols" />
-        <WinButton :Content="t('random-group.seat')" @Click="makeSeats" />
-      </div>
-      <div class="tool-hint rg-seat-hint">{{ t('random-group.seat-hint') }}</div>
-      <div v-if="seatError" class="rg-error">{{ seatError }}</div>
-      <div v-if="seats.length" class="rg-seat-grid" :style="{ gridTemplateColumns: `repeat(${seatCols}, minmax(64px, 1fr))` }">
-        <div v-for="(name, index) in seats" :key="index" class="rg-seat-cell" :class="{ 'is-empty': !name }">
-          {{ name }}
-        </div>
+        <template v-else>
+          <WinSettingsCard :Header="t('random-group.rows')">
+            <WinNumberBox class="rg-num" :Width="88" :Minimum="1" :Maximum="30" :SmallChange="1" v-model:Value="rows" />
+          </WinSettingsCard>
+          <WinSettingsCard :Header="t('random-group.cols')">
+            <WinNumberBox class="rg-num" :Width="88" :Minimum="1" :Maximum="30" :SmallChange="1" v-model:Value="cols" />
+          </WinSettingsCard>
+          <div v-if="seatError" class="rg-error">{{ seatError }}</div>
+          <div class="tool-row">
+            <WinButton :Content="t('random-group.seat-copy')" :IsEnabled="seats.length > 0" @Click="copySeats" />
+          </div>
+        </template>
       </div>
     </div>
 
@@ -102,6 +115,8 @@ import { useI18n } from '../../components/i18n/index';
 import WinButton from '../../components/WinButton.vue';
 import WinComboBox from '../../components/WinComboBox.vue';
 import WinNumberBox from '../../components/WinNumberBox.vue';
+import WinSelectorBar from '../../components/WinSelectorBar.vue';
+import WinSettingsCard from '../../components/WinSettingsCard.vue';
 import WinTextBox from '../../components/WinTextBox.vue';
 
 const NAMES_KEY = 'tool.random-group.names';
@@ -134,6 +149,16 @@ const names = computed(() => {
   }
   return out;
 });
+
+/** 任务切换：桌面端把座位表并入抽号工具，网页端保留独立入口 */
+const TASK_ITEMS = computed(() => [
+  { Text: t('random-group.task-group'), Tag: 'group' },
+  { Text: t('random-group.task-seat'), Tag: 'seat' }
+]);
+const activeTask = ref(0);
+const onTaskChanged = (sender: { SelectedItem?: { Tag?: string } } | null) => {
+  activeTask.value = sender?.SelectedItem?.Tag === 'seat' ? 1 : 0;
+};
 
 const mode = ref<'groups' | 'per'>('groups');
 const groupCount = ref(4);
@@ -270,6 +295,10 @@ const fillSample = () => {
 </script>
 
 <style scoped>
+.rg-taskbar {
+  margin-bottom: 8px;
+}
+
 .rg-meta {
   margin-top: 8px;
   justify-content: space-between;

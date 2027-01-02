@@ -176,18 +176,30 @@
                   <div class="credits-group-title">{{ pick(group.title, group.titleEn) }}</div>
                   <ul class="credits-people">
                     <li v-for="person in group.people" :key="person.name" class="credits-person">
-                      <!-- 填写 url 时名字渲染为链接（新标签页打开），未填写则为普通文字；
-                           链接地址在根目录「鸣谢文本.ts」中维护 -->
-                      <WinHyperlinkButton
-                        v-if="person.url"
-                        class="credits-person-link"
-                        :NavigateUri="person.url"
-                        TargetName="_blank"
-                        Padding="0"
-                        Margin="0"
-                        :Content="pick(person.name, person.nameEn)" />
-                      <span v-else class="credits-person-name">{{ pick(person.name, person.nameEn) }}</span>
-                      <span v-if="person.note" class="credits-person-note">{{ pick(person.note, person.noteEn) }}</span>
+                      <!-- 有 GitHub 账号的显示官方头像，没有则只保留占位宽度对齐文字；
+                           链接地址与 GitHub 账号在根目录「鸣谢文本.ts」中维护 -->
+                      <img
+                        v-if="person.github"
+                        class="credits-person-avatar"
+                        :src="`https://github.com/${person.github}.png?size=64`"
+                        :alt="person.github || pick(person.name, person.nameEn)"
+                        loading="lazy"
+                        @error="onAvatarError" />
+                      <span v-else class="credits-person-avatar credits-person-avatar-empty" aria-hidden="true"></span>
+                      <span class="credits-person-body">
+                        <span class="credits-person-name-row">
+                          <WinHyperlinkButton
+                            v-if="person.url"
+                            class="credits-person-link"
+                            :NavigateUri="person.url"
+                            TargetName="_blank"
+                            Padding="0"
+                            Margin="0"
+                            :Content="person.github || pick(person.name, person.nameEn)" />
+                          <span v-else class="credits-person-name">{{ person.github || pick(person.name, person.nameEn) }}</span>
+                        </span>
+                        <span v-if="person.note" class="credits-person-note">{{ pick(person.note, person.noteEn) }}</span>
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -272,6 +284,11 @@ const creditGroups = computed(() =>
     }))
     .filter((group) => group.people.length > 0),
 );
+
+// GitHub 头像加载失败（账号不存在或网络受限）时隐藏图片，保留占位框维持行对齐
+const onAvatarError = (e: Event) => {
+  (e.target as HTMLImageElement).style.visibility = 'hidden';
+};
 
 // App.vue 始终 provide 以下设置项（ref），这里按约定直接注入
 const themeSetting = inject('themeSetting') as Ref<string>;
@@ -442,6 +459,8 @@ onBeforeUnmount(() => {
   align-items: flex-end;
   justify-content: space-between;
   gap: 16px;
+  width: min(100%, 1064px);
+  margin-inline: auto;
   padding: 24px 36px 30px;
 }
 
@@ -482,6 +501,8 @@ onBeforeUnmount(() => {
 
 .settings-page-body {
   padding-top: 0;
+  /* 与页头同列（1064 含左右 36 内边距），卡片左边缘对齐页头文字 */
+  max-width: 1064px;
 }
 
 .settings-section-title {
@@ -649,41 +670,68 @@ onBeforeUnmount(() => {
 
 .credits-people {
   list-style: none;
-  margin: 10px 0 0;
+  margin: 12px 0 0;
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 
 .credits-person {
   display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 0;
+}
+
+/* GitHub 头像 36px 圆形；无账号的人只留同宽占位，让文字列对齐 */
+.credits-person-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.credits-person-avatar-empty {
+  background: transparent;
+}
+
+.credits-person-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.credits-person-name-row {
+  display: flex;
   align-items: baseline;
-  gap: 10px;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .credits-person-name {
   color: var(--TextFillColorPrimaryBrush, var(--text-primary));
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
-  line-height: 18px;
+  line-height: 20px;
   white-space: nowrap;
 }
 
 .credits-person .credits-person-link {
   padding: 0;
   min-height: 0;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
-  line-height: 18px;
+  line-height: 20px;
   white-space: nowrap;
   justify-content: flex-start;
 }
 
 .credits-person-note {
   color: var(--TextFillColorSecondaryBrush, var(--text-secondary));
-  font-size: 12px;
-  line-height: 18px;
+  font-size: 13px;
+  line-height: 20px;
 }
 
 .credits-empty {
