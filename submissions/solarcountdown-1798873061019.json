@@ -1,0 +1,37 @@
+{
+  "_提交时间": "2027-01-02T06:57:41.019Z",
+  "_原始ID冲突": false,
+  "id": "solarcountdown",
+  "name": "SolarCountdown",
+  "icon": "https://avatars.githubusercontent.com/u/210302071?v=4",
+  "category": "classroom",
+  "tagline": "流浪地球风格桌面倒计时挂件",
+  "description": "流浪地球风格桌面倒计时挂件 | 纯 C + Win32 API，单文件 exe，透明背景，桌面最底层",
+  "version": "v1.0",
+  "size": "4MB",
+  "system": "Windows",
+  "website": "",
+  "github": "https://github.com/Loecmd/SolarCountdown",
+  "downloads": [
+    {
+      "platform": "x64 单文件版",
+      "note": "Github",
+      "size": "4.0 MB",
+      "hash": "37f554c5e99ff576c1cd3169963ea46a69e720749a6be86aa97d5f20cb26a4fb",
+      "url": "https://github.com/Loecmd/SolarCountdown/releases/download/v1.0/SolarCountdown.exe"
+    },
+    {
+      "platform": "x64 单文件版",
+      "note": "自建下载网站",
+      "size": "4.0MB",
+      "hash": "37f554c5e99ff576c1cd3169963ea46a69e720749a6be86aa97d5f20cb26a4fb",
+      "url": "https://neoflux.lol/download/solarcountdown"
+    }
+  ],
+  "sort": 99,
+  "platforms": [
+    "windows"
+  ],
+  "_提交指纹": "6a96a4e0353811ec",
+  "_联系方式": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBSakJhcSthTm9sT0djcjFO\nZHZaZ2ZucDJJeHpDZTdrOHd2M0hwalZ0VlQwCmlvTHNUdlNYMzFURGxML2FpREly\ncSsyVVlvUjE0R1lBUXExeXYxcm9aeVkKLS0tIFF3Z0NEcHh5VXBFMHd1eFg2ejhr\nRDdTTWMyZExFWnBpbEFuU2JKQ3pmVUkK6Db4XCXG/7FCxTFwXHJnSJcrARTV50qf\n63Qe6peZCn/jIFOyGlmy1OH5Wvq5ZKtJ7w==\n-----END AGE ENCRYPTED FILE-----"
+}
