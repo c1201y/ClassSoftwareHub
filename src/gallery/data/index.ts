@@ -1,9 +1,8 @@
-import categoriesRaw from '../../../软件数据/categories.json?raw';
-import platformsRaw from '../../../软件数据/platforms.json?raw';
 import type { Locale } from '../../components/i18n/index';
 import { gt } from '../localize';
 import { toTraditional } from '../zhTw';
 import { DOWNLOAD_TEXT_EN } from '../downloadI18n';
+import { orderedEndpoints } from '../submitEndpoints';
 
 export interface DownloadCategory {
   key: string;
@@ -128,36 +127,20 @@ export interface DataLoadIssue {
 }
 
 /** apps/*.json 里的原始对象（可能带额外字段，如 sort / 维护备注） */
-type RawApp = Record<string, unknown> & { sort?: number };
 
-const appModules = import.meta.glob('../../../软件数据/apps/*.json', {
-  eager: true,
-  query: '?raw',
-  import: 'default',
-}) as Record<string, string>;
+type RawApp = Record<string, unknown> & { sort?: number };
 
 /** 数据加载问题清单：由 App.vue 顶部红条展示 */
 export const dataLoadIssues: DataLoadIssue[] = [];
 
-function parseJson(text: string): { ok: true; value: unknown } | { ok: false; line?: number; raw: string } {
-  try {
-    return { ok: true, value: JSON.parse(text) };
-  } catch (error) {
-    const raw = error instanceof Error ? error.message : String(error);
-    const lineMatch = raw.match(/line (\d+)/);
-    let line = lineMatch ? Number(lineMatch[1]) : undefined;
-    if (line === undefined) {
-      const posMatch = raw.match(/position (\d+)/);
-      if (posMatch) {
-        const before = text.slice(0, Number(posMatch[1]));
-        line = before.split('\n').length;
-      }
-    }
-    return { ok: false, line, raw };
-  }
-}
+/** 软件目录由服务端 /api/software 提供；数组保持同一引用，加载在挂载前完成 */
+export const apps: SoftwareApp[] = [];
+export const categories: DownloadCategory[] = [];
+export const platforms: SoftwarePlatform[] = [];
 
-/** 把浏览器报错翻译成人话 */
+const CATALOG_CACHE_KEY = 'csh-software-catalog-v1';
+const CATALOG_TIMEOUT_MS = 12000;
+
 function friendlyHint(raw: string): string {
   if (raw.includes('Unexpected end of JSON input')) return gt('data.issue.json-incomplete');
   if (raw.includes('Unterminated string')) return gt('data.issue.unterminated-string');
@@ -230,64 +213,10 @@ function toApp(raw: RawApp): SoftwareApp {
   return app;
 }
 
-const parsedApps: { raw: RawApp; file: string }[] = [];
-const seenIds = new Map<string, string>();
-
-for (const [filePath, text] of Object.entries(appModules)) {
-  const file = filePath.split('/').pop() ?? filePath;
-  if (file.startsWith('_')) continue; // 模板/说明文件不参与加载
-
-  const result = parseJson(text);
-  if (!result.ok) {
-    dataLoadIssues.push({ file, line: result.line, message: friendlyHint(result.raw), detail: result.raw });
-    continue;
-  }
-  const value = result.value;
-  if (typeof value !== 'object' || value === null || Array.isArray(value)) {
-    dataLoadIssues.push({ file, message: gt('data.issue.not-object') });
-    continue;
-  }
-  const obj = value as RawApp;
-  const id = typeof obj.id === 'string' ? obj.id.trim() : '';
-  const name = typeof obj.name === 'string' ? obj.name.trim() : '';
-  if (!id || !name) {
-    dataLoadIssues.push({
-      file,
-      message: gt('data.issue.missing-fields'),
-      detail: gt('data.issue.missing-fields-detail', {
-        id: JSON.stringify(obj.id),
-        name: JSON.stringify(obj.name)
-      }),
-    });
-    continue;
-  }
-  if (seenIds.has(id)) {
-    dataLoadIssues.push({
-      file,
-      message: gt('data.issue.duplicate-id', { file: seenIds.get(id) ?? '' }),
-    });
-    continue;
-  }
-  seenIds.set(id, file);
-  parsedApps.push({ raw: obj, file });
-}
-
-parsedApps.sort(
-  (a, b) =>
-    (typeof a.raw.sort === 'number' ? a.raw.sort : Number.MAX_SAFE_INTEGER) -
-    (typeof b.raw.sort === 'number' ? b.raw.sort : Number.MAX_SAFE_INTEGER)
-);
-
-/** 全部软件（坏文件已自动跳过） */
-export const apps: SoftwareApp[] = parsedApps.map((entry) => toApp(entry.raw));
-
-function parseCategories(): DownloadCategory[] | null {
-  const result = parseJson(categoriesRaw);
-  if (!result.ok) return null;
-  const value = result.value;
-  if (!Array.isArray(value)) return null;
+function parseCategories(raw: unknown): DownloadCategory[] | null {
+  if (!Array.isArray(raw)) return null;
   const list: DownloadCategory[] = [];
-  for (const item of value) {
+  for (const item of raw) {
     if (typeof item !== 'object' || item === null) return null;
     const o = item as Record<string, unknown>;
     if (typeof o.key !== 'string' || typeof o.name !== 'string') return null;
@@ -298,34 +227,10 @@ function parseCategories(): DownloadCategory[] | null {
   return list.length > 0 ? list : null;
 }
 
-let categoriesData = parseCategories();
-if (!categoriesData) {
-  categoriesData = [];
-  for (const app of apps) {
-    if (app.category && !categoriesData.some((c) => c.key === app.category)) {
-      categoriesData.push({ key: app.category, name: app.category, icon: '' });
-    }
-  }
-  dataLoadIssues.push({
-    file: 'categories.json',
-    message: gt('data.issue.categories'),
-  });
-}
-
-/** 全部分类（左侧导航按此渲染） */
-export const categories: DownloadCategory[] = categoriesData;
-
-function parsePlatforms(): SoftwarePlatform[] {
-  const result = parseJson(platformsRaw);
-  if (!result.ok || !Array.isArray(result.value)) {
-    dataLoadIssues.push({
-      file: 'platforms.json',
-      message: gt('data.issue.platforms'),
-    });
-    return [];
-  }
+function parsePlatforms(raw: unknown): SoftwarePlatform[] {
+  if (!Array.isArray(raw)) return [];
   const list: SoftwarePlatform[] = [];
-  for (const item of result.value) {
+  for (const item of raw) {
     if (typeof item !== 'object' || item === null) continue;
     const o = item as Record<string, unknown>;
     if (typeof o.key !== 'string' || typeof o.name !== 'string') continue;
@@ -333,9 +238,9 @@ function parsePlatforms(): SoftwarePlatform[] {
     if (typeof o.nameEn === 'string' && o.nameEn.trim()) platform.nameEn = o.nameEn.trim();
     if (Array.isArray(o.versions)) {
       const versions: SoftwarePlatformVersion[] = [];
-      for (const raw of o.versions) {
-        if (typeof raw !== 'object' || raw === null) continue;
-        const v = raw as Record<string, unknown>;
+      for (const rawVersion of o.versions) {
+        if (typeof rawVersion !== 'object' || rawVersion === null) continue;
+        const v = rawVersion as Record<string, unknown>;
         if (typeof v.key === 'string' && typeof v.name === 'string') {
           const version: SoftwarePlatformVersion = { key: v.key, name: v.name };
           if (typeof v.nameEn === 'string' && v.nameEn.trim()) version.nameEn = v.nameEn.trim();
@@ -350,8 +255,133 @@ function parsePlatforms(): SoftwarePlatform[] {
   return list;
 }
 
-/** 支持的系统（首页「系统」下拉） */
-export const platforms: SoftwarePlatform[] = parsePlatforms();
+function applyCatalog(payload: unknown): boolean {
+  if (!payload || typeof payload !== 'object') return false;
+  const data = payload as Record<string, unknown>;
+  if (!Array.isArray(data.apps)) return false;
+
+  dataLoadIssues.length = 0;
+  if (Array.isArray(data.issues)) {
+    for (const rawIssue of data.issues) {
+      if (!rawIssue || typeof rawIssue !== 'object') continue;
+      const issue = rawIssue as Record<string, unknown>;
+      const file = typeof issue.file === 'string' ? issue.file : 'unknown.json';
+      const raw = typeof issue.raw === 'string' ? issue.raw : String(issue.raw ?? '');
+      dataLoadIssues.push({ file, message: friendlyHint(raw), detail: raw });
+    }
+  }
+
+  const parsedApps: { raw: RawApp; file: string }[] = [];
+  const seenIds = new Map<string, string>();
+  data.apps.forEach((value, index) => {
+    if (typeof value !== 'object' || value === null || Array.isArray(value)) {
+      dataLoadIssues.push({ file: `apps[${index}]`, message: gt('data.issue.not-object') });
+      return;
+    }
+    const obj = value as RawApp;
+    const id = typeof obj.id === 'string' ? obj.id.trim() : '';
+    const name = typeof obj.name === 'string' ? obj.name.trim() : '';
+    const file = id ? `${id}.json` : `apps[${index}]`;
+    if (!id || !name) {
+      dataLoadIssues.push({
+        file,
+        message: gt('data.issue.missing-fields'),
+        detail: gt('data.issue.missing-fields-detail', {
+          id: JSON.stringify(obj.id),
+          name: JSON.stringify(obj.name),
+        }),
+      });
+      return;
+    }
+    if (seenIds.has(id)) {
+      dataLoadIssues.push({ file, message: gt('data.issue.duplicate-id', { file: seenIds.get(id) ?? '' }) });
+      return;
+    }
+    seenIds.set(id, file);
+    parsedApps.push({ raw: obj, file });
+  });
+
+  parsedApps.sort(
+    (a, b) =>
+      (typeof a.raw.sort === 'number' ? a.raw.sort : Number.MAX_SAFE_INTEGER) -
+      (typeof b.raw.sort === 'number' ? b.raw.sort : Number.MAX_SAFE_INTEGER)
+  );
+  const nextApps = parsedApps.map((entry) => toApp(entry.raw));
+  apps.splice(0, apps.length, ...nextApps);
+
+  let nextCategories = parseCategories(data.categories);
+  if (!nextCategories) {
+    nextCategories = [];
+    for (const app of apps) {
+      if (app.category && !nextCategories.some((c) => c.key === app.category)) {
+        nextCategories.push({ key: app.category, name: app.category, icon: '' });
+      }
+    }
+    dataLoadIssues.push({ file: 'categories.json', message: gt('data.issue.categories') });
+  }
+  categories.splice(0, categories.length, ...nextCategories);
+
+  const nextPlatforms = parsePlatforms(data.platforms);
+  if (!nextPlatforms.length) dataLoadIssues.push({ file: 'platforms.json', message: gt('data.issue.platforms') });
+  platforms.splice(0, platforms.length, ...nextPlatforms);
+  return true;
+}
+
+function cacheCatalog(payload: unknown): void {
+  try {
+    localStorage.setItem(CATALOG_CACHE_KEY, JSON.stringify(payload));
+  } catch {
+    // 隐私模式/配额不足时忽略本地缓存
+  }
+}
+
+/** 启动时从服务器拉取软件目录；所有入口都失败时退回本机上次缓存。 */
+export async function loadSoftwareData(): Promise<void> {
+  const errors: string[] = [];
+  let payload: unknown = null;
+  for (const base of orderedEndpoints()) {
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), CATALOG_TIMEOUT_MS);
+    try {
+      const response = await fetch(`${base}/api/software`, {
+        cache: 'no-store',
+        headers: { Accept: 'application/json' },
+        signal: controller.signal,
+      });
+      if (!response.ok) {
+        errors.push(`${base}: HTTP ${response.status}`);
+        continue;
+      }
+      const data: unknown = await response.json();
+      if (!data || typeof data !== 'object' || !Array.isArray((data as { apps?: unknown }).apps)) {
+        errors.push(`${base}: invalid response`);
+        continue;
+      }
+      payload = data;
+      cacheCatalog(data);
+      break;
+    } catch (error) {
+      errors.push(`${base}: ${error instanceof Error ? error.message : String(error)}`);
+    } finally {
+      window.clearTimeout(timer);
+    }
+  }
+  if (!payload) {
+    try {
+      const cached = localStorage.getItem(CATALOG_CACHE_KEY);
+      if (cached) payload = JSON.parse(cached);
+    } catch {
+      payload = null;
+    }
+  }
+  if (!payload || !applyCatalog(payload)) {
+    dataLoadIssues.push({
+      file: '/api/software',
+      message: gt('data.issue.load-failed'),
+      detail: errors.join('; '),
+    });
+  }
+}
 
 /** 按 id 查找软件（id 即网址 #/download/<id> 中的 id） */
 export const findAppById = (id: string): SoftwareApp | undefined =>

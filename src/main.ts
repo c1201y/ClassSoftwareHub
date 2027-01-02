@@ -15,6 +15,7 @@ import { initBrowserCache } from './gallery/browserCache'
 import { warmUpDownloadOrigin } from './gallery/githubMirror'
 import { initPwaInstall } from './gallery/pwaInstall'
 import { bootLocale } from './gallery/localeSetting'
+import { loadSoftwareData } from './gallery/data'
 
 const i18n = createI18n(bootLocale(), {
   'en-US': galleryEnUS,
@@ -81,23 +82,27 @@ window.addEventListener('vite:preloadError', (event) => {
   if (autoreloadForChunkError()) event.preventDefault();
 });
 
-const app = createApp(App)
-app.use(router)
-app.provide(i18nKey, i18n)
-app.config.globalProperties.$t = i18n.t
-app.mount('#app')
+// 软件目录统一由服务端 /api/software 提供，加载完成后再挂载页面
+const catalogReady = loadSoftwareData()
+catalogReady.finally(() => {
+  const app = createApp(App)
+  app.use(router)
+  app.provide(i18nKey, i18n)
+  app.config.globalProperties.$t = i18n.t
+  app.mount('#app')
 
-// 安装提示事件只触发一次，监听必须在页面早期注册
-initPwaInstall()
+  // 安装提示事件只触发一次，监听必须在页面早期注册
+  initPwaInstall()
 
-warmUpDownloadOrigin()
+  warmUpDownloadOrigin()
 
-// 可选浏览器缓存：首屏渲染完成后再注册，避免与关键资源抢带宽
-if (typeof window.requestIdleCallback === 'function') {
-  window.requestIdleCallback(() => initBrowserCache(), { timeout: 3000 })
-} else {
-  setTimeout(() => initBrowserCache(), 1500)
-}
+  // 可选浏览器缓存：首屏渲染完成后再注册，避免与关键资源抢带宽
+  if (typeof window.requestIdleCallback === 'function') {
+    window.requestIdleCallback(() => initBrowserCache(), { timeout: 3000 })
+  } else {
+    setTimeout(() => initBrowserCache(), 1500)
+  }
+})
 
 document.addEventListener('contextmenu', (e) => {
   e.preventDefault();

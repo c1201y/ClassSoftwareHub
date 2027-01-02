@@ -1321,6 +1321,7 @@
   "data.issue.duplicate-id": "Duplicate id: same as the id in {file} (ids must be unique site-wide); this file was skipped",
   "data.issue.categories": "The categories file could not be loaded, so categories found in the apps are used temporarily (names show as English keys). Check the syntax of 软件数据/categories.json",
   "data.issue.platforms": "The platforms file could not be loaded, so the System filter is hidden for now. Check the syntax of 软件数据/platforms.json",
+  "data.issue.load-failed": "Failed to load the software catalog: the server API is unavailable. Check your network and refresh.",
   "holiday.midautumn": "Mid-Autumn Festival",
   "holiday.nationalday": "National Day",
 

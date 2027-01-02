@@ -1339,6 +1339,7 @@ export default {
       "data.issue.duplicate-id": "id 重复：与 {file} 里的 id 相同（id 必须全站唯一），本文件已跳过",
       "data.issue.categories": "分类文件没读进来，已用软件里出现的分类临时顶替（名称显示为英文 key），请检查 软件数据/categories.json 语法",
       "data.issue.platforms": "平台文件没读进来，首页暂时不显示「系统」筛选，请检查 软件数据/platforms.json 语法",
+      "data.issue.load-failed": "软件目录请求失败：服务器接口暂时不可用，请检查网络后刷新重试",
       "holiday.midautumn": "中秋节",
       "holiday.nationalday": "国庆节",
 
